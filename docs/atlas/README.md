@@ -311,6 +311,31 @@ Olaus's roses and lines were decoration. It is in the list because its ornaments
 chart's (the `scanned` pack), and a reader who zooms to the Baltic should meet them where he put
 them.
 
+#### Candidates outside the Latin portolan tradition
+
+The owner is open to adding charts from other traditions "for cross cultural and historical interest",
+"even if they are very different or not exactly 'portolans'" (#107). None is in the sheets table
+above; each is a candidate for the owner to take or leave, and none is placed on the earth yet.
+`verified` means the page was fetched on 2026-12-01 and the holding, shelfmark and date read off
+it; a part marked `not verified` says what was not. Extents are in words, as the holder or a
+secondary description gives them; degrees come only from reading a scan, as for the sheets above.
+
+| chart | made | held, shelfmark | digitised copy | extent | a construction to echo? |
+|---|---|---|---|---|---|
+| al-Idrisi, *Nuzhat al-mushtaq* (Tabula Rogeriana), the Pococke copy | the text 1152; this copy 1553 by the Bodleian (Fihrist reads the same Hijra date as 1533, which looks a slip) | Bodleian Libraries, MS. Pococke 375 (325 leaves, 69 maps in the text, 1 folding map). Verified | <https://digital.bodleian.ox.ac.uk/objects/ced0d8bd-1019-4af2-9086-e411115f1507/> (verified) | the known world "from the equator to the latitude of the Baltic" and from the Atlantic to Siberia, drawn south at the top | no network; the seven climates are latitude bands, a different kind of grid, and one the world band could borrow (my reading) |
+| Piri Reis, world map of 1513 | Muharram 919 AH (March 1513) per Wikipedia; the Commons file says 9 January 1513, so the day is not settled | Topkapı Palace Museum Library, Istanbul, H 1824, read on the Commons file page; the museum's own page was not fetched. Partly verified | <https://commons.wikimedia.org/wiki/File:Piri_reis_world_map_01.jpg> (verified; public domain) | the western third of a world map: the Atlantic with the coasts of Europe, Africa and South America; about 87 by 63 cm on gazelle skin | yes: a portolan-style network of compass roses with bearing lines, the nearest of these to the sheets above |
+| Piri Reis, *Kitab-i Bahriye*, the Walters copy | the work written in the 1520s (sources say 1521 and 1525); this copy late 17th to early 18th century | Walters Art Museum, Baltimore, W.658 (239 colour maps and charts by its decoration note, "some 240" in its abstract). Verified through the Digital Walters description; the museum's own pages blocked the fetch | <https://thedigitalwalters.org/Data/WaltersManuscripts/html/W658/> (verified) | not read; the Walters calls them "maps and portolan charts" | not read; to be settled from the images before any claim |
+| Kangnido (*Honil gangni yeokdae gukdo ji do*) | compiled in Korea in 1402; the Ryukoku copy altered about the 1470s to 1480s | Ryukoku University Library, Kyoto (silk, about 158 by 163 cm); shelfmark **not verified**. Kyoto University's Rare Materials Digital Archive holds a hand-coloured 1910 copy of it, call number 地理研:L1/755/貴重 (verified) | <https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00029670> (the 1910 copy, verified); no Ryukoku page found. Commons category <https://commons.wikimedia.org/wiki/Category:Kangnido> (verified: 11 files, none sourced on the category page) | the Old World, Africa and the Mediterranean to Korea and China (pencil: from Commons file names) | no network seen; a map of states and capitals with distances, so what it offers is its own centre and scale, not a ring; to be read off a scan |
+| Selden map of China | 1620 to 1629 (Bodleian), Chinese, probably made in Southeast Asia | Bodleian Libraries, MS. Selden supra 105 (about 1.6 by 1 m). Verified | <https://iiif.bodleian.ox.ac.uk/iiif/viewer/58b9518f-d5ea-4cb3-aa15-f42640c50ef3/> (verified; linked from the map's own site <https://seldenmap.bodleian.ox.ac.uk/>) | East and Southeast Asia centred on the South China Sea: the Philippines, Borneo, Java, Sumatra, and notionally India; China under half the sheet | yes: shipping routes with compass bearings radiate from Quanzhou to every region, a hub-and-spoke network about one port, not a ring on a point at sea |
+| Mao Kun map, in Mao Yuanyi's *Wubei zhi* | compiled about 1621, printed 1628; the LOC copy is the 1644 edition; the charts are held to derive from Zheng He's voyages, which scholars debate | Library of Congress, Geography and Map Division, ID g7821rm.gct00058, shelf ID E701.M32.1 G2306.R5 M3 1644, read on the Commons file page; the LOC's own pages answered 403, so **not verified at the source** | <https://www.loc.gov/resource/g7821rm.gct00058/> (not verified, 403); Commons file <https://commons.wikimedia.org/wiki/File:Wu_bei_zhi_LOC_2004633695-4.jpg> (verified) | a strip about 20.5 by 560 cm, 40 book pages, from Nanjing through Southeast Asia and the Indian Ocean to Hormuz and the East African coast, with no single scale | a strip with a 24-point compass for sailing directions, not a plane network; its star diagrams give latitude by the height of stars |
+
+Not included: the Indian Ocean rahmani charts. This pass found no holder, shelfmark and fetchable
+digitised copy for one, so nothing in a row could be verified; a later pass can take them up with a
+specific manuscript in view. The Marshall Islands stick charts were not searched.
+
+The sheets table above is not changed. A chart that is not a sea chart (the Idrisi, the Kangnido)
+would sit in the world band only.
+
 ### The fallback grid
 
 Everywhere no curated sheet reaches, the atlas is a grid modelled on NOAA's reschemed electronic
