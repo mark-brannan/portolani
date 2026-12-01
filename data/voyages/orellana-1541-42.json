@@ -14,7 +14,7 @@
   "legs": [
     {
       "from": "Quito",
-      "to": "the Amazon",
+      "to": "the Napo mouth",
       "dates": "Feb 1541 – Feb 1542",
       "mode": "land",
       "line": "spline",
@@ -29,7 +29,7 @@
     },
     {
       "from": "the Napo mouth",
-      "to": "the Atlantic",
+      "to": "the mouth of the Amazon",
       "dates": "Feb – 26 Aug 1542",
       "mode": "land",
       "line": "spline",
@@ -42,7 +42,8 @@
         [-60, -3.1],
         [-55.5, -1.9],
         [-51.6, -1.4],
-        [-50.4, 0]
+        [-50.4, 0],
+        [-49.9, 0.8]
       ]
     },
     {
@@ -54,6 +55,7 @@
       "confidence": "inferred",
       "source": "Francisco de Orellana (Wikipedia): the two boats sailed along the coast to Cubagua",
       "points": [
+        [-49.9, 0.8],
         [-49.2, 1.6],
         [-50.4, 5.5],
         [-55.0, 7.2],

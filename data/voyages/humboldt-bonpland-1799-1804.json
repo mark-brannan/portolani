@@ -55,6 +55,60 @@
       ]
     },
     {
+      "from": "Angostura",
+      "to": "Nueva Barcelona",
+      "dates": "Jun – Nov 1800",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Alexander von Humboldt (Wikipedia): back from the Orinoco to the coast before sailing for Cuba",
+      "points": [
+        [-63.55, 8.13],
+        [-64.2, 9.0],
+        [-64.7, 10.13]
+      ]
+    },
+    {
+      "from": "Nueva Barcelona",
+      "to": "Havana",
+      "dates": "24 Nov – 19 Dec 1800",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Alexander von Humboldt (Wikipedia): set sail for Cuba on 24 November 1800, landing on 19 December",
+      "points": [
+        [-64.7, 10.2],
+        [-65.5, 11.5],
+        [-70.0, 14.0],
+        [-76.0, 16.5],
+        [-81.0, 18.5],
+        [-84.5, 20.5],
+        [-85.3, 21.8],
+        [-84.8, 22.6],
+        [-83.5, 23.2],
+        [-82.35, 23.3]
+      ]
+    },
+    {
+      "from": "Havana",
+      "to": "Cartagena",
+      "dates": "Mar 1801",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Alexander von Humboldt (Wikipedia): after three months in Cuba, back to the mainland at Cartagena de Indias",
+      "points": [
+        [-82.35, 23.3],
+        [-83.5, 23.2],
+        [-84.8, 22.6],
+        [-85.3, 21.8],
+        [-84.0, 19.5],
+        [-80.0, 14.5],
+        [-77.0, 11.5],
+        [-75.6, 10.45]
+      ]
+    },
+    {
       "from": "Cartagena",
       "to": "Lima",
       "dates": "Mar 1801 – Oct 1802",
@@ -85,7 +139,27 @@
         [-82.5, -2],
         [-85, 5],
         [-92, 12],
-        [-99, 16.3]
+        [-99, 16.3],
+        [-99.88, 16.8]
+      ]
+    },
+    {
+      "from": "Acapulco",
+      "to": "Veracruz",
+      "dates": "Mar 1803 – Mar 1804",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Alexander von Humboldt (Wikipedia): by mule road to Mexico City, a year in New Spain, out by Veracruz",
+      "points": [
+        [-99.88, 16.85],
+        [-99.5, 17.55],
+        [-99.6, 18.55],
+        [-99.23, 18.92],
+        [-99.13, 19.43],
+        [-98.2, 19.04],
+        [-96.92, 19.53],
+        [-96.13, 19.19]
       ]
     },
     {
