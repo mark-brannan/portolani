@@ -26,7 +26,7 @@ import { CARTA_MARINA_NOTES } from './notes.mjs';
 const X0 = 330, Y0 = 500, CW = 2000, CH = 1400, S = 0.22; // as docs/notes-pulse/strips.mjs
 const FW = Math.round(CW * S), FH = Math.round(CH * S), REST = 1000;
 const LOOKS = [['hand', '(a) A loop drawn with a pen'], ['lamp', '(b) A lamp’s glow'], ['rhumbs', '(c) A rose’s rhumbs: ink, green, red'], ['rings', '(d) The shipped rings']];
-const marks = CARTA_MARINA_NOTES.map((n) => ({ x: (n.at.px[0] - X0) * S, y: (n.at.px[1] - Y0) * S })).filter((m) => m.x > 0 && m.y > 0 && m.x < FW && m.y < FH);
+const marks = CARTA_MARINA_NOTES.map((n) => ({ x: (n.at.px[0] - X0) * S, y: (n.at.px[1] - Y0) * S, tile: { title: n.title } })).filter((m) => m.x > 0 && m.y > 0 && m.x < FW && m.y < FH);
 const scan = new Image(); scan.src = 'packs/overlays/carta-marina.jpg'; await scan.decode();
 const views = LOOKS.map(([look, name]) => {
   const fig = document.createElement('figure'), c = Object.assign(document.createElement('canvas'), { width: FW, height: FH });
