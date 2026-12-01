@@ -1,5 +1,6 @@
 // Shoots the interactive prototype (public/mockups/mali-story/) through each entry point and the road, for the PR body.
 // Serve the checkout first (npm run dev -- --port 10318), then from this folder: node shoot-prototype.mjs [base url]
+// The phone shots (proto-9 to proto-13) are scratch: lay the five side by side by hand into ../proto-phone.png, the committed picture, then delete them.
 import { chromium } from 'playwright-core';
 const base = (process.argv[2] ?? 'http://127.0.0.1:10318/') + 'mockups/mali-story/index.html';
 const out = (n) => `../proto-${n}.png`;
