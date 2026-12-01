@@ -312,7 +312,13 @@ function viewOfFrame(frame) {
   const k = Math.max(W / ((frame.lonMax - frame.lonMin) * RAD), H / (mercY(frame.latMax) - mercY(frame.latMin)));
   return { lon: (frame.lonMin + frame.lonMax) / 2, lat: mercLat(y0), zoom: Math.log2((k * 2 * Math.PI) / 512) };
 }
-const DEFAULT_VIEW = viewOfFrame(FRAME);
+// The view panned the least that puts [lon, lat] `pad` px or more inside `rect` (canvas px), or the view as it is.
+function holdPoint(view, [lon, lat], pad, rect = { x0: 0, y0: 0, x1: W, y1: H }) {
+  const [x, y] = makeProjection(view).project(lon, lat);
+  const into = (v, lo, hi) => Math.max(0, lo + pad - v) - Math.max(0, v - (hi - pad));
+  const dx = into(x, rect.x0, rect.x1), dy = into(y, rect.y0, rect.y1);
+  return dx || dy ? panView(view, dx, dy) : view;
+}
 
 // Zoom within ZOOM, longitude wrapped, projection one of PROJECTIONS, and the centre kept far
 // enough from the poles that the canvas stays on the map, or centred on the equator once the
@@ -438,6 +444,10 @@ const loadGeo = (id) => env.readJSON(sitePath(record(id).sources.find((s) => s.k
 // per px of a 512 px web-mercator world, which the provider turns back into the scene's zoom.
 let coastEnv = null, coastProvider = null;
 const coast = () => (coastEnv === env ? coastProvider : (coastEnv = env, coastProvider = provider({ read: (p) => env.readJSON(sitePath(p)) })));
+// The first page: FRAME at its zoom, moved the least that holds the Catalan Atlas rose, where its lines meet, a rose's
+// width inside the canvas (docs/decisions.md, 2026-11-25).
+const HOME_ROSE_PAD = ROSE_CAP.big * W;
+const DEFAULT_VIEW = holdPoint(viewOfFrame(FRAME), [ATLAS_ROSE.lon, ATLAS_ROSE.lat], HOME_ROSE_PAD);
 const WEB_MERCATOR_R = 6378137;
 const coastView = (view, f = frameOf(makeProjection(view), 0)) => ({
   lat: view.lat, resolution: (2 * Math.PI * WEB_MERCATOR_R * Math.cos(view.lat * RAD)) / (512 * 2 ** view.zoom),
@@ -2129,6 +2139,14 @@ function indexOf(data) {
   return ix;
 }
 
+// A sheet's width in windows at `zoom`. A band's sheets are one to two windows wide; the world band's may be far narrower.
+// A grid sheet is measured by its band's width, whatever it is clipped to at the date line; a curated or world sheet by its extent.
+const sheetWindows = (sh, zoom) => (zoom == null ? Infinity : (sh.curated || sh.band === WORLD_BAND.band ? sh.extent.east - sh.extent.west : ATLAS_BANDS.find((b) => b.band === sh.band).width) / (WINDOW_DEG / 2 ** zoom));
+// The ink of a ray of `kind` (0 a wind) from a sheet `across` windows wide, 0 to 1: a sheet seen narrower than a window
+// (a curated chart in the world band) packs its ring and every line from it onto less of the page, so its half and quarter winds fade out between one window wide and half of one. The eight winds always stay.
+const FINER = [0.5, 1];
+const finerInk = (kind, across = Infinity) => (kind === 0 ? 1 : Math.max(0, Math.min(1, (across - FINER[0]) / (FINER[1] - FINER[0]))));
+
 // Each node's rays as rhumb lines in [lon, lat], with px boxes for culling; reaching past the
 // scene's far corner from any node.
 const lattices = new WeakMap();
@@ -2140,7 +2158,7 @@ function latticeOf(scene, data) {
   const reach = Math.min(180, (Math.hypot(W, H) * 1.5 / data.proj.k) * 180 / Math.PI);
   // a sheet's lines reach its page diagonal; a window's, past the scene's far corner
   const origins = scene.sheets
-    ? scene.sheets.flatMap((sh) => [sh.circle, ...sh.circle.nodes].filter((n) => !inShadow(sh, n.lon, n.lat)).map((n) => ({ lon: n.lon, lat: n.lat, reach: sh.reach, shadow: sh.shadow, band: sh.inked })))
+    ? scene.sheets.flatMap((sh) => { const across = sheetWindows(sh, scene.zoom); return [sh.circle, ...sh.circle.nodes].filter((n) => !inShadow(sh, n.lon, n.lat)).map((n) => ({ lon: n.lon, lat: n.lat, reach: sh.reach, shadow: sh.shadow, band: sh.inked, across })); })
     : [scene.centre, ...scene.nodes].map((n) => { const [lon, lat] = data.proj.invert(n.x, n.y); return { lon, lat, reach }; });
   // The Catalan Atlas rose's lines run at every zoom, beside the network of the sheets or the window
   // (docs/atlas/README.md, "Zoom bands"), as one more hub of the view's band: the reach of the sheet that
@@ -2151,11 +2169,13 @@ function latticeOf(scene, data) {
   // A line runs its whole reach: it is never cut where another sheet lies (#199), except under the `cut`
   // overlap rule, where it stops at the edge of a smaller chart over its sheet (the sheet's shadow).
   const cut = scene.overlap === 'cut';
-  for (const { lon, lat, reach, shadow, band } of origins) {
+  for (const { lon, lat, reach, shadow, band, across } of origins) {
     for (let k = 0; k < RHUMB_RAYS; k++) {
       const kind = k % 4 === 0 ? 0 : k % 2 === 1 ? 1 : 2; // wind, quarter (red), half (green)
+      const fine = finerInk(kind, across);
+      if (fine <= 0) continue;
       const ray = rhumb([lon, lat], 90 + (k * 360) / RHUMB_RAYS, reach * Math.cos(lat * Math.PI / 180));
-      for (const line of cutOut(ray, cut ? shadow : null)) rays.push({ kind, line, band, box: boxOf(line.map(([a, b]) => data.proj.project(a, b))) });
+      for (const line of cutOut(ray, cut ? shadow : null)) rays.push({ kind, line, band, fine, box: boxOf(line.map(([a, b]) => data.proj.project(a, b))) });
     }
   }
   lattices.set(scene, rays);
@@ -3203,6 +3223,28 @@ export function sightHits(spots, drawn, proj, rect) {
   });
 }
 
+// A drawn ship's or sea monster's tile: what it is and, where the pack records it, the work it was cut from and its scan.
+// Placeholder copy: every figure that could take a note has one (docs/decisions.md, 2026-10-29).
+const FIGURE_FROM = { 'carta-marina': 'Olaus Magnus, Carta Marina, 1539', catalan: 'the Catalan Atlas, 1375', 'de-la-cosa': 'Juan de la Cosa, 1500',
+  plancius: 'Petrus Plancius, Tabula geographica, 1609', pare: 'Ambroise Paré, Des monstres', debry: 'Theodor de Bry after John White, 1590' };
+export function figureTile(s) {
+  const from = s.id.startsWith('ship-w-') ? 'Master W with the Key, about 1475 to 1490' : FIGURE_FROM[s.style];
+  const text = !from ? null : s.pack === 'vivid' ? `Redrawn after ${from}.` : `Cut from ${from}.`;
+  return { title: s.kind === 'ship' ? 'A ship' : 'A sea monster', text, ...(s.source?.page && { cited: { url: s.source.page, title: 'The scan' } }) };
+}
+// The ships and sea monsters a placed scene drew (anchorScene's), as pickMark marks in `proj`'s px: the sprite's box,
+// at the size it was placed, is the place to click. A figure the frame at `zoom` does not ink (bandInk) is no mark.
+export function figureHits(anchored, proj, rect, zoom) {
+  const show = anchored?.show?.kinds, inkOf = bandInk(anchored?.bands, zoom, anchored?.turn);
+  return [['monster', anchored?.monsters, 0.5], ['ship', anchored?.ships, 0.6]].flatMap(([kind, list, up]) => (show?.has(kind) ? list ?? [] : []).flatMap(({ o, at }) => {
+    if (inkOf(o.band) <= 0 || (proj.visible && !proj.visible(...at))) return [];
+    const [x, y] = proj.toPx(at), w = o.size, h = o.sprite.img ? (w * o.sprite.img.height) / o.sprite.img.width : w;
+    const x0 = x - w / 2, x1 = x + w / 2, y0 = y - h * up, y1 = y + h * (1 - up);
+    if (x1 < rect.x0 || x0 > rect.x1 || y1 < rect.y0 || y0 > rect.y1) return [];
+    return [{ x, y: (y0 + y1) / 2, h, hit: [[x0, y0], [x1, y0], [x1, y1], [x0, y1]], area: w * h, tile: figureTile(o.sprite) }];
+  }));
+}
+
 // A birth: a ring round a dot in the person's red over a parchment disc, a placeholder the design will come back to
 // (the mockups of #161 tried a star, a sun and this ring); lighter than a skull, so a coast of them is not a field of pins.
 function drawBirth(g, x, y, colour = PERSON_RED) {
@@ -3299,8 +3341,11 @@ function drawScene(g, scene, data, bg, view) {
     const a = inkOf(band);
     if (a <= 0) continue;
     for (const [kind, ink] of inks.entries()) {
-      const lines = rays.filter((ray) => ray.band === band && ray.kind === kind && meets(r, ray.box)).map((ray) => ray.line);
-      limn(g, lines, data.proj.toPx, { color: ink, alpha: STYLE.rhumbAlpha * a, width: STYLE.rhumbWidth, oneStroke: true, ...data.proj.seam });
+      const mine = rays.filter((ray) => ray.band === band && ray.kind === kind && meets(r, ray.box));
+      for (const fine of new Set(mine.map((ray) => ray.fine))) {
+        const lines = mine.filter((ray) => ray.fine === fine).map((ray) => ray.line);
+        limn(g, lines, data.proj.toPx, { color: ink, alpha: STYLE.rhumbAlpha * a * fine, width: STYLE.rhumbWidth, oneStroke: true, ...data.proj.seam });
+      }
     }
   }
 
@@ -3533,8 +3578,9 @@ function anchorScene(scene, data) {
   return {
     k: data.proj.k, show: scene.show, scaleSprite: scene.scaleSprite, cartouche: scene.cartouche, cartouchePos: scene.cartouchePos, scalePos: scene.scalePos, scaleGap: scene.scaleGap, voyages: scene.voyages, overlays: scene.overlays,
     rays, sheets: scene.sheets, debug: scene.debug,
-    // the lines by band and ink (black, red, green), for a page turn's two networks (bandInk); the pinned rose's lines are band undefined
-    rayBands: [...new Set(rays.map((ray) => ray.band))].map((band) => ({ band, lines: [0, 1, 2].map((kind) => rays.filter((ray) => ray.band === band && ray.kind === kind).map((ray) => ray.line)) })),
+    // the lines by band, finer-wind ink (finerInk) and ink (black, red, green), for a page turn's two networks (bandInk); the pinned rose's lines are band undefined
+    rayBands: [...new Set(rays.map((ray) => ray.band))].flatMap((band) => [...new Set(rays.filter((ray) => ray.band === band).map((ray) => ray.fine))]
+      .map((fine) => ({ band, fine, lines: [0, 1, 2].map((kind) => rays.filter((ray) => ray.band === band && ray.fine === fine && ray.kind === kind).map((ray) => ray.line)) }))),
     bands: scene.bands, turn: scene.turn,
     roses: scene.roseDraws.map(ll), mountains: (scene.mountains ?? []).map(ll),
     towns: [...scene.towns.filter((t) => !t.city), ...(scene.lesser ?? [])].map(ll),
@@ -3631,9 +3677,9 @@ function drawAnchored(g, a, bg, view, layers) {
   const inks = [STYLE.ink, STYLE.windRed, STYLE.windGreen];
   const inkOf = bandInk(a.bands, view.zoom, a.turn);
   const inked = (o, draw) => { const k = inkOf(o.band); if (k <= 0) return; g.globalAlpha = k; draw(); g.globalAlpha = 1; };
-  for (const { band, lines } of show.rhumb ? a.rayBands : []) {
+  for (const { band, fine, lines } of show.rhumb ? a.rayBands : []) {
     const k = inkOf(band);
-    if (k > 0) for (const [kind, ink] of inks.entries()) limn(g, lines[kind], proj.toPx, { color: ink, alpha: STYLE.rhumbAlpha * k, width: STYLE.rhumbWidth, oneStroke: true, ...proj.seam });
+    if (k > 0) for (const [kind, ink] of inks.entries()) limn(g, lines[kind], proj.toPx, { color: ink, alpha: STYLE.rhumbAlpha * k * fine, width: STYLE.rhumbWidth, oneStroke: true, ...proj.seam });
   }
   if (proj.rim) {
     g.beginPath(); g.arc(W / 2, H / 2, proj.rim, 0, 2 * Math.PI);
@@ -3815,11 +3861,13 @@ export async function createScene(environment, opts = {}) {
     const chosen = opts.sprites ? selectSprites(manifests, opts.sprites)
       : legacy ? chooseSprites(manifests, { rendering, rose, monster, town })
       : selectSprites(manifests, defaultSprites(spriteList(manifests)));
-    const all = (list) => Promise.all(list.map(withImage));
+    // in a host that sets skipFailed (the browser) a picture that will not load is left out, with a warning, so one bad file never blanks the map; the next render asks again. Headless runs keep the throw
+    const orSkip = (s) => withImage(s).catch((e) => { if (!env.skipFailed) throw e; console.warn(`${s.pack}/${s.id}: skipped, ${e.message}`); return null; });
+    const all = async (list) => (await Promise.all(list.map(orSkip))).filter(Boolean);
     const picture = scale in SCALE_PICTURES && manifests.vivid.sprites.find((s) => s.id === SCALE_PICTURES[scale]);
     const [roses, monsters, ships, towns, mountains, cartouche, scaleSprite] = await Promise.all([
       all(chosen.roses), all(chosen.monsters), all(chosen.ships), all(chosen.towns), all(show.kinds.has('mountain') ? chosen.mountains : []),
-      chosen.cartouche && withImage(chosen.cartouche), picture && withImage({ ...picture, pack: 'vivid', colour: manifests.vivid.colour ?? 'source' }),
+      chosen.cartouche && orSkip(chosen.cartouche), picture && orSkip({ ...picture, pack: 'vivid', colour: manifests.vivid.colour ?? 'source' }),
     ]);
     return {
       roses: roses.length ? roses : PLAIN.filter((s) => s.kind === 'rose'), cartouche: cartouche || PLAIN.find((s) => s.kind === 'cartouche'),
@@ -3982,4 +4030,4 @@ export const TOWN_SIZES = ['area', 'population', 'rank'];
 export { RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, TREE_STYLES, RELIEF_STYLES, PEAK_STYLES, peakInkSvg };
 export const MAX_ZOOM = ZOOM.max;
 export { OVERLAP_RULES, DEFAULT_OVERLAP };
-export { paperSheet, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, anchorScene, drawAnchored, towerGlyph, SCALE_NAMES, readManifests, listStyles, listSprites, defaultSprites, selectSprites, chooseSprites, drawScene, drawGround, drawLate, LATE, IN_DRAG, covers, panView, zoomView, clampView, viewOfFrame, DEFAULT_VIEW, ZOOM, DETAIL_ZOOM, W, H, DETAIL };
+export { paperSheet, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, anchorScene, drawAnchored, towerGlyph, SCALE_NAMES, readManifests, listStyles, listSprites, defaultSprites, selectSprites, chooseSprites, drawScene, drawGround, drawLate, LATE, IN_DRAG, covers, panView, zoomView, clampView, viewOfFrame, holdPoint, HOME_ROSE_PAD, DEFAULT_VIEW, ZOOM, DETAIL_ZOOM, W, H, DETAIL };
