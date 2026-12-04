@@ -6,7 +6,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas';
 import { createScene, drawnHubs, hubHits, pickMark, W, H, anchorScene, bandInk, placedSheets, tuneOf, viewProjection, panView, zoomView, BUDGET } from '../scripts/scene.mjs';
-import { territory, BANDS, bandsAt, WORLD_BAND } from '../scripts/atlas.mjs';
+import { territory, BANDS, bandsAt, WORLD_BAND, DEFAULT_OVERLAP } from '../scripts/atlas.mjs';
 import { coastNames, joinNames } from '../scripts/names.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -250,14 +250,14 @@ test('the bare hub of each rose-less chart is a point of interest saying why; it
   const hubs = [['Carte Pisane, western circle', 7.4, 40.0, 'Carte Pisane'], ['Carte Pisane, eastern circle', 27.4, 36.8, 'Carte Pisane'], ['Vesconte, 1311', 25.2, 37.5, 'Vesconte (1311)'], ['Dulcert, 1339', 14.5, 40.0, 'Dulcert (1339)']];
   const seen = [];
   for (const [src, lon, lat, chart] of hubs) {
-    // the zoom at which the chart's own sheet is the one the view draws (a smaller sheet takes over as the view closes)
-    let found = null;
-    for (const zoom of [3.5, 4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5]) {
-      const r = await createScene(env, { view: { lon, lat, zoom }, scale: 'off' });
-      if (r.scene.sheets.some((s) => s.source === src)) { found = { ...r, view: { lon, lat, zoom } }; break; }
-    }
-    assert.ok(found, `${src} is drawn at some zoom`);
-    const { scene, data, view } = found;
+    // the zoom at which the chart's own sheet is placed over the hub (a smaller sheet takes over as the view closes; the
+    // Carte Pisane's eastern circle is placed only at the turn at 4), found from the placed sheets, then one scene there
+    const knobs = tuneOf();
+    const zoom = [3.5, 4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5].find((z) => placedSheets({ lon, lat, zoom: z }, bandsAt(z, knobs.turn), knobs, DEFAULT_OVERLAP).some((s) => s.source === src));
+    assert.ok(zoom, `${src} is placed at some zoom`);
+    const view = { lon, lat, zoom };
+    const { scene, data } = await createScene(env, { view, scale: 'off' });
+    assert.ok(scene.sheets.some((s) => s.source === src), `${src} is drawn at ${view.zoom}`);
     const hub = scene.bareHubs.find((h) => h.source === src);
     assert.ok(hub, `${src}: the sheet's lines meet at a bare hub`);
     const [x, y] = data.proj.toPx([hub.lon, hub.lat]);

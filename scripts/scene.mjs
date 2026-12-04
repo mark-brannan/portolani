@@ -3132,30 +3132,24 @@ export const drawnPeaks = (scene, data) => (scene.mountains ?? []).filter((m) =>
   .map((m) => ({ at: data.proj.invert(m.x, m.y), w: m.size, h: m.h, tile: peakTile(m.peak) }));
 // The peaks' marks to hit in `proj`'s px: the whole drawn sprite and MARK_MARGIN round it (`hit`, a box, so a tap
 // anywhere on the drawing takes it), as a pickMark mark { x, y, h, hit, area, tile }
-export function peakHits(drawn, proj, rect) {
-  return drawn.flatMap(({ at, w, h, tile }) => {
-    if (proj.visible && !proj.visible(...at)) return [];
-    const [x, y] = proj.toPx(at), hw = w / 2 + MARK_MARGIN, hh = h / 2 + MARK_MARGIN;
-    if (!disc(rect, x, y, hw)) return [];
-    return [{ x, y, h: 2 * Math.hypot(hw, hh), hit: [[x - hw, y - hh], [x + hw, y - hh], [x + hw, y + hh], [x - hw, y + hh]], area: 4 * hw * hh, tile }];
-  });
+export const peakHits = (drawn, proj, rect) => drawn.flatMap(({ at, w, h, tile }) => boxHit(at, w / 2 + MARK_MARGIN, h / 2 + MARK_MARGIN, tile, proj, rect));
+// One box mark to hit in `proj`'s px, half-sides `hw` and `hh` round `at`, as a pickMark mark { x, y, h, hit, area, tile }
+// in a list: none where `at` is out of sight or the box is off `rect`
+function boxHit(at, hw, hh, tile, proj, rect) {
+  if (proj.visible && !proj.visible(...at)) return [];
+  const [x, y] = proj.toPx(at);
+  if (!disc(rect, x, y, hw)) return [];
+  return [{ x, y, h: 2 * Math.hypot(hw, hh), hit: [[x - hw, y - hh], [x + hw, y - hh], [x + hw, y + hh], [x - hw, y + hh]], area: 4 * hw * hh, tile }];
 }
 // The bare hubs a scene drew (a sheet whose chart has no rose, drawn with its lines meeting at a point), held to the
 // earth: { at: [lon, lat], tile }. Nothing is drawn on one; a click on the hub opens the tile that says why.
 // `chart` is the sheet's chart as its source names it, "Carte Pisane" or "Vesconte (1311)".
 export const drawnHubs = (scene, data) => (scene.bareHubs ?? []).filter((h) => { const [x, y] = data.proj.project(h.lon, h.lat); return !scene.roseDraws.some((r) => Math.hypot(r.x - x, r.y - y) < r.size / 2); })
   .map((h) => ({ at: [h.lon, h.lat], tile: hubTile(h.source) }));
-export const hubTile = (source) => ({ note: true, title: `${source.replace(/, (\d{4})$/, ' ($1)').replace(/, \w+ circle$/, '')}: no rose`, drawn: 'Only the point where the lines meet.', real: 'Charts before the Catalan Atlas of 1375 carried no compass rose; the chartmaker marked only the point where the lines meet.' });
+export const hubTile = (source) => ({ note: true, title: `${source.replace(/, (\d{4})$/, ' ($1)').replace(/, \w+ circle$/, '')}: no rose`, drawn: 'Only the point where the lines meet.', real: 'No chart before the Catalan Atlas of 1375 is known to carry a compass rose; the chartmaker marked only the point where the lines meet.' });
 const HUB_HIT = 48; // half the side of a bare hub's hit box, canvas px: as big as a small rose
 // The hubs' marks to hit in `proj`'s px: a box on the hub (`hit`), as a pickMark mark { x, y, h, hit, area, tile }
-export function hubHits(drawn, proj, rect) {
-  return drawn.flatMap(({ at, tile }) => {
-    if (proj.visible && !proj.visible(...at)) return [];
-    const [x, y] = proj.toPx(at), r = HUB_HIT;
-    if (!disc(rect, x, y, r)) return [];
-    return [{ x, y, h: 2 * r, hit: [[x - r, y - r], [x + r, y - r], [x + r, y + r], [x - r, y + r]], area: 4 * r * r, tile }];
-  });
-}
+export const hubHits = (drawn, proj, rect) => drawn.flatMap(({ at, tile }) => boxHit(at, HUB_HIT, HUB_HIT, tile, proj, rect));
 // The places' marks to hit, { x, y, h, tile } in `proj`'s px, for `spots` [{ lon, lat, tile }] (sightMarks'): the one
 // drawn for each (`drawn`, drawnMarks), by name and mark, where the scene drew one; else where the place is (a place
 // lettered on the chart, or a stand-in left out for want of room)
