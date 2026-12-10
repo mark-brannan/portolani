@@ -741,3 +741,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261210t063204z
 - Jacob Wainwright added to susi-chuma-1873 so the Africa inland line on #383 is complete Undo: revert 1174f95 ([#439](https://github.com/mark-brannan/portolani/pull/439))
+
+### 20261210t063218z
+- Roads no article gives drawn as the usual ones (da Gama's Cape tracks, Covilha's Red Sea), conventional or inferred, doubt only where the gap misleads; Dorugu a record of his own and on barth's who; 1450 embassy mark at Naples Undo: edit the records ([#439](https://github.com/mark-brannan/portolani/pull/439))
