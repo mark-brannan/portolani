@@ -1,0 +1,514 @@
+{
+  "id": "shackleton-endurance-1914-16",
+  "title": "Shackleton's Endurance, and Luis Pardo's rescue, 1914–16",
+  "short": "Shackleton, Endurance",
+  "who": [
+    "ernest-shackleton",
+    "frank-worsley",
+    "tom-crean",
+    "luis-pardo"
+  ],
+  "when": "1914–1916",
+  "summary": "Shackleton meant to land a party at Vahsel Bay on the Weddell Sea and cross Antarctica by the Pole to the Ross Sea. Endurance left South Georgia on 5 December 1914 and was held fast in the pack in January 1915, in sight of the coast. She drifted north through the winter until the ice crushed her; on 27 October 1915 the 28 men went onto the ice, and she sank on 21 November. They camped on the drifting floes for five months, and when the floe split in April 1916 they took to three boats and reached Elephant Island. From there Shackleton, Worsley, Crean, McNish, Vincent and McCarthy sailed the James Caird 800 miles to South Georgia, and Shackleton, Worsley and Crean crossed its unmapped mountains to the whaling station at Stromness. Three tries to reach the 22 men left on Elephant Island were stopped by the ice. The fourth was the Chilean Navy's small steam tug Yelcho, under Luis Pardo, which had no proper radio, heating or double hull: she took all 22 off on 30 August 1916. Shackleton brought every man of the Endurance home alive.",
+  "sources": [
+    "imperial-trans-antarctic-expedition",
+    "ernest-shackleton",
+    "luis-pardo",
+    "frank-worsley",
+    "tom-crean"
+  ],
+  "legs": [
+    {
+      "from": "Plymouth",
+      "to": "Buenos Aires",
+      "dates": "8 Aug – Oct 1914",
+      "start": "1914-08-08",
+      "end": "1914-10",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -4.15,
+          50.2
+        ],
+        [
+          -8.0,
+          47.0
+        ],
+        [
+          -15.0,
+          38.0
+        ],
+        [
+          -20.0,
+          28.0
+        ],
+        [
+          -28.5,
+          15.0
+        ],
+        [
+          -30.0,
+          3.0
+        ],
+        [
+          -32.0,
+          -8.0
+        ],
+        [
+          -37.5,
+          -20.0
+        ],
+        [
+          -46.0,
+          -30.0
+        ],
+        [
+          -53.5,
+          -35.3
+        ],
+        [
+          -57.5,
+          -34.9
+        ]
+      ],
+      "source": "Imperial Trans-Antarctic Expedition (Wikipedia): \"Endurance, without Shackleton (who was detained in England by expedition business), left Plymouth on 8 August 1914, heading first for Buenos Aires\"",
+      "note": "the usual track down the Atlantic; Shackleton came out on a faster ship"
+    },
+    {
+      "from": "Buenos Aires",
+      "to": "Grytviken, South Georgia",
+      "dates": "26 Oct – 5 Nov 1914",
+      "start": "1914-10-26",
+      "end": "1914-11-05",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -57.5,
+          -34.9
+        ],
+        [
+          -54.0,
+          -36.5
+        ],
+        [
+          -50.0,
+          -42.0
+        ],
+        [
+          -44.0,
+          -49.0
+        ],
+        [
+          -38.5,
+          -53.5
+        ],
+        [
+          -37.0,
+          -53.85
+        ],
+        [
+          -36.3,
+          -54.15
+        ]
+      ],
+      "source": "Imperial Trans-Antarctic Expedition (Wikipedia): \"On 26 October, the ship sailed for the South Atlantic, arriving in South Georgia on 5 November\"; \"After a month-long halt in the Grytviken whaling station on South Georgia\"",
+      "note": "the ends are the record's; the way between is drawn by hand"
+    },
+    {
+      "from": "South Georgia",
+      "to": "beset in the Weddell Sea, 76°34′S 31°30′W",
+      "dates": "5 Dec 1914 – Jan 1915",
+      "start": "1914-12-05",
+      "end": "1915-01",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -36.3,
+          -54.15
+        ],
+        [
+          -35.8,
+          -54.6
+        ],
+        [
+          -33.0,
+          -57.43
+        ],
+        [
+          -28.0,
+          -63.0
+        ],
+        [
+          -22.0,
+          -69.0
+        ],
+        [
+          -18.0,
+          -73.0
+        ],
+        [
+          -24.0,
+          -75.0
+        ],
+        [
+          -29.0,
+          -76.0
+        ],
+        [
+          -31.5,
+          -76.57
+        ]
+      ],
+      "source": "Imperial Trans-Antarctic Expedition (Wikipedia): \"Endurance departed for the Antarctic on 5 December\"; \"encounter pack ice as far north as 57° 26′S\"; \"close to the 100-foot (30 m) ice walls which guarded the Antarctic coastal region of Coats Land\"; \"The position was 76° 34′S, 31° 30′W\"",
+      "note": "by the latitude of the first pack and down past Coats Land, by hand; the end is the record's own position"
+    },
+    {
+      "from": "beset in the pack",
+      "to": "abandoned, 69°05′S 51°30′W",
+      "dates": "Jan – 27 Oct 1915",
+      "start": "1915-01",
+      "end": "1915-10-27",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          -31.5,
+          -76.57
+        ],
+        [
+          -37.0,
+          -76.2
+        ],
+        [
+          -42.23,
+          -75.38
+        ],
+        [
+          -47.0,
+          -73.0
+        ],
+        [
+          -50.5,
+          -70.5
+        ],
+        [
+          -51.5,
+          -69.08
+        ]
+      ],
+      "source": "Imperial Trans-Antarctic Expedition (Wikipedia): \"In May, as the sun set for the winter months, the ship was at 75° 23′S, 42° 14′W, still drifting northwards\"; \"on 27 October 1915, and in freezing temperatures below −26 °C (−15 °F), Shackleton gave the order to abandon ship. The position at abandonment was 69° 05′S, 51° 30′W\"",
+      "note": "three positions from the record; the drift between them is drawn smooth"
+    },
+    {
+      "from": "the floes: Ocean Camp and Patience Camp",
+      "to": "the floe splits",
+      "dates": "27 Oct 1915 – 9 Apr 1916",
+      "start": "1915-10-27",
+      "end": "1916-04-09",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -51.5,
+          -69.08
+        ],
+        [
+          -52.0,
+          -68.0
+        ],
+        [
+          -52.5,
+          -67.0
+        ],
+        [
+          -53.0,
+          -65.5
+        ],
+        [
+          -53.5,
+          -63.58
+        ],
+        [
+          -54.0,
+          -62.8
+        ],
+        [
+          -54.0,
+          -62.3
+        ]
+      ],
+      "source": "Imperial Trans-Antarctic Expedition (Wikipedia): \"By 5 December, they had passed 68°S\"; \"after being held at around 67° for several weeks\"; \"by 17 March, brought Patience Camp to the latitude of Paulet Island, but 60 nm (111 km) to its east\"; \"Clarence Island and Elephant Island, around 100 nautical miles (185 km) due north of their position on 25 March\"; \"At 1 p.m. on 9 April, the Dudley Docker was launched\"",
+      "note": "the latitudes are the record's; the longitudes are reckoned from Paulet Island and drawn by hand"
+    },
+    {
+      "from": "the floe",
+      "to": "Point Wild, Elephant Island",
+      "dates": "9 – Apr 1916",
+      "start": "1916-04-09",
+      "end": "1916-04",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -54.0,
+          -62.3
+        ],
+        [
+          -54.5,
+          -61.6
+        ],
+        [
+          -54.4,
+          -61.25
+        ],
+        [
+          -54.55,
+          -61.02
+        ],
+        [
+          -54.87,
+          -61.05
+        ]
+      ],
+      "source": "Imperial Trans-Antarctic Expedition (Wikipedia): \"On 14 April, the boats lay off the south-east coast of Elephant Island\"; \"Next day the James Caird rounded the eastern point of the island to reach the northern lee shore, and discovered a narrow shingle beach\"; \"They returned with news of a long spit of land, seven miles (11 km) to the west\"",
+      "note": "round the east end to the first beach, then seven miles west to the spit later called Point Wild, placed by hand"
+    },
+    {
+      "from": "Elephant Island",
+      "to": "King Haakon Bay, South Georgia",
+      "dates": "24 Apr – 10 May 1916",
+      "start": "1916-04-24",
+      "end": "1916-05-10",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -54.87,
+          -61.05
+        ],
+        [
+          -51.0,
+          -60.0
+        ],
+        [
+          -46.0,
+          -57.8
+        ],
+        [
+          -41.0,
+          -55.6
+        ],
+        [
+          -38.0,
+          -54.5
+        ],
+        [
+          -37.35,
+          -54.25
+        ]
+      ],
+      "source": "Imperial Trans-Antarctic Expedition (Wikipedia): \"The 22.5-foot (6.9 m) James Caird was launched on 24 April 1916\"; \"On 8 May, South Georgia was sighted\"; \"Two days later, after a prolonged struggle with heavy seas and hurricane-force winds to the south of the island, the party struggled ashore at King Haakon Bay\"",
+      "note": "Worsley's course by sextant; drawn as a smooth line between the ends"
+    },
+    {
+      "from": "King Haakon Bay",
+      "to": "Stromness",
+      "dates": "19 – 20 May 1916",
+      "start": "1916-05-19",
+      "end": "1916-05-20",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -37.1,
+          -54.1
+        ],
+        [
+          -37.0,
+          -54.1
+        ],
+        [
+          -36.85,
+          -54.15
+        ],
+        [
+          -36.71,
+          -54.16
+        ]
+      ],
+      "source": "Imperial Trans-Antarctic Expedition (Wikipedia): \"A storm on 18 May delayed their start, but by two o'clock the following morning the weather was clear and calm, and an hour later the crossing party set out\"; \"The party's destination was the whaling station at Stromness\"; \"This was roughly 26 miles (40 km) away, across the edge of the Allardyce Range\"; \"Early next morning, 20 May, seeing Husvik Harbour below them\"",
+      "note": "Shackleton, Worsley and Crean, from Peggotty Camp at the head of the bay over the mountains above Possession Bay; placed by hand"
+    },
+    {
+      "from": "Punta Arenas",
+      "to": "Elephant Island, and back: the Yelcho",
+      "dates": "25 Aug – 3 Sep 1916",
+      "start": "1916-08-25",
+      "end": "1916-09-03",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -70.85,
+          -53.2
+        ],
+        [
+          -70.75,
+          -52.95
+        ],
+        [
+          -70.55,
+          -52.75
+        ],
+        [
+          -70.1,
+          -52.68
+        ],
+        [
+          -69.85,
+          -52.6
+        ],
+        [
+          -69.65,
+          -52.52
+        ],
+        [
+          -69.3,
+          -52.4
+        ],
+        [
+          -68.5,
+          -52.35
+        ],
+        [
+          -67.5,
+          -52.9
+        ],
+        [
+          -66.0,
+          -53.8
+        ],
+        [
+          -63.5,
+          -56.0
+        ],
+        [
+          -58.0,
+          -59.5
+        ],
+        [
+          -55.0,
+          -60.95
+        ],
+        [
+          -58.0,
+          -59.5
+        ],
+        [
+          -63.5,
+          -56.0
+        ],
+        [
+          -66.0,
+          -53.8
+        ],
+        [
+          -67.5,
+          -52.9
+        ],
+        [
+          -68.5,
+          -52.35
+        ],
+        [
+          -69.3,
+          -52.4
+        ],
+        [
+          -69.65,
+          -52.52
+        ],
+        [
+          -69.85,
+          -52.6
+        ],
+        [
+          -70.1,
+          -52.68
+        ],
+        [
+          -70.55,
+          -52.75
+        ],
+        [
+          -70.75,
+          -52.95
+        ],
+        [
+          -70.85,
+          -53.2
+        ]
+      ],
+      "source": "Luis Pardo (Wikipedia): \"On 25 August 1916, with Shackleton aboard, Pardo sailed from Punta Arenas on the Strait of Magellan\"; \"However, on 30 August, the 22 men were rescued. They arrived back in Punta Arenas on 3 September to a hero's welcome\"",
+      "note": "the sources give no route; drawn out of the Strait of Magellan to the east and across the Drake Passage, and back the same way"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -51.5,
+      "lat": -69.08,
+      "date": "27 Oct 1915",
+      "label": "Endurance abandoned",
+      "source": "Imperial Trans-Antarctic Expedition (Wikipedia)",
+      "cite": "imperial-trans-antarctic-expedition",
+      "confidence": "attested",
+      "text": "The ice forced her side in on 24 October; three days later the 28 went onto the ice. Hurley kept 120 of his 550 plates. She sank on 21 November, and her wreck was found on 5 March 2022."
+    },
+    {
+      "kind": "landfall",
+      "lon": -54.87,
+      "lat": -61.05,
+      "date": "Apr – 30 Aug 1916",
+      "label": "Point Wild: 22 men under two boats",
+      "source": "Imperial Trans-Antarctic Expedition (Wikipedia)",
+      "cite": "imperial-trans-antarctic-expedition",
+      "confidence": "attested",
+      "text": "Under Frank Wild the men turned the two boats over on low stone walls for a hut. By late August food was running out, and Wild was planning a boat trip to Deception Island for 5 October."
+    },
+    {
+      "kind": "landfall",
+      "lon": -36.71,
+      "lat": -54.16,
+      "date": "20 May 1916",
+      "label": "Stromness: the steam whistle",
+      "source": "Imperial Trans-Antarctic Expedition (Wikipedia)",
+      "cite": "imperial-trans-antarctic-expedition",
+      "confidence": "attested",
+      "text": "At seven in the morning they heard the station's whistle, \"the first sound created by an outside human agency that had come to our ears since we left Stromness Bay in December 1914\"; the whalers had never seen anyone come into the harbour from the mountains."
+    },
+    {
+      "kind": "event",
+      "lon": -55.0,
+      "lat": -60.95,
+      "date": "30 Aug 1916",
+      "label": "Yelcho off Elephant Island",
+      "source": "Luis Pardo (Wikipedia)",
+      "cite": "luis-pardo",
+      "confidence": "attested",
+      "text": "In thick fog Pardo brought the tug close in; at 11:40 the fog lifted, and within an hour all 22 were aboard, bound for Punta Arenas. Pardo turned down the money the British government offered: he had only carried out a mission the Chilean Navy gave him."
+    }
+  ]
+}

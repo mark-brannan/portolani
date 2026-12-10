@@ -7704,5 +7704,483 @@
       "lon": 141.0,
       "zoom": 5
     }
+  },
+  "john-franklin": {
+    "name": "John Franklin",
+    "bio": "A British naval officer who had led two overland expeditions along the Canadian Arctic coast, in 1819 and 1825, and governed Van Diemen's Land from 1837 to 1843. At 59 he was Barrow's reluctant choice to command Erebus and Terror in 1845, to find the Northwest Passage.",
+    "sources": [
+      "john-franklin",
+      "franklin-lost-expedition"
+    ],
+    "view": {
+      "lat": 70.0,
+      "lon": -98.0,
+      "zoom": 4
+    },
+    "death": {
+      "lon": -98.6,
+      "lat": 69.97,
+      "date": "11 Jun 1847",
+      "label": "Franklin dies in the ice off King William Island, 1847",
+      "confidence": "inferred",
+      "text": "The 1848 note gives the date and nothing more; the ships were beset in the pack off King William Island, so the skull stands on the drift between the notes' two positions. Where he was buried, if he was, is not known.",
+      "source": "Franklin's lost expedition (Wikipedia)",
+      "cite": "franklin-lost-expedition"
+    }
+  },
+  "francis-crozier": {
+    "name": "Francis Crozier",
+    "bio": "An Irish naval officer of six polar expeditions, who had commanded Terror on James Clark Ross's Antarctic voyage. Franklin's second-in-command, he led the 105 survivors off the ships on 26 April 1848, and disappeared.",
+    "sources": [
+      "francis-crozier",
+      "franklin-lost-expedition"
+    ],
+    "view": {
+      "lat": 69.6,
+      "lon": -98.7,
+      "zoom": 5
+    }
+  },
+  "james-fitzjames": {
+    "name": "James Fitzjames",
+    "bio": "Commander of Erebus under Franklin, and probably the writer of both Victory Point notes. He signed the last one beside Crozier on 25 April 1848, and was not seen again.",
+    "sources": [
+      "franklin-lost-expedition"
+    ],
+    "view": {
+      "lat": 69.6,
+      "lon": -98.7,
+      "zoom": 5
+    }
+  },
+  "charles-francis-hall": {
+    "name": "Charles Francis Hall",
+    "bio": "A Cincinnati engraver and newspaperman who became an Arctic explorer to learn Franklin's fate. He lived among the Inuit on Baffin Island and at Repulse Bay with his guides Ipirvik and Taqulittuq, and gathered hundreds of pages of Inuit testimony, before leading the Polaris expedition for the North Pole in 1871.",
+    "sources": [
+      "charles-francis-hall",
+      "polaris-expedition",
+      "franklin-lost-expedition"
+    ],
+    "view": {
+      "lat": 81.6,
+      "lon": -61.7,
+      "zoom": 5
+    },
+    "death": {
+      "lon": -61.7,
+      "lat": 81.6,
+      "date": "8 Nov 1871",
+      "label": "Hall dies at Thank God Harbor, 1871",
+      "confidence": "attested",
+      "text": "He fell ill after a cup of coffee on his return from Newman Bay, accused several of the ship's company, Bessels among them, of poisoning him, and died on 8 November. He was buried ashore; the inquiry found apoplexy.",
+      "doubt": "In 1968 Chauncey Loomis exhumed the body: tests showed large doses of arsenic in Hall's last two weeks, whether self-given as medicine or, as Loomis thought possible, given by Bessels.",
+      "source": "Polaris expedition (Wikipedia)",
+      "cite": "polaris-expedition"
+    }
+  },
+  "ipirvik": {
+    "name": "Ipirvik",
+    "aka": [
+      "Ebierbing",
+      "Joe"
+    ],
+    "bio": "An Inuk guide and hunter, called Joe by the whalers of Cumberland Sound; with his wife Taqulittuq the best-known and most widely travelled Inuit of the 1860s and 1870s. He worked with Hall from 1860 on the Frobisher and Franklin searches and the Polaris expedition, and on the floe in 1872–73 his hunting, with Hans Hendrik's, fed all nineteen. He later guided Schwatka, and died in the Arctic in 1881.",
+    "sources": [
+      "ipirvik",
+      "taqulittuq",
+      "polaris-expedition"
+    ],
+    "view": {
+      "lat": 70.0,
+      "lon": -65.0,
+      "zoom": 4
+    }
+  },
+  "taqulittuq": {
+    "name": "Taqulittuq",
+    "aka": [
+      "Tookoolito",
+      "Hannah"
+    ],
+    "bio": "An Inuk interpreter and guide from Cape Searle in Cumberland Sound, who learned English from a whaler and was received by Queen Victoria in 1853. She was Hall's translator from 1860, on both his Franklin searches and the Polaris; she and their daughter Panik were among the nineteen on the floe. She died at Groton, Connecticut, on 31 December 1876.",
+    "sources": [
+      "taqulittuq",
+      "ipirvik",
+      "polaris-expedition"
+    ],
+    "view": {
+      "lat": 70.0,
+      "lon": -65.0,
+      "zoom": 4
+    }
+  },
+  "hans-hendrik": {
+    "name": "Hans Hendrik",
+    "bio": "A Greenlandic Inuk hunter whose skill had kept Kane's and Hayes's expeditions from starving. He joined Polaris at Upernavik in 1871 with his wife and three children, and on the floe his hunting and Ipirvik's fed the party.",
+    "sources": [
+      "polaris-expedition",
+      "ipirvik"
+    ],
+    "view": {
+      "lat": 72.8,
+      "lon": -56.1,
+      "zoom": 5
+    }
+  },
+  "fridtjof-nansen": {
+    "name": "Fridtjof Nansen",
+    "bio": "A Norwegian zoologist and skier who led the first crossing of the Greenland ice cap in 1888, east to west so there was no way back. He reached a record 86°14′N on his Fram expedition of 1893–96, and in his last decade was the League of Nations' High Commissioner for Refugees.",
+    "sources": [
+      "fridtjof-nansen"
+    ],
+    "view": {
+      "lat": 64.5,
+      "lon": -45.0,
+      "zoom": 4
+    }
+  },
+  "samuel-balto": {
+    "name": "Samuel Balto",
+    "bio": "A Northern Sámi from Karasjok who had worked as a lumberjack, reindeer herder and fisherman, and skied across Greenland with Nansen in 1888; he wrote his own book of the journey. In 1898 he went to Alaska as a reindeer herder and later mined gold at Nome. The sled dog Balto of the 1925 serum run was named after him.",
+    "sources": [
+      "samuel-balto",
+      "fridtjof-nansen"
+    ],
+    "view": {
+      "lat": 64.5,
+      "lon": -45.0,
+      "zoom": 4
+    }
+  },
+  "ole-nilsen-ravna": {
+    "name": "Ole Nilsen Ravna",
+    "bio": "A Northern Sámi reindeer herder from Karasjok, 46 and with a family when he skied across Greenland with Nansen; in storms at sea he and Balto read the New Testament. He went back to Greenland in 1905 with Knud Rasmussen to start reindeer herding there.",
+    "sources": [
+      "ole-nilsen-ravna",
+      "fridtjof-nansen"
+    ],
+    "view": {
+      "lat": 64.5,
+      "lon": -45.0,
+      "zoom": 4
+    }
+  },
+  "otto-sverdrup": {
+    "name": "Otto Sverdrup",
+    "bio": "A Norwegian sea captain, later a forester, who crossed Greenland with Nansen, captained the Fram, and in 1898–1902 charted the islands west of Ellesmere Island by Inuit methods.",
+    "sources": [
+      "otto-sverdrup",
+      "fridtjof-nansen"
+    ],
+    "view": {
+      "lat": 64.5,
+      "lon": -45.0,
+      "zoom": 4
+    }
+  },
+  "oluf-christian-dietrichson": {
+    "name": "Oluf Christian Dietrichson",
+    "bio": "A Norwegian army officer, one of the six who crossed Greenland with Nansen in 1888.",
+    "sources": [
+      "fridtjof-nansen"
+    ],
+    "view": {
+      "lat": 64.5,
+      "lon": -45.0,
+      "zoom": 4
+    }
+  },
+  "kristian-kristiansen": {
+    "name": "Kristian Kristiansen",
+    "bio": "An acquaintance of Sverdrup's, one of the six who crossed Greenland with Nansen in 1888.",
+    "sources": [
+      "fridtjof-nansen"
+    ],
+    "view": {
+      "lat": 64.5,
+      "lon": -45.0,
+      "zoom": 4
+    }
+  },
+  "robert-peary": {
+    "name": "Robert Peary",
+    "bio": "A US Navy civil engineer who went to the Arctic again and again from 1886, learning Inuit ways of travel and dress and relying on the Inuit as hunters and dog drivers. He claimed the North Pole on 6 April 1909; it is now thought unlikely that he reached it. He fathered children with Aleqasina, whom he took up with when she was about 14.",
+    "sources": [
+      "robert-peary",
+      "peary-expedition-1908"
+    ],
+    "view": {
+      "lat": 83.0,
+      "lon": -70.0,
+      "zoom": 3
+    }
+  },
+  "matthew-henson": {
+    "name": "Matthew Henson",
+    "bio": "An African-American explorer, born in Maryland in 1866, who went to sea at twelve and was with Peary on seven Arctic voyages over 23 years: navigator, craftsman and dog driver, who mastered the Inuit language; the Inuit called him Mahri-Pahluk. He said he was the first at the place they took for the Pole. His one child, Anauakaq, was born to Akatingwah in 1906. Long overlooked, he was reburied at Arlington in 1988.",
+    "sources": [
+      "matthew-henson",
+      "robert-peary"
+    ],
+    "view": {
+      "lat": 83.0,
+      "lon": -70.0,
+      "zoom": 3
+    }
+  },
+  "ootah": {
+    "name": "Ootah",
+    "bio": "An Inuk of the Cape York people of north-west Greenland, brother of Egingwah, who went with Henson's sledge to the place Peary called the Pole in April 1909. Peary's spelling of the name is the one on record.",
+    "sources": [
+      "peary-expedition-1908",
+      "robert-peary"
+    ],
+    "view": {
+      "lat": 83.0,
+      "lon": -70.0,
+      "zoom": 3
+    }
+  },
+  "egingwah": {
+    "name": "Egingwah",
+    "aka": [
+      "Egigingwah"
+    ],
+    "bio": "An Inuk of the Cape York people, Ootah's brother, who drove a sledge with Peary on the last marches toward the Pole in 1909. His wife Tookoomah is named in the expedition report.",
+    "sources": [
+      "peary-expedition-1908",
+      "robert-peary"
+    ],
+    "view": {
+      "lat": 83.0,
+      "lon": -70.0,
+      "zoom": 3
+    }
+  },
+  "seegloo": {
+    "name": "Seegloo",
+    "bio": "An Inuk of the Cape York people who went with Peary's sledge to the place Peary called the Pole in April 1909.",
+    "sources": [
+      "peary-expedition-1908",
+      "robert-peary"
+    ],
+    "view": {
+      "lat": 83.0,
+      "lon": -70.0,
+      "zoom": 3
+    }
+  },
+  "ooqueah": {
+    "name": "Ooqueah",
+    "bio": "An Inuk of the Cape York people, twenty when the expedition set out, who went with Henson's sledge to the place Peary called the Pole in 1909. Peary wrote that he went so that the pay and the fame might win the woman he loved at Cape York.",
+    "sources": [
+      "peary-expedition-1908"
+    ],
+    "view": {
+      "lat": 83.0,
+      "lon": -70.0,
+      "zoom": 3
+    }
+  },
+  "ross-marvin": {
+    "name": "Ross Marvin",
+    "bio": "A member of Peary's 1908–09 expedition who led a supporting party north on the sea ice to 86°38′N and turned back on 26 March 1909 with Kudlooktoo and Harrigan.",
+    "sources": [
+      "peary-expedition-1908",
+      "robert-peary"
+    ],
+    "view": {
+      "lat": 83.0,
+      "lon": -70.0,
+      "zoom": 3
+    },
+    "death": {
+      "lon": -70.0,
+      "lat": 83.75,
+      "date": "10 Apr 1909",
+      "label": "Marvin dies on the ice north of Cape Columbia, 1909",
+      "confidence": "inferred",
+      "text": "He died 45 miles from Cape Columbia on the way back; his Inuit companions said he had drowned in a lead. The skull stands 45 miles north of the cape on the trail's meridian.",
+      "doubt": "In the 1950s Jean Malaurie established that, after a quarrel, the exhausted Inuit had killed him and put his body in a lead; Kudlooktoo's part became known in 1926.",
+      "source": "Peary's Expedition (1908–1909) (Wikipedia)",
+      "cite": "peary-expedition-1908"
+    }
+  },
+  "robert-falcon-scott": {
+    "name": "Robert Falcon Scott",
+    "bio": "A British naval officer who led the Discovery expedition of 1901–04, which reached 82°S and found the polar plateau, and the Terra Nova expedition of 1910–13. He reached the South Pole on 17 January 1912, less than five weeks after Amundsen, and died on the way back.",
+    "sources": [
+      "robert-falcon-scott",
+      "terra-nova-expedition"
+    ],
+    "view": {
+      "lat": -80.0,
+      "lon": 168.0,
+      "zoom": 3
+    },
+    "death": {
+      "lon": 169.1,
+      "lat": -79.67,
+      "date": "c. 29 Mar 1912",
+      "label": "Scott dies in the tent short of One Ton Depot, 1912",
+      "confidence": "attested",
+      "text": "Halted by a blizzard on 20 March eleven miles south of One Ton Depot, at 79°40′S; his last diary entry is dated 29 March. The search party found the tent on 12 November. The longitude is placed by hand.",
+      "source": "Terra Nova Expedition (Wikipedia)",
+      "cite": "terra-nova-expedition"
+    }
+  },
+  "edward-wilson-explorer": {
+    "name": "Edward Wilson",
+    "bio": "An English physician, naturalist and artist, Scott's companion on the Discovery expedition's march to 82°S. On the Terra Nova he conceived the winter journey of 1911 to Cape Crozier for emperor penguin eggs, and made it with Bowers and Cherry-Garrard. He died with Scott.",
+    "sources": [
+      "edward-wilson-explorer",
+      "terra-nova-expedition"
+    ],
+    "view": {
+      "lat": -80.0,
+      "lon": 168.0,
+      "zoom": 3
+    },
+    "death": {
+      "lon": 169.1,
+      "lat": -79.67,
+      "date": "c. 29 Mar 1912",
+      "label": "Wilson dies in the tent short of One Ton Depot, 1912",
+      "confidence": "attested",
+      "text": "With Scott and Bowers, eleven miles from food and fuel, after nine days of blizzard.",
+      "source": "Terra Nova Expedition (Wikipedia)",
+      "cite": "terra-nova-expedition"
+    }
+  },
+  "henry-bowers": {
+    "name": "Henry Bowers",
+    "aka": [
+      "Birdie"
+    ],
+    "bio": "A lieutenant of the Royal Indian Marine, Birdie to the expedition, who went to Cape Crozier with Wilson in the winter of 1911 and was one of the five Scott chose on 3 January 1912 to go on to the Pole.",
+    "sources": [
+      "henry-bowers",
+      "terra-nova-expedition"
+    ],
+    "view": {
+      "lat": -80.0,
+      "lon": 168.0,
+      "zoom": 3
+    },
+    "death": {
+      "lon": 169.1,
+      "lat": -79.67,
+      "date": "c. 29 Mar 1912",
+      "label": "Bowers dies in the tent short of One Ton Depot, 1912",
+      "confidence": "attested",
+      "text": "With Scott and Wilson, eleven miles from food and fuel, after nine days of blizzard.",
+      "source": "Terra Nova Expedition (Wikipedia)",
+      "cite": "terra-nova-expedition"
+    }
+  },
+  "lawrence-oates": {
+    "name": "Lawrence Oates",
+    "aka": [
+      "Titus"
+    ],
+    "bio": "A British cavalry officer wounded in the Boer War, who paid £1,000 to join Scott and was put in charge of the ponies.",
+    "sources": [
+      "lawrence-oates",
+      "terra-nova-expedition"
+    ],
+    "view": {
+      "lat": -80.0,
+      "lon": 168.0,
+      "zoom": 3
+    },
+    "death": {
+      "lon": 169.4,
+      "lat": -79.95,
+      "date": "c. 16–17 Mar 1912",
+      "label": "Oates walks out into the blizzard, 1912",
+      "confidence": "inferred",
+      "text": "Frostbitten and gangrenous, on or about his 32nd birthday, he left the tent saying \"I am just going outside and may be some time\". His body was never found; the skull stands about 20 miles south of the last camp, the distance the others went on.",
+      "source": "Lawrence Oates (Wikipedia)",
+      "cite": "lawrence-oates"
+    }
+  },
+  "edgar-evans": {
+    "name": "Edgar Evans",
+    "bio": "A Welsh petty officer of the Royal Navy, the polar party's sledge and tent man, of whom Scott wrote that he was \"a giant worker\".",
+    "sources": [
+      "edgar-evans",
+      "terra-nova-expedition"
+    ],
+    "view": {
+      "lat": -80.0,
+      "lon": 168.0,
+      "zoom": 3
+    },
+    "death": {
+      "lon": 170.0,
+      "lat": -83.65,
+      "date": "17 Feb 1912",
+      "label": "Edgar Evans dies at the foot of the Beardmore, 1912",
+      "confidence": "inferred",
+      "text": "Badly frostbitten, with a hand that would not heal and perhaps a head injury from falls, he collapsed near the bottom of the glacier and died. The place is drawn at the glacier's foot.",
+      "source": "Terra Nova Expedition (Wikipedia)",
+      "cite": "terra-nova-expedition"
+    }
+  },
+  "ernest-shackleton": {
+    "name": "Ernest Shackleton",
+    "bio": "An Anglo-Irish explorer, born in County Kildare, who marched to 82°S with Scott and Wilson on the Discovery expedition and to 88°23′S on his own Nimrod expedition. His Endurance expedition failed to cross Antarctica and brought its men home without loss of life. He died of a heart attack on his ship Quest at South Georgia on 5 January 1922.",
+    "sources": [
+      "ernest-shackleton",
+      "imperial-trans-antarctic-expedition"
+    ],
+    "view": {
+      "lat": -62.0,
+      "lon": -50.0,
+      "zoom": 3
+    }
+  },
+  "frank-worsley": {
+    "name": "Frank Worsley",
+    "bio": "A New Zealand merchant officer from Akaroa, known for finding small Pacific islands, who captained Endurance and navigated the James Caird to South Georgia, then crossed its mountains with Shackleton and Crean.",
+    "sources": [
+      "frank-worsley",
+      "imperial-trans-antarctic-expedition"
+    ],
+    "view": {
+      "lat": -62.0,
+      "lon": -50.0,
+      "zoom": 3
+    }
+  },
+  "tom-crean": {
+    "name": "Tom Crean",
+    "aka": [
+      "Tomás Ó Cuirín"
+    ],
+    "bio": "An Irish seaman of three Antarctic expeditions. On Scott's he walked 35 miles alone over the Barrier to save Edward Evans's life; on Shackleton's he commanded the Stancomb Wills in all but name, sailed in the James Caird and crossed South Georgia.",
+    "sources": [
+      "tom-crean",
+      "imperial-trans-antarctic-expedition",
+      "terra-nova-expedition"
+    ],
+    "view": {
+      "lat": -62.0,
+      "lon": -50.0,
+      "zoom": 3
+    }
+  },
+  "luis-pardo": {
+    "name": "Luis Pardo",
+    "bio": "A Chilean Navy pilot, captain of the steam tug Yelcho at the Magallanes naval base, who took her through the winter ice to Elephant Island in August 1916 and brought off all 22 of Shackleton's men. He turned down a large British award as payment for a duty, and was Chile's consul at Liverpool from 1930 to 1934.",
+    "sources": [
+      "luis-pardo",
+      "imperial-trans-antarctic-expedition"
+    ],
+    "view": {
+      "lat": -58.0,
+      "lon": -62.0,
+      "zoom": 4
+    }
   }
 }

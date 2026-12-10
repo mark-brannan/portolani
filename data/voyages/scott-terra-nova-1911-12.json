@@ -1,0 +1,246 @@
+{
+  "id": "scott-terra-nova-1911-12",
+  "title": "Scott's last expedition to the South Pole, 1911–12",
+  "short": "Scott, South Pole",
+  "who": [
+    "robert-falcon-scott",
+    "edward-wilson-explorer",
+    "henry-bowers",
+    "lawrence-oates",
+    "edgar-evans"
+  ],
+  "when": "1911–1912",
+  "summary": "Scott's Terra Nova expedition sailed from Cardiff on 15 June 1910, built its hut at Cape Evans on Ross Island in January 1911, and laid One Ton Depot on the Barrier short of where it was meant to be. On 1 November 1911 Scott left Cape Evans for the Pole with ponies, dogs and supporting parties, on Shackleton's route up the Beardmore Glacier. Parties turned back in stages; on 3 January 1912, at 87°32′S, five went on: Scott, Wilson, Bowers, Oates and Edgar Evans. They reached the Pole on 17 January and found Amundsen had been there 34 days before. On the way back Evans died at the foot of the glacier on 17 February; Oates walked out of the tent in a blizzard about 16 March; Scott, Wilson and Bowers were stopped by a blizzard on 20 March eleven miles short of One Ton Depot, where a search party found their tent on 12 November 1912. Scott's last diary entry is dated 29 March.",
+  "sources": [
+    "terra-nova-expedition",
+    "robert-falcon-scott",
+    "lawrence-oates",
+    "edgar-evans"
+  ],
+  "legs": [
+    {
+      "from": "Cape Evans",
+      "to": "the Gateway, at the foot of the Beardmore",
+      "dates": "1 Nov – 4 Dec 1911",
+      "start": "1911-11-01",
+      "end": "1911-12-04",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          166.42,
+          -77.64
+        ],
+        [
+          166.5,
+          -77.85
+        ],
+        [
+          168.0,
+          -78.6
+        ],
+        [
+          169.0,
+          -79.48
+        ],
+        [
+          170.0,
+          -80.5
+        ],
+        [
+          171.0,
+          -82.0
+        ],
+        [
+          171.5,
+          -83.5
+        ]
+      ],
+      "source": "Terra Nova Expedition (Wikipedia): \"Scott's main party, which had left Cape Evans on 1 November with the dogs and ponies, caught up with them on 21 November\"; \"On 4 December, the expedition had reached the Gateway, the name given by Shackleton to the route from the Barrier on to the Beardmore Glacier\"",
+      "note": "by Hut Point and One Ton Depot (79°29′S); the longitudes across the Barrier are drawn by hand"
+    },
+    {
+      "from": "the Gateway",
+      "to": "the Upper Glacier Depot",
+      "dates": "11 – 20 Dec 1911",
+      "start": "1911-12-11",
+      "end": "1911-12-20",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          171.5,
+          -83.5
+        ],
+        [
+          170.0,
+          -84.0
+        ],
+        [
+          167.0,
+          -84.6
+        ],
+        [
+          164.0,
+          -85.1
+        ]
+      ],
+      "source": "Terra Nova Expedition (Wikipedia): \"On 11 December, Meares and Dimitri turned back with the dogs\"; \"The party began the ascent of the Beardmore, and on 20 December, reached the beginning of the polar plateau where they laid the Upper Glacier Depot\"",
+      "note": "up the Beardmore Glacier, placed by hand"
+    },
+    {
+      "from": "the Upper Glacier Depot",
+      "to": "the South Pole",
+      "dates": "20 Dec 1911 – 17 Jan 1912",
+      "start": "1911-12-20",
+      "end": "1912-01-17",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          164.0,
+          -85.1
+        ],
+        [
+          162.0,
+          -85.33
+        ],
+        [
+          160.0,
+          -87.53
+        ],
+        [
+          160.0,
+          -88.38
+        ],
+        [
+          160.0,
+          -89.9
+        ]
+      ],
+      "source": "Terra Nova Expedition (Wikipedia): \"On 22 December, at latitude 85° 20' S, Scott sent back Atkinson, Cherry-Garrard, Wright and Keohane\"; \"On 3 January 1912, at latitude 87° 32' S, Scott made his decision on the composition of the polar party\"; \"passing Shackleton's Farthest South (88° 23' S) on 9 January\"; \"They reached the Pole the next day, 17 January\"",
+      "note": "the latitudes are the record's; the meridian is drawn by hand, and at the Pole every meridian meets"
+    },
+    {
+      "from": "the South Pole",
+      "to": "the foot of the Beardmore",
+      "dates": "Jan – 17 Feb 1912",
+      "start": "1912-01-18",
+      "end": "1912-02-17",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          160.0,
+          -89.9
+        ],
+        [
+          160.0,
+          -87.53
+        ],
+        [
+          162.0,
+          -85.33
+        ],
+        [
+          164.0,
+          -85.1
+        ],
+        [
+          167.0,
+          -84.6
+        ],
+        [
+          170.0,
+          -83.65
+        ]
+      ],
+      "source": "Terra Nova Expedition (Wikipedia): \"After confirming their position and planting their flag, Scott's party turned homewards\"; \"On 7 February, they began their descent\"; \"Near the bottom of the glacier Evans collapsed, and died on 17 February\"",
+      "note": "drawn back on the way out"
+    },
+    {
+      "from": "the foot of the Beardmore",
+      "to": "the last camp, 11 miles short of One Ton Depot",
+      "dates": "17 Feb – 20 Mar 1912",
+      "start": "1912-02-17",
+      "end": "1912-03-20",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          170.0,
+          -83.65
+        ],
+        [
+          171.0,
+          -82.5
+        ],
+        [
+          170.0,
+          -81.0
+        ],
+        [
+          169.4,
+          -79.95
+        ],
+        [
+          169.1,
+          -79.67
+        ]
+      ],
+      "source": "Terra Nova Expedition (Wikipedia): \"Scott reached the 82° 30' S meeting point for the dog teams, three days ahead of schedule\"; \"Scott, Wilson and Bowers struggled on to a point 11 miles (18 km) south of One Ton Depot, but were halted on 20 March, by a fierce blizzard\"; Lawrence Oates (Wikipedia): \"were halted at latitude 79° 40' S by a fierce blizzard on 20 March\"",
+      "note": "over the Barrier; the longitudes are placed by hand"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 166.42,
+      "lat": -77.64,
+      "date": "Jan 1911",
+      "label": "Cape Evans: the hut",
+      "source": "Terra Nova Expedition (Wikipedia)",
+      "cite": "terra-nova-expedition",
+      "confidence": "attested",
+      "text": "Scott chose a cape about 15 miles north of his 1902 base at Hut Point and named it for his second-in-command; the hut was habitable by 18 January."
+    },
+    {
+      "kind": "event",
+      "lon": 169.0,
+      "lat": -79.48,
+      "date": "Feb 1911",
+      "label": "One Ton Depot",
+      "source": "Terra Nova Expedition (Wikipedia)",
+      "cite": "terra-nova-expedition",
+      "confidence": "inferred",
+      "text": "Against Oates's advice, Scott laid it at 79°29′S, more than 30 miles short of where it was meant to be, to spare the ponies. The longitude is placed by hand."
+    },
+    {
+      "kind": "landfall",
+      "lon": 160.0,
+      "lat": -89.9,
+      "date": "17 Jan 1912",
+      "label": "The South Pole: Amundsen's tent",
+      "source": "Terra Nova Expedition (Wikipedia)",
+      "cite": "terra-nova-expedition",
+      "confidence": "attested",
+      "text": "\"Great God! This is an awful place\", Scott wrote. Next day they found Amundsen's tent, a letter for King Haakon VII that Amundsen asked Scott to deliver, and a note that the Norwegians had been there on 14 December 1911."
+    },
+    {
+      "kind": "event",
+      "lon": 169.1,
+      "lat": -79.67,
+      "date": "12 Nov 1912",
+      "label": "The tent found",
+      "source": "Terra Nova Expedition (Wikipedia)",
+      "cite": "terra-nova-expedition",
+      "confidence": "attested",
+      "text": "The search party found Scott, Wilson and Bowers in their tent, read the diaries, collapsed the tent over them and raised a snow cairn with a cross made from Gran's skis. Of Oates they found only his sleeping bag."
+    }
+  ]
+}
