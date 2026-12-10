@@ -14,7 +14,7 @@
 // selection those chose, and are written back in the new form.
 // For a while, `debug=sheets[,rings]` and `tune=name:value,...` carry the under-the-hood section
 // (docs/atlas/under-the-hood.md), off by default.
-import { createScene, towerGlyph, REGION_LANGS, REGION_SETS, REGION_STYLES, REGION_SAMPLES, drawScene, drawGround, anchorScene, drawAnchored, panView, zoomView, clampView, viewOfFrame, viewProjection, voyageMarks, doubtMarks, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, covers, DEFAULT_VIEW, RENDERINGS, KINDS, DEFAULT_KINDS, LANDS, SCALE_BORDERS, MAX_ZOOM, OVERLAP_RULES, DEFAULT_OVERLAP, RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, PEAK_STYLES, peakInkSvg, TREE_STYLES, TOWN_SIZES, readManifests, listSprites, defaultSprites, chooseSprites, PROJECTION_NAMES, SCALE_NAMES, parsePlacement, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, W, H, parseTune, parseDebug, TUNE_KNOBS, ROSE_SHARE, SHEET_ROSES, WIDE, VOYAGE_WIDTH, VOYAGE_WIDTHS, VOYAGE_DRAW, voyageDrawSeconds, VOYAGE_PLAY, voyagePlaySeconds, calendarOf, penOn, dayText, vaguer, voyageColours, settleInks, CONFIDENCE_PHRASES, isBroken, legPath, voyageView, CONTINENT_ZOOM_END, readVoyage, chronological, voyageLink, sightMarks, sightHits, figureHits, drawnMarks, drawnPeaks, peakHits, SIGHT_TILES, noteMarks, pickMark, markClear, tileSpot, groupMarks, dateSpan, readDate, noteCount, drawNoteMark, drawNoteRing, notePulse, drawBadge, fitLineAt, fitLineMoving, drawFitLine, drawMarkGlyph, ZOOM } from './scene.mjs';
+import { createScene, towerGlyph, REGION_LANGS, REGION_SETS, REGION_STYLES, REGION_SAMPLES, drawScene, drawGround, anchorScene, drawAnchored, panView, zoomView, clampView, viewOfFrame, viewProjection, voyageMarks, doubtMarks, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, covers, DEFAULT_VIEW, RENDERINGS, KINDS, DEFAULT_KINDS, LANDS, SCALE_BORDERS, MAX_ZOOM, OVERLAP_RULES, DEFAULT_OVERLAP, RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, PEAK_STYLES, peakInkSvg, TREE_STYLES, TOWN_SIZES, readManifests, listSprites, defaultSprites, chooseSprites, PROJECTION_NAMES, SCALE_NAMES, parsePlacement, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, W, H, parseTune, parseDebug, TUNE_KNOBS, ROSE_SHARE, SHEET_ROSES, WIDE, VOYAGE_WIDTH, VOYAGE_WIDTHS, VOYAGE_DRAW, voyageDrawSeconds, VOYAGE_PLAY, voyagePlaySeconds, calendarOf, penOn, dayText, vaguer, voyageColours, settleInks, CONFIDENCE_PHRASES, isBroken, legPath, voyageView, CONTINENT_ZOOM_END, readVoyage, chronological, voyageLink, sightMarks, sightHits, figureHits, figureTile, drawnMarks, drawnPeaks, peakHits, SIGHT_TILES, noteMarks, pickMark, markClear, tileSpot, groupMarks, dateSpan, readDate, noteCount, drawNoteMark, drawNoteRing, notePulse, drawBadge, fitLineAt, fitLineMoving, drawFitLine, drawMarkGlyph, ZOOM } from './scene.mjs';
 import { playedOn, playDateText, playPace, isLong } from './scene.mjs'; // the play's band and pen (scripts/voyages.mjs)
 import { ORIGINS } from './atlas.mjs';
 import { OVERLAY_DEFAULTS, effectiveOpacity, sheetOpacity, overlayFromHash, overlayToHash, sheetCorners, onSheet, sheetView, sameSheet, drawSheet } from './overlays.mjs';
@@ -1316,6 +1316,12 @@ $('chartList').addEventListener('click', (e) => {
 // The cartouche and the scale bar are dragged to a corner of the map and stay there (cartouche=, scalepos=
 // in the link). While one is held a dashed frame shows the corner it will take.
 const snap = $('snap');
+const CARD_CLICK = 6; // client px a press on a card may move and still be a click
+// The cartouche or the scale bar as a mark: its whole card the place to click, its tile the ornament's (scene.mjs figureTile)
+function cardMark(key) {
+  const r = key === 'scalePos' ? scaleRect() : ground.cards.cartouche;
+  return { x: r.x + r.w / 2, y: r.y + r.h / 2, h: r.h, hit: [[r.x, r.y], [r.x + r.w, r.y], [r.x + r.w, r.y + r.h], [r.x, r.y + r.h]], area: r.w * r.h, tile: figureTile({}, key === 'scalePos' ? 'scale' : 'cartouche') };
+}
 let carried = null; // { key: 'cartouchePos' | 'scalePos', w, h, corner } while one is being dragged
 const cardAt = ([x, y]) => {
   if (phone.matches || !ground) return null;
@@ -1343,7 +1349,7 @@ canvas.addEventListener('pointerdown', (e) => {
     if ((pic && pic.kind !== 'body') || hit) { canvas.setPointerCapture(e.pointerId); canvas.style.cursor = 'grabbing'; return; }
   }
   if (!pointers.size && e.isPrimary && (carried = cardAt(toCanvas(e.clientX, e.clientY)))) {
-    carried.corner = style[carried.key];
+    carried.corner = style[carried.key]; carried.from = [e.clientX, e.clientY];
     canvas.setPointerCapture(e.pointerId);
     showSnap(carried.corner, carried.w, carried.h);
     return;
@@ -1394,9 +1400,10 @@ const lift = (e) => {
   if (cardPointers.has(e.pointerId)) { lookUp(e); return; }
   if (held) { const at = sheetTap; sheetTap = null; canvas.style.cursor = ''; if (at) { const turn = held.kind === 'turn'; held = null; if (e.type === 'pointerup' && !turn) showTileAt(at); } else dropSheet(); return; } // a tap moved nothing: no render, which would hide the tile
   if (carried) { // dropped: the corner is kept, the sheet placed again
-    const { key, corner } = carried;
+    const { key, corner, from } = carried;
     carried = null; snap.style.display = 'none';
     if (e.type === 'pointerup' && style[key] !== corner) { style = { ...style, [key]: corner }; writeHash(); render(); }
+    else if (e.type === 'pointerup' && Math.hypot(e.clientX - from[0], e.clientY - from[1]) <= CARD_CLICK) showTileAt(toCanvas(e.clientX, e.clientY), cardMark(key)); // a click, not a carry: the card's tile
     return;
   }
   if (!pointers.delete(e.pointerId)) return;
@@ -1462,8 +1469,14 @@ function fillTile(t, back = null) { // back: { label, go } for a story opened fr
     a.href = t.cited.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = t.cited.title;
     more = document.createElement('p'); more.className = 'tile-source'; more.append('Read: ', a);
   }
+  let learn = null;
+  if (t.learn) { // an ornament: the Learn page that says more, opened as the drawer's Learn links are
+    const a = document.createElement('a');
+    a.href = t.learn.url; a.textContent = t.learn.title;
+    learn = document.createElement('p'); learn.className = 'tile-source'; learn.append('Learn more: ', a);
+  }
   const pics = t.sight ? sightPics(t.sight, t.site ?? null) : null; // a sight's pictures, each on the table or off it
-  tileEl.replaceChildren(close, ...[head, sure, doubt, meta, text, about, source, more, pics].filter(Boolean));
+  tileEl.replaceChildren(close, ...[head, sure, doubt, meta, text, about, source, more, learn, pics].filter(Boolean));
   tileEl.setAttribute('aria-label', t.title ?? 'Point of interest');
   if (back) {
     const b = Object.assign(document.createElement('button'), { type: 'button', className: 'tile-back', textContent: `‹ ${back.label}` });
@@ -1554,8 +1567,8 @@ const sightsHit = (proj, rect) => sightHits(sightTiles(), ground?.marks ?? [], p
 const notesOf = (o, i, all, proj, rect = FULL) => noteMarks(o, proj, rect)
   .filter((m) => !all.slice(i + 1).some((u) => u.mode === 'sheet' && u.sheet && onSheet(u, proj, u.sheet, m.x, m.y)));
 const laidNotes = (proj, rect) => (ground?.overlays ?? []).flatMap((o, i, all) => notesOf(o, i, all, proj, rect));
-function showTileAt(at) {
-  const { best, group } = pickAt(at);
+function showTileAt(at, only = null) { // `only`: a mark given, not looked for (a corner card's)
+  const { best, group } = only ? { best: only, group: null } : pickAt(at);
   if (!best) return;
   tileShown = best.tile;
   const many = group?.marks.length > 1 ? group.marks : null; // a group of one is the mark's own tile
