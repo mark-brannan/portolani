@@ -762,3 +762,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261210t083350z
 - The Periplus Africa run is its own record, periplus-africa-route, sharing the Red Sea leg by sameAs; gaps go in note, disputes in doubt; hand-drawn ports listed in the PR's Pencil Undo: fold the Africa legs into periplus-india-route ([#442](https://github.com/mark-brannan/portolani/pull/442))
+
+### 20261210t194537z
+- Hudson drawn by his 1610-11 voyage only; Barentsz by the third voyage only; Bering by the St. Peter only, Chirikov in the summary Karlsefni follows the Saga of Erik the Red's geography: Straumfjord at Sop's Arm (Kristjansson), Hop at Cape Breton (Storm, Fischer), each with a doubt naming the rivals Cabot's landfall drawn at Cape Breton by Day's letter, Cape Bonavista named in the doubt Deaths after a voyage in the bios, not drawn, as #450; Kolyma and Anadyr drawn as land legs; Dezhnev's dates in new style New source saga-of-erik-the-red beside the existing eiriks-saga-rauda; minor crew without people records; Alekseyev's wife a record named by description; index placements as listed in the PR body ([#451](https://github.com/mark-brannan/portolani/pull/451))
