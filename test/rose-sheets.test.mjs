@@ -5,8 +5,8 @@ import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas';
-import { createScene, drawnHubs, hubHits, pickMark, W, H, anchorScene, bandInk, placedSheets, tuneOf, viewProjection, panView, zoomView, BUDGET } from '../scripts/scene.mjs';
-import { territory, BANDS, bandsAt, WORLD_BAND, DEFAULT_OVERLAP } from '../scripts/atlas.mjs';
+import { createScene, anchorScene, bandInk, placedSheets, tuneOf, viewProjection, panView, zoomView, BUDGET, DEFAULT_VIEW, figureHits, drawnHubs, hubHits, pickMark, W, H } from '../scripts/scene.mjs';
+import { territory, BANDS, bandsAt, WORLD_BAND, ROSE, DEFAULT_OVERLAP } from '../scripts/atlas.mjs';
 import { coastNames, joinNames } from '../scripts/names.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -224,18 +224,23 @@ test('inside a page turn both bands are placed, a pan re-places nothing, and the
   assert.deepEqual((await at(view, { turn: 0 })).scene.bands, [8]);
 });
 
-test('a chart read with no rose, beast or ship draws none of them; with historical accuracy off it draws the seeded ones', async () => {
-  // Dulcert's sheet over the central Mediterranean (ornaments.md): its hubs carry no rose, and its seas no beast or ship
+test('a bare chart keeps its seeded figures, lent and named so in their tiles; with historical accuracy off nothing is lent', async () => {
+  // Dulcert's sheet over the central Mediterranean (ornaments.md): it drew no rose, beast or ship at sea, and the page
+  // is never plainer for that reading (decisions.md, 2026-11-25)
   const view = { lon: 17.5, lat: 38.5, zoom: 5.2 };
-  const mine = (scene, src) => { const n = scene.sheets.find((s) => s.source === src)?.name; return [scene.roseDraws, scene.monsters, scene.ships].map((l) => l.filter((d) => d.sheet === n).length); };
-  const own = (await createScene(env, { view, scale: 'off' })).scene;
-  assert.ok(own.sheets.some((s) => s.source === 'Dulcert, 1339'), 'the Dulcert sheet is drawn');
-  assert.deepEqual(mine(own, 'Dulcert, 1339'), [0, 0, 0]);
-  const seeded = (await createScene(env, { view, scale: 'off', historical: false })).scene;
-  assert.ok(mine(seeded, 'Dulcert, 1339').some((n) => n > 0), 'the seeded figures come back with historical accuracy off');
+  const { scene, data } = await createScene(env, { view, scale: 'off' });
+  const n = scene.sheets.find((s) => s.source === 'Dulcert, 1339')?.name;
+  assert.ok(n, 'the Dulcert sheet is drawn');
+  const mine = [...scene.monsters, ...scene.ships].filter((d) => d.sheet === n);
+  assert.ok(mine.length > 0, 'the sheet keeps its seeded ships and monsters');
+  for (const f of mine) assert.equal(f.lent, 'Dulcert (1339)', `${f.sprite.id} is lent`);
+  const marks = figureHits(anchorScene(scene, data), viewProjection(view), { x0: 0, y0: 0, x1: W, y1: H }, view.zoom);
+  assert.ok(marks.some((m) => /^Dulcert \(1339\) drew no (ship|sea monster) at sea; this one is lent\./.test(m.tile.text)), 'a lent figure\'s tile says so');
+  const off = (await createScene(env, { view, scale: 'off', historical: false })).scene;
+  assert.ok([...off.monsters, ...off.ships].every((f) => !f.lent), 'nothing is lent with historical accuracy off');
 });
 
-test('a chart whose roses are unread keeps roses where its drawn lines meet', async () => {
+test('a chart whose own set lists no rose keeps roses where its drawn lines meet', async () => {
   // de la Cosa's roses wait on the ring reading (ornaments.md); its sheet still draws the roses of the ring it draws
   const { scene } = await createScene(env, { view: { lon: -20, lat: -2, zoom: 3.5 }, scale: 'off' });
   const sheet = scene.sheets.find((s) => s.source === 'Juan de la Cosa, 1500');
@@ -246,7 +251,7 @@ test('a chart whose roses are unread keeps roses where its drawn lines meet', as
   for (const r of roses) assert.ok(sites.some((q) => Math.abs(q.lon - r.lon) < 1e-9 && Math.abs(q.lat - r.lat) < 1e-9), `${r.sprite.id} at ${r.lon}, ${r.lat} sits at the ring's hub or a node`);
 });
 
-test('the bare hub of each rose-less chart is a point of interest saying why; it is not there with historical accuracy off', async () => {
+test('the hub of each bare chart is a point of interest saying it drew no rose; it is not there with historical accuracy off', async () => {
   const hubs = [['Carte Pisane, western circle', 7.4, 40.0, 'Carte Pisane'], ['Carte Pisane, eastern circle', 27.4, 36.8, 'Carte Pisane'], ['Vesconte, 1311', 25.2, 37.5, 'Vesconte (1311)'], ['Dulcert, 1339', 14.5, 40.0, 'Dulcert (1339)']];
   const seen = [];
   for (const [src, lon, lat, chart] of hubs) {
@@ -259,9 +264,9 @@ test('the bare hub of each rose-less chart is a point of interest saying why; it
     const { scene, data } = await createScene(env, { view, scale: 'off' });
     assert.ok(scene.sheets.some((s) => s.source === src), `${src} is drawn at ${view.zoom}`);
     const hub = scene.bareHubs.find((h) => h.source === src);
-    assert.ok(hub, `${src}: the sheet's lines meet at a bare hub`);
+    assert.ok(hub, `${src}: the sheet's hub is a point of interest`);
     const [x, y] = data.proj.toPx([hub.lon, hub.lat]);
-    const mark = hubHits(drawnHubs(scene, data), data.proj, { x0: 0, y0: 0, x1: W, y1: H }).find((m) => Math.hypot(m.x - x, m.y - y) < 1);
+    const mark = hubHits(drawnHubs(scene), data.proj, { x0: 0, y0: 0, x1: W, y1: H }).find((m) => Math.hypot(m.x - x, m.y - y) < 1);
     assert.equal(mark?.tile.title, `${chart}: no rose`, `${src}: the hub carries the tile`);
     seen.push(src);
     assert.ok(mark.tile.drawn && mark.tile.real, `${src}: the tile says what was drawn and what was there`);
@@ -270,4 +275,19 @@ test('the bare hub of each rose-less chart is a point of interest saying why; it
     assert.equal(off.bareHubs.length, 0, `${src}: no bare hub with historical accuracy off`);
   }
   assert.equal(seen.length, 4);
+});
+
+test('the first page holds the Catalan Atlas rose where its lines meet, and its ships and monsters open a tile', async () => {
+  const { scene, data } = await createScene(env, { view: DEFAULT_VIEW });
+  const rose = scene.roseDraws.find((r) => r.pinned);
+  assert.ok(rose, 'the Catalan Atlas rose is drawn');
+  assert.deepEqual([rose.lon, rose.lat], [ROSE.lon, ROSE.lat]);
+  assert.ok(rose.x - rose.size / 2 >= 0 && rose.x + rose.size / 2 <= W && rose.y - rose.size / 2 >= 0 && rose.y + rose.size / 2 <= H, `the whole rose is on the canvas: ${rose.x}, ${rose.y}`);
+  const a = anchorScene(scene, data);
+  assert.ok(a.rays.some(({ line: [[lon, lat]] }) => Math.abs(lon - ROSE.lon) < 1e-9 && Math.abs(lat - ROSE.lat) < 1e-9), 'rhumb lines run from the rose');
+  const figures = figureHits(a, viewProjection(DEFAULT_VIEW), { x0: 0, y0: 0, x1: W, y1: H }, DEFAULT_VIEW.zoom);
+  const onCanvas = [...scene.ships, ...scene.monsters].filter((f) => f.x >= 0 && f.x <= W && f.y >= 0 && f.y <= H);
+  assert.ok(onCanvas.length > 0, 'the first page has a ship or a monster');
+  for (const f of onCanvas) assert.ok(figures.some((m) => Math.abs(m.x - f.x) < 1e-6), `the ${f.sprite.id} at ${f.x}, ${f.y} is a mark`);
+  for (const f of figures) assert.ok(f.tile.title && f.hit.length === 4, `${f.tile.title} at ${f.x}, ${f.y}`);
 });
