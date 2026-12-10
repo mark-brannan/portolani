@@ -1,0 +1,102 @@
+{
+  "id": "polynesia-south-america",
+  "title": "Polynesia and South America: the contact, c. 1150–1230",
+  "short": "Polynesia–South America",
+  "kind": "migration",
+  "who": [
+    "polynesia-south-america-voyagers"
+  ],
+  "when": "c. 1150–1230",
+  "summary": "Two signs that Polynesians and South Americans met before Europeans reached either. The sweet potato, an American plant, was grown across Polynesia when Europeans came, and its Polynesian name, kumara, may be the Quechua k'umar. A 2020 genetic study found South American ancestry, closest to the Zenú of Colombia, in people of the Marquesas, the Palliser Islands, Mangareva and Rapa Nui, from one contact about 1150–1230 and later mixing on Rapa Nui about 1380. Where they met is argued, so the two-headed line between the Marquesas and Colombia is drawn doubted.",
+  "sources": [
+    "pre-columbian-contact",
+    "polynesian-navigation"
+  ],
+  "legs": [
+    {
+      "from": "the Marquesas",
+      "to": "the Pacific coast of Colombia",
+      "dates": "c. 1150–1230",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "reach": [
+        0,
+        1
+      ],
+      "heads": "both",
+      "points": [
+        [
+          -139.5,
+          -9.5
+        ],
+        [
+          -125,
+          -5
+        ],
+        [
+          -108,
+          0
+        ],
+        [
+          -92,
+          4
+        ],
+        [
+          -78,
+          4.5
+        ]
+      ],
+      "source": "Wikipedia, Pre-Columbian transoceanic contact theories",
+      "note": "Which way the voyage went is not known, so the line has a head at each end",
+      "doubt": "Where they met is argued: the 2020 study suggests eastern Polynesia, and scholars outside it think a contact in South America more likely."
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": -139.5,
+      "lat": -9.5,
+      "date": "c. 1150–1230",
+      "label": "The Marquesas: the first mixing",
+      "source": "Wikipedia, Pre-Columbian transoceanic contact theories",
+      "cite": "pre-columbian-contact",
+      "text": "The 2020 study in Nature found South American ancestry in people of the Marquesas, the Palliser Islands, Mangareva and Rapa Nui, and dated a first mixing in eastern Polynesia to about 1150–1230; its authors think one ancient contact most likely.",
+      "confidence": "inferred",
+      "doubt": "The study's authors place the meeting in eastern Polynesia; other scholars think it happened in South America."
+    },
+    {
+      "kind": "waypoint",
+      "lon": -109.4,
+      "lat": -27.1,
+      "date": "c. 1380",
+      "label": "Rapa Nui: later mixing",
+      "source": "Wikipedia, Pre-Columbian transoceanic contact theories",
+      "cite": "pre-columbian-contact",
+      "text": "The same study dates a later mixing on Rapa Nui to about 1380. Further work found about a tenth of the islanders' genome to be of Native American origin.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -78,
+      "lat": 4.5,
+      "date": "c. 1150–1230",
+      "label": "The Pacific coast of Colombia: the Zenú",
+      "source": "Wikipedia, Pre-Columbian transoceanic contact theories",
+      "cite": "pre-columbian-contact",
+      "text": "The South American ancestry in eastern Polynesia comes closest to that of the Zenú today, whom the article places on the Pacific coast of Colombia.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -159.8,
+      "lat": -21.2,
+      "date": "c. 1000",
+      "label": "The Cook Islands: sweet potato",
+      "source": "Wikipedia, Pre-Columbian transoceanic contact theories",
+      "cite": "pre-columbian-contact",
+      "text": "Sweet potato, an American plant, has been radiocarbon-dated to about 1000 in the Cook Islands. It may have come by Polynesians who sailed to South America and back, by South Americans, or by floating; the tripartite hypothesis finds at least two introductions from South America. Adelaar and Muysken call the shared word for it near proof of contact.",
+      "confidence": "inferred"
+    }
+  ]
+}

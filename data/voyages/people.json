@@ -5091,5 +5091,391 @@
     "sources": [
       "jacob-wainwright"
     ]
+  },
+  "manteno": {
+    "view": {
+      "lat": -1,
+      "lon": -80.7,
+      "zoom": 4
+    },
+    "name": "The Manteño-Huancavilca",
+    "aka": [
+      "Los Manteños",
+      "Huancavilca"
+    ],
+    "group": true,
+    "bio": "The last pre-Columbian culture of the coast of Ecuador, from about 850 to 1600, in what are now Manabí, Santa Elena and Guayas. They dived for the Spondylus, whose shell was money traded as far north as Mexico, and were organised, an archaeologist argued, more like a trading league than a kingdom.",
+    "sources": [
+      "manteno-huancavilca",
+      "pre-columbian-rafts"
+    ]
+  },
+  "chincha": {
+    "view": {
+      "lat": -13.4,
+      "lon": -76.1,
+      "zoom": 4
+    },
+    "name": "The Chincha",
+    "group": true,
+    "bio": "A people of the south coast of Peru whose kingdom flourished from about 900 to 1450, famous as sea-going traders. After the Inca took the Chimú about 1470 the Chincha ran the raft trade, in worked gold and silver and the Spondylus and Strombus shells of Ecuador.",
+    "sources": [
+      "chincha-culture"
+    ]
+  },
+  "polynesia-south-america-voyagers": {
+    "view": {
+      "lat": -5,
+      "lon": -110,
+      "zoom": 2
+    },
+    "name": "The voyagers between Polynesia and South America",
+    "group": true,
+    "bio": "The people, Polynesian or South American, whose meeting about 1150–1230 left South American ancestry in eastern Polynesia. Nobody knows who made the voyage or which way: Polynesians may have sailed to South America and come home with South Americans or their descendants, or South Americans may have reached Polynesia.",
+    "sources": [
+      "pre-columbian-contact"
+    ]
+  },
+  "tupac-inca-yupanqui": {
+    "view": {
+      "lat": -13.5,
+      "lon": -72,
+      "zoom": 3
+    },
+    "name": "Túpac Inca Yupanqui",
+    "aka": [
+      "Topa Inca Yupanqui",
+      "Thupa Inka Yupanki"
+    ],
+    "bio": "The tenth Sapa Inca, from 1471 to 1493, son of Pachacuti. As crown prince he led the armies north through what is now Ecuador and took Chan Chan; as ruler he conquered Chimor. Chroniclers credit him with a voyage into the Pacific on rafts.",
+    "sources": [
+      "topa-inca-yupanqui"
+    ],
+    "death": {
+      "lon": -72.05,
+      "lat": -13.39,
+      "date": "c. 1493",
+      "label": "Túpac Inca Yupanqui dies at Chincheros, c. 1493",
+      "text": "He died at Chincheros, near Cusco; the article tells that his wife Chuqui Ocllo poisoned him when he chose another son as heir.",
+      "source": "Wikipedia, Topa Inca Yupanqui",
+      "cite": "topa-inca-yupanqui",
+      "confidence": "inferred"
+    }
+  },
+  "ui-te-rangiora": {
+    "view": {
+      "lat": -21.2,
+      "lon": -159.8,
+      "zoom": 2
+    },
+    "name": "Ui-te-Rangiora",
+    "aka": [
+      "Hui Te Rangiora"
+    ],
+    "bio": "A navigator of Rarotongan legend, said in a 19th-century reading to have sailed south in the Te Ivi o Atea to a frozen sea, and so sometimes claimed as the first to find Antarctica, early in the seventh century. The reading is much questioned.",
+    "sources": [
+      "ui-te-rangiora"
+    ]
+  },
+  "mendana": {
+    "view": {
+      "lat": -9,
+      "lon": 160,
+      "zoom": 2.5
+    },
+    "name": "Álvaro de Mendaña de Neira",
+    "aka": [
+      "Álvaro de Mendaña y Neyra"
+    ],
+    "bio": "A Spanish navigator, nephew of Lope García de Castro, governor of Peru, who led two voyages from Callao across the Pacific. On the first, in 1567–69, he reached the Solomon Islands; on the second, in 1595, to settle them, he found the Marquesas and died at the failed colony on Nendö in the Santa Cruz Islands.",
+    "sources": [
+      "alvaro-de-mendana"
+    ],
+    "born": {
+      "lon": -6.52,
+      "lat": 42.62,
+      "date": "1 Oct 1542",
+      "place": "Congosto, El Bierzo, León",
+      "label": "Mendaña born at Congosto, 1542",
+      "source": "Wikipedia, Álvaro de Mendaña de Neira",
+      "cite": "alvaro-de-mendana",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 165.75,
+      "lat": -10.72,
+      "date": "18 Oct 1595",
+      "label": "Mendaña dies at Graciosa Bay, 1595",
+      "text": "He died at the settlement on Nendö, which the Spanish called Santa Cruz, in a month in which forty-seven of the colonists died. His body went in the frigate, which was lost.",
+      "source": "Wikipedia, Isabel Barreto",
+      "cite": "isabel-barreto",
+      "confidence": "attested"
+    }
+  },
+  "pedro-sarmiento-de-gamboa": {
+    "view": {
+      "lat": -12,
+      "lon": -77,
+      "zoom": 2
+    },
+    "name": "Pedro Sarmiento de Gamboa",
+    "bio": "A Spanish soldier who came to Peru in 1557, took up Inca stories of gold in lands to the west, and proposed the voyage of 1567. He was bitterly disappointed not to command it and sailed as cosmographer under Mendaña, urging a colony in the Solomons. He later wrote a History of the Incas, which tells of Túpac Inca Yupanqui's voyage.",
+    "sources": [
+      "alvaro-de-mendana",
+      "topa-inca-yupanqui"
+    ]
+  },
+  "isabel-barreto": {
+    "view": {
+      "lat": -10.7,
+      "lon": 165.8,
+      "zoom": 2.5
+    },
+    "name": "Isabel Barreto",
+    "aka": [
+      "Isabel Barreto de Castro"
+    ],
+    "bio": "A Galician woman, wife of Mendaña, who sailed on his voyage of 1595 and on his death became governor and adelantada, one of the first women known to hold the office of admiral. With Quirós she brought the last ship and about a hundred survivors to Manila; the crew accused her of cruelty. She married again, crossed the Pacific to Mexico, and fought for her rights to the Solomons.",
+    "sources": [
+      "isabel-barreto",
+      "alvaro-de-mendana"
+    ],
+    "born": {
+      "date": "c. 1567",
+      "text": "The article heads her as of Pontevedra, Galicia; it does not say she was born there.",
+      "source": "Wikipedia, Isabel Barreto",
+      "cite": "isabel-barreto"
+    },
+    "death": {
+      "date": "1612",
+      "text": "She may be buried in Castrovirreyna in Peru or in Galicia; the place is not known.",
+      "source": "Wikipedia, Isabel Barreto",
+      "cite": "isabel-barreto"
+    }
+  },
+  "philip-carteret": {
+    "view": {
+      "lat": -15,
+      "lon": 175,
+      "zoom": 1.5
+    },
+    "name": "Philip Carteret",
+    "bio": "A Jersey-born Royal Navy officer, seigneur of Trinity, who sailed round the world with Byron in 1764–66 and then commanded the Swallow alongside Wallis. Parted from him at the Strait of Magellan, he found Pitcairn, passed the Solomons and named New Ireland. The voyage ruined his health, and he got little reward.",
+    "sources": [
+      "philip-carteret",
+      "hms-swallow-1745"
+    ],
+    "born": {
+      "date": "22 Jan 1733",
+      "source": "Wikipedia, Philip Carteret",
+      "cite": "philip-carteret"
+    },
+    "death": {
+      "lon": -1.4,
+      "lat": 50.9,
+      "date": "21 Jul 1796",
+      "label": "Carteret dies at Southampton, 1796",
+      "text": "He retired to Southampton with the rank of rear admiral after a stroke, and died there two years later.",
+      "source": "Wikipedia, Philip Carteret",
+      "cite": "philip-carteret",
+      "confidence": "attested"
+    }
+  },
+  "la-perouse": {
+    "view": {
+      "lat": 15,
+      "lon": 170,
+      "zoom": 1.2
+    },
+    "name": "Jean-François de Galaup, comte de Lapérouse",
+    "aka": [
+      "La Pérouse"
+    ],
+    "bio": "A French naval officer who joined the navy at fifteen and in 1785 was given a scientific voyage round the Pacific. His ships called at Chile, Hawaiʻi, Alaska, California, Macau, Korea, Kamchatka, Samoa, Tonga and Botany Bay, and were wrecked on the reefs of Vanikoro.",
+    "sources": [
+      "la-perouse"
+    ],
+    "born": {
+      "lon": 2.15,
+      "lat": 43.93,
+      "date": "23 Aug 1741",
+      "place": "near Albi",
+      "label": "Lapérouse born near Albi, 1741",
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse",
+      "cite": "la-perouse",
+      "confidence": "inferred"
+    },
+    "death": {
+      "lon": 166.85,
+      "lat": -11.65,
+      "date": "c. 1788",
+      "label": "Lapérouse lost at Vanikoro, c. 1788",
+      "text": "Both ships were wrecked on Vanikoro's reefs. Some of the men were killed by the islanders and some sailed west in a boat built from the wreck; what became of Lapérouse himself is not known.",
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse",
+      "cite": "la-perouse",
+      "confidence": "inferred"
+    }
+  },
+  "george-vancouver": {
+    "view": {
+      "lat": 45,
+      "lon": -135,
+      "zoom": 1.5
+    },
+    "name": "George Vancouver",
+    "bio": "A Royal Navy officer who sailed as a boy on Cook's second and third voyages and in 1791–95 led the expedition that charted the north-west coast of America, from Oregon to Alaska, and spent three winters in Hawaiʻi. He died in obscurity in 1798, before his account was finished.",
+    "sources": [
+      "george-vancouver",
+      "vancouver-expedition"
+    ],
+    "born": {
+      "lon": 0.4,
+      "lat": 52.75,
+      "date": "22 Jun 1757",
+      "place": "King's Lynn, Norfolk",
+      "label": "Vancouver born at King's Lynn, 1757",
+      "source": "Wikipedia, George Vancouver",
+      "cite": "george-vancouver",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "10 May 1798",
+      "text": "He had retired to Petersham, by Richmond, where he is buried; the article does not say where he died.",
+      "source": "Wikipedia, George Vancouver",
+      "cite": "george-vancouver"
+    }
+  },
+  "kualelo": {
+    "view": {
+      "lat": 21.1,
+      "lon": -157,
+      "zoom": 3
+    },
+    "name": "Kualelo",
+    "aka": [
+      "Towereroo",
+      "Toweroo",
+      "Charles"
+    ],
+    "bio": "A man of Molokaʻi, the first Hawaiian known to visit Europe. He sailed in 1788 with the fur trader Charles Duncan to China and England, where he went to school and liked to draw caricatures, and to Hudson Bay in 1790. In 1791 he sailed home with Vancouver, who left him at Kawaihae in 1792; he rose in Kamehameha's service. The British wrote his name Towereroo.",
+    "sources": [
+      "towereroo",
+      "vancouver-expedition"
+    ],
+    "born": {
+      "date": "c. 1776",
+      "source": "Wikipedia, Towereroo",
+      "cite": "towereroo"
+    }
+  },
+  "matthew-flinders": {
+    "view": {
+      "lat": -25,
+      "lon": 134,
+      "zoom": 2.5
+    },
+    "name": "Matthew Flinders",
+    "bio": "A Royal Navy officer from Lincolnshire who sailed with Bligh, proved with George Bass that Van Diemen's Land was an island, and in 1801–03 led the first close circumnavigation of the Australian mainland, a name he did most to spread. Held by the French on Mauritius for six and a half years on his way home, he died the day after his book was published.",
+    "sources": [
+      "matthew-flinders"
+    ],
+    "born": {
+      "lon": -0.2,
+      "lat": 52.9,
+      "date": "16 Mar 1774",
+      "place": "Donington, Lincolnshire",
+      "label": "Flinders born at Donington, 1774",
+      "source": "Wikipedia, Matthew Flinders",
+      "cite": "matthew-flinders",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": -0.139,
+      "lat": 51.522,
+      "date": "19 Jul 1814",
+      "label": "Flinders dies in London, 1814",
+      "text": "He died of kidney disease at his home at 14 London Street, now the site of the BT Tower, the day after A Voyage to Terra Australis came out. His remains were found at Euston in 2019 and reburied at Donington in 2024.",
+      "source": "Wikipedia, Matthew Flinders",
+      "cite": "matthew-flinders",
+      "confidence": "attested"
+    }
+  },
+  "bungaree": {
+    "view": {
+      "lat": -20,
+      "lon": 145,
+      "zoom": 2.5
+    },
+    "name": "Bungaree",
+    "aka": [
+      "Boongaree"
+    ],
+    "bio": "An Awabakal man from the Broken Bay and Central Coast country north of Sydney, explorer, entertainer and leader. He sailed with Flinders to Norfolk Island in 1798 and Hervey Bay in 1799, went round the continent in the Investigator as go-between, the first Australian-born person to do so, and sailed with Phillip Parker King in 1818. Macquarie named him chief of the Broken Bay people in 1815.",
+    "sources": [
+      "bungaree"
+    ],
+    "born": {
+      "date": "c. 1775",
+      "place": "north of Broken Bay",
+      "text": "Probably born north of Broken Bay; his mother was likely an Awabakal woman from the lower Hunter.",
+      "source": "Wikipedia, Bungaree",
+      "cite": "bungaree"
+    },
+    "death": {
+      "lon": 151.227,
+      "lat": -33.861,
+      "date": "24 Nov 1830",
+      "label": "Bungaree dies at Garden Island, 1830",
+      "text": "He died at Garden Island and was buried at Rose Bay beside his first wife, Matora; the Sydney Gazette and The Australian carried obituaries.",
+      "source": "Wikipedia, Bungaree",
+      "cite": "bungaree",
+      "confidence": "attested"
+    }
+  },
+  "nanbaree": {
+    "view": {
+      "lat": -33.86,
+      "lon": 151.2,
+      "zoom": 3
+    },
+    "name": "Nanbaree",
+    "bio": "A young Cadigal man of Sydney and a keen sailor, who went to Norfolk Island in the Reliance with Bungaree in 1798 and joined Flinders's Investigator in 1802. Homesick, he went back to Sydney from the Cumberland Islands in the Lady Nelson.",
+    "sources": [
+      "bungaree",
+      "matthew-flinders"
+    ]
+  },
+  "nicolas-baudin": {
+    "view": {
+      "lat": -30,
+      "lon": 125,
+      "zoom": 2.5
+    },
+    "name": "Nicolas Baudin",
+    "bio": "A French navigator from the Île de Ré, a commoner who rose from the merchant navy and led botanical voyages before Napoleon gave him the expedition of 1800 to New Holland. He met Flinders at Encounter Bay in 1802 and died of tuberculosis at Mauritius on the way home.",
+    "sources": [
+      "nicolas-baudin",
+      "baudin-expedition"
+    ],
+    "born": {
+      "lon": -1.37,
+      "lat": 46.2,
+      "date": "17 Feb 1754",
+      "place": "Saint-Martin-de-Ré, Île de Ré",
+      "label": "Baudin born at Saint-Martin-de-Ré, 1754",
+      "source": "Wikipedia, Nicolas Baudin",
+      "cite": "nicolas-baudin",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 57.5,
+      "lat": -20.16,
+      "date": "16 Sep 1803",
+      "label": "Baudin dies at Mauritius, 1803",
+      "text": "He died of tuberculosis on Mauritius on the way home; the mark stands at Port Louis, though the article does not name the place on the island.",
+      "source": "Wikipedia, Baudin expedition to Australia",
+      "cite": "baudin-expedition",
+      "confidence": "inferred"
+    }
   }
 }
