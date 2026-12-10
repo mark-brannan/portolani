@@ -6267,5 +6267,188 @@
     "sources": [
       "wp-beagle-second-voyage"
     ]
+  },
+  "cosmas-indicopleustes": {
+    "view": {
+      "lat": 15,
+      "lon": 50,
+      "zoom": 3
+    },
+    "name": "Cosmas Indicopleustes",
+    "bio": "An Alexandrian merchant of the sixth century, later a hermit, and a follower of the Church of the East, whose name means 'Indian voyager'. He made several voyages to Aksum and the Indian Ocean in Justinian's reign, and about 550 wrote the Christian Topography, with some of the earliest world maps and the argument that the earth is flat.",
+    "sources": [
+      "wp-cosmas-indicopleustes"
+    ]
+  },
+  "sulaiman-al-tajir": {
+    "view": {
+      "lat": 15,
+      "lon": 85,
+      "zoom": 2.2
+    },
+    "name": "Sulaiman al-Tajir",
+    "aka": [
+      "Sulaiman the Merchant"
+    ],
+    "bio": "A ninth-century merchant from Siraf who sailed to India and China and wrote of his voyages about 850. At Guangzhou in 851 he described the Muslim quarter with its own mosque, imam and judge, the Chinese fingerprinting of newly arrived foreigners, and porcelain he marvelled at. Little else is known of him.",
+    "sources": [
+      "wp-sulaiman-al-tajir"
+    ]
+  },
+  "siraf-merchants": {
+    "view": {
+      "lat": 15,
+      "lon": 85,
+      "zoom": 2.2
+    },
+    "name": "The merchants and crews of Siraf",
+    "group": true,
+    "bio": "The merchants, ship captains and crews of Siraf and the Gulf who ran the sea trade with India and China in the ninth and tenth centuries, and the Arabian or Indian crew of the stitched ship wrecked off Belitung about 830. Their names are lost.",
+    "sources": [
+      "wp-siraf",
+      "wp-belitung-shipwreck"
+    ]
+  },
+  "chola-fleet": {
+    "view": {
+      "lat": 5,
+      "lon": 92,
+      "zoom": 3
+    },
+    "name": "The Chola fleet",
+    "group": true,
+    "bio": "The ships and warriors Rajendra I sent across the Bay of Bengal against Srivijaya, the Chola navy at its height. Who commanded them is not recorded in the articles; one of Rajendra's grandsons led the attack on Kadaram.",
+    "sources": [
+      "wp-chola-invasion-of-srivijaya",
+      "wp-rajendra-i"
+    ]
+  },
+  "rajendra-i": {
+    "view": {
+      "lat": 8,
+      "lon": 90,
+      "zoom": 2.8
+    },
+    "name": "Rajendra I",
+    "aka": [
+      "Rajendra Chola",
+      "Rajendra the Great"
+    ],
+    "bio": "Chola emperor from 1014 to 1044, son of Rajaraja I. He completed the conquest of Ruhuna in Sri Lanka, subdued the Maldives, marched to the Ganges and built a new capital, Gangaikonda Cholapuram, to mark it; his fleet's raid on Srivijaya won him the title 'He who took Kedah'. He sent the fleet; the articles do not say he sailed with it.",
+    "sources": [
+      "wp-rajendra-i"
+    ],
+    "born": {
+      "lon": 79.14,
+      "lat": 10.79,
+      "date": "c. 971",
+      "place": "Thanjavur",
+      "label": "Rajendra born at Thanjavur, c. 971",
+      "source": "Rajendra I (Wikipedia)",
+      "cite": "wp-rajendra-i",
+      "confidence": "inferred",
+      "text": "The exact date is unknown; it is speculated he was born around 971."
+    },
+    "death": {
+      "date": "1044",
+      "place": "Brahmadesam, Tiruvannamalai district",
+      "label": "Rajendra dies at Brahmadesam, 1044",
+      "text": "He died at Brahmadesam, in what is now Tiruvannamalai district; his queen Viramahadevi committed sati and was buried in the same tomb. Not drawn: which Brahmadesam is not certain enough to place.",
+      "source": "Rajendra I (Wikipedia)",
+      "cite": "wp-rajendra-i",
+      "confidence": "attested"
+    }
+  },
+  "wang-dayuan": {
+    "view": {
+      "lat": 12,
+      "lon": 95,
+      "zoom": 2
+    },
+    "name": "Wang Dayuan",
+    "bio": "A traveller from Jiangxi, born about 1311 at Hongzhou (Nanchang), who made two long voyages in 1328 to 1339, from the South China Sea to India and as far as Africa. His Dao Yi Zhi Lue of 1349 is one of the few records of early Singapore and the first written account of a visit to Taiwan.",
+    "sources": [
+      "wp-wang-dayuan"
+    ],
+    "born": {
+      "lon": 115.86,
+      "lat": 28.68,
+      "date": "c. 1311",
+      "place": "Hongzhou (Nanchang)",
+      "label": "Wang Dayuan born at Hongzhou, c. 1311",
+      "source": "Wang Dayuan (Wikipedia)",
+      "cite": "wp-wang-dayuan",
+      "confidence": "attested"
+    }
+  },
+  "ahmad-ibn-majid": {
+    "view": {
+      "lat": 10,
+      "lon": 58,
+      "zoom": 2.6
+    },
+    "name": "Ahmad ibn Mājid",
+    "aka": [
+      "the Lion of the Sea"
+    ],
+    "bio": "An Arab navigator and cartographer from Julfar, of a family of pilots, who could navigate a ship at seventeen. A mu'allim, a teacher of navigation, he wrote nearly forty works; his Kitāb al-Fawā'id set down the navigation of the whole Indian Ocean. The West long called him da Gama's pilot; that story is now refuted.",
+    "sources": [
+      "wp-ahmad-ibn-majid"
+    ],
+    "born": {
+      "lon": 55.98,
+      "lat": 25.85,
+      "date": "c. 1432",
+      "place": "Julfar (Ras Al Khaimah)",
+      "label": "Ibn Mājid born at Julfar, c. 1432",
+      "source": "Ahmad ibn Majid (Wikipedia)",
+      "cite": "wp-ahmad-ibn-majid",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "c. 1500",
+      "label": "Ibn Mājid dies, c. 1500",
+      "text": "The exact date is not known; he probably died around 1500. Nobody recorded where.",
+      "source": "Ahmad ibn Majid (Wikipedia)",
+      "cite": "wp-ahmad-ibn-majid"
+    }
+  },
+  "makassan-trepangers": {
+    "view": {
+      "lat": -10,
+      "lon": 128,
+      "zoom": 3
+    },
+    "name": "The Makassan trepangers",
+    "group": true,
+    "bio": "Makassarese merchants and Sama-Bajau fishermen of southern Sulawesi who sailed each year to northern Australia for trepang, about a thousand men a year at the height of the trade. They traded cloth, tobacco, metal tools, rice and gin with the Yolngu and others for the right to fish, and left Makassan words in the languages of the north coast.",
+    "sources": [
+      "wp-makassan-contact",
+      "wp-trepanging"
+    ]
+  },
+  "pobasso": {
+    "view": {
+      "lat": -10,
+      "lon": 128,
+      "zoom": 3
+    },
+    "name": "Pobasso",
+    "bio": "Chief of a Makassan trepang fleet whom Matthew Flinders met off Arnhem Land in February 1803, and from whom, through Flinders's Malay cook, the British learned the extent of the trade.",
+    "sources": [
+      "wp-makassan-contact"
+    ]
+  },
+  "using-daeng-rangka": {
+    "view": {
+      "lat": -10,
+      "lon": 128,
+      "zoom": 3
+    },
+    "name": "Using Daeng Rangka",
+    "bio": "The last Makassan trepanger to come to Australia. He first made the voyage as a young man, was dismasted and wrecked more than once, paid the first trepanging licence in 1883, and commanded the last prau to leave Arnhem Land, in 1907. He lived well into the twentieth century.",
+    "sources": [
+      "wp-makassan-contact"
+    ]
   }
 }

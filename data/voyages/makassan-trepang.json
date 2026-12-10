@@ -1,0 +1,115 @@
+{
+  "id": "makassan-trepang",
+  "title": "The Makassan trepang fleets to northern Australia, c. 1750–1907",
+  "short": "Makassan fleets",
+  "who": ["makassan-trepangers", "pobasso", "using-daeng-rangka"],
+  "when": "c. 1750–1907",
+  "summary": "Every December, on the north-west monsoon, fleets of praus sailed from Makassar in southern Sulawesi to the coasts of northern Australia to gather trepang, the sea cucumber Chinese markets prized. They came first to Kayu Jawa in the Kimberley and some decades later to Marege', Arnhem Land, from the Cobourg Peninsula to Groote Eylandt: about a thousand men a year at the height of the trade, in praus of thirty. They boiled and dried the catch in camps on the shore and sailed home four months later to sell it to Chinese merchants. Yolngu people traded with them, worked for them and some sailed back with them to Makassar; the Makassan words, canoes and tamarind trees they left are there still. Licence fees and customs duties from 1883 wore the trade down, and the last prau left Arnhem Land in 1907. When it began is argued: Macknight dates the trade from about 1720, with the first recorded voyage in 1751; a Sulawesi historian puts its start about 1640, and Arnhem Land rock art dated in 2010 points to contact in the mid-1600s.",
+  "sources": ["wp-makassan-contact", "wp-trepanging"],
+  "legs": [
+    {
+      "id": "makassar-timor",
+      "from": "Makassar",
+      "to": "east of Timor",
+      "dates": "Dec, c. 1750",
+      "start": "1750~",
+      "end": "1750~",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Makassan contact with Australia (Wikipedia): 'Trepanging fleets began to visit the northern coasts of Australia from Makassar in southern Sulawesi'; they came 'arriving with the north-west monsoon each December'",
+      "note": "The article names the ends, not the course; the line is drawn by hand through the Flores Sea and the Wetar Strait.",
+      "points": [[119.3,-5.15], [119.55,-6.2], [120.0,-7.0], [122,-7.5], [124,-7.75], [125.5,-8.1], [126.5,-8.2], [127.5,-8.3], [127.9,-8.9]]
+    },
+    {
+      "from": "east of Timor",
+      "to": "Kayu Jawa (the Kimberley)",
+      "dates": "c. 1750",
+      "start": "1750~",
+      "end": "1750~",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Makassan contact with Australia (Wikipedia): Makassans began visiting 'sometime around the middle of the 18th century, first in the Kimberley region'; 'Kayu Jawa was the name for the fishing grounds in the Kimberley region of Western Australia, from Napier Broome Bay to Cape Leveque'",
+      "points": [[127.9,-8.9], [127.5,-10.5], [127.0,-12.0], [126.7,-13.3], [126.6,-13.85]]
+    },
+    {
+      "from": "east of Timor",
+      "to": "Marege' (Arnhem Land)",
+      "dates": "late 18th century",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Makassan contact with Australia (Wikipedia): first in the Kimberley, 'and some decades later in Arnhem Land'; 'Marege' was the Makassan name for Arnhem Land'",      "points": [[127.9,-8.9], [129.5,-9.7], [131,-10.4], [132.2,-10.95]]
+    },
+    {
+      "from": "the Cobourg Peninsula",
+      "to": "Groote Eylandt",
+      "dates": "late 18th century – 1907",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Makassan contact with Australia (Wikipedia): Marege' ran 'from the Cobourg Peninsula to Groote Eylandt in the Gulf of Carpentaria'; the crews returned home 'four months later'",
+      "note": "The run along the coast is drawn by hand; the fleets camped at many places on it.",
+      "points": [[132.2,-10.95], [133.5,-10.9], [135.5,-10.85], [136.9,-10.85], [137.2,-11.4], [137.1,-12.3], [137.1,-13.0], [136.75,-13.6]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 136.6,
+      "lat": -11.9,
+      "date": "Feb 1803",
+      "label": "Flinders meets Pobasso",
+      "source": "Makassan contact with Australia (Wikipedia)",
+      "cite": "wp-makassan-contact",
+      "text": "Near present-day Nhulunbuy, Matthew Flinders met a Makassan fleet and talked at length with its captain, Pobasso, through his Malay cook. He learned the extent of the trade, recorded how the trepang was processed, and was told to 'beware of the natives'.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 125.5,
+      "lat": -13.6,
+      "date": "1803",
+      "label": "Baudin's twenty-six praus",
+      "source": "Makassan contact with Australia (Wikipedia)",
+      "cite": "wp-makassan-contact",
+      "text": "In the same year the French explorer Nicolas Baudin met twenty-six large praus off the northern coast of Western Australia.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 132.15,
+      "lat": -11.35,
+      "date": "18th – 19th century",
+      "label": "Port Essington: the boiling-down camps",
+      "source": "Makassan contact with Australia (Wikipedia)",
+      "cite": "wp-makassan-contact",
+      "text": "Remains of Makassan processing sites of the eighteenth and nineteenth centuries are still at Port Essington, Anuru Bay and Groote Eylandt, with the stands of tamarind trees the Makassans planted, and pottery, coins, fish-hooks and clay pipes in the ground.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 119.42,
+      "lat": -5.13,
+      "date": "1873",
+      "label": "Makassar: Yolngu in the city",
+      "source": "Makassan contact with Australia (Wikipedia)",
+      "cite": "wp-makassan-contact",
+      "text": "Some Aboriginal people sailed back with the fleets to Sulawesi. The botanist Odoardo Beccari photographed Aboriginal Australians in Makassar in 1873 and said they were 'not uncommon' there; Yolngu elders in 2023 recognised them as Yolngu people from Arnhem Land.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 132.3,
+      "lat": -11.15,
+      "date": "1907",
+      "label": "The last prau leaves Arnhem Land",
+      "source": "Makassan contact with Australia (Wikipedia)",
+      "cite": "wp-makassan-contact",
+      "text": "Using Daeng Rangka, who had first come as a young man and lived on well into the twentieth century, was the first trepanger to pay South Australia for a licence, in 1883. Fees and duties, and probably overfishing, wore the trade down, and his was the last prau to leave Arnhem Land. The article does not say from where; the mark stands at the Cobourg Peninsula.",
+      "confidence": "speculative"
+    }
+  ],
+  "kind": "voyage"
+}

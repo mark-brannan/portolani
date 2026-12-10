@@ -1,0 +1,134 @@
+{
+  "id": "chola-srivijaya-1025",
+  "title": "Rajendra Chola's fleet against Srivijaya, 1025",
+  "short": "Chola raid, 1025",
+  "who": ["chola-fleet", "rajendra-i"],
+  "when": "1025",
+  "summary": "In 1025 the Chola emperor Rajendra I sent a fleet across the Bay of Bengal against Srivijaya, the Sumatran empire that held the Strait of Malacca and the Sunda Strait and made passing ships pay. Instead of the usual way into the Strait of Malacca, where Srivijaya's navy waited at Kedah, the fleet crossed to Barus on Sumatra's west coast, a port of the Tamil trade guilds, ran south along the coast and came in through the Sunda Strait. It sacked Palembang, the capital, took King Sangrama Vijayottungavarman and the jewelled 'war gate' of his palace, then went north through the strait, taking Pannai, Lamuri and Kadaram (Kedah), and home by the Nicobars. Why Rajendra struck is unclear: to break Srivijaya's grip on the trade with China, or for the glory of a conquest across the sea. Srivijaya never recovered, and Tamil merchant guilds spread through the region after it. The year is the one the article on the invasion gives; the article on Rajendra puts the expedition in 1023 and 1024.",
+  "sources": ["wp-chola-invasion-of-srivijaya", "wp-rajendra-i"],
+  "legs": [
+    {
+      "from": "the Chola coast",
+      "to": "Barus",
+      "dates": "1025",
+      "start": "1025",
+      "end": "1025",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Chola invasion of Srivijaya (Wikipedia): 'the Chola fleet sailed directly to the west coast of Sumatra. The port of Barus on North Sumatra's west coast, controlled by Tamil trade guilds, served as a resupply point after crossing the Indian Ocean'",
+      "note": "Neither article names the port the fleet sailed from; it is drawn from Nagapattinam, the Chola port where Srivijaya's king had built a monastery in 1006.",      "points": [[80.0,10.77], [81.5,9.2], [84,7], [88,5], [92,4.2], [94.5,3.6], [96.6,3.2], [97.4,2.3], [98.3,1.9]]
+    },
+    {
+      "from": "Barus",
+      "to": "the Sunda Strait",
+      "dates": "1025",
+      "start": "1025",
+      "end": "1025",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Chola invasion of Srivijaya (Wikipedia): 'From there, the Chola fleet sailed southward along Sumatra's west coast and entered the Sunda Strait'",
+      "points": [[98.3,1.9], [98.4,1.0], [99.2,0.0], [99.8,-0.8], [100.2,-1.5], [100.5,-2.3], [101.3,-3.4], [102.4,-4.5], [103.6,-5.45], [104.4,-6.0], [105.2,-6.0], [105.75,-5.85]]
+    },
+    {
+      "from": "the Sunda Strait",
+      "to": "Palembang",
+      "dates": "1025",
+      "start": "1025",
+      "end": "1025",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Chola invasion of Srivijaya (Wikipedia): 'The first Srivijayan city to be attacked was Palembang, the empire's capital'",
+      "note": "Palembang lies up the Musi; the line ends at the river's mouth.",
+      "points": [[105.75,-5.85], [106.0,-5.3], [106.15,-4.2], [106.15,-3.2], [106.02,-2.88], [105.85,-2.68], [105.7,-2.45], [105.35,-2.27], [104.95,-2.25]]
+    },
+    {
+      "from": "Palembang",
+      "to": "Pannai",
+      "dates": "1025",
+      "start": "1025",
+      "end": "1025",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Rajendra I (Wikipedia): from Palembang the fleet took Malaiyur and Bangka, then 'sailed to Pannai, on the eastern Sumatran mainland'",
+      "note": "Malaiyur and Bangka on the way are not drawn as stops.",
+      "points": [[104.95,-2.25], [104.85,-1.95], [105.0,-1.5], [104.7,-0.7], [104.1,0.3], [103.3,1.1], [102.1,1.9], [101.1,2.5], [100.6,2.75]]
+    },
+    {
+      "from": "Pannai",
+      "to": "Lamuri",
+      "dates": "1025",
+      "start": "1025",
+      "end": "1025",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Rajendra I (Wikipedia): after Pannai, 'Ilamuridesam in northern Sumatra'",
+      "points": [[100.6,2.75], [99.9,3.6], [98.9,4.4], [97.9,5.2], [96.8,5.5], [95.65,5.75]]
+    },
+    {
+      "from": "Lamuri",
+      "to": "Kadaram",
+      "dates": "1025",
+      "start": "1025",
+      "end": "1025",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Rajendra I (Wikipedia): 'The forces next sailed to Malaysia and captured Vallaipandur in modern-day north-east Malaysia and Kadarem in north-west Malaysia'",
+      "points": [[95.65,5.75], [97,6.0], [98.5,6.0], [99.5,5.8], [100.2,5.68]]
+    },
+    {
+      "from": "Kadaram",
+      "to": "the Chola coast",
+      "dates": "1025",
+      "start": "1025",
+      "end": "1025",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Rajendra I (Wikipedia): 'From here, the fleet departed to India, en route capturing Manakkavaarem in the Andaman and Nicobar Islands'",
+      "note": "The raids on the Thai coast and southern Burma that the article lists before the crossing are not drawn.",
+      "points": [[100.2,5.68], [98.6,6.6], [96,8.6], [93.0,10.0], [88,10.5], [83,10.8], [80.0,10.77]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 104.75,
+      "lat": -2.98,
+      "date": "1025",
+      "label": "Palembang sacked, its king taken",
+      "source": "Chola invasion of Srivijaya (Wikipedia)",
+      "cite": "wp-chola-invasion-of-srivijaya",
+      "text": "Srivijaya's navy waited at Kedah and did not see the fleet coming from the south. The Cholas plundered the palace and the monasteries, and the Thanjavur inscription records that Rajendra took King Sangrama Vijayottunggavarman and the Vidhyadara Torana, the jewelled war gate. The raids were swift and the Cholas held nothing for long, but the Sailendra dynasty ended.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 98.4,
+      "lat": 2.0,
+      "date": "1025",
+      "label": "Barus, the Tamil guilds' port",
+      "source": "Chola invasion of Srivijaya (Wikipedia)",
+      "cite": "wp-chola-invasion-of-srivijaya",
+      "text": "Indian ships usually crossed the Bay of Bengal to Lamuri, Aceh or Kedah and went on into the Strait of Malacca. The fleet went instead to Barus, held by the Tamil trade guilds, to take on supplies, and came at Srivijaya from the south.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 100.36,
+      "lat": 5.68,
+      "date": "1025",
+      "label": "Kadaram: 'He who took Kedah'",
+      "source": "Rajendra I (Wikipedia); Chola invasion of Srivijaya (Wikipedia)",
+      "cite": "wp-rajendra-i",
+      "text": "After Kedah, Rajendra took the title Kadaram Kondan. Chinese chronicles later name a 'Chola country of Sanfoqi', probably Kedah, which sent missions to China until 1090.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}
