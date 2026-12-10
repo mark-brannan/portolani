@@ -223,8 +223,8 @@
     {
       "from": "Fort Grey",
       "to": "Adelaide",
-      "dates": "Nov 1845 – 19 Jan 1846",
-      "start": "1845-11",
+      "dates": "6 Dec 1845 – 19 Jan 1846",
+      "start": "1845-12-06",
       "end": "1846-01-19",
       "mode": "land",
       "line": "spline",
