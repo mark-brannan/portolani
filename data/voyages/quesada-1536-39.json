@@ -1,0 +1,165 @@
+{
+  "id": "quesada-1536-39",
+  "title": "Jiménez de Quesada up the Magdalena to the Muisca, 1536–39",
+  "short": "Quesada",
+  "who": [
+    "gonzalo-jimenez-de-quesada",
+    "hernan-perez-de-quesada"
+  ],
+  "when": "1536–1539",
+  "summary": "Hunting El Dorado, Gonzalo Jiménez de Quesada led some 800 men out of Santa Marta in April 1536, inland to Tamalameque and up the Magdalena while boats struggled upriver beside them. From La Tora they climbed the Opón into the cordillera, starving, and in March 1537 came to Chipatá, the first town of the Muisca. They crossed the Altiplano to the zipa’s capital, sacked Hunza in August, and on 6 August 1538 Quesada founded Bogotá. About 170 of his men lived to see it. In July 1539 he sailed for Spain from Cartagena with his rivals Belalcázar and Federmann.",
+  "sources": [
+    "wp-quesada",
+    "wp-muisca-conquest"
+  ],
+  "legs": [
+    {
+      "from": "Santa Marta",
+      "to": "Tamalameque",
+      "dates": "Apr 1536",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Gonzalo Jiménez de Quesada (Wikipedia): south from Santa Marta, across the Cesar River to Tamalameque on the Magdalena",
+      "points": [
+        [-74.2, 11.24],
+        [-73.8, 10.6],
+        [-73.6, 9.95],
+        [-73.6, 9.36],
+        [-73.81, 8.86]
+      ]
+    },
+    {
+      "from": "Tamalameque",
+      "to": "La Tora (Barrancabermeja)",
+      "dates": "1536",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Gonzalo Jiménez de Quesada (Wikipedia): up the Magdalena as far as La Tora",
+      "points": [
+        [-73.81, 8.86],
+        [-73.85, 8.2],
+        [-73.9, 7.6],
+        [-73.85, 7.06]
+      ]
+    },
+    {
+      "from": "La Tora (Barrancabermeja)",
+      "to": "Chipatá",
+      "dates": "late 1536 – 8 Mar 1537",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Gonzalo Jiménez de Quesada (Wikipedia): up the Opón River into the cordillera to Chipatá, near Vélez; Spanish conquest of the Muisca (Wikipedia): founded on 8 March 1537",
+      "points": [
+        [-73.85, 7.06],
+        [-73.75, 6.75],
+        [-73.7, 6.4],
+        [-73.67, 6.06]
+      ]
+    },
+    {
+      "from": "Chipatá",
+      "to": "Funza (Bacatá)",
+      "dates": "Mar – Apr 1537",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Spanish conquest of the Muisca (Wikipedia): by Guachetá, Lenguazaque, Suesca, Nemocón and Chía to Funza in April 1537",
+      "points": [
+        [-73.67, 6.06],
+        [-73.75, 5.6],
+        [-73.69, 5.25],
+        [-73.8, 5.1],
+        [-73.88, 5.07],
+        [-74.06, 4.86],
+        [-74.21, 4.72]
+      ]
+    },
+    {
+      "from": "Funza (Bacatá)",
+      "to": "Hunza",
+      "dates": "May – 20 Aug 1537",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Spanish conquest of the Muisca (Wikipedia): north-east through the Tenza Valley to Hunza; the zaque beaten on 20 August 1537",
+      "note": "drawn by the Tenza Valley, which the article names; the way between its towns is not drawn",
+      "points": [
+        [-74.21, 4.72],
+        [-73.85, 4.85],
+        [-73.5, 4.95],
+        [-73.4, 5.25],
+        [-73.36, 5.53]
+      ]
+    },
+    {
+      "from": "Hunza",
+      "to": "Bogotá",
+      "dates": "1537 – 6 Aug 1538",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Spanish conquest of the Muisca (Wikipedia): back to the Bogotá savanna; Bogotá founded on 6 August 1538",
+      "points": [
+        [-73.36, 5.53],
+        [-73.8, 5.1],
+        [-74, 4.8],
+        [-74.07, 4.6]
+      ]
+    },
+    {
+      "from": "Bogotá",
+      "to": "Cartagena",
+      "dates": "1539 – Jul 1539",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Gonzalo Jiménez de Quesada (Wikipedia): with Belalcázar and Federmann he sailed for Spain from Cartagena in July 1539",
+      "note": "drawn down the Magdalena; the article names only Cartagena",
+      "points": [
+        [-74.07, 4.6],
+        [-74.6, 5.2],
+        [-74.65, 6],
+        [-74.1, 7],
+        [-73.85, 8.2],
+        [-74.4, 9.2],
+        [-74.8, 10],
+        [-75.51, 10.4]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -73.85,
+      "lat": 7.06,
+      "date": "1536",
+      "label": "The Opón: snakes and leather",
+      "source": "Gonzalo Jiménez de Quesada (Wikipedia)",
+      "cite": "wp-quesada",
+      "text": "Of some 800 men, about 180 lived. In the jungle they ate snakes, lizards and frogs, and the leather of their harness and their scabbards."
+    },
+    {
+      "kind": "event",
+      "lon": -73.36,
+      "lat": 5.53,
+      "date": "20 Aug 1537",
+      "label": "Hunza: the zaque taken",
+      "source": "Spanish conquest of the Muisca (Wikipedia)",
+      "cite": "wp-muisca-conquest",
+      "text": "The zaque Quemuenchatocha would not submit. The Spanish beat him, took him captive to Suesca, and tortured him for his treasure."
+    },
+    {
+      "kind": "event",
+      "lon": -74.07,
+      "lat": 4.6,
+      "date": "6 Aug 1538",
+      "label": "Bogotá founded",
+      "source": "Spanish conquest of the Muisca (Wikipedia)",
+      "cite": "wp-muisca-conquest",
+      "text": "Quesada founded Bogotá as the capital of the New Kingdom of Granada, named for his home in Granada. At the end of the year Belalcázar came up from Quito and Federmann from Venezuela, each claiming the land."
+    }
+  ]
+}

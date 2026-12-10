@@ -1,0 +1,140 @@
+{
+  "id": "bastidas-1500-02",
+  "title": "Bastidas along the Spanish Main to Panama, 1500–02",
+  "short": "Bastidas",
+  "who": [
+    "rodrigo-de-bastidas",
+    "juan-de-la-cosa",
+    "vasco-nunez-de-balboa"
+  ],
+  "when": "1500–1502",
+  "summary": "A Seville merchant who had sailed on Columbus’s second voyage, Rodrigo de Bastidas paid for his own voyage, sailing from Cádiz in October 1500 with two ships, the pilot Juan de la Cosa and the young Vasco Núñez de Balboa. From Cabo de la Vela he coasted west, found the mouth of the Magdalena and the Gulf of Urabá, and reached Punta de Manzanillo on the Caribbean coast of Panama: the first European to claim the isthmus. Shipworm turned him back; the ships sank at Jaragua on Hispaniola, and he walked to Santo Domingo, trading with the Taíno for food, to be arrested there by the governor.",
+  "sources": [
+    "wp-bastidas",
+    "juan-de-la-cosa",
+    "wp-balboa"
+  ],
+  "legs": [
+    {
+      "from": "Cádiz",
+      "to": "Cabo de la Vela",
+      "dates": "Oct 1500 – 1501",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Rodrigo de Bastidas (Wikipedia): sailed from Cádiz in October 1500 with the San Antón and the Santa Maria de Gracia",
+      "note": "the crossing is drawn by the Canaries and the trade winds; the article says nothing of it",
+      "points": [
+        [-6.4, 36.45],
+        [-10.5, 33],
+        [-15.6, 28.2],
+        [-28, 19],
+        [-45, 14.5],
+        [-58, 12.8],
+        [-66, 12.6],
+        [-71.6, 12.75],
+        [-72.3, 12.35]
+      ]
+    },
+    {
+      "from": "Cabo de la Vela",
+      "to": "Punta de Manzanillo",
+      "dates": "1501",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Rodrigo de Bastidas (Wikipedia): westward from Cabo de la Vela, by the Magdalena and the Gulf of Urabá, to La Punta de Manzanillo",
+      "note": "drawn along the coast; the article names the places, not the days",
+      "points": [
+        [-72.3, 12.35],
+        [-73.3, 11.65],
+        [-74.3, 11.35],
+        [-74.9, 11.2],
+        [-75.65, 10.5],
+        [-76.2, 9.6],
+        [-76.85, 8.75],
+        [-77.4, 8.9],
+        [-78.3, 9.55],
+        [-79, 9.75],
+        [-79.55, 9.72]
+      ]
+    },
+    {
+      "from": "Punta de Manzanillo",
+      "to": "Jaragua, Hispaniola",
+      "dates": "1501 – 1502",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Rodrigo de Bastidas (Wikipedia): shipworm forced him to turn for Santo Domingo; the ships sank in port at Jacaragua",
+      "note": "the course to Hispaniola is drawn by the usual way; the article gives the ends",
+      "points": [
+        [-79.55, 9.72],
+        [-78.5, 11.5],
+        [-76.5, 14],
+        [-74.7, 17.4],
+        [-74.7, 18.45],
+        [-73.6, 18.75],
+        [-72.7, 18.6]
+      ]
+    },
+    {
+      "from": "Jaragua, Hispaniola",
+      "to": "Santo Domingo",
+      "dates": "1502",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Rodrigo de Bastidas (Wikipedia): overland to Santo Domingo, trading with the Taíno; Juan de la Cosa (Wikipedia): back to Hispaniola in 1502",
+      "points": [
+        [-72.65, 18.55],
+        [-72, 18.5],
+        [-71.2, 18.5],
+        [-70.4, 18.45],
+        [-69.9, 18.47]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": -74.85,
+      "lat": 11.1,
+      "date": "1501",
+      "label": "The mouth of the Magdalena",
+      "source": "Rodrigo de Bastidas (Wikipedia)",
+      "cite": "wp-bastidas",
+      "text": "Bastidas found the mouth of a great river and named it the Magdalena, and went on to the Gulf of Urabá."
+    },
+    {
+      "kind": "event",
+      "lon": -79.55,
+      "lat": 9.65,
+      "date": "1501",
+      "label": "Punta de Manzanillo: the isthmus claimed",
+      "source": "Rodrigo de Bastidas (Wikipedia)",
+      "cite": "wp-bastidas",
+      "text": "The first European to claim that part of the isthmus, Bastidas is credited with the discovery of Panama, the San Blas coast of the Guna among it."
+    },
+    {
+      "kind": "event",
+      "lon": -72.65,
+      "lat": 18.55,
+      "date": "1502",
+      "label": "Jaragua: the ships go down",
+      "source": "Rodrigo de Bastidas (Wikipedia)",
+      "cite": "wp-bastidas",
+      "text": "Worm-eaten past repair, the ships sank in port. Most of the Indigenous people held captive aboard drowned; some gold and pearls were saved."
+    },
+    {
+      "kind": "event",
+      "lon": -69.9,
+      "lat": 18.47,
+      "date": "1502",
+      "label": "Santo Domingo: arrested",
+      "source": "Rodrigo de Bastidas (Wikipedia)",
+      "cite": "wp-bastidas",
+      "text": "Governor Bobadilla arrested him for trading with the Indigenous people without leave and sent him to Spain, where he was acquitted and given a pension."
+    }
+  ]
+}

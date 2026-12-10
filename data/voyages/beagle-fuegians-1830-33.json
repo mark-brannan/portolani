@@ -1,0 +1,219 @@
+{
+  "id": "beagle-fuegians-1830-33",
+  "title": "The Beagle and the Fuegians: taken to England and home again, 1830–33",
+  "short": "Beagle (Fuegians)",
+  "who": [
+    "jemmy-button",
+    "fuegia-basket",
+    "york-minster",
+    "boat-memory",
+    "robert-fitzroy",
+    "charles-darwin"
+  ],
+  "when": "1830–1833",
+  "summary": "In 1830, after a boat was stolen in Tierra del Fuego, Captain FitzRoy took Fuegian hostages and carried four to England: El’leparu, called York Minster; Orundellico, called Jemmy Button; Yokcushlu, a girl of about nine, called Fuegia Basket; and a man called Boat Memory, who died of smallpox at Plymouth. The three who lived were schooled at Walthamstow and met the King and Queen. On 27 December 1831 the Beagle took them home, with a missionary and the young Charles Darwin; they reached Tierra del Fuego on 18 December 1832 and set up a mission at Wulaia on 23 January 1833. Within days it was looted; the missionary gave up, and the three stayed.",
+  "sources": [
+    "wp-beagle-second-voyage",
+    "wp-jemmy-button",
+    "wp-yokcushlu"
+  ],
+  "legs": [
+    {
+      "from": "Tierra del Fuego",
+      "to": "Montevideo",
+      "dates": "Feb – 1830",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Yokcushlu (Wikipedia): taken in February 1830; the Beagle stopped at Montevideo on the way to England",
+      "note": "the course is drawn east of Staten Island and up the coast; the articles give no course",
+      "points": [
+        [-70, -55.9],
+        [-67, -56],
+        [-63.3, -55.2],
+        [-62.5, -53],
+        [-62, -49],
+        [-60.5, -44],
+        [-57.5, -39.5],
+        [-56.2, -35.1]
+      ]
+    },
+    {
+      "from": "Montevideo",
+      "to": "Plymouth",
+      "dates": "1830 – autumn 1830",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Jemmy Button (Wikipedia): back in Plymouth in mid-October 1830; Yokcushlu (Wikipedia): in September 1830",
+      "note": "the two articles disagree on the month, September or mid-October 1830. The Yokcushlu article’s Falmouth Harbour on Antigua is not drawn",
+      "points": [
+        [-56.2, -35.1],
+        [-54, -35.6],
+        [-48.5, -31],
+        [-38, -18],
+        [-32, -3],
+        [-27, 12],
+        [-25, 28],
+        [-17, 43],
+        [-8, 48.5],
+        [-4.15, 50.3]
+      ]
+    },
+    {
+      "from": "Plymouth",
+      "to": "Tenerife",
+      "dates": "27 Dec 1831 – 6 Jan 1832",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Second voyage of HMS Beagle (Wikipedia): left on 27 December; past Madeira; at Tenerife on 6 January, kept off by quarantine",
+      "points": [
+        [-4.15, 50.3],
+        [-6.5, 47.5],
+        [-11, 41],
+        [-15, 34],
+        [-16.6, 32.4],
+        [-16.1, 28.45]
+      ]
+    },
+    {
+      "from": "Tenerife",
+      "to": "Praia, Cape Verde",
+      "dates": "6 – 16 Jan 1832",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Second voyage of HMS Beagle (Wikipedia): first landing at Praia on Santiago, Cape Verde",
+      "points": [
+        [-16.1, 28.45],
+        [-18.5, 24],
+        [-21.5, 18.5],
+        [-22.4, 15.9],
+        [-22.9, 14.85],
+        [-23.5, 14.88]
+      ]
+    },
+    {
+      "from": "Praia, Cape Verde",
+      "to": "Bahia",
+      "dates": "Feb – 28 Feb 1832",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Second voyage of HMS Beagle (Wikipedia): St. Paul's Rocks on 16 February, Fernando de Noronha, Bahia on 28 February",
+      "points": [
+        [-23.5, 14.88],
+        [-26.5, 7],
+        [-29.35, 0.95],
+        [-32.2, -3.7],
+        [-34, -9],
+        [-37.5, -13.2],
+        [-38.6, -13.05]
+      ]
+    },
+    {
+      "from": "Bahia",
+      "to": "Rio de Janeiro",
+      "dates": "Mar – 4 Apr 1832",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Second voyage of HMS Beagle (Wikipedia): into Rio harbour on 4 April",
+      "points": [
+        [-38.6, -13.05],
+        [-38.3, -16],
+        [-38.7, -19.5],
+        [-40.5, -22.5],
+        [-43.15, -23]
+      ]
+    },
+    {
+      "from": "Rio de Janeiro",
+      "to": "Montevideo",
+      "dates": "5 – 26 Jul 1832",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Second voyage of HMS Beagle (Wikipedia): sailed on 5 July, at Montevideo on 26 July",
+      "points": [
+        [-43.15, -23],
+        [-46, -25],
+        [-48, -28.5],
+        [-51.5, -33.5],
+        [-54.5, -35.3],
+        [-56.2, -35.1]
+      ]
+    },
+    {
+      "from": "Montevideo",
+      "to": "Tierra del Fuego",
+      "dates": "Nov – 18 Dec 1832",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Second voyage of HMS Beagle (Wikipedia): reached Tierra del Fuego on 18 December 1832",
+      "note": "drawn straight down the coast; the article tells of the surveying between, not the day she sailed",
+      "points": [
+        [-56.2, -35.1],
+        [-57, -38],
+        [-60, -42],
+        [-62.5, -47],
+        [-64.5, -52],
+        [-65, -54.4]
+      ]
+    },
+    {
+      "from": "Tierra del Fuego",
+      "to": "Wulaia, Navarino Island",
+      "dates": "Dec 1832 – 23 Jan 1833",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Second voyage of HMS Beagle (Wikipedia): the mission set up on Buttons Land on 23 January 1833",
+      "note": "drawn round to the Beagle Channel; the ship’s boats did the last stretch, and the course is not given",
+      "points": [
+        [-65, -54.4],
+        [-64.9, -55],
+        [-66.2, -55.35],
+        [-67.4, -55.4],
+        [-68.1, -55.35],
+        [-68.3, -55.15],
+        [-68.25, -55.05]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -71.5,
+      "lat": -54.2,
+      "date": "Feb 1830",
+      "label": "Hostages for a boat",
+      "confidence": "inferred",
+      "source": "Yokcushlu (Wikipedia)",
+      "cite": "wp-yokcushlu",
+      "text": "A survey boat was taken; FitzRoy seized Fuegians to trade for it. All but three children got away. He kept Yokcushlu and decided to take four to England. He wrote that he bought Orundellico for a button; historians doubt it. The mark stands in western Tierra del Fuego, where her Kawésqar family lived."
+    },
+    {
+      "kind": "event",
+      "lon": -68.15,
+      "lat": -55.05,
+      "date": "23 Jan – Feb 1833",
+      "label": "Wulaia: the mission looted",
+      "source": "Second voyage of HMS Beagle (Wikipedia)",
+      "cite": "wp-beagle-second-voyage",
+      "text": "Nine days after the huts and gardens went up, everything had been taken and shared out. The missionary Richard Matthews gave up and came back aboard; the three Fuegians stayed. York Minster and Fuegia Basket left in a canoe he built, with the stores."
+    },
+    {
+      "kind": "event",
+      "lon": -68.1,
+      "lat": -55,
+      "date": "5 Mar 1834",
+      "label": "Jemmy Button, a year on",
+      "source": "Second voyage of HMS Beagle (Wikipedia)",
+      "cite": "wp-beagle-second-voyage",
+      "text": "The Beagle came back to find the huts empty. Jemmy came out by canoe, thin, his things gone, married. He dined aboard with his knife and fork and good English, and said he had no wish to go back to England."
+    }
+  ]
+}

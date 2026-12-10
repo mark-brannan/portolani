@@ -5477,5 +5477,795 @@
       "cite": "baudin-expedition",
       "confidence": "inferred"
     }
+  },
+  "juan-rodriguez-cabrillo": {
+    "view": {
+      "lat": 27.9,
+      "lon": -113.4,
+      "zoom": 4.7
+    },
+    "name": "Juan Rodríguez Cabrillo",
+    "aka": [
+      "João Rodrigues Cabrilho"
+    ],
+    "bio": "A mariner whose nationality is argued, Portuguese by the old chroniclers, Spanish by some documents found in 2015. An early settler of Nicaragua and Guatemala, he was sent by Viceroy Mendoza up the Pacific coast in 1542 and was the first European to explore what is now California. He died of an infected wound on Santa Catalina in January 1543.",
+    "sources": [
+      "wp-cabrillo"
+    ],
+    "born": {
+      "date": "c. 1497"
+    },
+    "death": {
+      "lon": -118.42,
+      "lat": 33.38,
+      "date": "3 Jan 1543",
+      "label": "Cabrillo dies on Santa Catalina, 1543",
+      "confidence": "inferred",
+      "text": "Wintering on the island, he splintered his shin on a rock while trying to rescue his men from Tongva warriors. The wound turned to gangrene. A possible headstone was later found on San Miguel Island.",
+      "source": "Wikipedia: Juan Rodríguez Cabrillo",
+      "cite": "wp-cabrillo"
+    }
+  },
+  "bartolome-ferrer": {
+    "view": {
+      "lat": 27.9,
+      "lon": -113.4,
+      "zoom": 4.7
+    },
+    "name": "Bartolomé Ferrer",
+    "aka": [
+      "Bartolomé Ferrelo"
+    ],
+    "bio": "Cabrillo’s pilot major, from Albissola near Genoa. After Cabrillo’s death he brought the fleet home to Navidad.",
+    "sources": [
+      "wp-cabrillo"
+    ]
+  },
+  "etienne-brule": {
+    "view": {
+      "lat": 43.2,
+      "lon": -77.8,
+      "zoom": 5.1
+    },
+    "name": "Étienne Brûlé",
+    "bio": "Sent by Champlain as a youth to live among the Algonquin and the Wendat, he learned their language and ways and became Champlain’s interpreter. He was probably the first European to see the Great Lakes, and went down the Susquehanna to Chesapeake Bay. He wrote nothing himself. In 1629 he helped the Kirke brothers take Quebec for England, and in 1633 he was killed at Toanché; why is not known.",
+    "sources": [
+      "wp-brule"
+    ],
+    "born": {
+      "lon": 2.52,
+      "lat": 48.82,
+      "date": "c. 1592",
+      "place": "Champigny-sur-Marne",
+      "label": "Brûlé born at Champigny-sur-Marne, c. 1592",
+      "confidence": "inferred",
+      "source": "Wikipedia: Étienne Brûlé",
+      "cite": "wp-brule"
+    },
+    "death": {
+      "lon": -79.9,
+      "lat": 44.75,
+      "date": "1633",
+      "label": "Brûlé killed at Toanché, 1633",
+      "confidence": "inferred",
+      "text": "He died at Toanché on the Penetanguishene peninsula; how is not clear. One account has the Wendat kill him for trading with the Seneca. Le Jeune met a French interpreter among a Wendat party at the end of June 1633, perhaps Brûlé himself.",
+      "doubt": "The story that he was eaten has no support: Brébeuf, who came soon after, said nothing of it.",
+      "source": "Wikipedia: Étienne Brûlé",
+      "cite": "wp-brule"
+    }
+  },
+  "pierre-esprit-radisson": {
+    "view": {
+      "lat": 46.2,
+      "lon": -81.3,
+      "zoom": 4.5
+    },
+    "name": "Pierre-Esprit Radisson",
+    "bio": "Taken by the Mohawk as a youth and adopted by them, he escaped to the Dutch and came back to New France. With his brother-in-law Des Groseilliers he traded west of Lake Superior in 1659–60, and when the governor fined them they went to the English, whose Hudson’s Bay Company they helped found in 1670. He changed sides between England and France more than once, and wrote his own story.",
+    "sources": [
+      "wp-radisson"
+    ],
+    "born": {
+      "date": "1636/40"
+    },
+    "death": {
+      "date": "1710",
+      "text": "He died in England on a Hudson’s Bay Company pension, irregularly paid.",
+      "source": "Wikipedia: Pierre-Esprit Radisson",
+      "cite": "wp-radisson"
+    }
+  },
+  "medard-des-groseilliers": {
+    "view": {
+      "lat": 46.2,
+      "lon": -81.3,
+      "zoom": 4.5
+    },
+    "name": "Médard Chouart des Groseilliers",
+    "bio": "A lay helper at the Jesuit missions among the Wendat, then a fur trader west of the Great Lakes. With Radisson he wintered at Lac Courte Oreilles in 1659–60, and in 1668 sailed in the Nonsuch to James Bay, the voyage that began the Hudson’s Bay Company.",
+    "sources": [
+      "wp-groseilliers"
+    ],
+    "born": {
+      "lon": 3.28,
+      "lat": 48.98,
+      "date": "1618",
+      "place": "Charly-sur-Marne",
+      "label": "Des Groseilliers born at Charly-sur-Marne",
+      "source": "Wikipedia: Médard des Groseilliers",
+      "cite": "wp-groseilliers"
+    }
+  },
+  "henry-kelsey": {
+    "view": {
+      "lat": 54.2,
+      "lon": -99.8,
+      "zoom": 4.9
+    },
+    "name": "Henry Kelsey",
+    "bio": "Apprenticed to the Hudson’s Bay Company at seventeen, a youth \"delighting much in Indians’ company\", he went inland from York Factory in 1690–92 with the Cree and was the first European to see the northern Plains, their buffalo and their grizzlies. He later governed York Factory and all the company’s posts on the bay.",
+    "sources": [
+      "wp-kelsey"
+    ],
+    "born": {
+      "lon": 0,
+      "lat": 51.48,
+      "date": "c. 1664",
+      "place": "East Greenwich",
+      "label": "Kelsey born at East Greenwich, c. 1664",
+      "source": "Wikipedia: Henry Kelsey",
+      "cite": "wp-kelsey"
+    },
+    "death": {
+      "date": "1 Nov 1724",
+      "text": "Buried the next day at St Alfege Church, Greenwich.",
+      "source": "Wikipedia: Henry Kelsey",
+      "cite": "wp-kelsey"
+    }
+  },
+  "pierre-de-la-verendrye": {
+    "view": {
+      "lat": 48,
+      "lon": -88,
+      "zoom": 3.9
+    },
+    "name": "Pierre Gaultier de Varennes, sieur de La Vérendrye",
+    "bio": "A soldier of New France, wounded at Malplaquet, then a farmer and fur trader. From 1731 he and his sons built posts from Rainy Lake to Lake Winnipeg looking for the River of the West, and in 1738 he reached the Mandan on the upper Missouri. Two of his sons went on to see the Rockies.",
+    "sources": [
+      "wp-verendrye"
+    ],
+    "born": {
+      "lon": -72.55,
+      "lat": 46.35,
+      "date": "17 Nov 1685",
+      "place": "Trois-Rivières",
+      "label": "La Vérendrye born at Trois-Rivières, 1685",
+      "source": "Wikipedia: Pierre Gaultier de Varennes, sieur de La Vérendrye",
+      "cite": "wp-verendrye"
+    },
+    "death": {
+      "date": "5 Dec 1749",
+      "text": "He died while planning a fifth journey west, up the Saskatchewan.",
+      "source": "Wikipedia: Pierre Gaultier de Varennes, sieur de La Vérendrye",
+      "cite": "wp-verendrye"
+    }
+  },
+  "auchagah": {
+    "view": {
+      "lat": 48,
+      "lon": -88,
+      "zoom": 3.9
+    },
+    "name": "Auchagah",
+    "bio": "A Cree guide who drew La Vérendrye a map of the canoe routes from Lake Superior to Lake Winnipeg, from his own travels and other Cree’s. On it La Vérendrye built his way west.",
+    "sources": [
+      "wp-verendrye"
+    ]
+  },
+  "zebulon-pike": {
+    "view": {
+      "lat": 34.3,
+      "lon": -98.6,
+      "zoom": 4.7
+    },
+    "name": "Zebulon Montgomery Pike",
+    "bio": "A United States Army officer who led two expeditions into the Louisiana Purchase: up the Mississippi in 1805–06, and in 1806–07 to the southern Rockies, where the Spanish took him in New Mexico. His account of them was translated across Europe. Pikes Peak is named for him. He was killed as a brigadier general at York in 1813.",
+    "sources": [
+      "wp-pike",
+      "wp-pike-expedition"
+    ],
+    "born": {
+      "lon": -74.67,
+      "lat": 40.65,
+      "date": "5 Jan 1779",
+      "place": "Lamington, Bedminster, New Jersey",
+      "label": "Pike born in New Jersey, 1779",
+      "source": "Wikipedia: Zebulon Pike",
+      "cite": "wp-pike"
+    },
+    "death": {
+      "lon": -79.4,
+      "lat": 43.64,
+      "date": "27 Apr 1813",
+      "label": "Pike killed at York, 1813",
+      "confidence": "inferred",
+      "text": "He was killed by the explosion of a powder magazine outside York, the capital of Upper Canada, in the battle there.",
+      "source": "Wikipedia: Zebulon Pike",
+      "cite": "wp-pike"
+    }
+  },
+  "john-colter": {
+    "view": {
+      "lat": 44.8,
+      "lon": -109.4,
+      "zoom": 6
+    },
+    "name": "John Colter",
+    "bio": "A hunter and scout of the Lewis and Clark expedition, discharged early to trap on the upper Missouri. Alone in the winter of 1807–08 he was the first known person of European descent to see what became Yellowstone and the Tetons, and is called the first mountain man. His escape from the Blackfeet in 1809 is Colter’s Run.",
+    "sources": [
+      "wp-colter"
+    ],
+    "born": {
+      "lon": -79.03,
+      "lat": 38.03,
+      "date": "1774",
+      "place": "Stuarts Draft, Virginia",
+      "label": "Colter born at Stuarts Draft, Virginia",
+      "confidence": "inferred",
+      "source": "Wikipedia: John Colter",
+      "cite": "wp-colter"
+    },
+    "death": {
+      "lon": -91.22,
+      "lat": 38.6,
+      "date": "7 May 1812",
+      "label": "Colter dies near Miller’s Landing, Missouri",
+      "confidence": "inferred",
+      "text": "One report has him die of jaundice and be buried near Miller’s Landing, now New Haven, where he farmed.",
+      "doubt": "Other sources give 22 November 1813.",
+      "source": "Wikipedia: John Colter",
+      "cite": "wp-colter"
+    }
+  },
+  "david-thompson": {
+    "view": {
+      "lat": 49.6,
+      "lon": -98.7,
+      "zoom": 3.1
+    },
+    "name": "David Thompson",
+    "aka": [
+      "Koo-Koo-Sint"
+    ],
+    "bio": "A Grey Coat charity-school boy from Westminster who came to Hudson Bay at fourteen and became the great surveyor of the fur trade, called the Stargazer. For the North West Company he crossed the Rockies, built the first posts in the Columbia basin, and in 1811 was the first European to travel the whole Columbia. His great map covered the country from Lake Superior to the Pacific. He died poor and nearly forgotten.",
+    "sources": [
+      "wp-david-thompson"
+    ],
+    "born": {
+      "lon": -0.13,
+      "lat": 51.5,
+      "date": "30 Apr 1770",
+      "place": "Westminster",
+      "label": "Thompson born at Westminster, 1770",
+      "source": "Wikipedia: David Thompson (explorer)",
+      "cite": "wp-david-thompson"
+    },
+    "death": {
+      "lon": -73.57,
+      "lat": 45.5,
+      "date": "10 Feb 1857",
+      "label": "Thompson dies in Montreal, 1857",
+      "text": "He died in near obscurity, his book of 28 years in the fur trade unfinished.",
+      "source": "Wikipedia: David Thompson (explorer)",
+      "cite": "wp-david-thompson"
+    }
+  },
+  "charlotte-small": {
+    "view": {
+      "lat": 49.6,
+      "lon": -98.7,
+      "zoom": 3.1
+    },
+    "name": "Charlotte Small",
+    "bio": "The Métis daughter of the North West Company partner Patrick Small and a Cree mother whose name is not known. She married David Thompson at Île-à-la-Crosse in 1799 and travelled with him and their children on many of his journeys, from the Rockies to Quebec. They were married 58 years and are buried together in Montreal.",
+    "sources": [
+      "wp-charlotte-small"
+    ],
+    "born": {
+      "date": "1 Sep 1785"
+    },
+    "death": {
+      "date": "4 May 1857",
+      "text": "She died a few months after Thompson.",
+      "source": "Wikipedia: Charlotte Small",
+      "cite": "wp-charlotte-small"
+    }
+  },
+  "simon-fraser": {
+    "view": {
+      "lat": 51.6,
+      "lon": -122.3,
+      "zoom": 6
+    },
+    "name": "Simon Fraser",
+    "bio": "Born in New York to a Loyalist family, he joined the North West Company and in 1805 was put in charge of its country west of the Rockies, where he built the first posts. In 1808 he went down the river now named for him to its mouth, thinking it the Columbia.",
+    "sources": [
+      "wp-simon-fraser"
+    ],
+    "born": {
+      "lon": -73.35,
+      "lat": 42.88,
+      "date": "20 May 1776",
+      "place": "Mapletown, Hoosick, New York",
+      "label": "Fraser born at Hoosick, New York, 1776",
+      "source": "Wikipedia: Simon Fraser (explorer)",
+      "cite": "wp-simon-fraser"
+    },
+    "death": {
+      "date": "18 Aug 1862",
+      "text": "His wife died the next day; they share a grave at St. Andrew’s West.",
+      "source": "Wikipedia: Simon Fraser (explorer)",
+      "cite": "wp-simon-fraser"
+    }
+  },
+  "jedediah-smith": {
+    "view": {
+      "lat": 38.4,
+      "lon": -116.2,
+      "zoom": 5.5
+    },
+    "name": "Jedediah Strong Smith",
+    "bio": "A trapper of Ashley’s company and later a partner in it, he found South Pass for the Oregon Trail, led the first Americans overland to California and back across the Sierra and the Great Basin, and went up the coast to Oregon. His map of the West was used by Frémont. He was killed by Comanche on the Cimarron in 1831.",
+    "sources": [
+      "wp-jedediah-smith"
+    ],
+    "born": {
+      "lon": -75.48,
+      "lat": 42.29,
+      "date": "6 Jan 1799",
+      "place": "Jericho (Bainbridge), New York",
+      "label": "Smith born at Jericho, New York, 1799",
+      "source": "Wikipedia: Jedediah Smith",
+      "cite": "wp-jedediah-smith"
+    },
+    "death": {
+      "lon": -101.36,
+      "lat": 37.42,
+      "date": "27 May 1831",
+      "label": "Smith killed on the Cimarron, 1831",
+      "confidence": "inferred",
+      "text": "Scouting for water ahead of a Santa Fe caravan, he did not come back. Weeks later his things turned up with comancheros; he had been killed by a Comanche party. His body was never found. Most likely it happened at Wagon Bed Spring, south of present-day Ulysses, Kansas.",
+      "source": "Wikipedia: Jedediah Smith",
+      "cite": "wp-jedediah-smith"
+    }
+  },
+  "jim-beckwourth": {
+    "view": {
+      "lat": 39.5,
+      "lon": -120.7,
+      "zoom": 6
+    },
+    "name": "James Pierson Beckwourth",
+    "aka": [
+      "Jim Beckwourth",
+      "Bull’s Robe"
+    ],
+    "bio": "Born into slavery in Virginia, the son of the white planter who held him, and freed by him. A mountain man in Ashley’s company, he lived eight or nine years with the Crow, who called him Bull’s Robe, and rose among them. In the Gold Rush he found the pass through the Sierra Nevada that bears his name. His dictated life was printed in 1856.",
+    "sources": [
+      "wp-beckwourth"
+    ],
+    "born": {
+      "lon": -78.2,
+      "lat": 39.2,
+      "date": "26 Apr 1798 or 1800",
+      "place": "Frederick County, Virginia",
+      "label": "Beckwourth born in Frederick County, Virginia",
+      "confidence": "inferred",
+      "source": "Wikipedia: James Beckwourth",
+      "cite": "wp-beckwourth"
+    },
+    "death": {
+      "lon": -107.93,
+      "lat": 45.3,
+      "date": "20 Oct 1866",
+      "label": "Beckwourth dies among the Crow, 1866",
+      "confidence": "inferred",
+      "text": "Guiding soldiers to a Crow band, he fell ill, most likely from very high blood pressure, and died in the Crow village. He was buried at Iron Bull’s lodge near Fort C. F. Smith.",
+      "doubt": "Jim Bridger and William Byers said the Crow had poisoned him.",
+      "source": "Wikipedia: James Beckwourth",
+      "cite": "wp-beckwourth"
+    }
+  },
+  "rodrigo-de-bastidas": {
+    "view": {
+      "lat": 22.6,
+      "lon": -43,
+      "zoom": 2.6
+    },
+    "name": "Rodrigo de Bastidas",
+    "bio": "A merchant and mariner of Triana, Seville, who sailed with Columbus in 1493 and then paid for his own voyage along the Spanish Main in 1500–02, the first European to claim Panama. In 1525 he founded Santa Marta. He forbade his men to rob the Indigenous people, though it is said he held slaves too. Stabbed by his own men for refusing to share the gold, he died of his wounds in Cuba.",
+    "sources": [
+      "wp-bastidas"
+    ],
+    "born": {
+      "lon": -6,
+      "lat": 37.38,
+      "date": "c. 1465",
+      "place": "Triana, Seville",
+      "label": "Bastidas, of Triana, born c. 1465",
+      "confidence": "inferred",
+      "source": "Wikipedia: Rodrigo de Bastidas",
+      "cite": "wp-bastidas"
+    },
+    "death": {
+      "date": "28 Jul 1527",
+      "text": "Sailing for Santo Domingo with his wounds, he was driven by weather to Cuba and died there. His son, an archbishop, moved his remains to the cathedral of Santo Domingo.",
+      "source": "Wikipedia: Rodrigo de Bastidas",
+      "cite": "wp-bastidas"
+    }
+  },
+  "gonzalo-jimenez-de-quesada": {
+    "view": {
+      "lat": 7.9,
+      "lon": -74.4,
+      "zoom": 6
+    },
+    "name": "Gonzalo Jiménez de Quesada",
+    "bio": "A lawyer of Granada, chief magistrate of the Santa Marta expedition, who led its march inland in 1536–37, conquered the Muisca and founded Bogotá. A cousin of both Cortés and Pizarro, he was the conquest’s historian and gave the New Kingdom of Granada its first laws. Old and in debt, he led a costly failed search for El Dorado in the Llanos in 1569–72.",
+    "sources": [
+      "wp-quesada"
+    ],
+    "born": {
+      "date": "1509"
+    },
+    "death": {
+      "lon": -74.89,
+      "lat": 5.2,
+      "date": "16 Feb 1579",
+      "label": "Quesada dies at Mariquita, 1579",
+      "text": "Ill with leprosy and in despair at his debts, he went to Mariquita for its milder climate and died there at seventy. His remains were moved to Bogotá in 1597.",
+      "doubt": "The Spanish conquest of the Muisca article names Suesca as the place he died.",
+      "source": "Wikipedia: Gonzalo Jiménez de Quesada",
+      "cite": "wp-quesada",
+      "alternatives": [
+        {
+          "lon": -73.8,
+          "lat": 5.1,
+          "place": "Suesca",
+          "label": "Or at Suesca",
+          "source": "Wikipedia: Spanish conquest of the Muisca",
+          "cite": "wp-muisca-conquest"
+        }
+      ]
+    }
+  },
+  "hernan-perez-de-quesada": {
+    "view": {
+      "lat": 7.9,
+      "lon": -74.4,
+      "zoom": 6
+    },
+    "name": "Hernán Pérez de Quesada",
+    "bio": "Gonzalo Jiménez de Quesada’s brother and second in command on the march to the Muisca in 1536–37.",
+    "sources": [
+      "wp-muisca-conquest"
+    ]
+  },
+  "pedro-de-valdivia": {
+    "view": {
+      "lat": -25.7,
+      "lon": -70.8,
+      "zoom": 4.2
+    },
+    "name": "Pedro de Valdivia",
+    "bio": "An Extremaduran soldier of the wars in Italy and Flanders who served the Pizarros in Peru, then led the conquest of Chile from 1540: he founded Santiago, Concepción and Valdivia and was its first governor. He was tried in Lima for living openly with Inés Suárez, and gave her up to keep his office. The Mapuche under his former page Lautaro killed him after Tucapel in 1553.",
+    "sources": [
+      "wp-valdivia"
+    ],
+    "born": {
+      "lon": -5.8,
+      "lat": 38.97,
+      "date": "17 Apr 1497",
+      "place": "Villanueva de la Serena",
+      "label": "Valdivia born at Villanueva de la Serena, 1497",
+      "confidence": "inferred",
+      "source": "Wikipedia: Pedro de Valdivia",
+      "cite": "wp-valdivia"
+    },
+    "death": {
+      "lon": -73.38,
+      "lat": -37.8,
+      "date": "25 Dec 1553",
+      "label": "Valdivia killed after Tucapel, 1553",
+      "confidence": "inferred",
+      "text": "Captured as he fled the battle, he was put to death by the Mapuche. The accounts differ on how: a lance, a club, molten gold; Rosales, who spoke with Mapuche, tells of a ritual killing in a ring of spears.",
+      "source": "Wikipedia: Pedro de Valdivia",
+      "cite": "wp-valdivia"
+    }
+  },
+  "ines-suarez": {
+    "view": {
+      "lat": -25.7,
+      "lon": -70.8,
+      "zoom": 4.2
+    },
+    "name": "Inés Suárez",
+    "aka": [
+      "Inés de Suárez"
+    ],
+    "bio": "A widow from Plasencia who came to the Americas looking for her husband and found him dead. She went with Valdivia to Chile as his companion and led the defence of Santiago in 1541. Parted from him by order of the court in Lima, she married his captain Rodrigo de Quiroga and lived out her life in Santiago.",
+    "sources": [
+      "wp-ines-suarez"
+    ],
+    "born": {
+      "lon": -6.09,
+      "lat": 40.03,
+      "date": "c. 1507",
+      "place": "Plasencia, Extremadura",
+      "label": "Inés Suárez born at Plasencia, 1507",
+      "source": "Wikipedia: Inés Suárez",
+      "cite": "wp-ines-suarez"
+    },
+    "death": {
+      "date": "1580",
+      "source": "Wikipedia: Inés Suárez",
+      "cite": "wp-ines-suarez"
+    }
+  },
+  "juan-valiente": {
+    "view": {
+      "lat": -25.7,
+      "lon": -70.8,
+      "zoom": 4.2
+    },
+    "name": "Juan Valiente",
+    "bio": "Born in West Africa, enslaved and taken to Mexico, then to Spain by the man who bought him. In 1533 he made a contract to earn his freedom as a conquistador, and went with Alvarado to Peru and Chile and with Valdivia in 1540. He helped found Santiago and was one of five Africans in Chile granted an encomienda. His old master was still pressing for payment when he died at Tucapel.",
+    "sources": [
+      "wp-juan-valiente"
+    ],
+    "born": {
+      "date": "1505?"
+    },
+    "death": {
+      "lon": -73.38,
+      "lat": -37.8,
+      "date": "1553",
+      "label": "Juan Valiente killed at Tucapel, 1553",
+      "confidence": "inferred",
+      "text": "He died at the Battle of Tucapel and was buried in Araucanía.",
+      "source": "Wikipedia: Juan Valiente",
+      "cite": "wp-juan-valiente"
+    }
+  },
+  "lautaro": {
+    "view": {
+      "lat": -25.7,
+      "lon": -70.8,
+      "zoom": 4.2
+    },
+    "name": "Lautaro",
+    "aka": [
+      "Leftraru"
+    ],
+    "bio": "A Mapuche lonko’s son taken by the Spanish as a boy, he served Valdivia as page and stableman and learned that the horses and their riders were mortal. He escaped, was made toqui, and led the Mapuche to victory at Tucapel in 1553 and through the war after it, with tactics the Mapuche long kept. He was killed at Mataquito in 1557. Chileans revere him.",
+    "sources": [
+      "wp-lautaro"
+    ],
+    "born": {
+      "date": "c. 1534",
+      "doubt": "The article’s text gives 1533."
+    },
+    "death": {
+      "lon": -71.9,
+      "lat": -35.05,
+      "date": "29 Apr 1557",
+      "label": "Lautaro killed at Mataquito, 1557",
+      "confidence": "inferred",
+      "text": "Marching on Santiago with a dwindling army, he was surprised at dawn by the Spanish and killed early in the fight. His head was shown in the plaza of Santiago.",
+      "source": "Wikipedia: Lautaro",
+      "cite": "wp-lautaro"
+    }
+  },
+  "lope-de-aguirre": {
+    "view": {
+      "lat": 3,
+      "lon": -68.2,
+      "zoom": 4.8
+    },
+    "name": "Lope de Aguirre",
+    "aka": [
+      "El Loco"
+    ],
+    "bio": "A Basque conquistador in Peru, flogged by a judge and avenged by killing him three years later. On Ursúa’s El Dorado expedition he led the mutiny, declared war on Philip II, and came down to the Caribbean killing as he went. He has been read since as a tyrant, a madman and a first rebel against Spain.",
+    "sources": [
+      "wp-aguirre"
+    ],
+    "born": {
+      "lon": -2.45,
+      "lat": 43,
+      "date": "8 Nov 1510",
+      "place": "the Araotz valley, Oñati",
+      "label": "Aguirre born in the Araotz valley, c. 1510",
+      "confidence": "inferred",
+      "doubt": "Or in Aramaio.",
+      "source": "Wikipedia: Lope de Aguirre",
+      "cite": "wp-aguirre"
+    },
+    "death": {
+      "lon": -69.32,
+      "lat": 10.07,
+      "date": "27 Oct 1561",
+      "label": "Aguirre shot at Barquisimeto, 1561",
+      "text": "Taken by the royalists, he was shot by his own soldier Custodio Hernández. His body was quartered and sent round the towns; his skull stood in the square at Valencia for forty years.",
+      "source": "Wikipedia: Lope de Aguirre",
+      "cite": "wp-aguirre"
+    }
+  },
+  "pedro-de-ursua": {
+    "view": {
+      "lat": 3,
+      "lon": -68.2,
+      "zoom": 4.8
+    },
+    "name": "Pedro de Ursúa",
+    "bio": "A Navarrese conquistador who put down Bayano’s Cimarron revolt in Panama by a false truce and founded Pamplona in New Granada. He led the 1560 expedition down the Amazon for El Dorado and was murdered on it by Aguirre and Guzmán.",
+    "sources": [
+      "wp-ursua"
+    ],
+    "born": {
+      "lon": -1.47,
+      "lat": 43.17,
+      "date": "1526",
+      "place": "Arizkun, Baztan",
+      "label": "Ursúa born at Arizkun, 1526",
+      "source": "Wikipedia: Pedro de Ursúa",
+      "cite": "wp-ursua"
+    },
+    "death": {
+      "date": "1 Jan 1561",
+      "text": "Murdered on the river by Aguirre and Guzmán; the article does not say where.",
+      "source": "Wikipedia: Pedro de Ursúa",
+      "cite": "wp-ursua"
+    }
+  },
+  "pedro-teixeira": {
+    "view": {
+      "lat": -2.1,
+      "lon": -63.5,
+      "zoom": 3.9
+    },
+    "name": "Pedro Teixeira",
+    "bio": "A Portuguese officer of Pará who drove the Dutch and English from the Amazon delta in the 1620s, then in 1637–39 led the first European journey up the whole Amazon to Quito and back. The border mark he set at Franciscana was Portugal’s claim to the upper Amazon for a century. The river peoples called him Curiua-Catu.",
+    "sources": [
+      "wp-teixeira"
+    ],
+    "born": {
+      "lon": -8.59,
+      "lat": 40.35,
+      "date": "1570 or 1585",
+      "place": "Cantanhede",
+      "label": "Teixeira born at Cantanhede",
+      "source": "Wikipedia: Pedro Teixeira",
+      "cite": "wp-teixeira"
+    },
+    "death": {
+      "date": "4 Jul 1641",
+      "text": "He had governed Pará until May 1641. His ashes rest in the cathedral at Belém.",
+      "source": "Wikipedia: Pedro Teixeira",
+      "cite": "wp-teixeira"
+    }
+  },
+  "jemmy-button": {
+    "view": {
+      "lat": -2.9,
+      "lon": -37.1,
+      "zoom": 2.1
+    },
+    "name": "Orundellico",
+    "aka": [
+      "Jemmy Button",
+      "O’run-del’lico"
+    ],
+    "bio": "A Yahgan youth of about fourteen whom FitzRoy took to England in 1830, saying he had bought him for a button. Schooled at Walthamstow and presented at court, he was brought home on the Beagle in 1833 and chose to stay. Missionaries found him still speaking English at Wulaia in 1855; after the killing of missionaries there in 1859 he denied any part in it.",
+    "sources": [
+      "wp-jemmy-button",
+      "wp-yokcushlu"
+    ],
+    "born": {
+      "date": "c. 1815"
+    },
+    "death": {
+      "date": "1864",
+      "source": "Wikipedia: Jemmy Button",
+      "cite": "wp-jemmy-button"
+    }
+  },
+  "fuegia-basket": {
+    "view": {
+      "lat": -2.9,
+      "lon": -37.1,
+      "zoom": 2.1
+    },
+    "name": "Yokcushlu",
+    "aka": [
+      "Fuegia Basket",
+      "Yok’cushly"
+    ],
+    "bio": "A Kawésqar girl of about nine taken hostage by the Beagle’s crew in 1830 and named Fuegia Basket after the makeshift boat the sailors built. In England she was schooled and met Queen Adelaide; on the voyage home she was married to El’leparu. She lived on in Tierra del Fuego and told her story to the missionary Thomas Bridges in 1873.",
+    "sources": [
+      "wp-yokcushlu"
+    ],
+    "born": {
+      "date": "c. 1821"
+    },
+    "death": {
+      "date": "c. 1883",
+      "source": "Wikipedia: Yokcushlu",
+      "cite": "wp-yokcushlu"
+    }
+  },
+  "york-minster": {
+    "view": {
+      "lat": -2.9,
+      "lon": -37.1,
+      "zoom": 2.1
+    },
+    "name": "El’leparu",
+    "aka": [
+      "York Minster",
+      "Elleparu"
+    ],
+    "bio": "A Fuegian man of about twenty-six taken to England by FitzRoy in 1830 and named York Minster by the crew. Brought home on the Beagle, he left Wulaia with Yokcushlu, whom he had married, in a canoe of his own making with the mission’s stores.",
+    "sources": [
+      "wp-yokcushlu",
+      "wp-jemmy-button"
+    ]
+  },
+  "boat-memory": {
+    "view": {
+      "lat": -2.9,
+      "lon": -37.1,
+      "zoom": 2.1
+    },
+    "name": "Boat Memory",
+    "bio": "A Fuegian of about twenty taken to England by FitzRoy in 1830. His own name is not known.",
+    "sources": [
+      "wp-jemmy-button",
+      "wp-yokcushlu"
+    ],
+    "death": {
+      "lon": -4.16,
+      "lat": 50.37,
+      "date": "1830",
+      "label": "Boat Memory dies at Plymouth, 1830",
+      "text": "He died of smallpox at the Royal Naval Hospital, Plymouth, soon after the Beagle came in.",
+      "source": "Wikipedia: Yokcushlu",
+      "cite": "wp-yokcushlu"
+    }
+  },
+  "robert-fitzroy": {
+    "view": {
+      "lat": -2.9,
+      "lon": -37.1,
+      "zoom": 2.1
+    },
+    "name": "Robert FitzRoy",
+    "bio": "Captain of the Beagle, who took four Fuegians to England in 1830 meaning them to be educated and sent home as interpreters and missionaries, and brought three home on the second voyage with Charles Darwin aboard.",
+    "sources": [
+      "wp-beagle-second-voyage",
+      "wp-jemmy-button"
+    ]
+  },
+  "charles-darwin": {
+    "view": {
+      "lat": -2.9,
+      "lon": -37.1,
+      "zoom": 2.1
+    },
+    "name": "Charles Darwin",
+    "bio": "A graduate of twenty-two who sailed on the Beagle’s second voyage as naturalist. He wrote of the Fuegians he met with a contempt he did not show the three aboard, and of Jemmy Button’s change in 1834 with grief.",
+    "sources": [
+      "wp-beagle-second-voyage"
+    ]
   }
 }

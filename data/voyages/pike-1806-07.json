@@ -1,0 +1,171 @@
+{
+  "id": "pike-1806-07",
+  "title": "Pike to the Rockies and into New Spain, 1806–07",
+  "short": "Pike",
+  "who": [
+    "zebulon-pike"
+  ],
+  "when": "1806–1807",
+  "summary": "Sent to explore the south-west of the Louisiana Purchase and find the head of the Red River, Lieutenant Zebulon Pike left near St. Louis on 15 July 1806 with twenty soldiers and fifty Osage hostages to return home. He went by the Osage villages and the Pawnee on the Republican River to the Arkansas, saw the peak now named for him on 15 November, and lost his way in the winter mountains. On 30 January 1807 he built a fort on the Rio Grande, thinking it the Red. Spanish soldiers took him there on 26 February and marched his party by Santa Fe and El Paso to Chihuahua; they were set free at Natchitoches on 1 July 1807.",
+  "sources": [
+    "wp-pike-expedition",
+    "wp-pike"
+  ],
+  "legs": [
+    {
+      "from": "Fort Bellefontaine",
+      "to": "the Osage villages",
+      "dates": "15 Jul – 15 Aug 1806",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pike Expedition (Wikipedia): by the Missouri and the Osage rivers to the Osage village on the Kansas–Missouri line; the hostages returned on 15 August",
+      "points": [
+        [-90.2, 38.87],
+        [-91, 38.6],
+        [-92.15, 38.58],
+        [-92.9, 38.2],
+        [-93.6, 38.1],
+        [-94.4, 38]
+      ]
+    },
+    {
+      "from": "the Osage villages",
+      "to": "the Pawnee village",
+      "dates": "Aug – 29 Sep 1806",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pike Expedition (Wikipedia): north-west to the Pawnee on the Republican River; council on 29 September",
+      "points": [
+        [-94.4, 38],
+        [-95.6, 38.6],
+        [-96.7, 39.3],
+        [-97.9, 40]
+      ]
+    },
+    {
+      "from": "the Pawnee village",
+      "to": "the Arkansas River",
+      "dates": "Oct – 14 Oct 1806",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pike Expedition (Wikipedia): south across the prairie to the Arkansas, reached on 14 October",
+      "points": [
+        [-97.9, 40],
+        [-98.3, 39.2],
+        [-98.8, 38.36]
+      ]
+    },
+    {
+      "from": "the Arkansas River",
+      "to": "the Royal Gorge",
+      "dates": "14 Oct – 7 Dec 1806",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pike Expedition (Wikipedia): up the Arkansas; the Grand Peak seen on 15 November; the Royal Gorge on 7 December",
+      "points": [
+        [-98.8, 38.36],
+        [-100, 37.8],
+        [-101.5, 37.98],
+        [-103, 38.05],
+        [-104.6, 38.27],
+        [-105.33, 38.46]
+      ]
+    },
+    {
+      "from": "the Royal Gorge",
+      "to": "the Arkansas again",
+      "dates": "Dec 1806 – Jan 1807",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pike Expedition (Wikipedia): north to the South Platte, taken for the Red, and back to the Arkansas: a loop of weeks",
+      "note": "the loop is drawn through South Park; the article names only the rivers",
+      "points": [
+        [-105.33, 38.46],
+        [-105.6, 38.8],
+        [-105.85, 39.1],
+        [-106.1, 38.85],
+        [-105.9, 38.55],
+        [-105.4, 38.45]
+      ]
+    },
+    {
+      "from": "the Arkansas again",
+      "to": "the Rio Grande near Alamosa",
+      "dates": "Jan – 30 Jan 1807",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pike Expedition (Wikipedia): south over the mountains to the Rio Grande near Alamosa by 30 January",
+      "points": [
+        [-105.4, 38.45],
+        [-105.4, 38.1],
+        [-105.55, 37.8],
+        [-105.9, 37.47]
+      ]
+    },
+    {
+      "from": "the Rio Grande near Alamosa",
+      "to": "Chihuahua",
+      "dates": "26 Feb – spring 1807",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pike Expedition (Wikipedia): taken by Santa Fe, Albuquerque and El Paso to Chihuahua",
+      "points": [
+        [-105.9, 37.47],
+        [-106, 36.6],
+        [-105.94, 35.69],
+        [-106.65, 35.08],
+        [-106.9, 33.5],
+        [-106.49, 31.76],
+        [-106.2, 30.2],
+        [-106.09, 28.63]
+      ]
+    },
+    {
+      "from": "Chihuahua",
+      "to": "Natchitoches",
+      "dates": "spring – 1 Jul 1807",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pike Expedition (Wikipedia): escorted north by San Antonio to Natchitoches, reached on 1 July 1807",
+      "points": [
+        [-106.09, 28.63],
+        [-103.5, 28.6],
+        [-100.9, 28.9],
+        [-98.49, 29.42],
+        [-96.3, 30.6],
+        [-94.5, 31.3],
+        [-93.09, 31.76]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -105.04,
+      "lat": 38.84,
+      "date": "15 Nov 1806",
+      "label": "The Grand Peak: Tava, now Pikes Peak",
+      "source": "Pike Expedition (Wikipedia)",
+      "cite": "wp-pike-expedition",
+      "text": "Pike saw the distant mountain, Tava, and called it the Grand Peak. He tried to climb it to see the country, but his party got only up a lesser summit nearby, likely Mount Rosa."
+    },
+    {
+      "kind": "event",
+      "lon": -105.9,
+      "lat": 37.47,
+      "date": "26 Feb 1807",
+      "label": "Taken by the Spanish",
+      "source": "Pike Expedition (Wikipedia)",
+      "cite": "wp-pike-expedition",
+      "text": "Spanish soldiers from Santa Fe took Pike and his men at night in the fort he had built on the Rio Grande, as spies. On the way south he noted the strength of the Spanish posts; some of his soldiers were kept in Mexican prisons for years."
+    }
+  ]
+}
