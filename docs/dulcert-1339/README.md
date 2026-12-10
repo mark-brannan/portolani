@@ -6,9 +6,8 @@ colour, with the Red Sea painted red. Where each lies, and which fall on the she
 [docs/atlas/ornaments.md](../atlas/ornaments.md#angelino-dulcert-1339). Sixteen are cut into the `scanned` pack, kind
 `figure`, style `dulcert`, each a patch as the Catalan figures are ([docs/catalan-figures](../catalan-figures/README.md)):
 the whole crop with the land, the chart's rhumb lines and any lettering touching the figure, its edge feathered, divided
-by the chart's own skin (`#d7d4d0`, `DULCERT_PAPER`: the mean of the 80th to 90th percentile by brightness of the
-pixels of a plain stretch of Africa between Sijilmasa and Mali, (4350, 10150)-(4750, 10450)) so the renderer's multiply
-sinks the patch into the parchment.
+by the chart's own skin (`DULCERT_PAPER` in scripts/build-packs.mjs) so the renderer's multiply sinks the patch into
+the parchment.
 
 | sprite | figure | crop, scan px | drawn at |
 |---|---|---|---|
