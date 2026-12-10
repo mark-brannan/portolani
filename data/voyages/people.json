@@ -6867,5 +6867,249 @@
       "lon": -149.5,
       "zoom": 3
     }
+  },
+  "muziris-traders": {
+    "view": {
+      "lat": 15.0,
+      "lon": 55.0,
+      "zoom": 3
+    },
+    "name": "The traders of the Muziris run",
+    "group": true,
+    "bio": "The shipmasters and merchants of Roman Egypt who sailed from the Red Sea ports for India each summer, the Yavanas of the Tamil poems, and the Chera merchants of Muziris, 'the merchants of the mountains, and the merchants of the sea', who met them with pepper for their gold. Hardly any are named; a 2nd-century papyrus names an Alexandrian importer's ship, the Hermapollon.",
+    "sources": [
+      "wp-muziris",
+      "pliny-nh-6-26",
+      "wp-indo-roman-trade"
+    ]
+  },
+  "faxian": {
+    "view": {
+      "lat": 28.0,
+      "lon": 95.0,
+      "zoom": 2.5
+    },
+    "name": "Faxian",
+    "aka": [
+      "Fa-Hien",
+      "Fa-hsien"
+    ],
+    "bio": "A Chinese Buddhist monk, ordained as a novice at three, who at about sixty walked from Chang'an to India to find the full monastic rules, and came home by sea through Sri Lanka and Java in 412. He spent his last years translating the texts he brought, with the Indian monk Buddhabhadra, and wrote the Record of the Buddhist Kingdoms.",
+    "sources": [
+      "wp-faxian",
+      "legge-faxian"
+    ],
+    "born": {
+      "lon": 111.52,
+      "lat": 36.08,
+      "date": "337",
+      "place": "Wu-yang in P'ing-yang, Shanxi",
+      "label": "Faxian born in Shanxi, 337",
+      "text": "His surname was Gong. Legge's sources make him a native of Wu-yang in P'ing-yang; the mark stands at Pingyang, now Linfen.",
+      "source": "Faxian (Wikipedia); Legge's introduction",
+      "cite": "wp-faxian",
+      "confidence": "inferred"
+    },
+    "death": {
+      "lon": 112.24,
+      "lat": 30.33,
+      "date": "c. 422",
+      "place": "the monastery of Sin, King-chow (Jingzhou), Hubei",
+      "label": "Faxian died at Jingzhou, c. 422",
+      "text": "He moved to King-chow, in Hubei, and died in the monastery of Sin before he had translated all he brought, at eighty-eight by the accounts Legge read. The mark stands at Jingzhou; the monastery is not placed.",
+      "source": "Faxian (Wikipedia), quoting Legge's introduction",
+      "cite": "wp-faxian",
+      "confidence": "inferred"
+    }
+  },
+  "hwuy-king": {
+    "view": {
+      "lat": 34.0,
+      "lon": 72.0,
+      "zoom": 4
+    },
+    "name": "Hwuy-king",
+    "aka": [
+      "Kwuy-king"
+    ],
+    "bio": "One of the four monks who set out with Faxian from Chang'an in 399 to find the monastic rules in India. He died of the cold crossing the Little Snowy Mountains, telling Faxian to go on without him.",
+    "sources": [
+      "legge-faxian"
+    ],
+    "death": {
+      "lon": 70.1,
+      "lat": 34.05,
+      "date": "winter 403–404",
+      "place": "the Little Snowy Mountains",
+      "label": "Hwuy-king died in the Little Snowy Mountains",
+      "text": "On the north side of the range a cold wind struck them; 'A white froth came from his mouth, and he said to Fâ-Hien, \"I cannot live any longer. Do you immediately go away, that we do not all die here;\" and with these words he died.' Legge takes the range to be probably the Safed Koh; the mark stands on its north side.",
+      "source": "Legge, A Record of Buddhistic Kingdoms, ch. XIV",
+      "cite": "legge-faxian",
+      "confidence": "inferred"
+    }
+  },
+  "xuanzang": {
+    "view": {
+      "lat": 32.0,
+      "lon": 82.0,
+      "zoom": 2.5
+    },
+    "name": "Xuanzang",
+    "aka": [
+      "Hsüen Tsang",
+      "Mokṣadeva"
+    ],
+    "bio": "A Chinese Buddhist monk, scholar and translator, born Chen Hui, ordained a novice at thirteen. Troubled by incomplete and conflicting translations, he went to India against the Tang ban in 629 and came back in 645 with hundreds of texts. He dictated his Records of the Western Regions, a main source for 7th-century India and Central Asia, and translated until his death; his journey inspired the novel Journey to the West.",
+    "sources": [
+      "wp-xuanzang",
+      "wp-records-western-regions"
+    ],
+    "born": {
+      "lon": 112.7,
+      "lat": 34.7,
+      "date": "6 April 602",
+      "place": "Chenliu, near Luoyang, Henan",
+      "label": "Xuanzang born near Luoyang, 602",
+      "text": "Born in Chenliu, near present-day Luoyang, in Henan; the mark stands east of Luoyang.",
+      "source": "Xuanzang (Wikipedia)",
+      "cite": "wp-xuanzang",
+      "confidence": "inferred"
+    },
+    "death": {
+      "lon": 109.1,
+      "lat": 35.3,
+      "date": "5 February 664",
+      "place": "Yuhua Palace, Tongchuan, Shaanxi",
+      "label": "Xuanzang died at Yuhua Palace, 664",
+      "text": "He died at Yuhua Palace, in present-day Tongchuan, Shaanxi, having spent his last years translating. The mark stands in Tongchuan; the palace is not placed more closely.",
+      "source": "Xuanzang (Wikipedia)",
+      "cite": "wp-xuanzang",
+      "confidence": "attested"
+    }
+  },
+  "yijing": {
+    "view": {
+      "lat": 10.0,
+      "lon": 100.0,
+      "zoom": 2.5
+    },
+    "name": "Yijing",
+    "aka": [
+      "I-tsing",
+      "I-ching",
+      "Zhang Wenming"
+    ],
+    "bio": "A Tang Chinese Buddhist monk, born Zhang Wenming and ordained at twenty, who went to India by sea in 671, studied at Nalanda for ten years and spent years more in Srivijaya, coming home in 695. He translated more than sixty texts, and his Record of Buddhist Practices Sent Home from the Southern Sea is a main source for the sea route and for Srivijaya.",
+    "sources": [
+      "wp-yijing",
+      "takakusu-yijing"
+    ],
+    "born": {
+      "date": "635",
+      "text": "The article gives no place.",
+      "source": "Yijing (monk) (Wikipedia)",
+      "cite": "wp-yijing"
+    },
+    "death": {
+      "date": "713",
+      "text": "He spent his last years translating; the article gives no place of death.",
+      "source": "Yijing (monk) (Wikipedia)",
+      "cite": "wp-yijing"
+    }
+  },
+  "ashoka": {
+    "view": {
+      "lat": 23.0,
+      "lon": 80.0,
+      "zoom": 3
+    },
+    "name": "Ashoka",
+    "aka": [
+      "Asoka",
+      "Ashoka the Great",
+      "Piyadasi"
+    ],
+    "bio": "The third Maurya emperor, ruling from Pataliputra from about 268 BCE over most of the subcontinent. After his conquest of Kalinga, about 260 BCE, he turned to dhamma, righteous conduct, which his rock and pillar edicts proclaim, and became a patron of Buddhism. The Sri Lankan chronicles credit him with the Third Buddhist Council and the missions that followed it.",
+    "sources": [
+      "wp-ashoka",
+      "wp-edicts-of-ashoka"
+    ],
+    "born": {
+      "date": "c. 304 BCE",
+      "source": "Ashoka (Wikipedia)",
+      "cite": "wp-ashoka"
+    },
+    "death": {
+      "date": "232 BCE",
+      "source": "Ashoka (Wikipedia)",
+      "cite": "wp-ashoka"
+    }
+  },
+  "mahinda": {
+    "view": {
+      "lat": 13.0,
+      "lon": 80.0,
+      "zoom": 3.5
+    },
+    "name": "Mahinda",
+    "aka": [
+      "Mahendra"
+    ],
+    "bio": "A Buddhist monk who in the Sri Lankan tradition was Ashoka's eldest son and led the mission that brought Buddhism to Sri Lanka, converting King Devanampiya Tissa at Mihintale. An inscription of about 200 BC at Rajagala names the stupa of the elder Mahinda 'who came to this Island'. His sister Sanghamitta followed him with a sapling of the Bodhi tree.",
+    "sources": [
+      "wp-mahinda",
+      "wp-sanghamitta"
+    ],
+    "born": {
+      "date": "285 BCE",
+      "source": "Mahinda (Buddhist monk) (Wikipedia)",
+      "cite": "wp-mahinda"
+    },
+    "death": {
+      "date": "204 BCE",
+      "text": "He lived in Sri Lanka until his death; the article does not say where he died.",
+      "source": "Mahinda (Buddhist monk) (Wikipedia)",
+      "cite": "wp-mahinda"
+    }
+  },
+  "zhang-qian": {
+    "view": {
+      "lat": 38.0,
+      "lon": 85.0,
+      "zoom": 3
+    },
+    "name": "Zhang Qian",
+    "bio": "A Western Han officer and envoy of Emperor Wu, the first official Chinese diplomat to bring back word of Central Asia. Held by the Xiongnu for years on his first mission, he reached Fergana, the Yuezhi and Bactria and came home in 125 BC; his reports, kept in Sima Qian's Shiji, opened the way for the Silk Road. He led a mission to the Wusun in 119–115 BC.",
+    "sources": [
+      "wp-zhang-qian"
+    ],
+    "born": {
+      "lon": 107.33,
+      "lat": 33.15,
+      "place": "Chengu, east of Hanzhong, Shaanxi",
+      "label": "Zhang Qian born near Hanzhong",
+      "text": "Born in Chengu district, just east of Hanzhong; the year is not known.",
+      "source": "Zhang Qian (Wikipedia)",
+      "cite": "wp-zhang-qian",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "c. 114 BC",
+      "text": "The article gives no place.",
+      "source": "Zhang Qian (Wikipedia)",
+      "cite": "wp-zhang-qian"
+    }
+  },
+  "ganfu": {
+    "view": {
+      "lat": 38.0,
+      "lon": 85.0,
+      "zoom": 3
+    },
+    "name": "Ganfu",
+    "bio": "A Xiongnu taken in war who went with Zhang Qian as his guide in 138 BC, was taken with him by the Xiongnu and escaped with him, and with Zhang was the only one of the hundred to come home.",
+    "sources": [
+      "wp-zhang-qian"
+    ]
   }
 }

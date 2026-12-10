@@ -1,0 +1,123 @@
+{
+  "id": "zhang-qian",
+  "kind": "voyage",
+  "title": "Zhang Qian's mission to the Yuezhi, 138–125 BC",
+  "short": "Zhang Qian 138 BC",
+  "who": ["zhang-qian", "ganfu"],
+  "when": "138–125 BC",
+  "summary": "In 138 BC the Han emperor Wu sent the officer Zhang Qian west with ninety-nine men and a Xiongnu guide, Ganfu, to make an alliance with the Yuezhi against the Xiongnu. The Xiongnu caught them on the way and held Zhang for years; he married a Xiongnu wife and had a son. He escaped west along the northern edge of the Tarim Basin to Dayuan in the Fergana valley, and on to the Yuezhi, who had settled north of the Oxus after conquering Bactria and no longer wanted war. He spent a year among them and in Bactria, where he saw cloth from Sichuan and heard of India, Shendu, to the south-east. Coming home by the southern edge of the Tarim he was taken again, and got away two years later in the confusion after the Xiongnu ruler's death. Only he and Ganfu came back, in 125 BC. His report, kept in Sima Qian's Shiji, told the Han court of Dayuan, Bactria, Parthia and India, and opened the way west that became the Silk Road. His later missions, south through Sichuan towards India and to the Wusun in 119–115 BC, are not drawn.",
+  "sources": ["wp-zhang-qian", "wp-dayuan", "wp-yuezhi", "wp-daxia"],
+  "legs": [
+    {
+      "from": "Chang'an",
+      "to": "the Xiongnu lands",
+      "dates": "138 BC",
+      "start": "-0137",
+      "end": "-0137",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Zhang Qian (Wikipedia): 'The Han court dispatched Zhang Qian, a military officer who was familiar with the Xiongnu, to the Western Regions in 138 BC with a group of ninety-nine members'; 'he was forced to pass through land controlled by the Xiongnu who captured him (as well as Ganfu)'",
+      "note": "Where he was taken and where he was held are not recorded in the article; the line goes up the Hexi Corridor.",
+      "points": [[108.94, 34.27], [106.2, 35.0], [103.83, 36.06], [102.64, 37.93]]
+    },
+    {
+      "from": "the Xiongnu lands",
+      "to": "Dayuan",
+      "dates": "c. 130 BC",
+      "start": "-0130~",
+      "end": "-0129~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Zhang Qian (Wikipedia): 'passing Lop Nor and following the northern edge of the Tarim Basin'; 'until they made their way to Dayuan'; Dayuan (Wikipedia): 'It is mentioned in the accounts of the Chinese explorer Zhang Qian in 130 BCE'",
+      "note": "Dayuan is drawn in the Fergana valley; its capital is not placed. The article's thirteen years with the Xiongnu do not square with its return in 125 BC, so the years on this and the next legs are reckoned back from 125 BC by the year in Bactria and the two years of the second captivity.",
+      "points": [[102.64, 37.93], [100.45, 38.93], [98.5, 39.77], [94.66, 40.14], [91.0, 40.0], [89.0, 40.4], [86.2, 41.7], [82.96, 41.72], [80.26, 41.17], [77.5, 40.0], [75.99, 39.47], [74.2, 40.0], [72.8, 40.4], [71.0, 40.5]]
+    },
+    {
+      "from": "Dayuan",
+      "to": "the Yuezhi",
+      "dates": "c. 129 BC",
+      "start": "-0128~",
+      "end": "-0128~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Zhang Qian (Wikipedia): 'After obtaining the help of the king of Dayuan, Zhang Qian went south-west to the territory of the Yuezhi'; Shiji, quoted there: 'The Great Yuezhi live some 2,000 or 3,000 li west of Dayuan, north of the Gui (Oxus) river.'",
+      "note": "Kangju, which he also visited, is not placed; the Yuezhi court is drawn on the north bank of the Oxus.",
+      "points": [[71.0, 40.5], [69.6, 40.2], [68.2, 39.8], [67.0, 39.0], [67.3, 38.2], [67.4, 37.4]]
+    },
+    {
+      "from": "the Yuezhi",
+      "to": "Lanshi, in Daxia",
+      "dates": "c. 129–128 BC",
+      "start": "-0128~",
+      "end": "-0127~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Zhang Qian (Wikipedia): 'Zhang spent a year in Yuezhi and the adjacent Bactrian territory'; Shiji, quoted there: Daxia 'is situated over 2,000 li south-west of Dayuan (Ferghana), south of the Gui (Oxus) river'; 'The capital is Lanshi (Bactra) where all sorts of goods are bought and sold.'",
+      "points": [[67.4, 37.4], [67.2, 37.05], [66.9, 36.76]]
+    },
+    {
+      "from": "Lanshi",
+      "to": "Lop Nor",
+      "dates": "c. 128–127 BC",
+      "start": "-0127~",
+      "end": "-0126~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Zhang Qian (Wikipedia): 'before beginning his return trip to China, this time following the southern edge of the Tarim Basin'; 'On his return trip he was again captured by the Xiongnu'",
+      "note": "Over the Pamirs by Tashkurgan to Yarkand and Khotan; the article names no place between Bactria and the Tarim. Where he was taken the second time is not recorded; the line ends at Lop Nor.",
+      "points": [[66.9, 36.76], [68.8, 37.0], [70.8, 37.2], [72.6, 37.0], [74.5, 37.3], [75.23, 37.77], [77.24, 38.42], [78.5, 37.6], [79.93, 37.11], [82.7, 37.0], [85.5, 38.1], [88.17, 39.02], [89.5, 40.0]]
+    },
+    {
+      "from": "Lop Nor",
+      "to": "Chang'an",
+      "dates": "125 BC",
+      "start": "-0124",
+      "end": "-0124",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Zhang Qian (Wikipedia): 'Two years later the Xiongnu leader died and in the midst of chaos and infighting Zhang Qian escaped. Of the original mission of just over a hundred men, only Zhang Qian and Ganfu managed to return to China.'; 'Zhang Qian returned in 125 BC'",
+      "points": [[89.5, 40.0], [92.0, 40.1], [94.66, 40.14], [98.5, 39.77], [100.45, 38.93], [102.64, 37.93], [103.83, 36.06], [106.2, 35.0], [108.94, 34.27]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 71.0,
+      "lat": 40.5,
+      "date": "c. 130 BC",
+      "label": "Dayuan: the 'blood-sweating' horses",
+      "source": "Zhang Qian (Wikipedia); Dayuan (Wikipedia)",
+      "cite": "wp-zhang-qian",
+      "text": "A settled people of some seventy walled cities who grew rice and wheat and made wine from grapes. Zhang reported their tall, powerful horses; Dayuan's refusal to sell them to the Han later brought two Chinese campaigns against it.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 66.9,
+      "lat": 36.76,
+      "date": "c. 129 BC",
+      "label": "Lanshi: cloth from Sichuan, and news of India",
+      "source": "Zhang Qian (Wikipedia)",
+      "cite": "wp-zhang-qian",
+      "text": "In the market of Bactra he found cloth from Shu, Sichuan. He was told of Shendu, India, 'several thousand li south-east of Daxia', hot and damp, where men rode elephants into battle; the search for a road there not blocked by the Xiongnu sent him on his next mission.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 108.94,
+      "lat": 34.27,
+      "date": "125 BC",
+      "label": "Chang'an: the report to the emperor",
+      "source": "Zhang Qian (Wikipedia)",
+      "cite": "wp-zhang-qian",
+      "text": "The Shiji says that from him 'the Emperor learned of the Dayuan, Daxia, Anxi, and the others, all great states rich in unusual products'. Zhang was made a palace counsellor.",
+      "confidence": "attested"
+    }
+  ]
+}
