@@ -1,0 +1,161 @@
+{
+  "id": "fusang",
+  "title": "Huishen and the land of Fusang, 458–499: a legend",
+  "short": "Fusang",
+  "who": [
+    "hui-shen"
+  ],
+  "when": "458–499",
+  "summary": "Fringe as a voyage to America; Sakhalin, Kamchatka or the Kurils are the sober readings. The Buddhist missionary Huishen, who came to China from Kabul in 450, said he went by ship to Fusang in 458, and on his return in 499 reported to the Liang emperor; the Book of Liang, written by Yao Silian in the 7th century, records it. Fusang lay 20,000 li east of Dahan and east of China. Its people made paper and cloth from the bark of the Fusang plant, had copper but no iron, raised deer for meat and milk, and had been converted by five monks from Gandhara. Joseph de Guignes in 1761, and Charles Godfrey Leland after him in 1875, read the distance as putting Fusang on the west coast of America, and some 18th-century European maps placed it north of California. The sinologists Bretschneider, Laufer and Cordier refuted that reading, and by Joseph Needham's account it was all but refuted by the First World War: America had no horses then, and no deer kept for milk. Gustaaf Schlegel took Fusang for Sakhalin. The line runs to Kamchatka, then on to America.",
+  "sources": [
+    "fusang",
+    "pre-columbian-contact-chinese"
+  ],
+  "legs": [
+    {
+      "from": "the mouth of the Yangtze",
+      "to": "Kamchatka",
+      "dates": "458",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          122.4,
+          31.2
+        ],
+        [
+          126,
+          31
+        ],
+        [
+          131,
+          30.8
+        ],
+        [
+          136,
+          32.8
+        ],
+        [
+          141.5,
+          35.8
+        ],
+        [
+          143.2,
+          40
+        ],
+        [
+          146.5,
+          42.6
+        ],
+        [
+          151,
+          45.4
+        ],
+        [
+          156.5,
+          49.5
+        ],
+        [
+          159.2,
+          52.4
+        ]
+      ],
+      "source": "Fusang (Wikipedia): \"Huishen arrived in China from Kabul in 450 AD and went by ship to Fusang in 458 AD\"; \"if Kamchatka and the Kuriles may also be considered, there is no better means of identifying it at the present day\"; the line is drawn by hand",
+      "note": "The account does not say where he sailed from; the line starts at the mouth of the Yangtze and follows Japan and the Kurils to Kamchatka by hand",
+      "doubt": "Where Fusang was is argued: Schlegel took it for Sakhalin, Needham allowed Kamchatka and the Kurils, and others have put it in Japan or the Americas."
+    },
+    {
+      "from": "Kamchatka",
+      "to": "the coast of British Columbia",
+      "dates": "458",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          159.2,
+          52.4
+        ],
+        [
+          167,
+          51.3
+        ],
+        [
+          178,
+          50.6
+        ],
+        [
+          -170,
+          51
+        ],
+        [
+          -160,
+          52.6
+        ],
+        [
+          -150,
+          54.5
+        ],
+        [
+          -140,
+          53.6
+        ],
+        [
+          -132,
+          51.5
+        ],
+        [
+          -128.6,
+          50
+        ]
+      ],
+      "source": "Fusang (Wikipedia): \"the distances which are given by Huishen (20,000 Chinese li) would mean that Fusang is located on the west coast of the American continent\"; \"Some 18th-century European maps locate Fusang north of California, in the area of British Columbia\"; the line is drawn by hand",
+      "note": "The American reading, drawn by hand along the Aleutians",
+      "doubt": "Bretschneider, Laufer and Cordier refuted the American reading, and Needham judged it all but refuted by the First World War; America had no horses then, nor deer kept for milk."
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 142.7,
+      "lat": 50.5,
+      "label": "Sakhalin? Schlegel's Fusang",
+      "source": "Wikipedia, Fusang",
+      "cite": "fusang",
+      "confidence": "speculative",
+      "text": "Gustaaf Schlegel believed Fusang was most probably the long island of Karafuto, Sakhalin."
+    },
+    {
+      "kind": "event",
+      "lon": 158.7,
+      "lat": 54.5,
+      "label": "Kamchatka or the Kurils? Needham's Fusang",
+      "source": "Wikipedia, Fusang",
+      "cite": "fusang",
+      "confidence": "speculative",
+      "text": "Joseph Needham added that if Kamchatka and the Kurils may be considered too, there is no better way of identifying Fusang today."
+    },
+    {
+      "kind": "event",
+      "lon": -127,
+      "lat": 50.3,
+      "date": "1761",
+      "label": "British Columbia? The old maps' Fusang",
+      "source": "Wikipedia, Fusang",
+      "cite": "fusang",
+      "confidence": "speculative",
+      "text": "Joseph de Guignes in 1761, and Charles Godfrey Leland in 1875, read Huishen's 20,000 li as putting Fusang on the west coast of America, and some 18th-century European maps put it north of California, about British Columbia."
+    },
+    {
+      "kind": "event",
+      "lon": -122.4,
+      "lat": 37.8,
+      "label": "California? A likeness seen",
+      "source": "Wikipedia, Pre-Columbian transoceanic contact theories",
+      "cite": "pre-columbian-contact-chinese",
+      "confidence": "speculative",
+      "text": "Chinese mapmakers put Fusang on the Asian coast, but as early as the 1800s some suggested it was in North America, for likenesses they saw between parts of the California coast and Fusang as Asian sources describe it."
+    }
+  ]
+}

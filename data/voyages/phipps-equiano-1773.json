@@ -1,0 +1,256 @@
+{
+  "id": "phipps-equiano-1773",
+  "title": "Olaudah Equiano on Phipps's voyage towards the North Pole, 1773",
+  "short": "Equiano with Phipps",
+  "who": [
+    "olaudah-equiano",
+    "constantine-phipps",
+    "horatio-nelson"
+  ],
+  "when": "1773",
+  "summary": "Daines Barrington of the Royal Society believed the sea round the Pole was open, and the Navy sent two strengthened bomb vessels to sail to it: Racehorse under Constantine Phipps and Carcass under Skeffington Lutwidge. On Racehorse an able seaman was Olaudah Equiano, then known as Gustavus Vassa, who had bought his freedom seven years before and worked with the surgeon Charles Irving, who had found a way to distil fresh water from the sea; on Carcass the coxswain of the boats was a midshipman not yet fifteen, Horatio Nelson. They reached Spitsbergen, pushed north into the ice and east along the coast to 80°48′N, and were frozen in among the Seven Islands until the ice let them go on 10 August. Phipps's account gave the first scientific descriptions of the polar bear and the ivory gull, and Equiano told the voyage in his Interesting Narrative of 1789.",
+  "sources": [
+    "phipps-expedition-1773",
+    "olaudah-equiano",
+    "constantine-phipps",
+    "horatio-nelson"
+  ],
+  "legs": [
+    {
+      "from": "The Nore",
+      "to": "Spitsbergen",
+      "dates": "4 – 28 Jun 1773",
+      "start": "1773-06-04",
+      "end": "1773-06-28",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          0.85,
+          51.5
+        ],
+        [
+          2.3,
+          52.8
+        ],
+        [
+          2.5,
+          55.5
+        ],
+        [
+          1.0,
+          59.0
+        ],
+        [
+          0.3,
+          61.0
+        ],
+        [
+          3.0,
+          64.0
+        ],
+        [
+          7.0,
+          68.5
+        ],
+        [
+          10.0,
+          72.5
+        ],
+        [
+          11.5,
+          76.0
+        ],
+        [
+          11.3,
+          77.8
+        ]
+      ],
+      "source": "1773 Phipps expedition towards the North Pole (Wikipedia): \"The ships sailed north from the Nore on 4 June 1773. Spitsbergen was sighted on 28 June\"",
+      "note": "up the North Sea and the Norwegian Sea; drawn by hand"
+    },
+    {
+      "from": "Spitsbergen",
+      "to": "Hakluyt's Headland",
+      "dates": "Jun – early Jul 1773",
+      "start": "1773-06-28",
+      "end": "1773-07",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          11.3,
+          77.8
+        ],
+        [
+          10.0,
+          78.8
+        ],
+        [
+          10.2,
+          79.5
+        ],
+        [
+          10.6,
+          79.9
+        ]
+      ],
+      "source": "1773 Phipps expedition towards the North Pole (Wikipedia): \"the ships sailed further north while observing and surveying the coast. From Hakluyt's headland at the northern end of Amsterdam Island, they continued northwest\""
+    },
+    {
+      "from": "Hakluyt's Headland",
+      "to": "The Seven Islands",
+      "dates": "Jul 1773",
+      "start": "1773-07",
+      "end": "1773-07-30",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          10.6,
+          79.9
+        ],
+        [
+          9.0,
+          80.3
+        ],
+        [
+          11.0,
+          80.4
+        ],
+        [
+          14.0,
+          80.3
+        ],
+        [
+          17.0,
+          80.5
+        ],
+        [
+          19.5,
+          80.85
+        ]
+      ],
+      "source": "1773 Phipps expedition towards the North Pole (Wikipedia): \"From 8 July, the ice made movement very difficult, and the ships had to be towed with smaller boats\"; \"Phipps turned east to determine whether the ice was joined with Spitsbergen\"; \"On 27 July they reached their furthest point to the north at 80°48'N. On 30 July, on one of the Seven Islands, Phipps and Lutwidge climbed a hill\"",
+      "note": "north-west into the ice, then east along the north coast; drawn by hand"
+    },
+    {
+      "from": "The Seven Islands",
+      "to": "Fairhaven",
+      "dates": "10 – 19 Aug 1773",
+      "start": "1773-08-10",
+      "end": "1773-08-19",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          19.5,
+          80.85
+        ],
+        [
+          17.0,
+          80.5
+        ],
+        [
+          14.0,
+          80.3
+        ],
+        [
+          11.0,
+          80.0
+        ],
+        [
+          11.4,
+          79.85
+        ]
+      ],
+      "source": "1773 Phipps expedition towards the North Pole (Wikipedia): \"However, on 10 August, the ships broke free of the ice and into the open sea and returned west to Fairhaven. After a final attempt to sail northwest on 19 August, they started the journey home\""
+    },
+    {
+      "from": "Fairhaven",
+      "to": "The Nore",
+      "dates": "19 Aug – 30 Sep 1773",
+      "start": "1773-08-19",
+      "end": "1773-09-30",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          11.4,
+          79.85
+        ],
+        [
+          9.5,
+          80.2
+        ],
+        [
+          8.5,
+          79.0
+        ],
+        [
+          9.5,
+          76.5
+        ],
+        [
+          8.0,
+          72.0
+        ],
+        [
+          4.0,
+          66.0
+        ],
+        [
+          0.5,
+          61.0
+        ],
+        [
+          1.0,
+          58.0
+        ],
+        [
+          2.5,
+          55.0
+        ],
+        [
+          2.3,
+          52.8
+        ],
+        [
+          0.85,
+          51.5
+        ]
+      ],
+      "source": "1773 Phipps expedition towards the North Pole (Wikipedia): \"The ships were separated by storms, and on 18 September, Carcass reached Yarmouth Roads\"; \"The ships reunited on 26 September and returned to docks on the Thames on 30 September\"",
+      "note": "the course home is drawn by hand"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 20.5,
+      "lat": 80.75,
+      "date": "30 Jul – 10 Aug 1773",
+      "label": "Frozen in at the Seven Islands",
+      "confidence": "attested",
+      "text": "On 30 July Phipps and Lutwidge climbed a hill on one of the Seven Islands and saw the sea frozen solid to the east. On the way back the ships were shut in by ice. For days Phipps was ready to abandon them, and the crews began hauling the boats over the ice, until on 10 August the ships broke free. The largest of the islands is Phippsøya, and another is Nelsonøya.",
+      "source": "1773 Phipps expedition towards the North Pole (Wikipedia)",
+      "cite": "phipps-expedition-1773"
+    },
+    {
+      "kind": "event",
+      "lon": 17.0,
+      "lat": 80.6,
+      "date": "27 Jul 1773",
+      "label": "Furthest north, 80°48′N",
+      "confidence": "inferred",
+      "text": "The ships' furthest point north, on 27 July. Equiano was aboard Racehorse as an able seaman, working with the surgeon Charles Irving, whose still made drinking water from seawater.",
+      "source": "Olaudah Equiano (Wikipedia); 1773 Phipps expedition",
+      "cite": "olaudah-equiano"
+    }
+  ]
+}

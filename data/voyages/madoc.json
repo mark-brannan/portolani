@@ -1,0 +1,187 @@
+{
+  "id": "madoc",
+  "title": "Madoc's voyage to America, 1170: a legend",
+  "short": "Madoc",
+  "who": [
+    "madoc-ab-owain-gwynedd"
+  ],
+  "when": "1170",
+  "summary": "Fringe, a legend. The story is that Madoc, a son of Owain Gwynedd, king of Gwynedd, went to sea in 1170 to flee the fighting among his brothers after their father's death, and found a land across the ocean. No contemporary record shows that he was Owain's son, and no archaeological, linguistic or other evidence of him or his voyage has been found; most scholars take the legend for untrue, and Samuel Eliot Morison and other historians of early America for fiction. The first full account to put him in America is Humphrey Llwyd's Cronica Walliae of 1559, and John Dee used it in 1580 to argue Elizabeth I's title to America against Spain's. Later tellers had him land at Mobile Bay and go up the Coosa, and searched for his Welsh-speaking descendants among the Mandan and other peoples; none were found.",
+  "sources": [
+    "madoc",
+    "pre-columbian-contact-irish-welsh"
+  ],
+  "legs": [
+    {
+      "from": "Rhos-on-Sea",
+      "to": "Mobile Bay",
+      "dates": "1170",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -3.74,
+          53.36
+        ],
+        [
+          -4.6,
+          53.55
+        ],
+        [
+          -5.4,
+          53
+        ],
+        [
+          -5.9,
+          52.2
+        ],
+        [
+          -6.8,
+          51.4
+        ],
+        [
+          -10,
+          50
+        ],
+        [
+          -20,
+          40
+        ],
+        [
+          -35,
+          29
+        ],
+        [
+          -50,
+          18
+        ],
+        [
+          -58,
+          13.5
+        ],
+        [
+          -61.2,
+          11.7
+        ],
+        [
+          -68,
+          13.5
+        ],
+        [
+          -76,
+          16
+        ],
+        [
+          -82,
+          18.9
+        ],
+        [
+          -85.6,
+          21.4
+        ],
+        [
+          -86,
+          22.5
+        ],
+        [
+          -87.3,
+          26
+        ],
+        [
+          -88,
+          29.6
+        ],
+        [
+          -88,
+          30.4
+        ]
+      ],
+      "source": "Madoc (Wikipedia): \"he and Rhirid set sail from Llandrillo (Rhos-on-Sea) in the cantref of Rhos to explore the western ocean\"; \"The tradition of Madoc's purported voyage was he left Wales in 1170 to land in Mobile Bay in Alabama\"; the line between is drawn by hand",
+      "note": "The ends are the legend's; the way across is drawn by hand on the trade winds",
+      "doubt": "No evidence of the voyage has been found, and Fritze lists more than a dozen other landing places proposed for it, from Newfoundland to the mouth of the Amazon."
+    },
+    {
+      "from": "Mobile Bay",
+      "to": "up the Coosa",
+      "dates": "1170",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -88,
+          30.7
+        ],
+        [
+          -87.9,
+          31.3
+        ],
+        [
+          -87.3,
+          32
+        ],
+        [
+          -86.6,
+          32.45
+        ],
+        [
+          -86.2,
+          33
+        ],
+        [
+          -85.9,
+          33.8
+        ]
+      ],
+      "source": "Madoc (Wikipedia): \"and then travelled up the Coosa River which connects several southern counties of Alabama, Tennessee and Georgia\"; the line is drawn by hand",
+      "note": "By the Alabama River to the Coosa, drawn by hand",
+      "doubt": "No evidence of Madoc or his people has been found in America."
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -3.74,
+      "lat": 53.31,
+      "date": "1170",
+      "label": "Rhos-on-Sea: Madoc sets sail",
+      "source": "Wikipedia, Madoc",
+      "cite": "madoc",
+      "confidence": "conventional",
+      "text": "David Powel's Historie of Cambria of 1584 has Madoc, disheartened by his family's fighting, sail with his brother Rhirid from Llandrillo, now Rhos-on-Sea, to explore the western ocean. A bench, sculpture and plaque put up there in 2023 mark the place."
+    },
+    {
+      "kind": "event",
+      "lon": -88.02,
+      "lat": 30.23,
+      "date": "1953",
+      "label": "Fort Morgan: a plaque to Madoc",
+      "source": "Wikipedia, Madoc",
+      "cite": "madoc",
+      "confidence": "attested",
+      "text": "In 1953 the Daughters of the American Revolution put up a plaque at Fort Morgan on Mobile Bay \"In memory of Prince Madoc a Welsh explorer who landed on the shores of Mobile Bay in 1170 and left behind with the Indians the Welsh language\". The Alabama Parks Service took it down in 2008."
+    },
+    {
+      "kind": "event",
+      "lon": -85.55,
+      "lat": 38.4,
+      "label": "Devil's Backbone: Welsh Indians?",
+      "source": "Wikipedia, Madoc",
+      "cite": "madoc",
+      "confidence": "inferred",
+      "text": "A folk tradition held that Devil's Backbone, at Rose Island on the Ohio about fourteen miles upstream from Louisville, was once home to a colony of Welsh-speaking Indians."
+    },
+    {
+      "kind": "event",
+      "lon": -101.4,
+      "lat": 47.3,
+      "date": "18th century",
+      "label": "The Mandan: no Welsh found",
+      "source": "Wikipedia, Madoc",
+      "cite": "madoc",
+      "confidence": "conventional",
+      "text": "The legend came to fix the Welsh Indians on the Mandan. The 18th-century Missouri River explorer John Evans of Waunfawr went in part to find them, and in 1804 Jefferson wrote to Meriwether Lewis of Welsh Indians \"said to be up the Missouri\". Neither Lewis and Clark nor Evans found any. The mark stands in Mandan country by hand."
+    }
+  ]
+}

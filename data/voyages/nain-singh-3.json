@@ -1,0 +1,88 @@
+{
+  "id": "nain-singh-3",
+  "title": "Nain Singh from Leh to Lhasa and down to Assam, 1874–75",
+  "short": "Nain Singh 1874",
+  "who": ["nain-singh-rawat"],
+  "when": "1874–1875",
+  "summary": "Nain Singh's third and last journey. Back in Leh from the British mission to Yarkand, he set out with a few companions and a flock of pack sheep by a line well north of his 1865 road, across the high lake country of the Chang-tang to the Namtso, or Tengri Nor, and down to Lhasa. His stay there was cut short by danger; he went down to the Tsangpo by Samye, crossed it at Tsetang, the lowest point any explorer had then reached, and came out south over the Himalaya by Tawang into Assam, where he reached British territory at Udalguri on 1 March 1875. General Walker called it the exploration of 'the direct route from Léh through Western Tibet to the great Tengri or Namcho Lake'.",
+  "sources": ["nain-singh-rawat", "trotter-1877", "walker-1885"],
+  "legs": [
+    {
+      "from": "Leh",
+      "to": "the Namtso",
+      "dates": "15 Jul – Nov 1874",
+      "start": "1874-07-15",
+      "end": "1874-11",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Trotter 1877: 'On the 15th of July, 1873, the Pundit and his companions left Leh. On the 21st they reached Tankse'; 'The Pundit took the same route along the northern shore of the Namcho Lake which was followed by his predecessor in 1872'; Walker 1885: 'explored the direct route from Léh through Western Tibet to the great Tengri or Namcho Lake'",
+      "note": "The line across the Chang-tang is drawn by hand between Tankse and the Namtso along the line the account describes, north of his 1865 road.",
+      "doubt": "Trotter dates the start to July 1874 in one place and prints 15 July 1873 in the next paragraph; Walker gives 1874–5, and the Wikipedia article 1873 to 1875.",
+      "points": [[77.58, 34.16], [78.17, 34.03], [79.4, 33.7], [81.0, 33.1], [83.5, 32.4], [86.0, 31.8], [88.5, 31.2], [90.2, 30.95]]
+    },
+    {
+      "from": "the Namtso",
+      "to": "Lhasa",
+      "dates": "Nov 1874",
+      "start": "1874-11",
+      "end": "1874-11",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Trotter 1877: 'From Dam, Nain Singh followed the river of the same name in a south-west direction'; 'It was not till the 12th of November that the Pundit quitted the higher table-lands of Tibet'; 'a steady descent for five short marches brought him to Lhasa'",
+      "points": [[90.2, 30.95], [90.9, 30.75], [91.0, 30.45], [90.7, 30.1], [90.9, 29.85], [91.12, 29.65]]
+    },
+    {
+      "from": "Lhasa",
+      "to": "Tsetang",
+      "dates": "Nov – Dec 1874",
+      "start": "1874-11",
+      "end": "1874-12",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Trotter 1877: 'On the 27th of November he reached the Sama-ye monastery'; Walker 1885: 'whence he struck down to the Sanpo river which he crossed at Chetang, the lowest point then reached by any explorer'",
+      "points": [[91.12, 29.65], [91.3, 29.45], [91.5, 29.33], [91.77, 29.25]]
+    },
+    {
+      "from": "Tsetang",
+      "to": "Tawang",
+      "dates": "Dec 1874 – 24 Dec 1874",
+      "start": "1874-12",
+      "end": "1874-12-24",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Trotter 1877: 'The Pundit reached Tawang on the 24th of December, and was detained there till the 17th of February'; Walker 1885: 'finally he entered Assam, vid the Tawang valley'",
+      "note": "The way over the main range is drawn by hand south from Tsetang.",
+      "points": [[91.77, 29.25], [91.9, 28.8], [92.0, 28.3], [91.86, 27.59]]
+    },
+    {
+      "from": "Tawang",
+      "to": "Udalguri",
+      "dates": "17 Feb – 1 Mar 1875",
+      "start": "1875-02-17",
+      "end": "1875-03-01",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Trotter 1877: 'Leaving Tawang on the 17th of February, the Pundit reached Odalguri in British territory on the 1st of March, the road being often deep in snow, while four passes had to be crossed en route'",
+      "points": [[91.86, 27.59], [92.25, 27.35], [92.3, 27.0], [92.08, 26.75]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 91.86,
+      "lat": 27.59,
+      "date": "24 Dec 1874 – 17 Feb 1875",
+      "label": "Tawang: held for two months",
+      "source": "Trotter 1877",
+      "cite": "trotter-1877",
+      "text": "He could get no leave to go south: the Tawang lamas had won an order from Lhasa keeping the Assam trade in their own hands, and they let no stranger through. He waited from Christmas to mid-February; from Udalguri he went by Gauhati and steamer to Calcutta, reached on 11 March 1875.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

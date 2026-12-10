@@ -1,0 +1,315 @@
+{
+  "id": "peary-henson-1908-09",
+  "title": "Peary, Henson and four Inuit toward the North Pole, 1908–09",
+  "short": "Peary and Henson, North Pole",
+  "who": [
+    "robert-peary",
+    "matthew-henson",
+    "ootah",
+    "egingwah",
+    "seegloo",
+    "ooqueah",
+    "ross-marvin"
+  ],
+  "when": "1908–1909",
+  "summary": "Peary's last Arctic expedition sailed in the Roosevelt from New York on 6 July 1908, took on Inuit families and dogs at Cape York and Etah, and wintered at Cape Sheridan on Ellesmere Island. Inuit women sewed the furs; Inuit men guided, hunted and drove the dogs, and Peary's report names them only in passing. From Cape Columbia in March 1909 relay parties broke trail north and turned back one by one. Ross Marvin died on the way back, on 10 April. From Bartlett's last camp near 87°47′N, Peary went on with Egingwah and Seegloo, and Henson with Ootah and Ooqueah. Peary said they reached the Pole on 6 April; Henson said he was there first. They were back at Cape Columbia on 23 April. Frederick Cook had already claimed the Pole for 1908, and the dispute between them was never settled; later readers of Peary's own records, Wally Herbert first, doubt he reached it at all.",
+  "sources": [
+    "peary-expedition-1908",
+    "robert-peary",
+    "matthew-henson"
+  ],
+  "legs": [
+    {
+      "from": "New York",
+      "to": "Cape Sheridan",
+      "dates": "6 Jul – 4 Sep 1908",
+      "start": "1908-07-06",
+      "end": "1908-09-04",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -73.95,
+          40.5
+        ],
+        [
+          -72.5,
+          40.45
+        ],
+        [
+          -69.0,
+          41.2
+        ],
+        [
+          -66.0,
+          42.3
+        ],
+        [
+          -63.0,
+          43.8
+        ],
+        [
+          -60.0,
+          45.3
+        ],
+        [
+          -59.6,
+          46.0
+        ],
+        [
+          -60.0,
+          46.3
+        ],
+        [
+          -58.0,
+          46.4
+        ],
+        [
+          -54.0,
+          45.8
+        ],
+        [
+          -51.5,
+          47.0
+        ],
+        [
+          -51.0,
+          49.5
+        ],
+        [
+          -52.5,
+          52.5
+        ],
+        [
+          -55.0,
+          56.0
+        ],
+        [
+          -56.5,
+          61.0
+        ],
+        [
+          -58.5,
+          68.0
+        ],
+        [
+          -61.0,
+          72.0
+        ],
+        [
+          -66.4,
+          75.7
+        ],
+        [
+          -70.5,
+          76.0
+        ],
+        [
+          -73.0,
+          77.2
+        ],
+        [
+          -73.6,
+          78.2
+        ],
+        [
+          -73.0,
+          78.7
+        ],
+        [
+          -71.0,
+          79.3
+        ],
+        [
+          -68.5,
+          79.9
+        ],
+        [
+          -68.5,
+          80.4
+        ],
+        [
+          -67.5,
+          80.7
+        ],
+        [
+          -65.0,
+          81.1
+        ],
+        [
+          -63.0,
+          81.5
+        ],
+        [
+          -62.5,
+          81.85
+        ],
+        [
+          -61.5,
+          82.15
+        ],
+        [
+          -60.8,
+          82.45
+        ]
+      ],
+      "source": "Peary's Expedition (1908–1909) (Wikipedia): \"On July 6, 1908 at 13:00 Eastern Time, Roosevelt left New York\"; \"Peary boarded his ship only at Sydney, which the expedition left on July 17\"; \"on August 1 the expedition arrived in Greenland at Cape York\"; \"On August 11, the ships arrived at Etah\"; \"Cape Sheridan was reached on September 4, 1908\"",
+      "note": "by Sydney, Cape York and Etah; the course between and the Nares Strait are drawn by hand"
+    },
+    {
+      "from": "Cape Sheridan",
+      "to": "Cape Columbia",
+      "dates": "15 Feb – Mar 1909",
+      "start": "1909-02-15",
+      "end": "1909-03",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -60.8,
+          82.45
+        ],
+        [
+          -64.0,
+          82.75
+        ],
+        [
+          -67.0,
+          83.0
+        ],
+        [
+          -69.95,
+          83.11
+        ]
+      ],
+      "source": "Robert Peary (Wikipedia): \"On February 15, Bartlett's pioneer division departed the Roosevelt for Cape Columbia, followed by 5 advance divisions. Peary, with the two Inuit, Arco and Kudlooktoo, departed on February 22\"",
+      "note": "along the north coast of Ellesmere Island"
+    },
+    {
+      "from": "Cape Columbia",
+      "to": "Bartlett's last camp, 87°47′N",
+      "dates": "Mar – 1 Apr 1909",
+      "start": "1909-03",
+      "end": "1909-04-01",
+      "mode": "land",
+      "line": "rhumb",
+      "confidence": "inferred",
+      "points": [
+        [
+          -69.95,
+          83.11
+        ],
+        [
+          -70.0,
+          84.48
+        ],
+        [
+          -70.0,
+          85.38
+        ],
+        [
+          -70.0,
+          86.63
+        ],
+        [
+          -70.0,
+          87.78
+        ]
+      ],
+      "source": "Robert Peary (Wikipedia): \"On March 14, the first supporting party ... turned back towards the ship. Peary states this was at a latitude of 84°29'\"; \"Peary states this was at a latitude of 85°23'\"; \"from a latitude estimated by Marvin as 86°38'\"; \"On 1 April, Bartlett's party started their return to the ship, after Bartlett estimated a latitude of 87°46'49\"\"",
+      "note": "the latitudes are the parties' own; the line is drawn up the meridian of Cape Columbia, which Peary's observations assumed"
+    },
+    {
+      "from": "Bartlett's last camp",
+      "to": "Camp Jesup, the Pole as Peary reckoned it",
+      "dates": "2 – 6 Apr 1909",
+      "start": "1909-04-02",
+      "end": "1909-04-06",
+      "mode": "land",
+      "line": "rhumb",
+      "confidence": "inferred",
+      "points": [
+        [
+          -70.0,
+          87.78
+        ],
+        [
+          -70.0,
+          89.95
+        ]
+      ],
+      "source": "Robert Peary (Wikipedia): \"Peary, with two Inuit, Egingwah and Seeglo, and Henson, with two Inuit, Ootah and Ooqueah, using 5 sledges and 40 dogs, planned 5 marches over the estimated 130 nautical miles to the pole\"; \"On April 6, 1909, Peary established Camp Jesup within 3 mi (5 km) of the pole, according to his own readings\"",
+      "note": "130 nautical miles in five marches, by Peary's account",
+      "doubt": "Wally Herbert, reading Peary's records in 1988–89, found the speeds implausible and put him about 50 miles short; Robert Bryce, in 1996, about 100 miles short."
+    },
+    {
+      "from": "Camp Jesup",
+      "to": "the Roosevelt at Cape Sheridan",
+      "dates": "7 – 26 Apr 1909",
+      "start": "1909-04-07",
+      "end": "1909-04-26",
+      "mode": "land",
+      "line": "rhumb",
+      "confidence": "inferred",
+      "points": [
+        [
+          -70.0,
+          89.95
+        ],
+        [
+          -70.0,
+          87.78
+        ],
+        [
+          -70.0,
+          85.0
+        ],
+        [
+          -69.95,
+          83.11
+        ],
+        [
+          -67.0,
+          83.0
+        ],
+        [
+          -64.0,
+          82.75
+        ],
+        [
+          -60.8,
+          82.45
+        ]
+      ],
+      "source": "Robert Peary (Wikipedia): \"On April 7, 1909, Peary's group started their return journey, reaching Cape Columbia on April 23, and the Roosevelt on April 26\"",
+      "note": "back on the trail out, as Peary tells it"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -60.8,
+      "lat": 82.45,
+      "date": "Sep 1908 – Jul 1909",
+      "label": "Cape Sheridan: the winter in the Roosevelt",
+      "source": "Peary's Expedition (1908–1909) (Wikipedia)",
+      "cite": "peary-expedition-1908",
+      "confidence": "attested",
+      "text": "69 people and 246 dogs had come north in the ship. The Inuit families lived on the upper deck in partitioned compartments; Akatingwah gave birth to a boy aboard on 8 March 1909."
+    },
+    {
+      "kind": "landfall",
+      "lon": -70.0,
+      "lat": 89.95,
+      "date": "6 Apr 1909",
+      "label": "Camp Jesup: the flags at the Pole, as Peary reckoned it",
+      "source": "Robert Peary (Wikipedia)",
+      "cite": "robert-peary",
+      "confidence": "inferred",
+      "doubt": "Wally Herbert and others conclude from Peary's own records that the party never reached the Pole.",
+      "text": "Peary photographed Henson and the four Inuit, Ootah, Egingwah, Seegloo and Ooqueah, holding flags, and stayed some 30 hours. Henson, who had scouted ahead, said: \"I think I'm the first man to sit on top of the world.\""
+    }
+  ]
+}

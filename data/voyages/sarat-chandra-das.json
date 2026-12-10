@@ -1,0 +1,113 @@
+{
+  "id": "sarat-chandra-das",
+  "title": "Sarat Chandra Das and Ugyen Gyatso to Tashilhunpo and Lhasa, 1881–82",
+  "short": "Sarat Chandra Das 1881",
+  "who": ["sarat-chandra-das", "ugyen-gyatso"],
+  "when": "1881–1882",
+  "summary": "Sarat Chandra Das, a Bengali headmaster at Darjeeling, and the Sikkimese lama Ugyen Gyatso, the school's Tibetan teacher, went into Tibet on a passport the lama had won from the Prime Minister of the Panchen Lama at Tashilhunpo. On this second journey, from November 1881, they went west through eastern Nepal and over the Kangla Chen pass to Tashilhunpo, Das's base for a year; from there he went to Lhasa in May 1882 and saw the Dalai Lama, surveyed the Yamdrok lake, visited Samye and the Yarlung valley, and came home by Sakya and Sikkim. Ugyen Gyatso was secretary, collector and surveyor. The British kept his reports confidential for years, and he worked for a time as a British spy; after he left Tibet the reasons for his visit were discovered, and many of the Tibetans who had befriended him suffered severe reprisals. The first journey, of 1879, went the same way and is not drawn.",
+  "sources": ["sarat-chandra-das", "das-1902"],
+  "legs": [
+    {
+      "from": "Darjeeling",
+      "to": "Kangpachen",
+      "dates": "7 – 24 Nov 1881",
+      "start": "1881-11-07",
+      "end": "1881-11-24",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Das 1902: 'November 7, 1881.—On the night of my departure from Darjiling'; 'November 24.—The village of Kangpa-chan is built on several'",
+      "note": "Over the Singalila ridge into the Limbu country of eastern Nepal; the stages between are drawn by hand.",
+      "points": [[88.26, 27.04], [88.0, 27.2], [87.95, 27.45], [87.93, 27.72]]
+    },
+    {
+      "from": "Kangpachen",
+      "to": "Tashilhunpo",
+      "dates": "26 Nov – 9 Dec 1881",
+      "start": "1881-11-26",
+      "end": "1881-12-09",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Das 1902: 'November 26.—We left Kangpa-chan'; 'I reached by dusk the monastery of Yangma'; 'rather to enter Tibet by Yangma and the Kangla chen pass'; 'December 9.—We arose by 3.30 in the morning, and put on our best clothes, for to-day we were to enter Tashilhunpo'",
+      "note": "The pass and the way down to the Tsangpo are drawn by hand.",
+      "points": [[87.93, 27.72], [87.85, 27.9], [87.95, 28.1], [88.2, 28.5], [88.5, 28.95], [88.88, 29.27]]
+    },
+    {
+      "from": "Tashilhunpo",
+      "to": "Lhasa",
+      "dates": "May – 30 May 1882",
+      "start": "1882-05",
+      "end": "1882-05-30",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Das 1902, ch. V, 'From Tashilhunpo to Yamdo Samding, and thence to Lhasa'; 'May 30.—We were off at an early hour, as to-day we wanted to reach Lhasa'",
+      "points": [[88.88, 29.27], [89.6, 28.92], [90.1, 28.9], [90.4, 28.97], [90.68, 29.32], [90.75, 29.37], [91.12, 29.65]]
+    },
+    {
+      "from": "Lhasa",
+      "to": "Tashilhunpo",
+      "dates": "13 Jun 1882",
+      "start": "1882-06-13",
+      "end": "1882-06~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Das 1902: 'on June 13, I took from the roof of our house a last look at the gilded spires and red walls of Potala, and started out for Tashilhunpo'",
+      "note": "Drawn back by the Yamdrok road; ch. VIII does not say it went the same way.",
+      "points": [[91.12, 29.65], [90.75, 29.37], [90.68, 29.32], [90.4, 28.97], [90.1, 28.9], [89.6, 28.92], [88.88, 29.27]]
+    },
+    {
+      "from": "Tashilhunpo",
+      "to": "Samye and the Yarlung valley",
+      "dates": "21 Oct – Nov 1882",
+      "start": "1882-10-21",
+      "end": "1882-11",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Das 1902: 'On October 21 I finally started for Samye'; 'November 8.—We left before daylight, and, crossing the Yarlung'",
+      "note": "Down the Tsangpo to Samye and over to Tsetang and the Yarlung; the stages are drawn by hand. How he came back to Tashilhunpo is not drawn.",
+      "points": [[88.88, 29.27], [89.6, 29.3], [90.4, 29.3], [91.0, 29.3], [91.5, 29.33], [91.77, 29.25], [91.8, 29.0]]
+    },
+    {
+      "from": "Tashilhunpo",
+      "to": "Darjeeling, by Sakya",
+      "dates": "30 Nov – 27 Dec 1882",
+      "start": "1882-11-30",
+      "end": "1882-12-27",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Das 1902: 'On November 30, 1882, I said farewell to Tashilhunpo'; 'I started for Sakya, from which place I proposed returning to Darjiling by way of Khamba djong and the Kongra lamo pass'; 'The following morning (December 10) we reached, at an early hour, Gen-gang'; 'I reached Darjiling and my home on December 27, after an absence of over a year'",
+      "doubt": "Rockhill's introduction to the same book has him re-enter India in January 1883, and the Wikipedia article follows it; the diary has him home on 27 December.",
+      "points": [[88.88, 29.27], [88.3, 28.95], [88.02, 28.9], [88.5, 28.35], [88.6, 28.0], [88.6, 27.6], [88.26, 27.04]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 91.12,
+      "lat": 29.65,
+      "date": "30 May – 13 Jun 1882",
+      "label": "Lhasa: an audience with the Dalai Lama",
+      "source": "Das 1902 (Rockhill's introduction)",
+      "cite": "das-1902",
+      "text": "Only the third Indian explorer to reach Lhasa, after Nain Singh and Kishen Singh, he was present at an audience of the Dalai Lama; for prudence he left many places in and around the city unseen.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 90.75,
+      "lat": 28.95,
+      "date": "1882 and 1883",
+      "label": "The Yamdrok lake surveyed, and checked",
+      "source": "Das 1902 (Rockhill's introduction)",
+      "cite": "das-1902",
+      "text": "Das's survey of 1882 gave Lake Palti, the Yamdrok, its true shape. In June 1883 Ugyen Gyatso was sent back alone to check it; he found it accurate, added the lake's south-east corner, explored the Lhobrak valley, visited Lhasa again and was home in Darjeeling in December.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}
