@@ -780,3 +780,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261210t220116z
 - Ibn Battuta at Kilwa and Mogadishu is not repeated as a mark in the Swahili coast record (each text written once); his journey 3, ibn-battuta-3, carries it. Undo: add Ibn Battuta's Kilwa and Mogadishu visits as marks on swahili-coast-trade ([#445](https://github.com/mark-brannan/portolani/pull/445))
+
+### 20261210t220133z
+- The Swahili coast record's span ends at 1505, the Portuguese taking Kilwa; the Omani and Zanzibar era is left out. Undo: extend swahili-coast-trade past 1505 with the Omani and Zanzibar era ([#445](https://github.com/mark-brannan/portolani/pull/445))
