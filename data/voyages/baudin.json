@@ -1,0 +1,729 @@
+{
+  "id": "baudin",
+  "title": "Baudin in the Géographe and the Naturaliste, 1800–04",
+  "short": "Baudin",
+  "who": [
+    "nicolas-baudin"
+  ],
+  "when": "1800–1804",
+  "summary": "Napoleon's expedition to the coasts of New Holland, with more scientists than any voyage had carried, François Péron and Charles-Alexandre Lesueur among them. From Le Havre by Mauritius to Cape Leeuwin, north to Timor, then down to Tasmania, whose peoples it studied, and west along the south coast, where Baudin met Flinders at Encounter Bay. From Port Jackson the Naturaliste went home with the collections, and Baudin, with a schooner under Louis de Freycinet, charted Bass Strait, Kangaroo Island, the west coast and, after Timor again, the north coast. He turned for home in July 1803 and died at Mauritius; the expedition reached France in March 1804. Its Freycinet Map of 1811 was the first full map of Australia. The line is the Géographe's.",
+  "sources": [
+    "baudin-expedition",
+    "nicolas-baudin"
+  ],
+  "legs": [
+    {
+      "from": "Le Havre",
+      "to": "Isle de France (Mauritius)",
+      "dates": "19 Oct 1800 – 1801",
+      "start": "1800-10-19",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          0,
+          49.5
+        ],
+        [
+          -2,
+          50
+        ],
+        [
+          -6,
+          48.5
+        ],
+        [
+          -12,
+          40
+        ],
+        [
+          -20,
+          25
+        ],
+        [
+          -24,
+          5
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -5,
+          -30
+        ],
+        [
+          15,
+          -38
+        ],
+        [
+          30,
+          -37
+        ],
+        [
+          45,
+          -30
+        ],
+        [
+          55,
+          -22
+        ],
+        [
+          57.43,
+          -20.05
+        ]
+      ],
+      "source": "Wikipedia, Baudin expedition to Australia: the landfalls and dates; the line between them is drawn by hand",
+      "note": "By the Cape of Good Hope; the article does not give the way"
+    },
+    {
+      "from": "Isle de France (Mauritius)",
+      "to": "Geographe Bay",
+      "dates": "1801 – May 1801",
+      "end": "1801-05",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          57.43,
+          -20.05
+        ],
+        [
+          57.63,
+          -19.92
+        ],
+        [
+          75,
+          -28
+        ],
+        [
+          95,
+          -33
+        ],
+        [
+          110,
+          -34.5
+        ],
+        [
+          114.95,
+          -34.5
+        ],
+        [
+          114.92,
+          -34.13
+        ],
+        [
+          114.8,
+          -33.9
+        ],
+        [
+          115,
+          -33.45
+        ],
+        [
+          115.35,
+          -33.5
+        ]
+      ],
+      "source": "Wikipedia, Baudin expedition to Australia: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Geographe Bay",
+      "to": "Timor",
+      "dates": "1801",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          115.35,
+          -33.5
+        ],
+        [
+          114.9,
+          -33.3
+        ],
+        [
+          114.5,
+          -31
+        ],
+        [
+          113.4,
+          -28
+        ],
+        [
+          112.8,
+          -25.5
+        ],
+        [
+          113.3,
+          -22
+        ],
+        [
+          115.5,
+          -20
+        ],
+        [
+          119,
+          -18.5
+        ],
+        [
+          122,
+          -15.5
+        ],
+        [
+          124,
+          -12
+        ],
+        [
+          123.55,
+          -10.15
+        ]
+      ],
+      "source": "Wikipedia, Baudin expedition to Australia: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Timor",
+      "to": "Tasmania",
+      "dates": "13 Nov 1801 – 13 Jan 1802",
+      "start": "1801-11-13",
+      "end": "1802-01-13",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          123.55,
+          -10.15
+        ],
+        [
+          123.12,
+          -10.93
+        ],
+        [
+          120,
+          -14
+        ],
+        [
+          114,
+          -20
+        ],
+        [
+          112,
+          -26
+        ],
+        [
+          113.5,
+          -33
+        ],
+        [
+          114.5,
+          -36
+        ],
+        [
+          120,
+          -37
+        ],
+        [
+          130,
+          -38.5
+        ],
+        [
+          140,
+          -41
+        ],
+        [
+          145,
+          -44
+        ],
+        [
+          147,
+          -43.6
+        ],
+        [
+          147.41,
+          -43.49
+        ],
+        [
+          147.41,
+          -43.31
+        ]
+      ],
+      "source": "Wikipedia, Baudin expedition to Australia: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Tasmania",
+      "to": "Encounter Bay",
+      "dates": "Jan – Apr 1802",
+      "start": "1802-01",
+      "end": "1802-04",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          147.41,
+          -43.31
+        ],
+        [
+          147.6,
+          -43.6
+        ],
+        [
+          148.1,
+          -43.3
+        ],
+        [
+          148.25,
+          -42.5
+        ],
+        [
+          148.42,
+          -42.11
+        ],
+        [
+          148.4,
+          -41.5
+        ],
+        [
+          148.5,
+          -40.8
+        ],
+        [
+          147,
+          -39.6
+        ],
+        [
+          145.5,
+          -39.3
+        ],
+        [
+          143,
+          -39.1
+        ],
+        [
+          141,
+          -38.6
+        ],
+        [
+          139.68,
+          -37.18
+        ],
+        [
+          138.75,
+          -35.8
+        ]
+      ],
+      "source": "Wikipedia, Baudin expedition to Australia: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Encounter Bay",
+      "to": "the Nuyts Archipelago",
+      "dates": "Apr – May 1802",
+      "start": "1802-04",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          138.75,
+          -35.8
+        ],
+        [
+          137,
+          -36.2
+        ],
+        [
+          135.5,
+          -35.3
+        ],
+        [
+          134.5,
+          -33.6
+        ],
+        [
+          133.4,
+          -32.55
+        ]
+      ],
+      "source": "Wikipedia, Baudin expedition to Australia: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "the Nuyts Archipelago",
+      "to": "Port Jackson",
+      "dates": "1802",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          133.4,
+          -32.55
+        ],
+        [
+          134,
+          -34.2
+        ],
+        [
+          136,
+          -36.4
+        ],
+        [
+          140,
+          -38.6
+        ],
+        [
+          143,
+          -39.5
+        ],
+        [
+          146.3,
+          -39.5
+        ],
+        [
+          148.5,
+          -38.4
+        ],
+        [
+          150.03,
+          -37.47
+        ],
+        [
+          150.3,
+          -37
+        ],
+        [
+          151.4,
+          -34.2
+        ],
+        [
+          151.36,
+          -33.85
+        ]
+      ],
+      "source": "Wikipedia, Baudin expedition to Australia: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Port Jackson",
+      "to": "Kangaroo Island",
+      "dates": "late 1802 – 1803",
+      "start": "1802",
+      "end": "1803",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          151.36,
+          -33.85
+        ],
+        [
+          151.5,
+          -34.5
+        ],
+        [
+          150.3,
+          -37
+        ],
+        [
+          148.5,
+          -38.6
+        ],
+        [
+          146.3,
+          -39.5
+        ],
+        [
+          144.4,
+          -39.7
+        ],
+        [
+          144,
+          -39.52
+        ],
+        [
+          141,
+          -38.9
+        ],
+        [
+          139,
+          -36.4
+        ],
+        [
+          137.95,
+          -35.65
+        ]
+      ],
+      "source": "Wikipedia, Baudin expedition to Australia: the landfalls and dates; the line between them is drawn by hand",
+      "note": "With the schooner Casuarina, bought at Port Jackson"
+    },
+    {
+      "from": "Kangaroo Island",
+      "to": "Timor",
+      "dates": "1803",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          137.95,
+          -35.65
+        ],
+        [
+          137.48,
+          -35.51
+        ],
+        [
+          134,
+          -35.6
+        ],
+        [
+          126,
+          -35.2
+        ],
+        [
+          118,
+          -35.8
+        ],
+        [
+          114.5,
+          -35
+        ],
+        [
+          113.4,
+          -30
+        ],
+        [
+          112.6,
+          -25
+        ],
+        [
+          113.6,
+          -21.6
+        ],
+        [
+          117,
+          -19.6
+        ],
+        [
+          121,
+          -17
+        ],
+        [
+          123,
+          -13
+        ],
+        [
+          123.55,
+          -10.15
+        ]
+      ],
+      "source": "Wikipedia, Baudin expedition to Australia: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Timor",
+      "to": "the north coast",
+      "dates": "1803 – 7 Jul 1803",
+      "end": "1803-07-07",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          123.55,
+          -10.15
+        ],
+        [
+          123.26,
+          -10.2
+        ],
+        [
+          123.55,
+          -10.39
+        ],
+        [
+          126,
+          -11.6
+        ],
+        [
+          128.5,
+          -11.8
+        ],
+        [
+          129.5,
+          -11.5
+        ]
+      ],
+      "source": "Wikipedia, Baudin expedition to Australia: the landfalls and dates; the line between them is drawn by hand",
+      "note": "The article does not say how far east they went; the line stops off the north-west of the Northern Territory"
+    },
+    {
+      "from": "the north coast",
+      "to": "Isle de France (Mauritius)",
+      "dates": "7 Jul – Sep 1803",
+      "start": "1803-07-07",
+      "end": "1803-09",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          129.5,
+          -11.5
+        ],
+        [
+          123,
+          -12.3
+        ],
+        [
+          110,
+          -15
+        ],
+        [
+          90,
+          -18
+        ],
+        [
+          70,
+          -20
+        ],
+        [
+          57.68,
+          -19.91
+        ],
+        [
+          57.43,
+          -20.05
+        ]
+      ],
+      "source": "Wikipedia, Baudin expedition to Australia: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Isle de France (Mauritius)",
+      "to": "France",
+      "dates": "Sep 1803 – 24 Mar 1804",
+      "end": "1804-03-24",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          57.43,
+          -20.05
+        ],
+        [
+          45,
+          -30
+        ],
+        [
+          25,
+          -37
+        ],
+        [
+          15,
+          -34
+        ],
+        [
+          0,
+          -25
+        ],
+        [
+          -15,
+          -5
+        ],
+        [
+          -25,
+          15
+        ],
+        [
+          -25.46,
+          17.07
+        ],
+        [
+          -20,
+          35
+        ],
+        [
+          -10,
+          45
+        ],
+        [
+          -4,
+          47.4
+        ]
+      ],
+      "source": "Wikipedia, Baudin expedition to Australia: the landfalls and dates; the line between them is drawn by hand",
+      "note": "The article names no port; the line ends off the coast of Brittany"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 115.35,
+      "lat": -33.6,
+      "date": "May – Jun 1801",
+      "label": "Geographe Bay: Vasse lost",
+      "source": "Wikipedia, Baudin expedition to Australia",
+      "cite": "baudin-expedition",
+      "text": "Exploring the bay, the expedition lost a longboat and a sailor, the assistant helmsman Timothée Vasse.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "landfall",
+      "lon": 147.3,
+      "lat": -43.2,
+      "date": "13 Jan 1802",
+      "label": "Tasmania: the Palawa",
+      "source": "Wikipedia, Baudin expedition to Australia",
+      "cite": "baudin-expedition",
+      "text": "The French charted the whole east coast and met the Indigenous Tasmanians often and in peace; their studies of them are precious records.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 138.7,
+      "lat": -35.7,
+      "date": "Apr 1802",
+      "label": "Encounter Bay: Flinders",
+      "source": "Wikipedia, Baudin expedition to Australia",
+      "cite": "baudin-expedition",
+      "text": "Flinders told Baudin of the Kangaroo Island and the two gulfs he had found. The two had believed their countries were at war.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "landfall",
+      "lon": 151.22,
+      "lat": -33.86,
+      "date": "late 1802",
+      "label": "Port Jackson",
+      "source": "Wikipedia, Baudin expedition to Australia",
+      "cite": "baudin-expedition",
+      "text": "The colony sold Baudin flour and salt meat. The Naturaliste went home with the specimens; Baudin bought a schooner, the Casuarina, for Freycinet. The expedition also reported on Sydney's defences, and Baudin drew up a plan for taking the colony.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 137.93,
+      "lat": -35.72,
+      "date": "1803",
+      "label": "Kangaroo Island: the rock",
+      "source": "Wikipedia, Baudin expedition to Australia",
+      "cite": "baudin-expedition",
+      "text": "Men of the Géographe carved \"Expédition de découverte par le commendant Baudin sur le Géographe, 1803\" on a rock now kept at Penneshaw.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 129.5,
+      "lat": -11.5,
+      "date": "7 Jul 1803",
+      "label": "The turn for home",
+      "source": "Wikipedia, Baudin expedition to Australia",
+      "cite": "baudin-expedition",
+      "text": "With contrary winds, sickness, and \"the quadrupeds and emus very sick\", it was decided to go home.",
+      "confidence": "inferred"
+    }
+  ]
+}
