@@ -9,7 +9,7 @@
 // A view is a centre, zoom and projection, { lon, lat, zoom, projection }, on a W x H canvas; the
 // projection is one of PROJECTIONS, Mercator when left out.
 
-import { sheetsFor, sheetPlace, bandsAt, roseSheet, WINDOW_DEG, inShadow, territory, cutOut, overlapRule, OVERLAP_RULES, DEFAULT_OVERLAP, WORLD_BAND, TURN as ATLAS_TURN, BANDS as ATLAS_BANDS, ROSE as ATLAS_ROSE, ORIGINS as ATLAS_ORIGINS } from './atlas.mjs';
+import { sheetsFor, sheetPlace, bandsAt, roseSheet, WINDOW_DEG, inShadow, territory, cutOut, overlapRule, OVERLAP_RULES, DEFAULT_OVERLAP, WORLD_BAND, TURN as ATLAS_TURN, BANDS as ATLAS_BANDS, ROSE as ATLAS_ROSE, ORIGINS as ATLAS_ORIGINS, CURATED } from './atlas.mjs';
 import { fill, trace, limn, rhumb, place, letter, geojsonPolygons, geojsonRings } from 'coast-wright';
 import { provider } from 'coastlines/provider';
 import catalogue from 'coastlines/catalogue.json' with { type: 'json' };
@@ -715,8 +715,11 @@ const PLAIN_SPRITES = [
   { id: 'cartouche', kind: 'cartouche', style: 'plain' },
   ...TOWERS.map((t) => ({ id: t.id, kind: 'town', style: t.style ?? 'tower' })),
 ].map((s) => ({ ...s, key: `plain/${s.id}`, pack: 'plain', file: null }));
+// A land figure is drawn only where a chart's set lists it, so one cut but on no set (Dulcert's Africa, south of his
+// sheet) is neither offered, chosen nor fetched: a chip that changes nothing is not shown.
+const LISTED_FIGURES = new Set(CURATED.flatMap((c) => (c.ornaments ?? []).filter((f) => f.kind === 'figure' && f.sprite).map((f) => f.sprite)));
 const spriteList = (manifests) => [
-  ...PACK_NAMES.flatMap((pack) => manifests[pack].sprites.map((s) => ({ ...s, key: `${pack}/${s.id}`, pack, colour: manifests[pack].colour ?? 'source' }))),
+  ...PACK_NAMES.flatMap((pack) => manifests[pack].sprites.filter((s) => s.kind !== 'figure' || LISTED_FIGURES.has(s.id)).map((s) => ({ ...s, key: `${pack}/${s.id}`, pack, colour: manifests[pack].colour ?? 'source' }))),
   ...PLAIN_SPRITES,
 ];
 
@@ -1556,9 +1559,9 @@ function placeSheetBeasts(data, world, sprites, roseDraws, held) {
     // its roses, placed in the sheet's frame, as discs in the beasts' frame; a size is screen px in either
     const rf = sheetFrame(sh), bf = beastFrame(sh);
     const avoid = roseDraws.filter((r) => r.sheetId === sh.id || r.pinned).map((r) => { const [x, y] = bf.project(...(r.pinned ? [r.lon, r.lat] : rf.invert(r.fx, r.fy))); return { x, y, r: r.size / 2 + (r.size > 200 ? 0 : 10) }; });
-    // a chart's own beasts and ships replace the seeded ones only where its set lists any: a set of land figures alone
-    // (Dulcert's) keeps the seeded sea, as a set with no rose keeps the network's roses
-    const atSea = ownSet(world, sh) && sh.ornaments.some((f) => f.kind === 'monster' || f.kind === 'ship');
+    // a chart's own beasts and ships replace the seeded ones where its set lists any, or is empty (a chart that draws
+    // none): a set of land figures alone (Dulcert's) keeps the seeded sea, as a set with no rose keeps the network's roses
+    const atSea = ownSet(world, sh) && (!sh.ornaments.length || sh.ornaments.some((f) => f.kind === 'monster' || f.kind === 'ship'));
     const mine = atSea ? ownBeastsOf(sh, world, sprites, held[sh.id] ?? 0) : placeBeastsOf(sh, world, sprites, avoid, held[sh.id] ?? 0);
     // the page's projection only says where a beast falls and whether it is seen
     const at = (b) => { const [x, y] = data.proj.project(b.lon, b.lat); return { ...b, x, y }; };
