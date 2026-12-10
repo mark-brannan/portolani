@@ -777,3 +777,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261210t220100z
 - The Fukuchani village in the Swahili coast record is drawn speculative though it is a dig, because the card draws evidence that is only archaeological as speculative. Undo: set the Fukuchani event's confidence to conventional ([#445](https://github.com/mark-brannan/portolani/pull/445))
+
+### 20261210t220116z
+- Ibn Battuta at Kilwa and Mogadishu is not repeated as a mark in the Swahili coast record (each text written once); his journey 3, ibn-battuta-3, carries it. Undo: add Ibn Battuta's Kilwa and Mogadishu visits as marks on swahili-coast-trade ([#445](https://github.com/mark-brannan/portolani/pull/445))
