@@ -747,3 +747,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261210t063235z
 - Renders committed in docs/voyages-africa as #419 did, though the batch says voyage PRs touch only data/voyages Undo: drop docs/voyages-africa ([#439](https://github.com/mark-brannan/portolani/pull/439))
+
+### 20261210t071754z
+- Polynesia–South America and Túpac Inca drawn doubted (card default) Kualelo named Kualelo, aka Towereroo Pobasso as an event, not a person record Nanbaree added to flinders-investigator who Three group people: manteno, chincha, polynesia-south-america-voyagers Wallis legs gain ids so Carteret uses sameAs Vancouver line breaks at Johnstone Strait Ui-te-Rangiora when c. 600–650 for menu sort Undo: revert the records or drop the fields ([#440](https://github.com/mark-brannan/portolani/pull/440))
