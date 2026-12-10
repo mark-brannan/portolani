@@ -8182,5 +8182,482 @@
       "lon": -62.0,
       "zoom": 4
     }
+  },
+  "thorfinn-karlsefni": {
+    "name": "Thorfinn Karlsefni",
+    "aka": [
+      "Þorfinnr Karlsefni Þórðarson"
+    ],
+    "bio": "An Icelandic merchant from Skagafjörður, born about 980–985; his byname is usually read as 'makings of a man'. Trading in Greenland, he married Gudrid at Brattahlíð and led the attempt to settle Vinland. Afterwards he and Gudrid went home to Iceland, where their descendants included some of the first Icelandic bishops.",
+    "sources": [
+      "thorfinn-karlsefni",
+      "saga-of-erik-the-red"
+    ],
+    "born": {
+      "date": "c. 980–985",
+      "place": "Iceland",
+      "text": "His father was Thord Horsehead; he was presumably raised at the family estate at Reynistaður in Skagafjörður, where he later lived.",
+      "source": "Thorfinn Karlsefni (Wikipedia)",
+      "cite": "thorfinn-karlsefni"
+    },
+    "view": {
+      "lat": 58.0,
+      "lon": -40.0,
+      "zoom": 3
+    }
+  },
+  "gudrid-thorbjarnardottir": {
+    "name": "Gudrid Thorbjarnardóttir",
+    "aka": [
+      "Guðríðr Þorbjarnardóttir",
+      "Gudrid víðförla, the far-travelled"
+    ],
+    "bio": "Born at Laugarbrekka on Snæfellsnes, she went to Greenland with her father, where her first husbands, Thorir and then Leif's brother Thorstein, died within a few years. With her third, Thorfinn Karlsefni, she led the settlement of Vinland, at her own urging in the Saga of the Greenlanders, and bore their son Snorri there. Back in Iceland she was widowed again, made a pilgrimage to Rome, and ended her life as a nun. Icelanders call her víðförla, the far-travelled.",
+    "sources": [
+      "gudrid-thorbjarnardottir",
+      "saga-of-the-greenlanders",
+      "saga-of-erik-the-red"
+    ],
+    "born": {
+      "lon": -23.65,
+      "lat": 64.77,
+      "date": "possibly c. 980–1019",
+      "place": "Laugarbrekka, Snæfellsnes, Iceland",
+      "label": "Gudrid born at Laugarbrekka",
+      "text": "The daughter of Thorbjorn of Laugarbrekka, himself the son of a freed slave named Vífill. The year is not known.",
+      "source": "Gudrid Thorbjarnardóttir (Wikipedia)",
+      "cite": "gudrid-thorbjarnardottir",
+      "confidence": "inferred"
+    },
+    "view": {
+      "lat": 58.0,
+      "lon": -40.0,
+      "zoom": 3
+    }
+  },
+  "snorri-thorfinnsson": {
+    "name": "Snorri Thorfinnsson",
+    "aka": [
+      "Snorri Þorfinnsson",
+      "Snorri Karlsefnisson"
+    ],
+    "bio": "The son of Thorfinn Karlsefni and Gudrid, born in Vinland and taken home at three: the first child of European descent known to have been born in the Americas outside Greenland. He grew up on the family farm at Glaumbær in Iceland and built a church near it; a grandson and a great-grandson became bishops.",
+    "sources": [
+      "snorri-thorfinnsson",
+      "gudrid-thorbjarnardottir"
+    ],
+    "born": {
+      "date": "between 1004 and 1013",
+      "place": "Vinland",
+      "text": "Born in Vinland; 1005, 1009 and 1012 have all been proposed for the year, and nobody knows where in Vinland it was.",
+      "source": "Snorri Thorfinnsson (Wikipedia)",
+      "cite": "snorri-thorfinnsson"
+    },
+    "death": {
+      "date": "c. 1090",
+      "text": "He died about 1090.",
+      "source": "Snorri Thorfinnsson (Wikipedia)",
+      "cite": "snorri-thorfinnsson"
+    },
+    "view": {
+      "lat": 58.0,
+      "lon": -40.0,
+      "zoom": 3
+    }
+  },
+  "john-cabot": {
+    "name": "John Cabot",
+    "aka": [
+      "Giovanni Caboto"
+    ],
+    "bio": "An Italian navigator, a citizen of Venice from 1476 and probably a trader in the eastern Mediterranean, who moved to England. Under Henry VII's patent he sailed from Bristol in 1497 and reached North America, the first European known to explore its coast since the Norse, and was given a pension of £20 a year. He sailed again in 1498 with five ships, and what became of him is not known.",
+    "sources": [
+      "john-cabot"
+    ],
+    "born": {
+      "date": "c. 1450",
+      "place": "Italy, probably Genoa or Gaeta",
+      "text": "His son Sebastian said he came from Genoa, and the Spanish envoy called him 'another Genoese like Columbus'; Gaeta and Castiglione Chiavarese have both been proposed.",
+      "source": "John Cabot (Wikipedia)",
+      "cite": "john-cabot"
+    },
+    "death": {
+      "date": "c. 1499 or later",
+      "text": "Nobody knows whether he died on the 1498 voyage, came home and died soon after, or stayed in the Americas; Alwyn Ruddock argued that he was back in England in 1500.",
+      "source": "John Cabot (Wikipedia)",
+      "cite": "john-cabot"
+    },
+    "view": {
+      "lat": 49.0,
+      "lon": -30.0,
+      "zoom": 3
+    }
+  },
+  "willem-barentsz": {
+    "name": "Willem Barentsz",
+    "aka": [
+      "William Barents"
+    ],
+    "bio": "A Dutch cartographer and navigator from Terschelling who made three voyages to find a north-east passage to China. The first two reached Novaya Zemlya and the Kara Sea and were turned back by ice; on the third his crew found Bear Island and Spitsbergen, then wintered on Novaya Zemlya, and he died in the boats on the way home. The Barents Sea is named after him.",
+    "sources": [
+      "willem-barentsz"
+    ],
+    "born": {
+      "lon": 5.33,
+      "lat": 53.38,
+      "date": "c. 1550",
+      "place": "Formerum, Terschelling",
+      "label": "Barentsz born on Terschelling, c. 1550",
+      "text": "Born in the village of Formerum on the island of Terschelling. Barentsz is a patronymic, Barent's son, not a surname.",
+      "source": "Willem Barentsz (Wikipedia)",
+      "cite": "willem-barentsz",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 69.0,
+      "lat": 76.95,
+      "date": "20 Jun 1597",
+      "label": "Barentsz died in the boats, 20 June 1597",
+      "text": "\"After he had drunk, he suddenly fell sick, and in a short time died,\" Gerrit de Veer wrote. It was soon after the boats set out, so the skull stands a little way along their course; nobody knows whether he was buried on the island or at sea.",
+      "source": "Willem Barentsz (Wikipedia)",
+      "cite": "willem-barentsz",
+      "confidence": "inferred"
+    },
+    "view": {
+      "lat": 74.0,
+      "lon": 40.0,
+      "zoom": 3
+    }
+  },
+  "jacob-van-heemskerck": {
+    "name": "Jacob van Heemskerck",
+    "bio": "An Amsterdam naval officer who captained one of the two ships of Barentsz's third voyage and shared the winter on Novaya Zemlya. He later fought the Spanish and was killed at his victory at Gibraltar in 1607.",
+    "sources": [
+      "jacob-van-heemskerck",
+      "willem-barentsz"
+    ],
+    "born": {
+      "lon": 4.9,
+      "lat": 52.37,
+      "date": "3 Mar 1567",
+      "place": "Amsterdam",
+      "label": "Heemskerck born in Amsterdam, 1567",
+      "text": "Born in Amsterdam.",
+      "source": "Jacob van Heemskerck (Wikipedia)",
+      "cite": "jacob-van-heemskerck",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "25 Apr 1607",
+      "place": "Gibraltar",
+      "text": "Killed at the Battle of Gibraltar, which he won.",
+      "source": "Jacob van Heemskerck (Wikipedia)",
+      "cite": "jacob-van-heemskerck"
+    },
+    "view": {
+      "lat": 74.0,
+      "lon": 40.0,
+      "zoom": 3
+    }
+  },
+  "henry-hudson": {
+    "name": "Henry Hudson",
+    "bio": "An English navigator who made four voyages for a northern passage to Asia: in 1607 and 1608 for the Muscovy Company, to Spitsbergen and Novaya Zemlya; in 1609 for the Dutch East India Company, up the river now named after him; and in 1610 into Hudson Strait and Hudson Bay, where his crew mutinied and set him adrift. Almost nothing is known of his early life.",
+    "sources": [
+      "henry-hudson"
+    ],
+    "born": {
+      "date": "c. 1565",
+      "place": "possibly London",
+      "text": "His birth year is put between 1560 and 1570, and he may have been born in London.",
+      "source": "Henry Hudson (Wikipedia)",
+      "cite": "henry-hudson"
+    },
+    "death": {
+      "date": "after 23 Jun 1611",
+      "text": "Set adrift in Hudson Bay by the mutineers and never seen again by Europeans. Inuit stories collected by Dorothy Harley Eber tell of an old man with a long white beard and a boy who came in a small wooden boat.",
+      "source": "Henry Hudson (Wikipedia)",
+      "cite": "henry-hudson"
+    },
+    "view": {
+      "lat": 58.0,
+      "lon": -60.0,
+      "zoom": 3
+    }
+  },
+  "john-hudson": {
+    "name": "John Hudson",
+    "bio": "Henry Hudson's son, still a teenager in 1611, who sailed with his father and was set adrift with him in Hudson Bay by the mutineers. Neither was seen by Europeans again.",
+    "sources": [
+      "henry-hudson"
+    ],
+    "death": {
+      "date": "after 1611",
+      "text": "His fate, like his father's, is unknown.",
+      "source": "Henry Hudson (Wikipedia)",
+      "cite": "henry-hudson"
+    },
+    "view": {
+      "lat": 58.0,
+      "lon": -75.0,
+      "zoom": 4
+    }
+  },
+  "semyon-dezhnev": {
+    "name": "Semyon Dezhnev",
+    "aka": [
+      "Semyon Ivanovich Dezhnyov"
+    ],
+    "bio": "A Pomor Russian in Siberian service from 1630, who collected fur tribute in Yakutia, married a Yakut captive, and helped found the fort on the Kolyma. In 1648 he and Fedot Alekseyev sailed round the north-east tip of Asia, eighty years before Bering. He spent the next decade on the Anadyr, collecting tribute and walrus ivory, sold his ivory in Moscow in 1664, and died there in 1672 or 1673. Cape Dezhnev, the easternmost point of Eurasia, is named after him.",
+    "sources": [
+      "semyon-dezhnev"
+    ],
+    "born": {
+      "lon": 46.3,
+      "lat": 60.76,
+      "date": "1605",
+      "place": "possibly Veliky Ustyug",
+      "label": "Dezhnev born, perhaps at Veliky Ustyug",
+      "text": "Born in 1605, possibly in the town of Veliky Ustyug or the village of Pinega.",
+      "source": "Semyon Dezhnev (Wikipedia)",
+      "cite": "semyon-dezhnev",
+      "confidence": "speculative",
+      "alternatives": [
+        {
+          "lon": 43.4,
+          "lat": 64.7,
+          "place": "Pinega",
+          "label": "Or at Pinega",
+          "source": "Semyon Dezhnev (Wikipedia)"
+        }
+      ]
+    },
+    "death": {
+      "date": "late 1672 or 1673",
+      "place": "Moscow",
+      "text": "He escorted a convoy of tribute to Moscow in 1670 and died there.",
+      "source": "Semyon Dezhnev (Wikipedia)",
+      "cite": "semyon-dezhnev"
+    },
+    "view": {
+      "lat": 66.0,
+      "lon": 175.0,
+      "zoom": 3
+    }
+  },
+  "fedot-alekseyev": {
+    "name": "Fedot Alekseyev",
+    "aka": [
+      "Fedot Alekseyevich Popov",
+      "Kholmogorets"
+    ],
+    "bio": "An agent of the Moscow merchant Alexey Usov, from Kholmogory, who went to Siberia in 1639 and organised the 1648 voyage, bringing in Dezhnev as its official leader; he supplied five of the seven boats and most of the men. Separated from Dezhnev by a storm in October 1648, he was not seen again. Later stories of a 'Fedotov' who lived and died on the Kamchatka River may or may not be about him.",
+    "sources": [
+      "fedot-alekseyev-popov",
+      "semyon-dezhnev"
+    ],
+    "death": {
+      "date": "between 1648 and 1654",
+      "text": "His Yakut wife, taken from the Koryaks by Dezhnev in 1653 or 1654, said he died of scurvy, that some of his men were killed by the Koryaks and the rest fled in small boats. His boat was probably wrecked not far south of the Anadyr estuary.",
+      "source": "Fedot Alekseyevich Popov (Wikipedia)",
+      "cite": "fedot-alekseyev-popov"
+    },
+    "view": {
+      "lat": 66.0,
+      "lon": 175.0,
+      "zoom": 3
+    }
+  },
+  "alekseyev-yakut-wife": {
+    "name": "Fedot Alekseyev's Yakut wife",
+    "bio": "A Yakut woman, unnamed in the record, who went with Fedot Alekseyev from the Kolyma in 1648, the one woman known to have been on the voyage. After the storm parted the boats she was with the Koryaks, until Dezhnev took her from them in 1653 or 1654; what is known of Alekseyev's end is what she told him.",
+    "sources": [
+      "semyon-dezhnev",
+      "fedot-alekseyev-popov"
+    ],
+    "view": {
+      "lat": 66.0,
+      "lon": 175.0,
+      "zoom": 3
+    }
+  },
+  "vitus-bering": {
+    "name": "Vitus Bering",
+    "aka": [
+      "Ivan Ivanovich Bering"
+    ],
+    "bio": "A Danish-born officer of the Russian Navy who led the First Kamchatka Expedition of 1728–30, reaching 67°N without seeing America, and then the Great Northern Expedition. On its sea voyage of 1741 he reached Alaska, and he died on the way home on the island now named after him. The Bering Strait and Bering Sea also carry his name, though Dezhnev passed the strait first.",
+    "sources": [
+      "vitus-bering",
+      "great-northern-expedition",
+      "commander-islands"
+    ],
+    "born": {
+      "lon": 9.85,
+      "lat": 55.86,
+      "date": "baptised 5 Aug 1681",
+      "place": "Horsens, Denmark",
+      "label": "Bering born at Horsens, 1681",
+      "text": "Born in the port town of Horsens, the son of a customs inspector and churchwarden, and baptised there on 5 August 1681.",
+      "source": "Vitus Bering (Wikipedia)",
+      "cite": "vitus-bering",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 166.2,
+      "lat": 55.0,
+      "date": "19 Dec 1741",
+      "label": "Bering died on Bering Island, 19 December 1741",
+      "text": "He died on the uninhabited island where the St. Peter was wrecked, one of 29 of the crew who died there. The Great Northern Expedition article gives 8 December, the old-style date. His grave is marked by a modest monument.",
+      "source": "Vitus Bering (Wikipedia); Commander Islands (Wikipedia)",
+      "cite": "vitus-bering",
+      "confidence": "attested",
+      "doubt": "His death was long put down to scurvy, which had certainly afflicted him; that has since been contested."
+    },
+    "view": {
+      "lat": 56.0,
+      "lon": -175.0,
+      "zoom": 3
+    }
+  },
+  "georg-wilhelm-steller": {
+    "name": "Georg Wilhelm Steller",
+    "bio": "A German physician and naturalist who joined the Great Northern Expedition and sailed with Bering in 1741. Ten hours on Kayak Island made him the first naturalist to describe Alaska's plants and animals; wrecked on Bering Island, he nursed the survivors and described the sea otter, the fur seal and the sea cow, extinct within 27 years. He died of a fever at Tyumen on his way back to St Petersburg.",
+    "sources": [
+      "georg-wilhelm-steller",
+      "great-northern-expedition"
+    ],
+    "born": {
+      "lon": 10.42,
+      "lat": 49.5,
+      "date": "10 Mar 1709",
+      "place": "Windsheim, near Nuremberg",
+      "label": "Steller born at Windsheim, 1709",
+      "text": "Born in Windsheim, the son of a Lutheran cantor named Stöhler; he changed his name to Steller to suit Russian pronunciation.",
+      "source": "Georg Wilhelm Steller (Wikipedia)",
+      "cite": "georg-wilhelm-steller",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "14 Nov 1746",
+      "place": "Tyumen",
+      "text": "He died of a fever at Tyumen, on the road back to St Petersburg.",
+      "source": "Georg Wilhelm Steller (Wikipedia)",
+      "cite": "georg-wilhelm-steller"
+    },
+    "view": {
+      "lat": 56.0,
+      "lon": -175.0,
+      "zoom": 3
+    }
+  },
+  "olaudah-equiano": {
+    "name": "Olaudah Equiano",
+    "aka": [
+      "Gustavus Vassa"
+    ],
+    "bio": "Kidnapped as a child, by his own account from an Igbo village in what is now southern Nigeria, and sold to Barbados and Virginia, he was bought by a Royal Navy lieutenant, served through the Seven Years' War, and bought his freedom in 1766. As a free seaman he sailed to the Arctic in 1773. In London he became one of the Sons of Africa, and his autobiography of 1789, The Interesting Narrative, went through nine editions in his lifetime and helped turn Britain against the slave trade.",
+    "sources": [
+      "olaudah-equiano"
+    ],
+    "born": {
+      "lon": 6.9,
+      "lat": 5.85,
+      "date": "c. 1745",
+      "place": "Essaka, thought to be Isseke, Anambra State, Nigeria",
+      "label": "Equiano born at Essaka, by his account",
+      "text": "His memoir says he was born about 1745 in the village of Essaka, and was seized at about eleven with his sister. Essaka is thought to be Isseke; Paul Lovejoy argues for Ikwuano in Abia State.",
+      "source": "Olaudah Equiano (Wikipedia)",
+      "cite": "olaudah-equiano",
+      "confidence": "speculative",
+      "doubt": "Vincent Carretta found him recorded at his baptism as born in Carolina, and again in a 1773 ship's muster, and argues his African childhood was fictionalised; other scholars hold that the evidence supports an African birth.",
+      "alternatives": [
+        {
+          "lon": 7.57,
+          "lat": 5.43,
+          "place": "Ikwuano, Abia State",
+          "label": "Ikwuano, by Lovejoy's reading",
+          "source": "Olaudah Equiano (Wikipedia)"
+        },
+        {
+          "lon": -80.0,
+          "lat": 33.5,
+          "place": "Carolina",
+          "label": "Carolina, by the 1759 baptism register",
+          "source": "Olaudah Equiano (Wikipedia)",
+          "text": "The St Margaret's register records him as 'a Black, born in Carolina, 12 years old'."
+        }
+      ]
+    },
+    "death": {
+      "date": "31 Mar 1797",
+      "place": "London",
+      "text": "He died in Paddington Street, Westminster, and was buried at Whitefield's Tabernacle; the grave is lost.",
+      "source": "Olaudah Equiano (Wikipedia)",
+      "cite": "olaudah-equiano"
+    },
+    "view": {
+      "lat": 70.0,
+      "lon": 10.0,
+      "zoom": 3
+    }
+  },
+  "constantine-phipps": {
+    "name": "Constantine Phipps",
+    "aka": [
+      "Constantine John Phipps, 2nd Baron Mulgrave"
+    ],
+    "bio": "A Royal Navy officer and politician, Joseph Banks's friend from Eton, who had sailed to Newfoundland with Banks in 1766. He volunteered to command the 1773 voyage towards the North Pole, and his book of 1774 gave the first scientific descriptions of the polar bear and the ivory gull. He later sat in Parliament and held political office.",
+    "sources": [
+      "constantine-phipps",
+      "phipps-expedition-1773"
+    ],
+    "born": {
+      "date": "30 May 1744",
+      "text": "The eldest son of the first Baron Mulgrave.",
+      "source": "Constantine Phipps, 2nd Baron Mulgrave (Wikipedia)",
+      "cite": "constantine-phipps"
+    },
+    "death": {
+      "date": "10 Oct 1792",
+      "source": "Constantine Phipps, 2nd Baron Mulgrave (Wikipedia)",
+      "cite": "constantine-phipps"
+    },
+    "view": {
+      "lat": 70.0,
+      "lon": 10.0,
+      "zoom": 3
+    }
+  },
+  "horatio-nelson": {
+    "name": "Horatio Nelson",
+    "bio": "A Norfolk rector's son who joined the Navy in 1771 through his uncle Maurice Suckling, who at his request got him a place on the 1773 Arctic voyage as coxswain of the Carcass's boats. The story of the boy chasing a polar bear across the ice was Lutwidge's, told from 1800. He became one of the most celebrated admirals in history and died at Trafalgar in 1805.",
+    "sources": [
+      "horatio-nelson",
+      "phipps-expedition-1773"
+    ],
+    "born": {
+      "lon": 0.73,
+      "lat": 52.93,
+      "date": "29 Sep 1758",
+      "place": "Burnham Thorpe, Norfolk",
+      "label": "Nelson born at Burnham Thorpe, 1758",
+      "text": "Born at the rectory, the sixth of eleven children of the Reverend Edmund Nelson and Catherine Suckling.",
+      "source": "Horatio Nelson, 1st Viscount Nelson (Wikipedia)",
+      "cite": "horatio-nelson",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "21 Oct 1805",
+      "place": "Trafalgar",
+      "text": "He died at the Battle of Trafalgar.",
+      "source": "Horatio Nelson, 1st Viscount Nelson (Wikipedia)",
+      "cite": "horatio-nelson"
+    },
+    "view": {
+      "lat": 70.0,
+      "lon": 10.0,
+      "zoom": 3
+    }
   }
 }
