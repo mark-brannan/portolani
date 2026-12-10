@@ -4785,5 +4785,296 @@
       "lon": -102,
       "zoom": 4.5
     }
+  },
+  "mateus": {
+    "view": {
+      "lat": 20.0,
+      "lon": 45.0,
+      "zoom": 2
+    },
+    "name": "Mateus",
+    "aka": [
+      "Matthew the Armenian"
+    ],
+    "bio": "An envoy of Armenian origin, also called Matthew the Armenian, sent by the regent Queen Eleni of Ethiopia with a letter and a piece of the True Cross to Manuel I of Portugal and the Pope, seeking allies against the Muslim states. He reached Goa in 1512 and Lisbon in 1514, and came home with the Portuguese embassy, dying in May 1520, before the Portuguese learned what his mission was.",
+    "sources": [
+      "mateus-ambassador"
+    ],
+    "death": {
+      "date": "May 1520",
+      "text": "He died in Ethiopia soon after the embassy landed in April 1520; the article does not say where.",
+      "source": "Mateus (ambassador) (Wikipedia)",
+      "cite": "mateus-ambassador"
+    }
+  },
+  "pietro-rombulo": {
+    "view": {
+      "lat": 38.0,
+      "lon": 20.0,
+      "zoom": 2
+    },
+    "name": "Pietro Rombulo",
+    "bio": "A Sicilian in the service of Zara Yaqob, who had led a mission to India before leading the emperor's 1450 embassy to Pope Nicholas V and Alfonso V of Aragon.",
+    "sources": [
+      "zara-yaqob"
+    ]
+  },
+  "francisco-alvares": {
+    "view": {
+      "lat": 12.0,
+      "lon": 39.0,
+      "zoom": 3
+    },
+    "name": "Francisco Álvares",
+    "bio": "A Portuguese priest of Coimbra, chaplain and almoner to Manuel I, who went with the 1515 embassy to Ethiopia, lived there six years, and wrote the True Relation of the Lands of Prester John, the first detailed account of Axum and Lalibela. He took Lebna Dengel's letter to Pope Clement VII in 1533 and may have died in Rome, about 1540.",
+    "sources": [
+      "francisco-alvares"
+    ]
+  },
+  "leo-africanus": {
+    "view": {
+      "lat": 30.0,
+      "lon": 5.0,
+      "zoom": 2
+    },
+    "name": "Leo Africanus",
+    "aka": [
+      "al-Hasan al-Wazzan",
+      "Yuhanna al-Asad"
+    ],
+    "bio": "Al-Hasan ibn Muhammad al-Wazzan, born in Granada about 1494 and raised in Fez, a diplomat for its sultan, captured by Spanish corsairs in 1518 and given to Pope Leo X, who had him baptised Johannes Leo de Medicis. His Description of Africa, finished in 1526 and printed in 1550, was Europe's standard book on Africa for centuries. Whether he ended his life in Rome or went back to North Africa is not known.",
+    "sources": [
+      "leo-africanus"
+    ],
+    "born": {
+      "lon": -3.6,
+      "lat": 37.18,
+      "date": "c. 1494",
+      "place": "Granada",
+      "label": "Leo Africanus born in Granada, c. 1494",
+      "text": "His year of birth is worked out from the ages he gives himself at events in his book; his family moved to Fez soon after.",
+      "confidence": "inferred",
+      "source": "Leo Africanus (Wikipedia)",
+      "cite": "leo-africanus"
+    }
+  },
+  "pedro-paez": {
+    "view": {
+      "lat": 12.0,
+      "lon": 38.0,
+      "zoom": 4
+    },
+    "name": "Pedro Páez",
+    "bio": "A Spanish Jesuit, born near Madrid in 1564, held captive in Arabia from 1590 to 1596 on his first try for Ethiopia. He reached it in 1603, became the friend of the emperor Susenyos, built churches round Lake Tana, wrote a History of Ethiopia valued for its accuracy, and was the first European to see the source of the Blue Nile, in 1618. He died on 20 May 1622.",
+    "sources": [
+      "pedro-paez"
+    ],
+    "death": {
+      "date": "20 May 1622",
+      "text": "He died in Ethiopia, soon after Susenyos became a Catholic; the article does not say where.",
+      "source": "Pedro Páez (Wikipedia)",
+      "cite": "pedro-paez"
+    }
+  },
+  "james-bruce": {
+    "view": {
+      "lat": 15.0,
+      "lon": 35.0,
+      "zoom": 3
+    },
+    "name": "James Bruce",
+    "bio": "A Scottish laird and traveller, 1730 to 1794, who reached the source of the Blue Nile in 1770 and was the first European to trace it down to the White Nile. London doubted his Travels to Discover the Source of the Nile, published in 1790; it has since been shown substantially accurate. He brought the Book of Enoch back to Europe.",
+    "sources": [
+      "james-bruce"
+    ]
+  },
+  "johann-ludwig-burckhardt": {
+    "view": {
+      "lat": 26.0,
+      "lon": 35.0,
+      "zoom": 3
+    },
+    "name": "Johann Ludwig Burckhardt",
+    "aka": [
+      "Sheikh Ibrahim Ibn Abdallah"
+    ],
+    "bio": "A Swiss traveller, 1784 to 1817, who as Sheikh Ibrahim Ibn Abdallah was the first modern European to see Petra and Abu Simbel, and made the hajj to Mecca. Hired to cross the Sahara to Timbuktu, he died in Cairo still waiting for a caravan, and was buried as a Muslim.",
+    "sources": [
+      "johann-ludwig-burckhardt"
+    ],
+    "death": {
+      "lon": 31.26,
+      "lat": 30.05,
+      "date": "15 October 1817",
+      "place": "Cairo",
+      "label": "Burckhardt dies in Cairo, 1817",
+      "text": "Stricken again with dysentery, he died in Cairo, never having made the journey to the Niger, and was buried as a Muslim under the name he had taken in Arabia.",
+      "confidence": "attested",
+      "source": "Johann Ludwig Burckhardt (Wikipedia)",
+      "cite": "johann-ludwig-burckhardt"
+    }
+  },
+  "james-augustus-grant": {
+    "view": {
+      "lat": -1.0,
+      "lon": 32.0,
+      "zoom": 4
+    },
+    "name": "James Augustus Grant",
+    "bio": "A Scottish officer of the Indian army, 1827 to 1892, who went with Speke in 1860 to the source of the Nile, was laid up at Karagwe for five months, and wrote A Walk across Africa about the life of the people they passed. His botany of the journey was his main work.",
+    "sources": [
+      "james-augustus-grant"
+    ]
+  },
+  "samuel-baker": {
+    "view": {
+      "lat": 2.0,
+      "lon": 31.0,
+      "zoom": 4
+    },
+    "name": "Samuel Baker",
+    "bio": "An English explorer, engineer and big-game hunter, 1821 to 1893, the first European to reach Lake Albert, with Florence, in 1864. From 1869 to 1873 he governed the Equatorial Nile for the Khedive Ismail, against the slave trade.",
+    "sources": [
+      "samuel-baker"
+    ]
+  },
+  "florence-baker": {
+    "view": {
+      "lat": 2.0,
+      "lon": 31.0,
+      "zoom": 4
+    },
+    "name": "Florence Baker",
+    "aka": [
+      "Florence von Sass",
+      "Sass Flóra"
+    ],
+    "bio": "Born in Transylvania in 1841, orphaned in the revolution of 1848, and sold as a slave at Vidin in 1859, where Samuel Baker took her. She went with him up the Nile, held the expedition together at Gondokoro, and was with him at Lake Albert and the Murchison Falls in 1864 and on the Equatoria campaign. They married in London in 1865. She died in Devon in 1916.",
+    "sources": [
+      "florence-baker"
+    ]
+  },
+  "dorugu": {
+    "view": {
+      "lat": 13.0,
+      "lon": 8.0,
+      "zoom": 3
+    },
+    "name": "Dorugu",
+    "aka": [
+      "James Henry Dorugu",
+      "Dyrregu"
+    ],
+    "bio": "A Hausa man, born about 1840 at Dambanas in Kantché, enslaved as a boy, freed by Overweg and taken on by Barth, with whom he crossed the Sahara and went to Europe in 1855. In London he dictated his life and 52 tales to James Frederick Schön for Magana Hausa, the first printed book in Hausa. He went home in 1864 and worked as an interpreter and teacher until his death in 1912.",
+    "sources": [
+      "dorugu"
+    ],
+    "born": {
+      "lon": 8.47,
+      "lat": 13.53,
+      "date": "c. 1840",
+      "place": "Dambanas, Kantché",
+      "label": "Dorugu born at Dambanas, c. 1840",
+      "text": "He was born to a poor farming family in a village of Kantché, in present-day Niger; the mark stands at Kantché.",
+      "confidence": "inferred",
+      "source": "Dorugu (Wikipedia)",
+      "cite": "dorugu"
+    },
+    "death": {
+      "lon": 8.54,
+      "lat": 11.99,
+      "date": "29 November 1912",
+      "place": "Nassarawa, Kano",
+      "label": "Dorugu dies at Nassarawa, 1912",
+      "text": "Isabelle Vischer wrote that 'the old Dorugu' died at Nassarawa that morning and would be buried in the Christian cemetery there. The mark stands at Nassarawa by Kano.",
+      "confidence": "inferred",
+      "source": "Dorugu (Wikipedia)",
+      "cite": "dorugu"
+    }
+  },
+  "abbega": {
+    "view": {
+      "lat": 10.0,
+      "lon": 8.0,
+      "zoom": 3
+    },
+    "name": "Abbega",
+    "aka": [
+      "Frederick Buxton Abbega"
+    ],
+    "bio": "A servant of Overweg whom Barth took on with Dorugu in 1852; he went with them to Europe in 1855, was baptised Frederick Buxton Abbega in 1857, went back to Africa that year with missionaries, and became chief of Lokoja.",
+    "sources": [
+      "dorugu"
+    ]
+  },
+  "dyula": {
+    "view": {
+      "lat": 11.0,
+      "lon": -3.0,
+      "zoom": 3
+    },
+    "name": "The Dyula",
+    "aka": [
+      "Juula",
+      "Wangara"
+    ],
+    "group": true,
+    "bio": "Mande merchants, the Wangara of some sources, whom Mali set near the gold fields in the 14th century and who built a trading diaspora from the Atlantic to the Niger and the forest, keeping a tolerant Islam, the Suwarian tradition, among non-Muslim rulers. Their name is the Mandingo word for merchant.",
+    "sources": [
+      "dyula-people"
+    ]
+  },
+  "almoravids": {
+    "view": {
+      "lat": 25.0,
+      "lon": -7.0,
+      "zoom": 2
+    },
+    "name": "The Almoravids",
+    "aka": [
+      "al-Murabitun"
+    ],
+    "group": true,
+    "bio": "A coalition of Sanhaja Berber nomads of the western Sahara, the Lamtuna, Gudala and Massufa, who under Abdallah ibn Yasin's preaching built an empire from the Senegal to al-Andalus in the 1050s to 1147. Their name comes from the ribat, the house of those bound together in the cause of God.",
+    "sources": [
+      "almoravid-dynasty"
+    ]
+  },
+  "abu-bakr-ibn-umar": {
+    "view": {
+      "lat": 22.0,
+      "lon": -10.0,
+      "zoom": 3
+    },
+    "name": "Abu Bakr ibn Umar",
+    "bio": "A Lamtuna chief, Amir of the Almoravids from 1056, who took the Sous and Aghmat and is credited with founding Marrakesh. He left the north to his cousin Yusuf ibn Tashfin and led the southern Almoravids, whose dealings with Ghana are disputed.",
+    "sources": [
+      "abu-bakr-ibn-umar",
+      "almoravid-dynasty"
+    ],
+    "death": {
+      "lon": -11.4,
+      "lat": 18.5,
+      "date": "November 1087",
+      "place": "Tagant",
+      "label": "Abu Bakr ibn Umar dies in the Tagant, 1087",
+      "text": "He died of an arrow, poisoned by one account, fighting in the Sudan; the mark stands in the Tagant, the region the article names.",
+      "confidence": "inferred",
+      "source": "Almoravid dynasty (Wikipedia)",
+      "cite": "almoravid-dynasty"
+    }
+  },
+  "yusuf-ibn-tashfin": {
+    "view": {
+      "lat": 35.0,
+      "lon": -6.0,
+      "zoom": 3
+    },
+    "name": "Yusuf ibn Tashfin",
+    "bio": "A Sanhaja leader who ruled the northern Almoravids from about 1061 to 1106, co-founded Marrakesh, crossed to al-Andalus at the taifa kings' call, won at Sagrajas in 1086, and annexed the taifas.",
+    "sources": [
+      "yusuf-ibn-tashfin",
+      "almoravid-dynasty"
+    ]
   }
 }

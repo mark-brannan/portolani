@@ -1,0 +1,318 @@
+{
+  "id": "burckhardt",
+  "title": "Johann Ludwig Burckhardt, to Petra, Nubia and Mecca, 1812–1817",
+  "short": "Johann Ludwig Burckhardt",
+  "who": [
+    "johann-ludwig-burckhardt"
+  ],
+  "when": "1812–1817",
+  "summary": "The African Association hired Burckhardt to cross the Sahara from Cairo to Timbuktu and settle the course of the Niger. He spent more than two years in Aleppo as Sheikh Ibrahim Ibn Abdallah, then left early in 1812 and, on the road to Cairo, was the first modern European to see Petra, on 22 August 1812. With no caravan west, he went up the Nile from January 1813 almost to Dongola, found Abu Simbel in March, and on a second trip reached Shendi, then crossed the Red Sea to Jeddah, reached on 18 July 1814, made the hajj and saw Medina. He was back in Cairo on 24 June 1815, and died there on 15 October 1817, still waiting for the Timbuktu caravan. The second Nubian trip and the road out of Arabia are drawn by the usual roads.",
+  "sources": [
+    "johann-ludwig-burckhardt"
+  ],
+  "legs": [
+    {
+      "from": "Aleppo",
+      "to": "Petra",
+      "dates": "early 1812 – 22 August 1812",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Johann Ludwig Burckhardt (Wikipedia): from Aleppo early in 1812 south by Damascus, Ajloun, Amman and Kerak, and to Petra on 22 August 1812",
+      "end": "1812-08-22",
+      "points": [
+        [
+          37.16,
+          36.2
+        ],
+        [
+          36.29,
+          33.51
+        ],
+        [
+          35.75,
+          32.33
+        ],
+        [
+          35.93,
+          31.95
+        ],
+        [
+          35.7,
+          31.18
+        ],
+        [
+          35.44,
+          30.33
+        ]
+      ]
+    },
+    {
+      "from": "Petra",
+      "to": "Cairo",
+      "dates": "August – 4 September 1812",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Johann Ludwig Burckhardt (Wikipedia): across the southern deserts of Transjordan and the Sinai to Cairo on 4 September 1812",
+      "end": "1812-09-04",
+      "points": [
+        [
+          35.44,
+          30.33
+        ],
+        [
+          34.6,
+          30.0
+        ],
+        [
+          33.2,
+          30.0
+        ],
+        [
+          31.24,
+          30.04
+        ]
+      ]
+    },
+    {
+      "from": "Cairo",
+      "to": "near the third cataract",
+      "dates": "January – March 1813",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Johann Ludwig Burckhardt (Wikipedia): from Cairo in January 1813 up the Nile, blocked less than 160 km short of Dongola near the third cataract",
+      "start": "1813-01",
+      "points": [
+        [
+          31.24,
+          30.04
+        ],
+        [
+          31.2,
+          27.2
+        ],
+        [
+          32.64,
+          25.7
+        ],
+        [
+          32.9,
+          24.09
+        ],
+        [
+          31.63,
+          22.34
+        ],
+        [
+          30.8,
+          21.0
+        ],
+        [
+          30.4,
+          20.2
+        ]
+      ]
+    },
+    {
+      "from": "Esna",
+      "to": "Shendi",
+      "dates": "1814",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Johann Ludwig Burckhardt (Wikipedia): a second trip into Nubia as far as Shendi; the road is not given",
+      "points": [
+        [
+          32.55,
+          25.29
+        ],
+        [
+          32.9,
+          24.09
+        ],
+        [
+          33.0,
+          22.0
+        ],
+        [
+          33.9,
+          19.5
+        ],
+        [
+          33.98,
+          18.02
+        ],
+        [
+          33.43,
+          16.69
+        ]
+      ]
+    },
+    {
+      "from": "Shendi",
+      "to": "the Red Sea coast",
+      "dates": "1814",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Johann Ludwig Burckhardt (Wikipedia): from Shendi to the Red Sea; the port is not named, and the line ends at Suakin, the usual one",
+      "doubt": "The article does not name the port he sailed from; Suakin is assumed.",
+      "points": [
+        [
+          33.43,
+          16.69
+        ],
+        [
+          35.0,
+          17.6
+        ],
+        [
+          36.3,
+          18.6
+        ],
+        [
+          37.33,
+          19.11
+        ]
+      ]
+    },
+    {
+      "from": "Suakin",
+      "to": "Jeddah",
+      "dates": "1814 – 18 July 1814",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Johann Ludwig Burckhardt (Wikipedia): across the Red Sea to Jeddah, entered on 18 July 1814",
+      "end": "1814-07-18",
+      "points": [
+        [
+          37.4,
+          19.15
+        ],
+        [
+          38.0,
+          20.0
+        ],
+        [
+          38.7,
+          21.0
+        ],
+        [
+          39.1,
+          21.45
+        ]
+      ]
+    },
+    {
+      "from": "Jeddah",
+      "to": "Medina",
+      "dates": "1814–1815",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Johann Ludwig Burckhardt (Wikipedia): to Mecca for the hajj, then a side trip to Medina; the road between is not given",
+      "points": [
+        [
+          39.17,
+          21.49
+        ],
+        [
+          39.83,
+          21.42
+        ],
+        [
+          39.4,
+          22.6
+        ],
+        [
+          39.3,
+          23.6
+        ],
+        [
+          39.61,
+          24.47
+        ]
+      ]
+    },
+    {
+      "from": "Medina",
+      "to": "Cairo",
+      "dates": "1815 – 24 June 1815",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Johann Ludwig Burckhardt (Wikipedia): out of Arabia to the Sinai and overland to Cairo, 24 June 1815; the line goes by Yanbu, where he saw the plague, and across the gulf, not by a recorded road",
+      "end": "1815-06-24",
+      "doubt": "The article gives no port or crossing between Arabia and the Sinai.",
+      "points": [
+        [
+          39.61,
+          24.47
+        ],
+        [
+          38.06,
+          24.09
+        ],
+        [
+          36.5,
+          26.5
+        ],
+        [
+          35.0,
+          28.0
+        ],
+        [
+          34.0,
+          28.6
+        ],
+        [
+          32.6,
+          29.9
+        ],
+        [
+          31.24,
+          30.04
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": 35.44,
+      "lat": 30.33,
+      "date": "22 August 1812",
+      "label": "Petra, seen by a European",
+      "source": "Johann Ludwig Burckhardt (Wikipedia)",
+      "cite": "johann-ludwig-burckhardt",
+      "text": "Saying he wished to sacrifice a goat at Aaron's tomb, he was led through the Siq and became the first modern European to see Petra; afraid of being taken for a treasure-seeker, he could not stay or take notes.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 31.63,
+      "lat": 22.34,
+      "date": "March 1813",
+      "label": "Abu Simbel, choked with sand",
+      "source": "Johann Ludwig Burckhardt (Wikipedia)",
+      "cite": "johann-ludwig-burckhardt",
+      "text": "He found the Great Temple of Ramesses II buried in sand and could not dig to its entrance; he told Belzoni, who opened it in 1817.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 39.83,
+      "lat": 21.42,
+      "date": "1814",
+      "label": "Mecca, the hajj",
+      "source": "Johann Ludwig Burckhardt (Wikipedia)",
+      "cite": "johann-ludwig-burckhardt",
+      "text": "He spent months in Mecca performing the rites of the hajj, unheard of for a European, and his account of the city guided Burton decades later.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}
