@@ -1,0 +1,111 @@
+{
+  "id": "wang-dayuan",
+  "title": "Wang Dayuan's two voyages, 1328–1339",
+  "short": "Wang Dayuan",
+  "who": ["wang-dayuan"],
+  "when": "1328–1339",
+  "summary": "A traveller from Jiangxi who made two long voyages under the Yuan, a century before Zheng He. On the first, in 1328 to 1333, he sailed the South China Sea, saw the small settlement of Danmaxi (Temasek, now Singapore) about 1330, and went on to what are now Bangladesh, Sri Lanka and India. On the second, in 1334 to 1339, he went as far as East Africa and, the article says, North Africa. His account of 1349, the Dao Yi Zhi Lue, is also the first written account of a visit to Taiwan. The article names the lands he reached, not his ports or his order, so the course here is the usual one between them.",
+  "sources": ["wp-wang-dayuan"],
+  "legs": [
+    {
+      "id": "quanzhou-champa",
+      "from": "Quanzhou",
+      "to": "Champa",
+      "dates": "1328",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Wang Dayuan (Wikipedia): 'During 1328–1333, he sailed along the South China Sea and visited many places in Southeast Asia'",
+      "note": "The article names no port he sailed from; the line starts at Quanzhou, by our choice.",
+      "points": [[118.8,24.72], [118.75,24.5], [117.5,23.3], [115.5,22.2], [113.5,21.2], [111.6,19.0], [110.6,16.5], [109.6,14.5], [109.4,13.75]]
+    },
+    {
+      "id": "champa-temasek",
+      "from": "Champa",
+      "to": "Temasek",
+      "dates": "c. 1330",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Wang Dayuan (Wikipedia): 'Around 1330, Wang visited the island of Singapore'",
+      "points": [[109.4,13.75], [109.4,11.5], [107.5,9.0], [105.5,6], [104.5,2.5], [104.25,1.3], [103.85,1.2]]
+    },
+    {
+      "from": "Temasek",
+      "to": "Bengal",
+      "dates": "c. 1330 – 1333",
+      "start": "1330~",
+      "end": "1333",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Wang Dayuan (Wikipedia): 'He reached as far as South Asia and landed in modern-day Bangladesh, Sri Lanka, and India'",
+      "points": [[103.85,1.2], [103.3,1.3], [102.3,1.9], [101,2.7], [99.9,3.6], [98.8,4.5], [97.5,5.6], [95.5,7.5], [93.0,10.0], [92.0,10.3], [91.5,12.5], [91.5,17], [91.6,21.6]]
+    },
+    {
+      "from": "Bengal",
+      "to": "Sri Lanka",
+      "dates": "c. 1330 – 1333",
+      "start": "1330~",
+      "end": "1333",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Wang Dayuan (Wikipedia): 'landed in modern-day Bangladesh, Sri Lanka, and India'",
+      "points": [[91.6,21.6], [89,20], [86,17], [83,12], [82.1,8.0]]
+    },
+    {
+      "from": "Sri Lanka",
+      "to": "the Malabar coast",
+      "dates": "c. 1330 – 1333",
+      "start": "1330~",
+      "end": "1333",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Wang Dayuan (Wikipedia): 'landed in modern-day Bangladesh, Sri Lanka, and India'",
+      "note": "The article does not say where in India he landed; the line ends on the Malabar coast, off Calicut.",
+      "points": [[82.1,8.0], [81.6,5.8], [80,5.6], [77.5,7.4], [76.2,9.5], [75.6,11.25]]
+    },
+    { "sameAs": "wang-dayuan/quanzhou-champa", "dates": "1334" },
+    { "sameAs": "wang-dayuan/champa-temasek", "dates": "1334" },
+    {
+      "from": "Temasek",
+      "to": "East Africa",
+      "dates": "1334–1339",
+      "start": "1334",
+      "end": "1339",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Wang Dayuan (Wikipedia): 'In 1334–1339 he visited North Africa and East Africa'",
+      "note": "The article names no African port and no way there; the line runs by the Strait of Malacca, the south of India and the Horn to the Somali coast. The North Africa it names is not drawn.",
+      "points": [[103.85,1.2], [102.3,1.9], [100.9,2.7], [99.9,3.6], [98.8,4.5], [97.5,5.6], [95.5,6.3], [88,5.5], [81,5.4], [77,6.8], [70,9], [60,11.4], [52.5,12.1], [51.6,11.0], [50.4,7.5], [48.5,4.5], [45.5,2.0]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": 103.85,
+      "lat": 1.29,
+      "date": "c. 1330",
+      "label": "Danmaxi: an early account of Singapore",
+      "source": "Wang Dayuan (Wikipedia)",
+      "cite": "wp-wang-dayuan",
+      "text": "He found a small settlement, Danmaxi (Temasek), with both Malay and Chinese residents and already a Chinatown. His account is one of the few records of Singapore's early history.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 120.2,
+      "lat": 23.2,
+      "date": "before 1349",
+      "label": "Liuqiu: the first written account of Taiwan",
+      "source": "Wang Dayuan (Wikipedia)",
+      "cite": "wp-wang-dayuan",
+      "text": "From Penghu, where he found many Chinese, he could see a mountain on the land he called Liuqiu, and climbed it. He found no Chinese settlers there, and wrote of its great trees, its fertile fields, its people who used rafts rather than boats, and their trade in gold, sulphur and deer hide for pearls, agate and pottery.",
+      "confidence": "inferred"
+    }
+  ],
+  "kind": "voyage"
+}
