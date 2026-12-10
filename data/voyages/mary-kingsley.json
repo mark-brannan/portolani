@@ -1,0 +1,24 @@
+{
+  "id": "mary-kingsley",
+  "title": "Mary Kingsley up the Ogowe and Mount Cameroon, 1895",
+  "short": "mary-kingsley",
+  "who": ["mary-kingsley"],
+  "when": "1895",
+  "summary": "On her second journey to West Africa, collecting specimens for the British Museum and recording religious practice, an Englishwoman of 32 travelling without a husband went up the Ogowe, walked through Fang country to the Rembwe, and climbed Mount Cameroon by a route no European had tried. Local people were her porters and guides and taught her how to live in the forest. Travels in West Africa (1897) made her famous.",
+  "sources": ["mary-kingsley", "kingsley-travels-west-africa"],
+  "legs": [
+    {"dates": "May 1895", "start": "1895-05-20", "mode": "sea", "line": "spline", "confidence": "inferred", "points": [[9.35, 0.42], [9.2, 0.25], [9, -0.2], [8.85, -0.5], [8.9, -0.68]], "source": "Kingsley, Travels in West Africa: 'On the 20th of May I reached Gaboon, now called Libreville ... I was allowed a passage on a small steamer then running from Gaboon to the Ogowe River'", "note": "Down the coast to the Ogowe's mouth", "from": "Libreville", "to": "the Ogowe mouth"},
+    {"dates": "1895", "mode": "land", "line": "spline", "confidence": "attested", "points": [[9.05, -0.7], [9.6, -0.8], [10.23, -0.7], [10.5, -0.45], [10.73, -0.2]], "source": "Kingsley, Travels in West Africa: chapters The Ogowe, The Rapids of the Ogowe, Lembarene; she stayed at Kangwe with Mme Jacot and at Talagouga", "note": "Up the Ogowe by steamer to Lembarene and on to Talagouga", "from": "the Ogowe mouth", "to": "Talagouga"},
+    {"dates": "1895", "mode": "land", "line": "spline", "confidence": "attested", "points": [[10.73, -0.2], [10.5, -0.45], [10.23, -0.68]], "source": "Kingsley, Travels in West Africa: 'it was dark when we reached Lembarene, too dark to go round to Kangwe; and next morning ... I went round to Kangwe'", "from": "Talagouga", "to": "Kangwe"},
+    {"dates": "1895", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[10.23, -0.68], [10.1, -0.45], [10.15, -0.2], [10.25, 0.05], [10.1, 0.2], [9.9, 0.3]], "source": "Kingsley, Travels in West Africa: chapters On the Way from Kangwe to Lake Ncovi, From Ncovi to Esoon, From Esoon to Agonjo; a road leaving Esoon W.N.W. struck the Rembwe by N'dorko", "note": "Lake Ncovi, Esoon and Agonjo are not on modern maps; the line is a broad brush from Kangwe to the Rembwe", "from": "Kangwe", "to": "the Rembwe"},
+    {"dates": "1895", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[9.9, 0.3], [9.7, 0.35], [9.5, 0.45]], "source": "Kingsley, Travels in West Africa: chapter Down the Rembwe", "note": "The Rembwe runs into the Gaboon estuary", "from": "the Rembwe", "to": "Libreville"},
+    {"dates": "Aug 1895", "start": "1895-08", "mode": "sea", "line": "spline", "confidence": "conventional", "points": [[9.35, 0.42], [9.1, 0.65], [9.25, 0.9]], "source": "Wikipedia, Mary Kingsley: in August she visited Corisco Island", "from": "Libreville", "to": "Corisco"},
+    {"dates": "Aug – Sep 1895", "end": "1895-09-20", "mode": "sea", "line": "spline", "confidence": "conventional", "points": [[9.25, 0.9], [9, 1.8], [8.9, 3], [9.1, 3.9], [9.2, 3.98]], "source": "Kingsley, Travels in West Africa: after a few days in Cameroon River she went round to Victoria, Ambas Bay", "note": "Up the coast, a broad brush", "from": "Corisco", "to": "Victoria"},
+    {"dates": "20 – 26 Sep 1895", "start": "1895-09-20", "end": "1895-09-26", "mode": "land", "line": "spline", "confidence": "attested", "points": [[9.21, 4.02], [9.24, 4.15], [9.24, 4.16], [9.2, 4.2], [9.17, 4.2]], "source": "Kingsley, Travels in West Africa: 'September 20th, 1895.--Left Victoria at 7.30'; by Buea and the great S.E. face to the summit cairn", "from": "Victoria", "to": "Mount Cameroon"},
+    {"dates": "26 – 28 Sep 1895", "start": "1895-09-26", "end": "1895-09-28", "mode": "land", "line": "spline", "confidence": "attested", "points": [[9.17, 4.2], [9.2, 4.2], [9.24, 4.16], [9.21, 4.02]], "source": "Kingsley, Travels in West Africa: 'September 28th.--Down to Victoria in one day'", "from": "Mount Cameroon", "to": "Victoria"}
+  ],
+  "events": [
+    {"kind": "event", "lon": 9.17, "lat": 4.2, "date": "26 Sep 1895", "label": "Mount Cameroon: a card on the cairn", "source": "Kingsley, Travels in West Africa", "cite": "kingsley-travels-west-africa", "text": "She reached the summit cairn in a hurricane and fog, with 'not a ten yards' view'. German officers had been there before her and left bottles; she added a few rocks and her card, 'merely as a civility to Mungo'."},
+    {"kind": "event", "lon": 10.23, "lat": -0.68, "date": "1895", "label": "Kangwe, on the Ogowe", "source": "Wikipedia, Mary Kingsley", "cite": "mary-kingsley", "text": "Up the Ogowe she collected fishes unknown to Western science; three were later named after her."}
+  ]
+}

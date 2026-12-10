@@ -1,0 +1,18 @@
+{
+  "id": "freya-stark",
+  "title": "Freya Stark to the Valleys of the Assassins and the Hadhramaut, 1930–1934",
+  "short": "freya-stark",
+  "who": ["freya-stark"],
+  "when": "1930–1934",
+  "summary": "Living in Baghdad, a British-Italian writer in her late thirties made three dangerous treks into the wilderness of western Iran, where Westerners were unknown, and found the long-fabled Valleys of the Assassins, round Alamut, the old Ismaili stronghold; the Royal Geographical Society gave her its Back Award in 1933, and the book came out in 1934. Then she sailed down the Red Sea to Aden to follow the frankincense road into the Hadhramaut, aiming for Shabwa, said to have been the Queen of Sheba's capital. Measles and dysentery stopped her short, and she was flown out to hospital in Aden.",
+  "sources": ["freya-stark", "alamut-region"],
+  "legs": [
+    {"dates": "1930 – 1931", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[44.4, 33.34], [45.5, 34], [47.07, 34.31], [48.51, 34.8], [50, 36.27], [50.4, 36.4], [50.58, 36.44]], "source": "Wikipedia, Freya Stark: by 1931 she had completed three treks into western Iran and located the Valleys of the Assassins; Wikipedia, Alamut (region): the Assassins' headquarters from 1090", "note": "Her three treks are drawn as one road from Baghdad by Kermanshah, Hamadan and Qazvin to Alamut; the towns are a guess, not hers", "from": "Baghdad", "to": "Alamut"},
+    {"dates": "1934", "mode": "sea", "line": "rhumb", "confidence": "conventional", "points": [[32.57, 29.9], [32.75, 29.4], [33.3, 28.4], [34, 27.4], [35.5, 25.5], [38, 21], [40.5, 17], [42.5, 14.5], [43.3, 12.7], [44, 12.5], [44.95, 12.75]], "source": "Wikipedia, Freya Stark: in 1934 she sailed down the Red Sea to Aden", "note": "From Suez, the usual way", "from": "Suez", "to": "Aden"},
+    {"dates": "1934", "mode": "sea", "line": "rhumb", "confidence": "conventional", "points": [[44.95, 12.75], [46.5, 13.2], [48, 13.8], [48.5, 13.8], [49, 14.1], [49.15, 14.4]], "source": "Wikipedia, Freya Stark: from Aden into the Hadhramaut, the hinterland of southern Arabia", "note": "By sea to Mukalla, the usual landing for the Hadhramaut; the source does not name it", "from": "Aden", "to": "Mukalla"},
+    {"dates": "1934", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[49.12, 14.54], [48.9, 15], [48.7, 15.6], [48.63, 15.93]], "source": "Wikipedia, Freya Stark: she hoped to trace the frankincense route of the Hadhramaut; she travelled extensively but never reached Shabwa", "note": "Up into the Wadi Hadhramaut by Shibam; the places are a guess at her road, which the source does not give", "from": "Mukalla", "to": "the Wadi Hadhramaut"}
+  ],
+  "events": [
+    {"kind": "event", "lon": 47.01, "lat": 15.37, "date": "1934", "label": "Shabwa, never reached", "source": "Wikipedia, Freya Stark", "cite": "freya-stark", "text": "Her goal was the ancient city of Shabwa, rumoured to have been the capital of the Queen of Sheba. She caught measles from a child in a harem, and dysentery, and was flown out to a British hospital in Aden before she got there."}
+  ]
+}

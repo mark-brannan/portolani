@@ -1,0 +1,17 @@
+{
+  "id": "gertrude-bell",
+  "title": "Gertrude Bell's journey to Ha'il, 1913–1914",
+  "short": "gertrude-bell",
+  "who": ["gertrude-bell"],
+  "when": "1913–1914",
+  "summary": "Her last and hardest Arabian journey: about 1,800 miles from Damascus to Ha'il, seat of the Rashidi emirs, back up across the peninsula to Baghdad, and home to Damascus. She was only the second foreign woman to reach Ha'il, after Lady Anne Blunt, and was held there eleven days. Her notes, maps and photographs of these years, and the contacts she made, carried her into British policy in the war and into the making of Iraq.",
+  "sources": ["gertrude-bell", "hail"],
+  "legs": [
+    {"dates": "1913 – 1914", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[36.29, 33.51], [36.6, 32.4], [37.3, 31.2], [38.6, 29.9], [40.2, 28.6], [41.69, 27.52]], "source": "Wikipedia, Gertrude Bell: in 1913 she travelled from Damascus to Ha'il; Wikipedia, Ha'il: Gertrude Bell (1914) among the travellers to the Rashidi emirs", "note": "Her desert track is not given in the sources; it is a broad brush", "from": "Damascus", "to": "Ha'il"},
+    {"dates": "1914", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[41.69, 27.52], [42.5, 29], [43.5, 31], [44.3, 32], [44.4, 33.34]], "source": "Wikipedia, Gertrude Bell: back up across the Arabian peninsula to Baghdad, where she met the Naqib, Abd al-Rahman al-Gillani", "note": "A broad brush", "from": "Ha'il", "to": "Baghdad"},
+    {"dates": "1914", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[44.4, 33.34], [43, 33.6], [41, 34.4], [38.27, 34.56], [36.29, 33.51]], "source": "Wikipedia, Gertrude Bell: and from Baghdad back to Damascus", "note": "Drawn by Palmyra, a broad brush", "from": "Baghdad", "to": "Damascus"}
+  ],
+  "events": [
+    {"kind": "event", "lon": 41.69, "lat": 27.52, "date": "1914", "label": "Ha'il: eleven days a prisoner", "source": "Wikipedia, Gertrude Bell; Wikipedia, Ha'il", "cite": "gertrude-bell", "text": "The Rashidi house had been torn by war with Ibn Saud and by its own murders; the emir was sixteen. She was held in the city eleven days before she was let go, and wrote afterwards that 'In Hayil, murder is like the spilling of milk.'"}
+  ]
+}
