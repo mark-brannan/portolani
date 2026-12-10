@@ -765,3 +765,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261210t194537z
 - Hudson drawn by his 1610-11 voyage only; Barentsz by the third voyage only; Bering by the St. Peter only, Chirikov in the summary Karlsefni follows the Saga of Erik the Red's geography: Straumfjord at Sop's Arm (Kristjansson), Hop at Cape Breton (Storm, Fischer), each with a doubt naming the rivals Cabot's landfall drawn at Cape Breton by Day's letter, Cape Bonavista named in the doubt Deaths after a voyage in the bios, not drawn, as #450; Kolyma and Anadyr drawn as land legs; Dezhnev's dates in new style New source saga-of-erik-the-red beside the existing eiriks-saga-rauda; minor crew without people records; Alekseyev's wife a record named by description; index placements as listed in the PR body ([#451](https://github.com/mark-brannan/portolani/pull/451))
+
+### 20261210t212803z
+- Scope: the age of discovery onward is read as people active from about 1400; the first half (#453) takes the ancient and medieval ones Miguel Chijiwa and Martinho Hara share one picture, the 1586 leaflet of the four envoys A PD tag with no author and no date is left out and listed, not taken as read ([#454](https://github.com/mark-brannan/portolani/pull/454))
