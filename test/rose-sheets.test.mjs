@@ -251,7 +251,7 @@ test('the first page holds the Catalan Atlas rose where its lines meet, and its 
   for (const f of figures) assert.ok(f.tile.title && f.hit.length === 4, `${f.tile.title} at ${f.x}, ${f.y}`);
   // every ornament drawn opens a tile that says something: the roses and the hills that are no named peak too
   const more = [...scene.roseDraws, ...(scene.mountains ?? []).filter((m) => !m.peak)].filter((f) => f.x >= 0 && f.x <= W && f.y >= 0 && f.y <= H);
-  assert.ok(figures.some((m) => m.tile.title === 'A compass rose' && Math.abs(m.x - rose.x) < 1e-6), 'the rose is a mark');
+  assert.ok(figures.some((m) => m.tile.title === FIGURE_COPY.rose.title && Math.abs(m.x - rose.x) < 1e-6), 'the rose is a mark');
   for (const f of more) assert.ok(figures.some((m) => Math.abs(m.x - f.x) < 1e-6), `the ornament at ${f.x}, ${f.y} is a mark`);
   for (const f of figures) assert.ok(f.tile.text && f.tile.learn?.url.startsWith('learn/'), `${f.tile.title} has its paragraph and its Learn page`);
   for (const copy of Object.values(FIGURE_COPY)) assert.ok(existsSync(new URL(`../docs/${copy.learn.url.replace('.html', '.md')}`, import.meta.url)), `${copy.learn.url} has a page`);

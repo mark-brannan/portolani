@@ -3173,7 +3173,7 @@ export const FIGURE_COPY = {
   rose: { title: 'A compass rose', learn: LEARN.roses,
     text: 'A rose stands where the chart\'s lines meet and names their directions: the 16 winds of the mariner\'s compass, 32 from about 1450. The Catalan Atlas of 1375 was the first chart to draw one.' },
   mountain: { title: 'Hills', learn: LEARN.charts, text: 'A portolan chart is about the coast and leaves the inland nearly blank. Where its maker drew hills they say that high ground is there, and are no survey of it.' },
-  cartouche: { title: 'The cartouche', learn: LEARN.makers, text: 'A cartouche is a decorated frame for a chart\'s title. This one names the sea or the land in view.' },
+  cartouche: { title: 'The cartouche', learn: LEARN.makers, text: 'A cartouche is a decorated frame for a chart\'s title. This one holds the map\'s title.' },
   scale: { title: 'The scale bar', learn: LEARN.charts, text: 'A portolan chart carries a linear scale bar, on the old charts marked in portolan miles. This one measures the view in the unit written beside it.' },
 };
 export function figureTile(s, kind = s.kind) {
