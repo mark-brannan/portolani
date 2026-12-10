@@ -1,0 +1,33 @@
+{
+  "id": "sumer-dilmun-meluhha",
+  "title": "The Gulf trade of Sumer: Ur, Dilmun, Magan and Meluhha, c. 2300 BC",
+  "short": "Sumer–Dilmun–Meluhha",
+  "who": ["gulf-traders"],
+  "when": "c. 2300–2000 BC",
+  "summary": "The Sumerian cities of southern Mesopotamia traded by sea down the Persian Gulf. Their texts name three partners: Dilmun, centred on Bahrain, which sold copper and handed on goods from further off; Magan, in what is now Oman and the United Arab Emirates, the copper land; and Meluhha, which most scholars place in the Indus Valley, the source of carnelian, gold dust and lapis lazuli. King Sargon of Akkad boasted that ships from all three lay in his harbours. Where Meluhha lay is still argued, and the sea ways are not recorded, so the lines are the usual ones.",
+  "sources": ["wp-dilmun", "wp-magan", "wp-meluhha", "wp-ur", "wp-qalat-al-bahrain", "wp-sumer"],
+  "legs": [
+    { "from": "Ur", "to": "the Gulf", "dates": "c. 2300–2000 BC", "mode": "land", "line": "spline",
+      "confidence": "conventional", "source": "Ur (Wikipedia): the city stood near the mouth of the Euphrates, and the coastline has since shifted",
+      "note": "In the Bronze Age Ur lay close to the head of the Gulf, which has since moved far to the south-east. The line runs from the ruins to today's shore.",
+      "points": [[46.1,30.96], [46.9,30.6], [47.8,30.2], [48.5,29.9]] },
+    { "from": "the Gulf", "to": "Dilmun (Bahrain)", "dates": "c. 2300–2000 BC", "mode": "sea", "line": "spline",
+      "confidence": "conventional", "source": "the sea way is not recorded; shown down the middle of the Gulf to Bahrain, where Dilmun lay",
+      "points": [[48.5,29.9], [48.9,29.3], [49.6,28.3], [50.2,27.2], [50.5,26.45]] },
+    { "from": "Dilmun (Bahrain)", "to": "Magan", "dates": "c. 2300–2000 BC", "mode": "sea", "line": "spline",
+      "confidence": "conventional", "source": "the sea way is not recorded; shown east along the Gulf, through the Strait of Hormuz and down the coast of Oman",
+      "note": "No port of Magan is named in the sources the page draws on; the end stands on the coast of Oman, one place in the region the texts call Magan.",
+      "points": [[50.5,26.45], [51.6,26.7], [53.3,26.2], [55.0,26.1], [56.4,26.65], [57.1,25.6], [56.9,24.6]] },
+    { "from": "Magan", "to": "Meluhha", "dates": "c. 2300–2000 BC", "mode": "sea", "line": "spline",
+      "confidence": "speculative", "source": "the sea way is not recorded; shown along the coast of Makran to the Indus coast, one reading of Meluhha",
+      "doubt": "Where Meluhha lay is an open question; most scholars associate it with the Indus Valley civilisation, and the line ends on the Sindh coast on that reading.",
+      "points": [[56.9,24.6], [58.4,25.2], [61,24.9], [64,24.9], [66.7,24.6]] }
+  ],
+  "events": [
+    { "kind": "event", "lon": 46.1, "lat": 30.96, "date": "c. 2300–2000 BC", "label": "Merchants of Ur load for Dilmun", "source": "Dilmun (Wikipedia)", "cite": "wp-dilmun", "confidence": "inferred", "text": "Texts from Ur say the city sent wool and crops to Dilmun, and that its merchants came home with abundant profits in copper, wood, perfumes and pearls. The Dilmun article gives no date for these texts, so the span is that of the voyage as a whole." },
+    { "kind": "landfall", "lon": 50.521, "lat": 26.233, "date": "c. 2300 BC", "label": "Dilmun, the trading station of the Gulf", "source": "Dilmun (Wikipedia)", "cite": "wp-dilmun", "confidence": "inferred", "text": "Dilmun was a trade partner, a source of copper and a trading entrepôt. One of the earliest inscriptions that names it, of King Ur-Nanshe of Lagash, about 2300 BC, says: the ships of Dilmun brought him wood as tribute from foreign lands. Qal'at al-Bahrain, on the north shore of Bahrain, was once its capital; the mark stands there. Scholars hold that Dilmun took in Bahrain, Failaka Island and the nearby coast of Eastern Arabia." },
+    { "kind": "landfall", "lon": 56.75, "lat": 24.4, "date": "c. 2300 BC", "label": "Magan, the copper land", "source": "Magan (civilization) (Wikipedia)", "cite": "wp-magan", "confidence": "inferred", "text": "Magan is named in Sumerian texts of around 2300 BC, and was a source of copper and diorite for Mesopotamia. Modern evidence places it in Oman and the United Arab Emirates; the mark stands on the Omani coast, one place within that region. Magan was famed for its shipbuilding, and one of its ships could carry about 20 tons of cargo." },
+    { "kind": "landfall", "lon": 66.9, "lat": 24.75, "date": "c. 2300 BC", "label": "Meluhha, probably the Indus", "source": "Meluhha (Wikipedia)", "cite": "wp-meluhha", "confidence": "speculative", "doubt": "Whether Meluhha was the Indus Valley civilisation is an open question, though most scholars say it was; no port is named, and the mark stands on the Sindh coast.", "text": "Sargon of Akkad, who reigned about 2334–2279 BC, wrote of ships from Meluhha, Magan and Dilmun at his quays. Gudea of Lagash, in the 21st century BC, tells of Meluhhans who came to Sumer to sell gold dust and carnelian, and of lapis lazuli and carnelian he got from Meluhha." },
+    { "kind": "event", "lon": 50.521, "lat": 26.233, "date": "c. 2000 BC", "label": "The Indus trade passes through Dilmun", "source": "Meluhha (Wikipedia)", "cite": "wp-sumer", "confidence": "inferred", "text": "Direct trade with Meluhha seems to have lessened in the Ur III period and to have been taken over by trade with Dilmun, which may match the end of the cities of the Indus Valley about then. Only a thin record of the trade has been found in Mesopotamia itself: a few Indus seals at Ur, Babylon and Kish." }
+  ]
+}
