@@ -270,6 +270,8 @@ test('the hub of each bare chart is a point of interest saying it drew no rose; 
     assert.equal(mark?.tile.title, `${chart}: no rose`, `${src}: the hub carries the tile`);
     seen.push(src);
     assert.ok(mark.tile.drawn && mark.tile.real, `${src}: the tile says what was drawn and what was there`);
+    const roseThere = scene.roseDraws.some((r) => Math.abs(r.lon - hub.lon) < 1e-9 && Math.abs(r.lat - hub.lat) < 1e-9);
+    assert.equal(/lent from a later chart/.test(mark.tile.real), roseThere, `${src}: the tile speaks of a lent rose only where one stands`);
     assert.equal(pickMark([mark], [x + 20, y - 20], 10), mark, 'a click on the hub opens it');
     const off = (await createScene(env, { view, scale: 'off', historical: false })).scene;
     assert.equal(off.bareHubs.length, 0, `${src}: no bare hub with historical accuracy off`);

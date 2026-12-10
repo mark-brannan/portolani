@@ -1501,9 +1501,6 @@ function placeSheetRoses(data, world, { bigSizePx, smallSize, roses }) {
     const onLand = sites.filter((q, i) => clear(q.lon, q.lat, i ? capSmall(smallSize) : big.sizePx)).length < SHEET_SEA_SITES;
     // what is kept is decided in the frame; the page's projection only says where it falls and whether it is seen
     const put = (sprite, n) => { held[sh.id] = (held[sh.id] ?? 0) + 1; if (shows(data.proj, n.lon, n.lat)) { const [fx, fy] = fp.project(n.lon, n.lat); roseDraws.push({ sprite, ...at(n), lon: n.lon, lat: n.lat, fx, fy, size: sprite.sizePx, sheet: sh.name, sheetId: sh.id, band: sh.inked }); } };
-    // a bare chart (atlas.mjs) drew only the point where its lines meet: the hub is a point of interest saying so, and
-    // whatever rose stands there is lent from a later chart
-    if (sh.bare && world.historical !== false && !inShadow(sh, c.lon, c.lat)) bareHubs.push({ lon: c.lon, lat: c.lat, source: sh.source });
     // a rose is the hub of the lines drawn, so a chart's own roses replace the network's only where its set lists
     // them; a set with no rose (de la Cosa's, whose ring is not yet read) keeps the roses of the network it draws
     if (ownSet(world, sh) && ownFigures(sh, 'rose').length) {
@@ -1514,7 +1511,11 @@ function placeSheetRoses(data, world, { bigSizePx, smallSize, roses }) {
     // a smaller kept sheet's ground is its own: no rose of this sheet is placed there
     const clear2 = (lon, lat, size, land) => !inShadow(sh, lon, lat) && clear(lon, lat, size, land);
     const quota = roseQuota(sh);
-    if (quota > 0 && clear2(c.lon, c.lat, big.sizePx, onLand)) put(big, c);
+    const lent = quota > 0 && clear2(c.lon, c.lat, big.sizePx, onLand);
+    if (lent) put(big, c);
+    // a bare chart (atlas.mjs) drew only the point where its lines meet: the hub is a point of interest saying so, rose
+    // or none, and where a rose stands on it its tile says the rose is lent from a later chart
+    if (sh.bare && world.historical !== false && !inShadow(sh, c.lon, c.lat)) bareHubs.push({ lon: c.lon, lat: c.lat, source: sh.source, lent });
     let n = 0;
     for (const i of SHEET_NODE_ORDER) {
       const node = c.nodes[i], sprite = ring[n % ring.length];
@@ -3156,8 +3157,8 @@ function boxHit(at, hw, hh, tile, proj, rect) {
 }
 // The bare hubs a scene drew (a sheet whose chart has no rose, drawn with its lines meeting at a point), held to the
 // earth: { at: [lon, lat], tile }. Nothing is drawn on one; a click on the hub opens the tile that says why.
-export const drawnHubs = (scene) => (scene.bareHubs ?? []).map((h) => ({ at: [h.lon, h.lat], tile: hubTile(h.source) }));
-export const hubTile = (source) => ({ note: true, title: `${chartName(source)}: no rose`, drawn: 'Only the point where the lines meet.', real: 'No chart before the Catalan Atlas of 1375 is known to carry a compass rose; the chartmaker marked only the point where the lines meet. A rose drawn here is lent from a later chart.' });
+export const drawnHubs = (scene) => (scene.bareHubs ?? []).map((h) => ({ at: [h.lon, h.lat], tile: hubTile(h.source, h.lent) }));
+export const hubTile = (source, lent) => ({ note: true, title: `${chartName(source)}: no rose`, drawn: 'Only the point where the lines meet.', real: 'No chart before the Catalan Atlas of 1375 is known to carry a compass rose; the chartmaker marked only the point where the lines meet.' + (lent ? ' The rose drawn here is lent from a later chart.' : '') });
 const HUB_HIT = 48; // half the side of a bare hub's hit box, canvas px: as big as a small rose
 // The hubs' marks to hit in `proj`'s px: a box on the hub (`hit`), as a pickMark mark { x, y, h, hit, area, tile }
 export const hubHits = (drawn, proj, rect) => drawn.flatMap(({ at, tile }) => boxHit(at, HUB_HIT, HUB_HIT, tile, proj, rect));
