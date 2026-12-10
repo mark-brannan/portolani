@@ -1,0 +1,341 @@
+{
+  "id": "almoravid",
+  "kind": "migration",
+  "title": "The Almoravids, north to al-Andalus and south to Ghana, c. 1040–1147",
+  "short": "Almoravids",
+  "who": [
+    "almoravids",
+    "abu-bakr-ibn-umar",
+    "yusuf-ibn-tashfin"
+  ],
+  "when": "c. 1040–1147",
+  "summary": "A movement of Sanhaja Berber nomads of the western Sahara, the Lamtuna, Gudala and Massufa, under the preaching of Abdallah ibn Yasin. In 1054 or 1055 they took Sijilmasa and Awdaghust, the two ends of the western caravan road; by 1058 Aghmat, and about 1070 Abu Bakr ibn Umar founded Marrakesh, the date being given anywhere from 1062 to 1078. Abu Bakr went back to the desert and Yusuf ibn Tashfin took the north: Ceuta in 1083, al-Andalus in 1086, Sagrajas on 23 October 1086, Valencia in 1102. In the south, Arab tradition has Abu Bakr conquer Ghana about 1076–77; Conrad, Fisher and Masonen argue no conquest happened, and the archaeology does not show one. The Almohads took Marrakesh in 1147.",
+  "sources": [
+    "almoravid-dynasty",
+    "abu-bakr-ibn-umar",
+    "yusuf-ibn-tashfin"
+  ],
+  "legs": [
+    {
+      "from": "the Adrar",
+      "to": "Sijilmasa",
+      "dates": "1054–1055",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Almoravid dynasty (Wikipedia): from the Sanhaja lands between the Senegal and the Draa north to Sijilmasa, taken in 1054 or 1055; the track is the usual picture",
+      "reach": [
+        0,
+        0.3
+      ],
+      "heads": "end",
+      "points": [
+        [
+          -12.5,
+          20.5
+        ],
+        [
+          -10.5,
+          24.0
+        ],
+        [
+          -8.0,
+          27.5
+        ],
+        [
+          -5.5,
+          30.0
+        ],
+        [
+          -4.27,
+          31.28
+        ]
+      ]
+    },
+    {
+      "from": "Sijilmasa",
+      "to": "Awdaghust",
+      "dates": "1054–1055",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Almoravid dynasty (Wikipedia): from Sijilmasa the army turned south and took Awdaghust the same year",
+      "reach": [
+        0.3,
+        0.45
+      ],
+      "heads": "end",
+      "points": [
+        [
+          -4.27,
+          31.28
+        ],
+        [
+          -6.0,
+          27.0
+        ],
+        [
+          -8.5,
+          22.0
+        ],
+        [
+          -10.4,
+          17.4
+        ]
+      ]
+    },
+    {
+      "from": "Sijilmasa",
+      "to": "Marrakesh",
+      "dates": "1056 – c. 1070",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Almoravid dynasty (Wikipedia): Taroudant and the Sous by 1056, across the High Atlas to Aghmat in 1058, and Marrakesh founded about 1070",
+      "reach": [
+        0.3,
+        0.5
+      ],
+      "heads": "end",
+      "points": [
+        [
+          -4.27,
+          31.28
+        ],
+        [
+          -6.5,
+          30.6
+        ],
+        [
+          -8.88,
+          30.47
+        ],
+        [
+          -7.8,
+          31.43
+        ],
+        [
+          -7.99,
+          31.63
+        ]
+      ]
+    },
+    {
+      "from": "Marrakesh",
+      "to": "Ceuta",
+      "dates": "c. 1070–1083",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Almoravid dynasty (Wikipedia): Yusuf ibn Tashfin took the country round Fez and Fez itself, then Ceuta in 1083",
+      "reach": [
+        0.5,
+        0.65
+      ],
+      "heads": "end",
+      "points": [
+        [
+          -7.99,
+          31.63
+        ],
+        [
+          -6.8,
+          33.0
+        ],
+        [
+          -4.98,
+          34.03
+        ],
+        [
+          -5.3,
+          35.0
+        ],
+        [
+          -5.32,
+          35.85
+        ]
+      ]
+    },
+    {
+      "from": "Ceuta",
+      "to": "Sagrajas",
+      "dates": "July – 23 October 1086",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Almoravid dynasty (Wikipedia): across the strait to Algeciras in July 1086, to Seville, and north to Sagrajas",
+      "reach": [
+        0.65,
+        0.8
+      ],
+      "heads": "end",
+      "points": [
+        [
+          -5.32,
+          35.88
+        ],
+        [
+          -5.43,
+          36.13
+        ],
+        [
+          -5.98,
+          37.39
+        ],
+        [
+          -6.5,
+          38.2
+        ],
+        [
+          -6.83,
+          38.92
+        ]
+      ]
+    },
+    {
+      "from": "Seville",
+      "to": "Valencia",
+      "dates": "1090–1102",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Almoravid dynasty (Wikipedia): the taifas taken from 1090, Murcia, and Valencia in 1102 after El Cid's death",
+      "reach": [
+        0.8,
+        1
+      ],
+      "heads": "end",
+      "points": [
+        [
+          -5.98,
+          37.39
+        ],
+        [
+          -3.8,
+          37.6
+        ],
+        [
+          -1.13,
+          37.98
+        ],
+        [
+          -0.38,
+          39.47
+        ]
+      ]
+    },
+    {
+      "from": "Azuggi",
+      "to": "Koumbi Saleh",
+      "dates": "c. 1076–1077",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Almoravid dynasty (Wikipedia): from Azuggi, by Arab tradition, Abu Bakr conquered the Ghana Empire about 1076–77",
+      "reach": [
+        0.5,
+        0.7
+      ],
+      "heads": "end",
+      "doubt": "David Conrad, Humphrey Fisher and Pekka Masonen argue the conquest is folklore from a misreading of the Arabic sources; Insoll finds no sign of it in the archaeology.",
+      "points": [
+        [
+          -13.06,
+          20.52
+        ],
+        [
+          -11.0,
+          18.5
+        ],
+        [
+          -9.5,
+          17.0
+        ],
+        [
+          -7.98,
+          15.77
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": -12.5,
+      "lat": 20.5,
+      "date": "c. 1040s",
+      "label": "The Adrar, Ibn Yasin preaches",
+      "source": "Almoravid dynasty (Wikipedia)",
+      "cite": "almoravid-dynasty",
+      "text": "Waggag ibn Zallu sent his student Abdallah ibn Yasin to preach Maliki Islam to the Sanhaja of the Adrar. The Gudala resisted him; the Lamtuna took him up.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -4.27,
+      "lat": 31.28,
+      "date": "1054 or 1055",
+      "label": "Sijilmasa, the northern end of the road",
+      "source": "Almoravid dynasty (Wikipedia)",
+      "cite": "almoravid-dynasty",
+      "text": "The army, said to be 30,000 on camels, killed the Maghrawa ruler Mas'ud ibn Wannudin. The city rose, killed the Lamtuna garrison, and was taken again under Abu Bakr.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -10.4,
+      "lat": 17.4,
+      "date": "1054 or 1055",
+      "label": "Awdaghust, sacked",
+      "source": "Almoravid dynasty (Wikipedia)",
+      "cite": "almoravid-dynasty",
+      "text": "Though mainly Muslim, Awdaghust was pillaged because it recognised the pagan king of Ghana.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -7.99,
+      "lat": 31.63,
+      "date": "c. 1070",
+      "label": "Marrakesh founded",
+      "source": "Almoravid dynasty (Wikipedia)",
+      "cite": "almoravid-dynasty",
+      "text": "Abu Bakr founded Marrakesh, then went south to put down a revolt, and Yusuf ibn Tashfin would not hand the north back. The sources date the founding from 1062 to 1078; 1070 is the common choice.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -6.83,
+      "lat": 38.92,
+      "date": "23 October 1086",
+      "label": "Sagrajas, Alfonso VI beaten",
+      "source": "Almoravid dynasty (Wikipedia)",
+      "cite": "almoravid-dynasty",
+      "text": "Called in by the taifa kings, Yusuf crossed with about 12,000 men and beat Alfonso VI north of Badajoz, then went home rather than pursue.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -7.98,
+      "lat": 15.77,
+      "date": "c. 1076–1077",
+      "label": "Ghana, a conquest that may not have happened",
+      "source": "Almoravid dynasty (Wikipedia)",
+      "cite": "almoravid-dynasty",
+      "text": "Ibn Khaldun, citing a faqih of Ghana in 1394, has the Almoravids weaken Ghana and take its tribute. Lange reads it as influence by marriage and politics rather than war. The mark stands at Koumbi Saleh, taken as Ghana's capital.",
+      "confidence": "speculative",
+      "doubt": "Conrad, Fisher and Masonen hold that no Almoravid military conquest of Ghana took place."
+    },
+    {
+      "kind": "waypoint",
+      "lon": -0.38,
+      "lat": 39.47,
+      "date": "1102",
+      "label": "Valencia, after El Cid",
+      "source": "Almoravid dynasty (Wikipedia)",
+      "cite": "almoravid-dynasty",
+      "text": "El Cid died in 1099; his widow Jimena could not hold Valencia against Mazdali's siege of 1102, and the Almoravids held all of al-Andalus but Zaragoza.",
+      "confidence": "attested"
+    }
+  ]
+}
