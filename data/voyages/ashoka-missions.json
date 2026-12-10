@@ -80,7 +80,6 @@
       "line": "spline",
       "confidence": "conventional",
       "source": "Edicts of Ashoka (Wikipedia): 'beyond where reign the four kings Ptolemy, Antigonos, Magas and Alexander'; 'Tulamāya refers to Ptolemy II Philadelphos of Egypt'",
-      "doubt": "Whether the messengers of the edicts were the Buddhist missions of the chronicles is debated: Lamotte held that Ashoka's dhamma was not Buddhism and that the edicts' destinations and dates do not match, while Frauwallner and Gombrich take the missions as historical.",
       "note": "Only Ptolemy's Egypt is drawn; the kings of Macedonia, Cyrene and Epirus are in the tile at Antioch.",
       "reach": [0.95, 1],
       "heads": "end",
@@ -234,8 +233,7 @@
       "source": "Edicts of Ashoka (Wikipedia)",
       "cite": "wp-edicts-of-ashoka",
       "text": "Rock Edict XIII names Antiochos II of the Seleucid empire and, beyond him, Ptolemy II of Egypt, Antigonos II of Macedonia, Magas of Cyrene and Alexander II of Epirus as kings the 'conquest by the Dharma' reached. Rock Edict II claims medical aid for men and for animals established as far as the dominions of the Greeks.",
-      "confidence": "attested",
-      "doubt": "Whether the messengers of the edicts were the Buddhist missions of the chronicles is debated: Lamotte held that Ashoka's dhamma was not Buddhism and that the edicts' destinations and dates do not match, while Frauwallner and Gombrich take the missions as historical."
+      "confidence": "attested"
     },
     {
       "kind": "waypoint",
@@ -246,8 +244,7 @@
       "source": "Buddhist councils (Wikipedia); Ashoka (Wikipedia)",
       "cite": "wp-buddhist-councils",
       "text": "Sona and Uttara's mission went to the Golden Land, somewhere in Southeast Asia. The mark stands in Lower Burma, one of the readings.",
-      "confidence": "speculative",
-      "doubt": "Where Suvannabhumi was is not settled: the article on the councils says possibly Myanmar or Cambodia, the article on Ashoka possibly Lower Burma and Thailand."
+      "confidence": "speculative"
     }
   ]
 }
