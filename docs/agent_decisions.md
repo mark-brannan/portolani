@@ -738,3 +738,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261128t140503z
 - The dev server letters names as the checkout cuts them, as it already does for ranges, so Try it shows the names fix before a deploy Undo: drop the geo/names-50m.json route from scripts/dev.mjs ([#432](https://github.com/mark-brannan/portolani/pull/432))
+
+### 20261210t063204z
+- Jacob Wainwright added to susi-chuma-1873 so the Africa inland line on #383 is complete Undo: revert 1174f95 ([#439](https://github.com/mark-brannan/portolani/pull/439))
