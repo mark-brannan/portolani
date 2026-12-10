@@ -759,3 +759,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261210t075838z
 - Auchagah a person on who with his map as an inferred event; Naukane an event; Beagle record runs 1830-33 only; unfixed places drawn conventional or speculative with notes Undo: drop or move the people and events ([#441](https://github.com/mark-brannan/portolani/pull/441))
+
+### 20261210t083350z
+- The Periplus Africa run is its own record, periplus-africa-route, sharing the Red Sea leg by sameAs; gaps go in note, disputes in doubt; hand-drawn ports listed in the PR's Pencil Undo: fold the Africa legs into periplus-india-route ([#442](https://github.com/mark-brannan/portolani/pull/442))
