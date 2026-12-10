@@ -84,6 +84,7 @@ const KITAB_PAPER = '#c6c1b0'; // the paper of the Kitab-ı Bahriye Adriatic fol
 const PLANCIUS_PAPER = '#d5cdb2'; // the paper of the Plancius 1609 plate inside its rose's ring: the mean of the 80th to 90th percentile of its pixels by brightness; the ship shares it
 const COSA_PAPER = '#d0d5b2'; // the vellum of the de la Cosa India detail (Museo Galileo's facsimile): the mean of the 80th to 90th percentile of its pixels by brightness; every de la Cosa ship shares it
 // the vellum of Catalan Atlas sheets 9, 11 and 12, each round its figure's crop: the mean of the 80th to 90th percentile of its pixels by brightness
+const DULCERT_PAPER = '#d7d4d0'; // the skin of Dulcert's 1339 chart in the plain of Africa between Sijilmasa and Mali, (4350, 10150)-(4750, 10450): the mean of the 80th to 90th percentile of its pixels by brightness; every Dulcert figure shares it
 const CATALAN_PAPER = { 9: '#c4beb1', 11: '#b4ac9b', 12: '#beb3a0' };
 const PARCHMENT = '#e9d8b4'; // the renderer's default paper, for the kept `.cut.png`
 const argv = process.argv.slice(2), keepAt = argv.indexOf('--keep'), onlyAt = argv.indexOf('--only');
@@ -112,8 +113,8 @@ const WEBP = ['-quality', '90', '-define', 'webp:alpha-quality=100', '-define', 
 const PACKS = [
   {
     name: 'scanned',
-    title: 'Sprites cropped from scans: Olaus Magnus, Carta Marina 1539; Jorge de Aguiar 1492; Catalan Atlas 1375; Genoese chart c. 1320-1350; Frederik de Wit; Ambroise Paré, Des monstres; Master W with the Key, two ship engravings c. 1475-1490; a member of the Oliva family, portolan chart of the Mediterranean 1621-1665; Petrus Plancius, Tabula geographica (Acts and Epistles) 1609; Juan de la Cosa 1500',
-    licence: 'Public domain (PD-Art); scans via Wikimedia Commons (James Ford Bell Library; Beinecke Library, Yale; BnF Gallica btv1b55002481n; Library of Congress 2003630429; Royal Museums Greenwich). The pare-* sprites: Wellcome Collection, CC BY 4.0. Ships ship-w-*: Art Institute of Chicago 27881 (CC0) and Rijksmuseum RP-P-2014-30 (Public Domain Mark). The oliva sprites: Barry Lawrence Ruderman Antique Maps via Commons (PD-Art); the plancius sprites: National Library of Israel, Eran Laor Cartographic Collection (public domain); the cosa sprites: Museo Naval, Madrid, through the Museo Galileo facsimile (PD-Art)',
+    title: 'Sprites cropped from scans: Olaus Magnus, Carta Marina 1539; Jorge de Aguiar 1492; Catalan Atlas 1375; Genoese chart c. 1320-1350; Frederik de Wit; Ambroise Paré, Des monstres; Master W with the Key, two ship engravings c. 1475-1490; a member of the Oliva family, portolan chart of the Mediterranean 1621-1665; Petrus Plancius, Tabula geographica (Acts and Epistles) 1609; Juan de la Cosa 1500; Angelino Dulcert 1339',
+    licence: 'Public domain (PD-Art); scans via Wikimedia Commons (James Ford Bell Library; Beinecke Library, Yale; BnF Gallica btv1b55002481n; Library of Congress 2003630429; Royal Museums Greenwich). The pare-* sprites: Wellcome Collection, CC BY 4.0. Ships ship-w-*: Art Institute of Chicago 27881 (CC0) and Rijksmuseum RP-P-2014-30 (Public Domain Mark). The oliva sprites: Barry Lawrence Ruderman Antique Maps via Commons (PD-Art); the plancius sprites: National Library of Israel, Eran Laor Cartographic Collection (public domain); the cosa sprites: Museo Naval, Madrid, through the Museo Galileo facsimile (PD-Art); the dulcert sprites: BnF, Cartes et plans, GE B-696 (Gallica btv1b52503220z), public domain',
     ink: '#3b2a1a',
     sprites: [
       // Carta Marina figures are patches (#111): the whole crop, sea and swell and all, its edge feathered.
@@ -187,6 +188,53 @@ const PACKS = [
       { id: 'cosa-ship-d', kind: 'ship', style: 'de-la-cosa', scan: 'de-la-cosa-india', key: 'patch', paper: COSA_PAPER, crop: [735, 500, 995, 900], figure: [750, 525, 985, 760], sizePx: 72, heading: 'right',
         mask: [[805, 500], [958, 500], [958, 690], [995, 690], [995, 900], [735, 900], [735, 635], [805, 635]], maskFeather: 8,
         erase: [[972, 700, 995, 760]] },
+      // Angelino Dulcert's own land figures, 1339 (BnF GE B-696; docs/atlas/ornaments.md; docs/dulcert-1339): patches as
+      // the Catalan and de la Cosa ones are, the whole crop with the land, the hatching and the chart's rhumb lines round
+      // each figure, divided by the chart's own skin. An erased box cuts only lettering standing clear of the figure, or a
+      // neighbouring figure; lettering that touches a figure stays.
+      // the king of Mali, Rex Melly, enthroned with sceptre and gold: the gloss at his left erased; his own label and the
+      // line over his sceptre, which runs into its fleur, stay
+      { id: 'dulcert-musa', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [4960, 10580, 6080, 11610], sizePx: 200,
+        erase: [[4960, 10580, 5290, 10660], [4960, 10660, 5188, 10745], [4960, 10745, 5100, 10830]] },
+      // the queen of Sheba, Regina Sabba, enthroned in her domed frame: the crop stops at the throne's base, where lettering
+      // runs across the frame; the first letter of her title outside the frame's right post erased
+      { id: 'dulcert-sheba', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [14770, 9470, 15520, 10500], sizePx: 200,
+        erase: [[15475, 9590, 15520, 9780]] },
+      // a man leading a camel by Organa, under the Atlas: the ORGENA heading below the camel erased
+      { id: 'dulcert-camel', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [7080, 9725, 8060, 10580], sizePx: 200,
+        erase: [[7230, 10522, 7710, 10580]] },
+      // the elephant with a castle on its back, in Nubia
+      { id: 'dulcert-elephant', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [11290, 9760, 11880, 10390], sizePx: 159 },
+      // the crescent banner of Nubia over its city; the crop stops at the NUBIA heading by the banner's tail
+      { id: 'dulcert-nubia', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [9620, 10330, 10178, 11200], sizePx: 151 },
+      // the Red Sea, painted red, its mouth dark: the polygon runs round the sea and cuts the towns and lettering along its shores
+      { id: 'dulcert-red-sea', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [12480, 8470, 13520, 11330], sizePx: 200,
+        mask: [[12540, 8470], [12990, 8470], [13060, 8840], [13165, 9150], [13165, 9350], [13250, 9732], [13360, 10287], [13420, 10500], [13520, 10500], [13520, 11330], [13300, 11330], [13180, 11240], [13165, 10760], [13100, 10640], [12990, 10480], [12900, 10300], [12760, 9954], [12730, 9560], [12730, 9280], [12640, 9066], [12560, 8700]], maskFeather: 12 },
+      // Norway's black lion and the mountains walling it nearest, the west arm and part of each crossbar; the crop stops
+      // short of the NORVEGIA heading
+      { id: 'dulcert-norway', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [3400, 760, 4095, 1640], sizePx: 188 },
+      // the gilt ring of mountains round Bohemia, Prague within and the Elbe running out; the lettering at its edges stays:
+      // erased, it left pale notches in the skin. No figure is drawn wider than 200 px, so this one is drawn a little under
+      // the sheet's scale (235 px)
+      { id: 'dulcert-bohemia', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [6420, 2130, 7290, 2965], sizePx: 200 },
+      // banners over cities, each the banner, its pole and its town glyph where it has one, with a margin; the chart's
+      // rhumb lines across them stay
+      // Portugal's five blue shields, by "Portogallo"
+      { id: 'dulcert-portugal', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [2350, 6650, 2612, 6890], sizePx: 71 },
+      // Castile and León quartered, castle-red and lions; its long pole below the crop
+      { id: 'dulcert-castile', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [2700, 7080, 2990, 7330], sizePx: 78 },
+      // Aragon's red pales on its faded gold, by Valencia; the foot of the name above it stays
+      { id: 'dulcert-aragon', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [3600, 6415, 3845, 6720], sizePx: 66 },
+      // Granada: its town and red banner under the arc of the Sierra Nevada, its name beside
+      { id: 'dulcert-granada', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [2990, 7180, 3500, 7505], sizePx: 138 },
+      // Genoa's red cross, by "Ianua"; the ITALIA heading above and the coast names below are past the crop
+      { id: 'dulcert-genoa', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [6000, 4565, 6275, 4770], sizePx: 74 },
+      // Florence's red lily, by "Florenza"; under 50 px at the sheet's scale, so drawn at 55 to be found and tapped
+      { id: 'dulcert-florence', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [6575, 4590, 6730, 4805], sizePx: 55 },
+      // Naples: Anjou's gold lilies on blue under a red label
+      { id: 'dulcert-naples', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [7182, 5485, 7430, 5655], sizePx: 67 },
+      // Tunis: the red banner with its white crescent, inland of the coast
+      { id: 'dulcert-tunis', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [6200, 7820, 6545, 8070], sizePx: 93 },
       // Prunes 1559 (Library of Congress), the best 32-point rose of any chart checked for #52: whole crop with its
       // sea of parchment and the rhumb lines running off, a patch not a keyed ink, so the blue and red washes and the
       // gilt keep their tone. North is to the right on the scan, so the cut is turned a quarter anticlockwise.

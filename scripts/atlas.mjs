@@ -124,11 +124,24 @@ const CATALAN = figures({
 const DE_LA_COSA = figures({
   ship: [[null, 2.8, -17.8]],
 });
+// Angelino Dulcert's own land figures, 1339 (ornaments.md; docs/dulcert-1339): his kings, banners, beasts and ranges, each
+// where the sheet's fit puts it. Only those on the extent are listed (his Africa, south of 28N, is not); the chart's sea
+// figures are none, so the sheet keeps
+// the seeded ships and beasts (scene.mjs).
+const DULCERT = figures({
+  figure: [
+    ['dulcert-portugal', -6.8, 40.7, 'The banner of Portugal'], ['dulcert-castile', -5.6, 39.1, 'The banner of Castile and León'],
+    ['dulcert-aragon', -1.6, 40.6, 'The banner of Aragon'], ['dulcert-granada', -4.1, 38.5, 'Granada'],
+    ['dulcert-genoa', 9.8, 45.1, 'The banner of Genoa'], ['dulcert-florence', 12.0, 44.7, 'The lily of Florence'],
+    ['dulcert-naples', 14.0, 41.8, 'The banner of Naples'], ['dulcert-tunis', 8.4, 34.6, 'The banner of Tunis'],
+    ['dulcert-norway', 2.5, 55.5, 'Norway\'s lion'], ['dulcert-bohemia', 14.4, 50.6, 'The mountains of Bohemia'],
+  ],
+});
 export const CURATED = [
   { name: 'Mediterranean, west', source: 'Carte Pisane, western circle', extent: { west: -10, east: PISANE_SEAM, south: 30, north: 48 }, lon: 7.4, lat: 40.0, radius: 8.0 },
   { name: 'Mediterranean, east', source: 'Carte Pisane, eastern circle', extent: { west: PISANE_SEAM, east: 42, south: 30, north: 48 }, lon: 27.4, lat: 36.8, radius: 7.5 },
   { name: 'Levant and Black Sea', source: 'Vesconte, 1311', extent: { west: 20, east: 42, south: 30, north: 48 }, lon: 25.2, lat: 37.5, radius: 3 },
-  { name: 'Europe and the Mediterranean', source: 'Dulcert, 1339', extent: { west: -25, east: 42, south: 28, north: 60 }, lon: 14.5, lat: 40.0, radius: 17 },
+  { name: 'Europe and the Mediterranean', source: 'Dulcert, 1339', extent: { west: -25, east: 42, south: 28, north: 60 }, lon: 14.5, lat: 40.0, radius: 17, ornaments: DULCERT, style: 'dulcert' },
   { name: 'The known world of 1375', source: 'Catalan Atlas', extent: { west: -25, east: 120, south: 10, north: 60 }, lon: -5.4, lat: 42.3, radius: 16, ornaments: CATALAN, style: 'catalan' },
   { name: 'Scandinavia and the Baltic', source: 'Carta Marina, 1539', extent: { west: -25, east: 45, south: 53, north: 72 }, lon: 19.7, lat: 61.7, radius: RULE, ornaments: CARTA_MARINA, style: 'carta-marina' },
   { name: 'The Atlantic and the Americas', source: 'Juan de la Cosa, 1500', extent: { west: -100, east: 20, south: -20, north: 65 }, lon: -45, lat: 23.4, radius: RULE, ornaments: DE_LA_COSA, style: 'de-la-cosa' },

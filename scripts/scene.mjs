@@ -1775,9 +1775,10 @@ function buildScene(data, sprites, ctx, world = {}) {
   // the sheets' beasts were fixed before the lettering, so names and towns give way to them
   for (const m of sheetBeasts?.monsters ?? []) boxes.push(obb(m.x, m.y, 0, m.size * 0.45, m.size * (m.sprite.img.height / m.sprite.img.width) * 0.45));
   for (const sh of sheetBeasts?.ships ?? []) boxes.push(obb(sh.x, sh.y, 0, sh.size / 2, sh.size / 2));
-  // a chart's own land figures: names and towns give way to them, and, past the beasts in `boxes`, so do the hills (occupied)
-  for (const f of sheetBeasts?.figures ?? []) boxes.push(obb(f.x, f.y, 0, f.size / 2, (f.size * (f.sprite.img.height / f.sprite.img.width)) / 2));
   const worldNames = placeWorldNames(data, ctx, boxes, { continents: world.continents ?? false, regions: world.regions ?? 'off', regionNames: world.regionNames, regionStyle: world.regionStyle, continentsEnd: world.continentsEnd, regionsEnd: world.regionsEnd });
+  // a chart's own land figures: names and towns give way to them, and, past the beasts in `boxes`, so do the hills (occupied);
+  // a continent's or region's name, lettered across the land, does not
+  for (const f of sheetBeasts?.figures ?? []) boxes.push(obb(f.x, f.y, 0, f.size / 2, (f.size * (f.sprite.img.height / f.sprite.img.width)) / 2));
   const special = new Map((sprites.towns ?? []).flatMap((s) => (s.only ?? []).map((name) => [name, s])));
   const families = [...(sprites.towns ?? []).filter((s) => !s.only).reduce((m, s) => m.set(`${s.pack}/${s.style}`, [...(m.get(`${s.pack}/${s.style}`) ?? []), s]), new Map()).values()];
   if (sprites.tower ?? !families.length) families.push(null); // null: the towers drawn in code
