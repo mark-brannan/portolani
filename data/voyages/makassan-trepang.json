@@ -41,7 +41,8 @@
       "line": "spline",
       "confidence": "conventional",
       "source": "Makassan contact with Australia (Wikipedia): first in the Kimberley, 'and some decades later in Arnhem Land'; 'Marege' was the Makassan name for Arnhem Land'",      "points": [[127.9,-8.9], [129.5,-9.7], [131,-10.4], [132.2,-10.95]]
-    },
+      "source": "Makassan contact with Australia (Wikipedia): first in the Kimberley, 'and some decades later in Arnhem Land'; 'Marege' was the Makassan name for Arnhem Land'",
+      "points": [[127.9,-8.9], [129.5,-9.7], [131,-10.4], [132.2,-10.95]]
     {
       "from": "the Cobourg Peninsula",
       "to": "Groote Eylandt",
