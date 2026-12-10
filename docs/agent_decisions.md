@@ -771,3 +771,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261210t215945z
 - The Swahili coast trade is one migration record, not a split road: the trade has no traveller whose journeys would split it, so the coast, the gold road and the crossings are legs of one migration, as trans-saharan-dyula does. Undo: split swahili-coast-trade into a road file plus journey files linked by sameAs ([#445](https://github.com/mark-brannan/portolani/pull/445))
+
+### 20261210t220043z
+- Ali ibn al-Hassan Shirazi is a who person in the Swahili coast record, known only from the Kilwa Chronicle legend and his bio says so, because he is the one named figure the coast's origin story has. Undo: drop ali-ibn-al-hassan-shirazi from people.json and from the record's who lists ([#445](https://github.com/mark-brannan/portolani/pull/445))
