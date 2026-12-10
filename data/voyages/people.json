@@ -8659,5 +8659,156 @@
       "lon": 10.0,
       "zoom": 3
     }
+  },
+  "brendan-of-clonfert": {
+    "name": "Brendan of Clonfert",
+    "aka": [
+      "Brendan the Navigator",
+      "Saint Brendan"
+    ],
+    "bio": "An early Irish monastic saint, c. 484 – c. 577, one of the Twelve Apostles of Ireland, born at Tralee among the Altraige. He founded monasteries at Ardfert, Annaghdown and Clonfert, and travelled to the Aran Islands, Iona, Wales and Brittany. He died about 577 at Annaghdown while visiting his sister Briga, having arranged for his body to be taken secretly to Clonfert in a luggage cart, and is buried there. He is the patron saint of sailors and travellers.",
+    "sources": [
+      "brendan-the-navigator"
+    ],
+    "born": {
+      "lon": -9.7,
+      "lat": 52.27,
+      "date": "484",
+      "place": "Tralee, County Kerry",
+      "label": "Brendan born at Tralee, 484",
+      "text": "Born among the Altraige, a clan of Tralee Bay, to Finnlug and Cara; tradition puts it in the Kilfenora and Fenit area on the north side of the bay.",
+      "source": "Brendan the Navigator (Wikipedia)",
+      "cite": "brendan-the-navigator",
+      "confidence": "inferred"
+    },
+    "death": {
+      "date": "c. 577",
+      "place": "Annaghdown",
+      "text": "He died at Annaghdown while visiting his sister Briga, and was buried in Clonfert Cathedral.",
+      "source": "Brendan the Navigator (Wikipedia)",
+      "cite": "brendan-the-navigator"
+    },
+    "view": {
+      "lat": 56,
+      "lon": -15,
+      "zoom": 4
+    }
+  },
+  "tim-severin": {
+    "name": "Tim Severin",
+    "bio": "A British explorer, historian and writer, 1940–2020, born Giles Timothy Watkins at Jorhat in Assam, who retraced the journeys of legendary figures: Brendan's in a leather currach, then Sindbad's in a sewn dhow from Oman to China, Jason's and Ulysses's. He was awarded the Founder's Medal of the Royal Geographical Society.",
+    "sources": [
+      "tim-severin"
+    ],
+    "born": {
+      "date": "25 Sep 1940",
+      "place": "Jorhat, Assam, India",
+      "source": "Tim Severin (Wikipedia)",
+      "cite": "tim-severin"
+    },
+    "death": {
+      "date": "18 Dec 2020",
+      "place": "Timoleague, West Cork, Ireland",
+      "text": "He died at home in Timoleague, aged 80.",
+      "source": "Tim Severin (Wikipedia)",
+      "cite": "tim-severin"
+    },
+    "view": {
+      "lat": 58,
+      "lon": -28,
+      "zoom": 3
+    }
+  },
+  "madoc-ab-owain-gwynedd": {
+    "name": "Madoc ab Owain Gwynedd",
+    "aka": [
+      "Madog"
+    ],
+    "bio": "A Welsh prince of folklore, said to be a son of Owain Gwynedd, king of Gwynedd, who died in 1170. Owain was real and had at least thirteen children, but no contemporary record attests that Madoc and his brother Rhirid were among them. The earliest certain mention of a seafaring Madog of Owain Gwynedd's line is in a poem by Maredudd ap Rhys, who flourished 1450–1483.",
+    "sources": [
+      "madoc"
+    ],
+    "death": {
+      "text": "The Cronica Walliae has him come home for more settlers, sail west again and never return; a later tradition has him buried where Porthmadog now stands.",
+      "source": "Madoc (Wikipedia)",
+      "cite": "madoc"
+    },
+    "view": {
+      "lat": 40,
+      "lon": -45,
+      "zoom": 2
+    }
+  },
+  "hui-shen": {
+    "name": "Huishen",
+    "aka": [
+      "Hui Shen",
+      "Hoei-sin",
+      "Hwai Shan"
+    ],
+    "bio": "A Buddhist missionary who came to China from Kabul in 450, said he went by ship to Fusang in 458, and reported on it to the Liang emperor on his return in 499. His account is kept in the Book of Liang.",
+    "sources": [
+      "fusang"
+    ],
+    "view": {
+      "lat": 45,
+      "lon": 170,
+      "zoom": 2
+    }
+  },
+  "chumash-people": {
+    "name": "The Chumash",
+    "group": true,
+    "bio": "A Native American people of the central and southern California coast, from Morro Bay to Malibu and inland to Mount Pinos, and of three of the Channel Islands, Santa Cruz, Santa Rosa and San Miguel. Archaeology shows them deeply rooted in the Santa Barbara Channel area, on that coast for millennia. They built the sewn-plank tomol, and still do.",
+    "sources": [
+      "chumash-people",
+      "tomol"
+    ],
+    "view": {
+      "lat": 34.4,
+      "lon": -119.8,
+      "zoom": 6
+    }
+  },
+  "polynesian-voyagers-to-chile": {
+    "name": "The Polynesian voyagers to Chile, if they came",
+    "group": true,
+    "bio": "The Polynesians who, by one reading of the bones from El Arenal, brought chickens to the Mapuche of south-central Chile between 1304 and 1424. Nobody named them, and whether they came at all is argued.",
+    "sources": [
+      "pre-columbian-contact"
+    ],
+    "view": {
+      "lat": -30,
+      "lon": -120,
+      "zoom": 2
+    }
+  },
+  "inuit-in-europe": {
+    "name": "The Inuit who reached Europe",
+    "group": true,
+    "bio": "Inuit of Greenland and the Davis Strait who reached Europe, some as captives and some under their own power: the \"pygmies\" Claudius Clavus saw in 1420, perhaps the two dead at Galway in 1477, and the Finn-men of Orkney from 1682, whom the Orcadians took for Finns. Nobody recorded their names.",
+    "sources": [
+      "pre-columbian-contact-inuit",
+      "finn-men"
+    ],
+    "view": {
+      "lat": 60,
+      "lon": -25,
+      "zoom": 3
+    }
+  },
+  "japanese-castaway-sailors": {
+    "name": "The Japanese castaways",
+    "group": true,
+    "bio": "The sailors of Japanese ships carried to North America on the Kuroshio between the early 17th century and the mid-19th, 293 of them in the 23 cases where a head-count was kept; most made their way home on merchant ships. Three are named: Iwakichi, Kyukichi and Otokichi of the Hōjunmaru, who reached Cape Alava in 1834.",
+    "sources": [
+      "pre-columbian-contact-japan",
+      "otokichi"
+    ],
+    "view": {
+      "lat": 45,
+      "lon": -170,
+      "zoom": 2
+    }
   }
 }
