@@ -524,7 +524,7 @@
 
 
   /* ?ui=presets and ?ui=grid: the same selection and style, chosen another way; the figure pickers they replace are hidden */
-  html[data-ui] :is(#pick-monster, #pick-ship, #pick-rose, #pick-town, #pick-relief, .pick-h, #s-roses) { display: none; }
+  html[data-ui] :is(#pick-monster, #pick-ship, #pick-rose, #pick-town, #pick-figure, #pick-relief, .pick-h, #s-roses) { display: none; }
   #ui h3 { margin-top: 14px; }
   .chip[aria-checked=mixed] { box-shadow: inset 0 0 0 1px var(--accent); border-color: var(--accent); border-style: dotted; opacity: 0.85; }
   .sample { display: inline-flex; align-items: center; gap: 2px; flex: none; }
@@ -914,6 +914,10 @@
     <h3 class="lo">Towns</h3>
     <div class="rows"><label class="check"><input type="checkbox" id="townSize"> Size by metro area</label></div>
     <div id="pick-town"></div>
+    </div>
+    <div class="ctl" data-ctl="figures">
+    <h3 class="pick-h">Chart figures</h3>
+    <div id="pick-figure"></div>
     </div>
   </section>
 

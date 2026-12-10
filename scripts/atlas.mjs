@@ -94,12 +94,13 @@ export function hiddenCircle(extent, radius = 0.4) {
 // its 19.2 degree cell (7.68 degrees).
 const RULE = 7.68;
 const servedBands = (extent) => BANDS.filter((b) => { const w = (extent.east - extent.west) / b.width; return w >= 1 - EPS && w <= 2 + EPS; }).map((b) => b.band);
-// A curated chart's own figures (docs/atlas/ornaments.md), as { kind, sprite, lon, lat }: `sprite` names the
+// A curated chart's own figures (docs/atlas/ornaments.md), as { kind, sprite, lon, lat }, a land figure (kind `figure`) with
+// the `name` its tile takes: `sprite` names the
 // pack sprite cropped from that figure, or null where none is cropped yet and the scene stands in one of the
 // sheet's `style`, the pack family its crops belong to. An
 // empty set is a chart that draws none; a sheet with no set has not been read, and keeps the seeded figures
 // (the four Mediterranean charts: centres.md read their circles, not their figures; #199).
-const figures = (sets) => Object.entries(sets).flatMap(([kind, list]) => list.map(([sprite, lon, lat]) => ({ kind, sprite, lon, lat })));
+const figures = (sets) => Object.entries(sets).flatMap(([kind, list]) => list.map(([sprite, lon, lat, name]) => ({ kind, sprite, lon, lat, ...(name && { name }) })));
 const CARTA_MARINA = figures({
   rose: [[null, -10.5, 65.8], [null, -4.7, 60.7], [null, 7.8, 58.3], [null, 20.6, 62.4]],
   monster: [['serpent-a', -5.5, 66.2], ['whale-b', -8.2, 69.0], ['cete-e', -8.4, 67.5], ['pistrix-c', -13.6, 59.7], [null, -9.5, 57.6], [null, -12.7, 58.5], [null, -4.5, 62.5], [null, -9.3, 64.7], [null, -3.1, 64.5], [null, -7.1, 56.3], [null, 8.9, 60.0]],
