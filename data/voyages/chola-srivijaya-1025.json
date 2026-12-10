@@ -4,7 +4,7 @@
   "short": "Chola raid, 1025",
   "who": ["chola-fleet", "rajendra-i"],
   "when": "1025",
-  "summary": "In 1025 the Chola emperor Rajendra I sent a fleet across the Bay of Bengal against Srivijaya, the Sumatran empire that held the Strait of Malacca and the Sunda Strait and made passing ships pay. Instead of the usual way into the Strait of Malacca, where Srivijaya's navy waited at Kedah, the fleet crossed to Barus on Sumatra's west coast, a port of the Tamil trade guilds, ran south along the coast and came in through the Sunda Strait. It sacked Palembang, the capital, took King Sangrama Vijayottungavarman and the jewelled 'war gate' of his palace, then went north through the strait, taking Pannai, Lamuri and Kadaram (Kedah), and home by the Nicobars. Why Rajendra struck is unclear: to break Srivijaya's grip on the trade with China, or for the glory of a conquest across the sea. Srivijaya never recovered, and Tamil merchant guilds spread through the region after it. The year is the one the article on the invasion gives; the article on Rajendra puts the expedition in 1023 and 1024.",
+  "summary": "In 1025 the Chola emperor Rajendra I sent a fleet across the Bay of Bengal against Srivijaya, the Sumatran empire that held the Strait of Malacca and the Sunda Strait and made passing ships pay. Instead of the usual way into the Strait of Malacca, where Srivijaya's navy waited at Kedah, the fleet crossed to Barus on Sumatra's west coast, a port of the Tamil trade guilds, ran south along the coast and came in through the Sunda Strait. It sacked Palembang, the capital, took King Sangrama Vijayottunggavarman and the jewelled 'war gate' of his palace, then went north through the strait, taking Pannai, Lamuri and Kadaram (Kedah), and home by the Nicobars. Why Rajendra struck is unclear: to break Srivijaya's grip on the trade with China, or for the glory of a conquest across the sea. Srivijaya never recovered, and Tamil merchant guilds spread through the region after it. The year is the one the article on the invasion gives; the article on Rajendra puts the expedition in 1023 and 1024.",
   "sources": ["wp-chola-invasion-of-srivijaya", "wp-rajendra-i"],
   "legs": [
     {
@@ -17,7 +17,8 @@
       "line": "spline",
       "confidence": "conventional",
       "source": "Chola invasion of Srivijaya (Wikipedia): 'the Chola fleet sailed directly to the west coast of Sumatra. The port of Barus on North Sumatra's west coast, controlled by Tamil trade guilds, served as a resupply point after crossing the Indian Ocean'",
-      "note": "Neither article names the port the fleet sailed from; it is drawn from Nagapattinam, the Chola port where Srivijaya's king had built a monastery in 1006.",      "points": [[80.0,10.77], [81.5,9.2], [84,7], [88,5], [92,4.2], [94.5,3.6], [96.6,3.2], [97.4,2.3], [98.3,1.9]]
+      "note": "Neither article names the port the fleet sailed from; it is drawn from Nagapattinam, the Chola port where Srivijaya's king had built a monastery in 1006.",
+      "points": [[80.0,10.77], [81.5,9.2], [84,7], [88,5], [92,4.2], [94.5,3.6], [96.6,3.2], [97.4,2.3], [98.3,1.9]]
     },
     {
       "from": "Barus",
