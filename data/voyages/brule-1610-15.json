@@ -1,0 +1,111 @@
+{
+  "id": "brule-1610-15",
+  "title": "Brûlé among the Wendat, to the Great Lakes and the Susquehanna, 1610–15",
+  "short": "Brûlé",
+  "who": [
+    "etienne-brule"
+  ],
+  "when": "1610–1615",
+  "summary": "Champlain sent the young Étienne Brûlé to live among the Algonquin and the Wendat, to learn their language and see the country. He left no writing of his own: what is known comes from Champlain, Sagard and Brébeuf. With another interpreter, Grenolle, he went along the north shore of Lake Huron to the rapids at Sault Ste. Marie, probably the first European to see the Great Lakes. In 1615 he went with twelve Wendat warriors to the Carantouan, passing by the Toronto portage to Lake Ontario, and then down the Susquehanna to Chesapeake Bay. He was killed at Toanché in 1633.",
+  "sources": [
+    "wp-brule"
+  ],
+  "legs": [
+    {
+      "from": "Quebec",
+      "to": "Huronia",
+      "dates": "1610 – 1615",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Étienne Brûlé (Wikipedia): the Ottawa, Mattawa, Lake Nipissing and the French River to Georgian Bay",
+      "note": "the rivers are the ones the article says he travelled; it does not say in which year he first went up them",
+      "points": [
+        [-71.21, 46.81],
+        [-72.55, 46.35],
+        [-73.6, 45.45],
+        [-75.7, 45.42],
+        [-76.9, 45.85],
+        [-78.7, 46.32],
+        [-79.5, 46.25],
+        [-80.4, 45.95],
+        [-80.6, 45.4],
+        [-80.1, 44.85]
+      ]
+    },
+    {
+      "from": "Georgian Bay",
+      "to": "Sault Ste. Marie",
+      "dates": "before 1615",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Étienne Brûlé (Wikipedia): along the north shore of Lake Huron as far as the rapids of Sault Ste. Marie, with Grenolle",
+      "points": [
+        [-80.6, 45.95],
+        [-81.8, 46.1],
+        [-83, 46.2],
+        [-84.35, 46.5]
+      ]
+    },
+    {
+      "from": "Huronia",
+      "to": "Carantouan",
+      "dates": "1615",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Étienne Brûlé (Wikipedia): with twelve Wendat warriors to the Carantouan, by Lake Simcoe and the Toronto portage to Lake Ontario",
+      "note": "the article does not place the Carantouan; the line ends on the upper Susquehanna, where they are usually put",
+      "points": [
+        [-79.9, 44.75],
+        [-79.4, 44.4],
+        [-79.47, 43.7],
+        [-79, 43.35],
+        [-78, 42.9],
+        [-77, 42.4],
+        [-76.5, 42]
+      ]
+    },
+    {
+      "from": "Carantouan",
+      "to": "Chesapeake Bay",
+      "dates": "after 1615",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Étienne Brûlé (Wikipedia): down the Susquehanna River to Chesapeake Bay",
+      "points": [
+        [-76.5, 42],
+        [-76.4, 41.3],
+        [-76.85, 40.95],
+        [-76.9, 40.3],
+        [-76.4, 39.9],
+        [-76.1, 39.55]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -84.35,
+      "lat": 46.5,
+      "date": "before 1615",
+      "label": "Sault Ste. Marie: the first European at the Great Lakes",
+      "confidence": "inferred",
+      "source": "Étienne Brûlé (Wikipedia)",
+      "cite": "wp-brule",
+      "text": "For four years Champlain had no word from him. When they met again in Huronia in 1615, Brûlé told of the north shore of the freshwater sea and the great rapids where Lake Superior enters Lake Huron. He is thought to be the first European to have seen the Great Lakes."
+    },
+    {
+      "kind": "event",
+      "lon": -76.5,
+      "lat": 42,
+      "date": "1615",
+      "label": "The Carantouan: two days too late",
+      "source": "Étienne Brûlé (Wikipedia)",
+      "cite": "wp-brule",
+      "text": "Brûlé reached the Carantouan, who may or may not have been the Susquehannock, but came to the meeting place two days too late to help Champlain and the Wendat, who had been beaten by the Iroquois."
+    }
+  ]
+}

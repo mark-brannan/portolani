@@ -1,0 +1,168 @@
+{
+  "id": "verendrye-1731-39",
+  "title": "La Vérendrye west of Lake Superior to the Mandan, 1731–39",
+  "short": "La Vérendrye",
+  "who": [
+    "pierre-de-la-verendrye",
+    "auchagah"
+  ],
+  "when": "1731–1739",
+  "summary": "Looking for the River of the West, La Vérendrye built a chain of posts beyond Lake Superior on the map of the canoe routes the Cree guide Auchagah drew for him. He left Montreal in 1731 with three of his sons; they built Fort St. Pierre on Rainy Lake that autumn, Fort St. Charles on Lake of the Woods the next year, and reached Lake Winnipeg in 1734. In 1738 he went up the Assiniboine, built Fort La Reine, and crossed the prairie with the Assiniboine to a Mandan village in what is now North Dakota: the first known European there. He was back at Fort La Reine in January 1739.",
+  "sources": [
+    "wp-verendrye"
+  ],
+  "legs": [
+    {
+      "from": "Montreal",
+      "to": "Fort Kaministiquia",
+      "dates": "1731",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pierre Gaultier de Varennes, sieur de La Vérendrye (Wikipedia): left Montreal in 1731 with three sons and 50 engagés; Kaministiquia the terminus for the route west",
+      "note": "drawn by the Ottawa River and the Great Lakes, the canoe road west; the article gives the ends",
+      "points": [
+        [-73.55, 45.5],
+        [-75.7, 45.42],
+        [-76.9, 45.85],
+        [-78.7, 46.32],
+        [-79.5, 46.25],
+        [-80.6, 45.95],
+        [-82, 46.1],
+        [-84.35, 46.5],
+        [-85, 47],
+        [-86, 47.85],
+        [-87.5, 48.7],
+        [-89.22, 48.38]
+      ]
+    },
+    {
+      "from": "Fort Kaministiquia",
+      "to": "Fort St. Pierre, Rainy Lake",
+      "dates": "autumn 1731",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pierre Gaultier de Varennes, sieur de La Vérendrye (Wikipedia): that autumn Jean-Baptiste built Fort St. Pierre on Rainy Lake",
+      "points": [
+        [-89.22, 48.38],
+        [-90.5, 48.3],
+        [-91.8, 48.2],
+        [-93.4, 48.6]
+      ]
+    },
+    {
+      "from": "Fort St. Pierre, Rainy Lake",
+      "to": "Fort St. Charles, Lake of the Woods",
+      "dates": "1732",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pierre Gaultier de Varennes, sieur de La Vérendrye (Wikipedia): Fort St. Charles built on Lake of the Woods the next year",
+      "points": [
+        [-93.4, 48.6],
+        [-94.3, 48.75],
+        [-95.1, 49.35]
+      ]
+    },
+    {
+      "from": "Fort St. Charles, Lake of the Woods",
+      "to": "Fort Maurepas, Lake Winnipeg",
+      "dates": "1734",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pierre Gaultier de Varennes, sieur de La Vérendrye (Wikipedia): Lake Winnipeg reached in 1734; Fort Maurepas near the mouth of the Red River",
+      "note": "drawn down the Winnipeg River; the article names the ends",
+      "points": [
+        [-95.1, 49.35],
+        [-95.3, 49.8],
+        [-95.9, 50.3],
+        [-96.4, 50.55],
+        [-96.8, 50.4]
+      ]
+    },
+    {
+      "from": "Fort Maurepas",
+      "to": "Fort La Reine",
+      "dates": "Sep – Oct 1738",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pierre Gaultier de Varennes, sieur de La Vérendrye (Wikipedia): up the Assiniboine to Portage la Prairie, Fort La Reine built in October 1738",
+      "points": [
+        [-96.8, 50.4],
+        [-96.9, 49.9],
+        [-97.15, 49.88],
+        [-97.8, 49.9],
+        [-98.3, 49.97]
+      ]
+    },
+    {
+      "from": "Fort La Reine",
+      "to": "the Mandan village",
+      "dates": "late 1738",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pierre Gaultier de Varennes, sieur de La Vérendrye (Wikipedia): south-west across the prairie with the Assiniboine to a Mandan village, probably near New Town, North Dakota",
+      "points": [
+        [-98.3, 49.97],
+        [-99.5, 49.4],
+        [-100.6, 48.8],
+        [-101.7, 48.3],
+        [-102.4, 47.98]
+      ]
+    },
+    {
+      "from": "the Mandan village",
+      "to": "Fort La Reine",
+      "dates": "Dec 1738 – Jan 1739",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pierre Gaultier de Varennes, sieur de La Vérendrye (Wikipedia): returned to Fort La Reine in January 1739",
+      "points": [
+        [-102.4, 47.98],
+        [-101.5, 48.55],
+        [-100.3, 49.1],
+        [-99.2, 49.65],
+        [-98.3, 49.97]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -89.22,
+      "lat": 48.38,
+      "date": "before 1730",
+      "label": "Auchagah's map",
+      "confidence": "inferred",
+      "source": "Pierre Gaultier de Varennes, sieur de La Vérendrye (Wikipedia)",
+      "cite": "wp-verendrye",
+      "text": "Auchagah, a Cree guide, drew the canoe routes between Lake Superior and Lake Winnipeg from his own travels and other Cree’s. From it La Vérendrye judged that Lake Winnipeg was the key to the west. The article says neither where nor when it was drawn; the mark stands at Kaministiquia, where La Vérendrye was trading, before his 1730 plan with the governor."
+    },
+    {
+      "kind": "event",
+      "lon": -94.95,
+      "lat": 49.33,
+      "date": "1736",
+      "label": "Massacre Island",
+      "source": "Pierre Gaultier de Varennes, sieur de La Vérendrye (Wikipedia)",
+      "cite": "wp-verendrye",
+      "text": "Going to Lake Superior for supplies, his son Jean-Baptiste, the Jesuit Jean-Pierre Aulneau and some twenty Frenchmen were killed by the Dakota on an island in Lake of the Woods."
+    },
+    {
+      "kind": "event",
+      "lon": -102.4,
+      "lat": 47.98,
+      "date": "late 1738",
+      "label": "The Mandan village",
+      "confidence": "inferred",
+      "source": "Pierre Gaultier de Varennes, sieur de La Vérendrye (Wikipedia)",
+      "cite": "wp-verendrye",
+      "text": "The first known European in what is now North Dakota. The Mandan, wanting rid of their many Assiniboine guests, told of a Dakota war party near; the Assiniboine fled and took the Cree interpreter with them. La Vérendrye left two Frenchmen to learn the language and sent his son Louis-Joseph on toward the Missouri."
+    }
+  ]
+}

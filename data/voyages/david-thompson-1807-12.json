@@ -1,0 +1,193 @@
+{
+  "id": "david-thompson-1807-12",
+  "title": "David Thompson over the Rockies and down the Columbia, 1807–12",
+  "short": "David Thompson",
+  "who": [
+    "david-thompson",
+    "charlotte-small"
+  ],
+  "when": "1807–1812",
+  "summary": "The North West Company’s surveyor crossed the Rockies in June 1807 and spent the next years mapping the Columbia basin and building its first trading posts west of the mountains. Ordered in 1810 to reach the mouth of the Columbia ahead of Astor’s men, he was turned back at Howse Pass by the Peigan and found a new way over by Athabasca Pass. He went down the Columbia from Kettle Falls on 3 July 1811, the first European to travel its whole length, and reached Fort Astoria on 14 July, two months after the Tonquin. He wintered at Saleesh House and went home to Montreal in 1812. Charlotte Small, his Métis wife, travelled with him on many of his journeys.",
+  "sources": [
+    "wp-david-thompson",
+    "wp-charlotte-small"
+  ],
+  "legs": [
+    {
+      "from": "Rocky Mountain House",
+      "to": "Kootenae House",
+      "dates": "Jun 1807",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "David Thompson (Wikipedia): crossed the Rockies in June 1807 and built Kootenae House",
+      "note": "drawn by Howse Pass, the way the Peigan later barred; the article does not name the 1807 pass",
+      "points": [
+        [-114.92, 52.37],
+        [-115.8, 52],
+        [-116.8, 51.8],
+        [-116.6, 51.3],
+        [-116.03, 50.53]
+      ]
+    },
+    {
+      "from": "Howse Pass",
+      "to": "Athabasca Pass",
+      "dates": "1810 – 1811",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "David Thompson (Wikipedia): stopped by the Peigan at Howse Pass, he found a new way over at Athabasca Pass",
+      "note": "drawn along the east face of the Rockies; the article names only the two passes",
+      "points": [
+        [-116.8, 51.8],
+        [-116.9, 52.2],
+        [-117.6, 52.7],
+        [-118.1, 52.85],
+        [-118.45, 52.38]
+      ]
+    },
+    {
+      "from": "Athabasca Pass",
+      "to": "Kettle Falls",
+      "dates": "1811 – 3 Jul 1811",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "David Thompson (Wikipedia): at Kettle Falls on 3 July 1811",
+      "note": "drawn down the Columbia valley; the article gives no way between the pass and Kettle Falls",
+      "points": [
+        [-118.45, 52.38],
+        [-118.3, 52.1],
+        [-118.1, 51.3],
+        [-117.85, 50.4],
+        [-117.7, 49.6],
+        [-118, 49],
+        [-118.1, 48.6]
+      ]
+    },
+    {
+      "from": "Kettle Falls",
+      "to": "the mouth of the Snake",
+      "dates": "3 – 9 Jul 1811",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "David Thompson (Wikipedia): down the Columbia from Kettle Falls to the Snake junction, 3–9 July 1811",
+      "points": [
+        [-118.1, 48.6],
+        [-118.4, 48.1],
+        [-119, 47.95],
+        [-119.6, 47.9],
+        [-120, 47.4],
+        [-119.95, 46.65],
+        [-119.3, 46.4],
+        [-119.03, 46.23]
+      ]
+    },
+    {
+      "from": "the mouth of the Snake",
+      "to": "Fort Astoria",
+      "dates": "9 – 14 Jul 1811",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "David Thompson (Wikipedia): past Celilo Falls, The Dalles and the Cascades to Fort Astoria on 14 July 1811",
+      "points": [
+        [-119.03, 46.23],
+        [-119.9, 45.93],
+        [-120.9, 45.64],
+        [-121.18, 45.6],
+        [-121.9, 45.65],
+        [-122.7, 45.65],
+        [-123.1, 46.15],
+        [-123.83, 46.19]
+      ]
+    },
+    {
+      "from": "Fort Astoria",
+      "to": "Saleesh House",
+      "dates": "Jul 1811 – winter 1811–12",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "David Thompson (Wikipedia): back up the river; wintered at Saleesh House",
+      "note": "drawn up the Columbia and over to the Clark Fork; the article gives the ends",
+      "points": [
+        [-123.83, 46.19],
+        [-122.7, 45.65],
+        [-121.18, 45.6],
+        [-119.9, 45.93],
+        [-119.03, 46.23],
+        [-118.3, 46.9],
+        [-117.4, 47.65],
+        [-116.3, 47.95],
+        [-115.3, 47.6]
+      ]
+    },
+    {
+      "from": "Saleesh House",
+      "to": "Montreal",
+      "dates": "1812",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "David Thompson (Wikipedia): his last journey back to Montreal in 1812",
+      "note": "drawn by Athabasca Pass, the Saskatchewan, Lake Superior and the Ottawa; the article gives only the ends",
+      "points": [
+        [-115.3, 47.6],
+        [-116.8, 49.5],
+        [-118.1, 52.1],
+        [-118.45, 52.38],
+        [-117.6, 52.9],
+        [-114.5, 53.6],
+        [-110, 53.6],
+        [-105.5, 53.2],
+        [-101.25, 53.82],
+        [-98.5, 52.5],
+        [-97, 50.5],
+        [-95.1, 49.35],
+        [-93.4, 48.6],
+        [-89.22, 48.38],
+        [-86, 47.85],
+        [-84.35, 46.5],
+        [-80.6, 45.95],
+        [-78.7, 46.32],
+        [-75.7, 45.42],
+        [-73.55, 45.5]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -119.03,
+      "lat": 46.23,
+      "date": "9 Jul 1811",
+      "label": "The Snake junction: a claim for Britain",
+      "source": "David Thompson (Wikipedia)",
+      "cite": "wp-david-thompson",
+      "text": "At the junction Thompson put up a pole and a notice claiming the country for Great Britain and saying the North West Company would build a post there. Astor’s men found it that year and chose a site further north."
+    },
+    {
+      "kind": "landfall",
+      "lon": -123.83,
+      "lat": 46.19,
+      "date": "14 Jul 1811",
+      "label": "Fort Astoria, and Naukane",
+      "source": "David Thompson (Wikipedia)",
+      "cite": "wp-david-thompson",
+      "text": "Thompson reached the half-built fort two months after the Tonquin. There he hired Naukane, a Native Hawaiian labourer the Tonquin had brought, who crossed the continent with him to Lake Superior and went on to England."
+    },
+    {
+      "kind": "event",
+      "lon": -73.57,
+      "lat": 45.5,
+      "date": "30 Oct 1812",
+      "label": "Montreal: the marriage made formal",
+      "source": "Charlotte Small (Wikipedia)",
+      "cite": "wp-charlotte-small",
+      "text": "Thompson and Charlotte Small, married at Île-à-la-Crosse in 1799, had their marriage formalised in Montreal’s Scotch Presbyterian Church. They were married 58 years and had thirteen children."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "simon-fraser-1808",
+  "title": "Simon Fraser down the Fraser River, 1808",
+  "short": "Simon Fraser",
+  "who": [
+    "simon-fraser"
+  ],
+  "when": "1808",
+  "summary": "Thinking the great river west of the Rockies was the Columbia, Simon Fraser of the North West Company left Fort George on 28 May 1808 with twenty-three others in four canoes. Through canyons the people of the river warned him were nearly impassable, by rapid and by rope ladder, he reached its lower reaches and glimpsed the Strait of Georgia on 2 July before the Musqueam drove him off. It was not the Columbia. The way back, harried and near mutiny, took thirty-seven days; he was at Fort George again on 6 August.",
+  "sources": [
+    "wp-simon-fraser"
+  ],
+  "legs": [
+    {
+      "from": "Fort George",
+      "to": "the mouth of the Chilcotin",
+      "dates": "28 May – 5 Jun 1808",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Simon Fraser (Wikipedia): left Fort George on 28 May; Cottonwood Canyon on 1 June; the Chilcotin on the 5th",
+      "points": [
+        [-122.75, 53.92],
+        [-122.5, 53.3],
+        [-122.45, 52.95],
+        [-122.5, 52.5],
+        [-122.3, 51.95]
+      ]
+    },
+    {
+      "from": "the mouth of the Chilcotin",
+      "to": "Musqueam, at the Strait of Georgia",
+      "dates": "5 Jun – 2 Jul 1808",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Simon Fraser (Wikipedia): down the canyons to the lower river; a glimpse of the Strait of Georgia on 2 July",
+      "points": [
+        [-122.3, 51.95],
+        [-121.95, 51.2],
+        [-121.58, 50.23],
+        [-121.43, 49.56],
+        [-121.44, 49.38],
+        [-122, 49.2],
+        [-122.6, 49.18],
+        [-123.2, 49.22]
+      ]
+    },
+    {
+      "from": "Musqueam, at the Strait of Georgia",
+      "to": "Fort George",
+      "dates": "2 Jul – 6 Aug 1808",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Simon Fraser (Wikipedia): back upstream past Yale, reaching Fort George on 6 August after thirty-seven days",
+      "points": [
+        [-123.2, 49.22],
+        [-122.6, 49.18],
+        [-122, 49.2],
+        [-121.44, 49.38],
+        [-121.43, 49.56],
+        [-121.58, 50.23],
+        [-121.95, 51.2],
+        [-122.3, 51.95],
+        [-122.5, 52.5],
+        [-122.45, 52.95],
+        [-122.5, 53.3],
+        [-122.75, 53.92]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -122.3,
+      "lat": 51.95,
+      "date": "5 – 6 Jun 1808",
+      "label": "The rapid couvert",
+      "source": "Simon Fraser (Wikipedia)",
+      "cite": "wp-simon-fraser",
+      "text": "Past the Chilcotin the river ran wholly enclosed by cliffs. The people of the river had warned him it was nearly impassable; he bought horses for the portages, but the carrying-places were scarcely safer than the rapids."
+    },
+    {
+      "kind": "event",
+      "lon": -123.2,
+      "lat": 49.22,
+      "date": "2 Jul 1808",
+      "label": "Musqueam: a glimpse of the sea",
+      "source": "Simon Fraser (Wikipedia)",
+      "cite": "wp-simon-fraser",
+      "text": "The Musqueam met him with hostility on the lower river, at what is now Vancouver, and he saw no more of the Strait of Georgia than a glimpse. The Kwantlen pursued his party upstream as far as Hope."
+    }
+  ]
+}

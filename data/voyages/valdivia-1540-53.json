@@ -1,0 +1,119 @@
+{
+  "id": "valdivia-1540-53",
+  "title": "Valdivia, Inés Suárez and Lautaro: the conquest of Chile, 1540–53",
+  "short": "Valdivia",
+  "who": [
+    "pedro-de-valdivia",
+    "ines-suarez",
+    "juan-valiente",
+    "lautaro"
+  ],
+  "when": "1540–1553",
+  "summary": "Pedro de Valdivia left Cuzco in January 1540 with 150 Spaniards, a thousand Peruvian auxiliaries, a few enslaved Africans, and Inés Suárez. Among them was Juan Valiente, born in West Africa, enslaved, and come to the conquest to buy his freedom. They crossed the Atacama to the Copiapó valley and in December reached the Mapocho, where Valdivia founded Santiago on 12 February 1541. Inés Suárez led its defence when Michimalonco attacked in September. Pushing south, Valdivia founded Concepción in 1550. His page Lautaro, a Mapuche captive, slipped away and taught his people to fight the horsemen; at Tucapel on Christmas Day 1553 they destroyed Valdivia’s army and killed him, and Juan Valiente with him.",
+  "sources": [
+    "wp-valdivia",
+    "wp-ines-suarez",
+    "wp-juan-valiente",
+    "wp-lautaro"
+  ],
+  "legs": [
+    {
+      "from": "Cuzco",
+      "to": "the Copiapó valley",
+      "dates": "Jan – mid-1540",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pedro de Valdivia (Wikipedia): left Cuzco in January 1540; through the Atacama Desert, five months to the Copiapó valley",
+      "note": "drawn by Arequipa and the Atacama, avoiding the Andes as the article says; it names no place between",
+      "points": [
+        [-71.97, -13.53],
+        [-71.54, -16.4],
+        [-70.25, -18],
+        [-69.6, -20.5],
+        [-68.2, -22.9],
+        [-69.3, -25.4],
+        [-70.33, -27.37]
+      ]
+    },
+    {
+      "from": "the Copiapó valley",
+      "to": "the Mapocho valley",
+      "dates": "mid-1540 – Dec 1540",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pedro de Valdivia (Wikipedia): on south to the valley of the Mapocho in December 1540",
+      "points": [
+        [-70.33, -27.37],
+        [-70.9, -29],
+        [-71.2, -30.6],
+        [-71, -32],
+        [-70.65, -33.45]
+      ]
+    },
+    {
+      "from": "Santiago",
+      "to": "Concepción",
+      "dates": "1550 – 5 Oct 1550",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pedro de Valdivia (Wikipedia): south into Araucanía; Concepción founded on 5 October 1550",
+      "points": [
+        [-70.65, -33.45],
+        [-71, -34.5],
+        [-71.6, -35.5],
+        [-72.4, -36.3],
+        [-73.05, -36.82]
+      ]
+    },
+    {
+      "from": "Concepción",
+      "to": "Tucapel",
+      "dates": "Dec 1553",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pedro de Valdivia (Wikipedia): from Concepción to the burnt fort at Tucapel",
+      "points": [
+        [-73.05, -36.82],
+        [-73.2, -37.2],
+        [-73.35, -37.55],
+        [-73.38, -37.8]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -70.65,
+      "lat": -33.44,
+      "date": "12 Feb 1541",
+      "label": "Santiago founded",
+      "source": "Pedro de Valdivia (Wikipedia)",
+      "cite": "wp-valdivia",
+      "text": "At the foot of the Huelén hill, now Santa Lucía, Valdivia founded Santiago de la Nueva Extremadura. Juan Valiente helped found it, and was given land outside it in 1546."
+    },
+    {
+      "kind": "event",
+      "lon": -70.64,
+      "lat": -33.45,
+      "date": "11 Sep 1541",
+      "label": "Inés Suárez holds Santiago",
+      "source": "Pedro de Valdivia (Wikipedia)",
+      "cite": "wp-valdivia",
+      "text": "While Valdivia was away fighting at Cachapoal, Michimalonco’s warriors attacked Santiago. Inés Suárez led the defence; the Spaniards held until Valdivia came back."
+    },
+    {
+      "kind": "event",
+      "lon": -73.38,
+      "lat": -37.8,
+      "date": "25 Dec 1553",
+      "label": "Tucapel: Lautaro’s victory",
+      "source": "Lautaro (Wikipedia)",
+      "cite": "wp-lautaro",
+      "text": "Lautaro had watched the Spanish horses as Valdivia’s stableman and learned they were mortal. With warriors in waves and pikes against the cavalry, his army surrounded and destroyed Valdivia’s force at the burnt fort."
+    }
+  ]
+}
