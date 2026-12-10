@@ -768,3 +768,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261210t212803z
 - Scope: the age of discovery onward is read as people active from about 1400; the first half (#453) takes the ancient and medieval ones Miguel Chijiwa and Martinho Hara share one picture, the 1586 leaflet of the four envoys A PD tag with no author and no date is left out and listed, not taken as read ([#454](https://github.com/mark-brannan/portolani/pull/454))
+
+### 20261210t215945z
+- The Swahili coast trade is one migration record, not a split road: the trade has no traveller whose journeys would split it, so the coast, the gold road and the crossings are legs of one migration, as trans-saharan-dyula does. Undo: split swahili-coast-trade into a road file plus journey files linked by sameAs ([#445](https://github.com/mark-brannan/portolani/pull/445))
