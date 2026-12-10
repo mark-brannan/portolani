@@ -3052,11 +3052,28 @@
       "Nain Singh",
       "the Pundit Number 9"
     ],
-    "bio": "One of the first Indian explorers employed by the British to explore the Himalayas and Central Asia, from the Johar valley in Kumaon. He surveyed the trade route through Ladakh to Tibet, fixed the position and height of Lhasa and surveyed a long stretch of the Brahmaputra, and walked 1,580 miles in 3,160,000 counted paces. His reports were first made under the code name Number 9.",
+    "bio": "One of the first Indian explorers employed by the British to explore the Himalayas and Central Asia, from Milam in the Johar valley of Kumaon, a Bhotia village whose men traded into western Tibet. He learned survey instruments on the Schlagintweit brothers' expedition of 1856 and was trained at Dehradun by Thomas Montgomerie. He fixed the position and height of Lhasa in 1866, reached the Thok Jalung goldfield in 1867, and in 1874–75 went from Leh to Lhasa by a northern route and out by Tawang into Assam. His reports were first made under the code name Number 9; the Royal Geographical Society gave him its Patron's Medal in 1877.",
     "sources": [
       "nain-singh-rawat",
       "great-trigonometrical-survey"
-    ]
+    ],
+    "born": {
+      "lon": 80.15,
+      "lat": 30.44,
+      "date": "21 Oct 1830",
+      "place": "Milam, Johar valley, Kumaon",
+      "label": "Nain Singh born at Milam, 1830",
+      "text": "Born in Milam, a Bhotia village at the foot of the Milam glacier, inhabited only from June to October.",
+      "source": "Nain Singh (Wikipedia)",
+      "cite": "nain-singh-rawat",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "1 Feb 1882",
+      "text": "The article gives no place.",
+      "source": "Nain Singh (Wikipedia)",
+      "cite": "nain-singh-rawat"
+    }
   },
 
   "quiros": {
@@ -7111,5 +7128,291 @@
     "sources": [
       "wp-zhang-qian"
     ]
+  },
+  "kishen-singh": {
+    "view": {
+      "lat": 33.0,
+      "lon": 95.0,
+      "zoom": 3
+    },
+    "name": "Kishen Singh",
+    "aka": [
+      "Krishna Singh",
+      "A–K",
+      "Rai Bahadur Kishen Singh"
+    ],
+    "bio": "A Survey of India explorer from Milam, cousin of Nain Singh, code-named A–K; a schoolteacher before he was trained at Dehradun. He went with the Kailash–Manasarovar survey of 1869, to Shigatse and Lhasa in 1871–72 and with Forsyth's mission to Yarkand and Kashgar in 1873–74, and in 1878–82 made the four-year journey through Tibet to Dunhuang and back by the Mekong and Salween. He retired in 1885 and was made Rai Bahadur.",
+    "sources": [
+      "kishen-singh",
+      "walker-1885"
+    ],
+    "born": {
+      "lon": 80.15,
+      "lat": 30.44,
+      "date": "c. 1850",
+      "place": "Milam",
+      "label": "Kishen Singh born at Milam, c. 1850",
+      "text": "Born at Milam, son of a trader named Deb Singh; his elder brother was Mani Singh.",
+      "source": "Kishen Singh (explorer) (Wikipedia)",
+      "cite": "kishen-singh",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "Feb 1921",
+      "text": "The article gives no place.",
+      "source": "Kishen Singh (explorer) (Wikipedia)",
+      "cite": "kishen-singh"
+    }
+  },
+  "sarat-chandra-das": {
+    "view": {
+      "lat": 28.5,
+      "lon": 89.5,
+      "zoom": 5
+    },
+    "name": "Sarat Chandra Das",
+    "bio": "A Bengali scholar of Tibetan, headmaster of the Bhutia Boarding School at Darjeeling from 1874, who went to Tashilhunpo in 1879 and again in 1881–82, when he also reached Lhasa, with the lama Ugyen Gyatso. He brought back some two hundred Tibetan and Sanskrit books, made a Tibetan–English dictionary, and was for a time a British spy; the Tibetans who had befriended him suffered for it.",
+    "sources": [
+      "sarat-chandra-das",
+      "das-1902"
+    ],
+    "born": {
+      "lon": 91.83,
+      "lat": 22.34,
+      "date": "18 Jul 1849",
+      "place": "Chittagong, eastern Bengal",
+      "label": "Sarat Chandra Das born at Chittagong, 1849",
+      "source": "Sarat Chandra Das (Wikipedia)",
+      "cite": "sarat-chandra-das",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "5 Jan 1917",
+      "text": "The article gives no place.",
+      "source": "Sarat Chandra Das (Wikipedia)",
+      "cite": "sarat-chandra-das"
+    }
+  },
+  "ugyen-gyatso": {
+    "view": {
+      "lat": 28.5,
+      "lon": 89.5,
+      "zoom": 5
+    },
+    "name": "Ugyen Gyatso",
+    "aka": [
+      "Ugyen-gyatso"
+    ],
+    "bio": "A Sikkimese lama, connected with the ruling family, who studied at Pemayangtse and taught Tibetan at the Bhutia school in Darjeeling. He won the passport that let Sarat Chandra Das into Tibet and went with him on both journeys as secretary, collector and surveyor; in 1883 he went back alone to check Das's survey of the Yamdrok lake. He was made Rai Bahadur.",
+    "sources": [
+      "das-1902"
+    ],
+    "born": {
+      "lon": 88.42,
+      "lat": 27.37,
+      "date": "1851",
+      "place": "Yangang, Sikkim",
+      "label": "Ugyen Gyatso born at Yangang, 1851",
+      "source": "Das 1902 (Rockhill's introduction)",
+      "cite": "das-1902",
+      "confidence": "attested"
+    }
+  },
+  "kintup": {
+    "view": {
+      "lat": 29.3,
+      "lon": 93.5,
+      "zoom": 5
+    },
+    "name": "Kintup",
+    "aka": [
+      "Kinthup",
+      "K. P."
+    ],
+    "bio": "A Lepcha of Sikkim who went down the Tsangpo with the explorer G. M. N. and in 1880–84 as assistant to a Chinese lama, who sold him as a slave. He escaped, was sold again, and in the end threw the Survey's 500 marked logs into the river and followed it to within 35 miles of the plains of India. His account was doubted until Bailey and Morshead confirmed it in 1913. Laurence Waddell, who met him in 1892, described 'a look of dogged determination in his rugged, weather-beaten features'.",
+    "sources": [
+      "kinthup",
+      "kinthup-1911"
+    ]
+  },
+  "nikolay-przhevalsky": {
+    "view": {
+      "lat": 40.0,
+      "lon": 88.0,
+      "zoom": 4
+    },
+    "name": "Nikolay Przhevalsky",
+    "aka": [
+      "Przewalski",
+      "Prejevalsky",
+      "Prjevalsky"
+    ],
+    "bio": "A Russian officer and geographer who made four journeys into Central Asia from 1870, through northern Tibet, the Koko Nor country and Dzungaria, though he never reached Lhasa. He described the wild horse and gazelle named after him; his first journey brought the General Staff intelligence of Yakub Beg's Muslim rising in western China.",
+    "sources": [
+      "nikolay-przhevalsky",
+      "przhevalsky-1879"
+    ],
+    "born": {
+      "lon": 32.05,
+      "lat": 54.78,
+      "date": "12 Apr 1839",
+      "place": "Kimborovo estate, Smolensk Governorate",
+      "label": "Przhevalsky born near Smolensk, 1839",
+      "text": "Born on his mother's family estate of Kimborovo in the Smolensk Governorate; the mark is at Smolensk.",
+      "source": "Nikolay Przhevalsky (Wikipedia)",
+      "cite": "nikolay-przhevalsky",
+      "confidence": "inferred"
+    },
+    "death": {
+      "lon": 78.39,
+      "lat": 42.49,
+      "date": "1 Nov 1888",
+      "label": "Przhevalsky dies at Karakol, 1888",
+      "text": "He died of typhus at Karakol on Issyk Kul, about to start his fifth journey; the town was renamed Przhevalsk after him.",
+      "source": "Nikolay Przhevalsky (Wikipedia)",
+      "cite": "nikolay-przhevalsky",
+      "confidence": "attested"
+    }
+  },
+  "sven-hedin": {
+    "view": {
+      "lat": 39.5,
+      "lon": 85.0,
+      "zoom": 4
+    },
+    "name": "Sven Hedin",
+    "bio": "A Swedish geographer and explorer who made four expeditions to Central Asia between 1893 and 1935, crossing the Taklamakan, finding Loulan and mapping the Transhimalaya. His own accounts are vivid and not always accurate, and his sympathy for Nazi Germany later darkened his name.",
+    "sources": [
+      "sven-hedin",
+      "hedin-1925"
+    ],
+    "born": {
+      "lon": 18.07,
+      "lat": 59.33,
+      "date": "19 Feb 1865",
+      "place": "Stockholm",
+      "label": "Sven Hedin born in Stockholm, 1865",
+      "source": "Sven Hedin (Wikipedia)",
+      "cite": "sven-hedin",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 18.07,
+      "lat": 59.33,
+      "date": "26 Nov 1952",
+      "label": "Hedin dies in Stockholm, 1952",
+      "text": "He died at Stockholm and is buried in the cemetery of the Adolf Fredrik church.",
+      "source": "Sven Hedin (Wikipedia)",
+      "cite": "sven-hedin",
+      "confidence": "attested"
+    }
+  },
+  "ordek": {
+    "view": {
+      "lat": 40.3,
+      "lon": 89.5,
+      "zoom": 6
+    },
+    "name": "Ördek",
+    "aka": [
+      "Ordek"
+    ],
+    "bio": "A Lop man in Hedin's party in 1900, who carried water, blew up the goatskins for a raft on the Kara-koshun and, sent back for a forgotten spade, found the ruins of Loulan. He is known only from Hedin's books.",
+    "sources": [
+      "hedin-1925"
+    ]
+  },
+  "islam-bai": {
+    "view": {
+      "lat": 38.9,
+      "lon": 79.0,
+      "zoom": 5
+    },
+    "name": "Islam Bai",
+    "bio": "Hedin's caravan leader and servant through his first expedition. On the Taklamakan crossing of 1895 he was left behind dying of thirst, was found by passing merchants, and brought in the camel carrying Hedin's diaries, maps and silver.",
+    "sources": [
+      "hedin-1925"
+    ]
+  },
+  "aurel-stein": {
+    "view": {
+      "lat": 39.0,
+      "lon": 85.0,
+      "zoom": 4
+    },
+    "name": "Aurel Stein",
+    "aka": [
+      "Sir Marc Aurel Stein",
+      "Stein Márk Aurél"
+    ],
+    "bio": "A Hungarian-born British archaeologist and surveyor, Principal of the Oriental College at Lahore, who made four expeditions to Central Asia between 1900 and 1930. At the Mogao caves in 1907 he took away a great part of the Library Cave's manuscripts and paintings, now in London and India; he was knighted, and in China called a burglar. He travelled with a dog named Dash, seven of them in turn.",
+    "sources": [
+      "aurel-stein",
+      "stein-1912"
+    ],
+    "born": {
+      "lon": 19.04,
+      "lat": 47.5,
+      "date": "26 Nov 1862",
+      "place": "Budapest",
+      "label": "Aurel Stein born in Budapest, 1862",
+      "source": "Aurel Stein (Wikipedia)",
+      "cite": "aurel-stein",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 69.17,
+      "lat": 34.53,
+      "date": "26 Oct 1943",
+      "label": "Stein dies at Kabul, 1943",
+      "text": "He died in Kabul and is buried there in the Sherpur Cantonment.",
+      "source": "Aurel Stein (Wikipedia)",
+      "cite": "aurel-stein",
+      "confidence": "attested"
+    }
+  },
+  "jiang-xiaowan": {
+    "view": {
+      "lat": 40.0,
+      "lon": 94.8,
+      "zoom": 6
+    },
+    "name": "Jiang Xiaowan",
+    "aka": [
+      "Chiang Ssu-yeh",
+      "Jiang Siye",
+      "Chiang Yin-ma"
+    ],
+    "bio": "Stein's Chinese secretary and interpreter on the 1906–08 expedition, trained in traditional Chinese law, whom Stein called the Ssu-yeh. At Dunhuang he talked Wang Yuanlu round and carried the manuscripts to Stein's tent by night, which won Stein the Diamond Sutra.",
+    "sources": [
+      "jiang-xiaowan",
+      "stein-1912-2"
+    ]
+  },
+  "wang-yuanlu": {
+    "view": {
+      "lat": 40.0,
+      "lon": 94.8,
+      "zoom": 6
+    },
+    "name": "Wang Yuanlu",
+    "aka": [
+      "Wang Tao-shih"
+    ],
+    "bio": "An itinerant Daoist monk from Shanxi who made himself caretaker of the Mogao caves, found the walled-up Library Cave in 1900, and paid for his restoration of the caves by selling its manuscripts to Stein, Pelliot and others for a fraction of their worth. He is both revered and reviled.",
+    "sources": [
+      "wang-yuanlu",
+      "dunhuang-manuscripts"
+    ],
+    "death": {
+      "lon": 94.8,
+      "lat": 40.04,
+      "date": "1931",
+      "label": "Wang Yuanlu dies at the Mogao caves, 1931",
+      "text": "He died in 1931 at the Mogao Grottoes, where he had lived as their caretaker.",
+      "source": "Wang Yuanlu (Wikipedia)",
+      "cite": "wang-yuanlu",
+      "confidence": "attested"
+    }
   }
 }
