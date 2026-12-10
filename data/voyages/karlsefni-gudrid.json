@@ -1,0 +1,446 @@
+{
+  "id": "karlsefni-gudrid",
+  "title": "Thorfinn Karlsefni and Gudrid to Vinland, c. 1010",
+  "short": "Karlsefni and Gudrid",
+  "who": [
+    "thorfinn-karlsefni",
+    "gudrid-thorbjarnardottir",
+    "snorri-thorfinnsson"
+  ],
+  "when": "c. 1010",
+  "summary": "Gudrid Thorbjarnardóttir, widowed in Greenland, married the Icelandic merchant Thorfinn Karlsefni at Brattahlíð, and the two led the one Vinland voyage that meant to stay: men, a few women and livestock. The two sagas tell it differently. In the Saga of the Greenlanders they go at Gudrid's urging with sixty men and five women and live in Leif's old houses; in the Saga of Erik the Red they take 140 or 160 people, pass Helluland, Markland and the cape of Kjalarnes, winter hungry at Straumfjord, and sail south to Hóp, where they trade red cloth for pelts with the people they call Skrælings until a loose bull frightens the traders and a fight follows. Their son Snorri was born in Vinland, the first child of European descent known to have been born in the Americas. When he was three the settlers gave up, beset by quarrels among themselves and by the people whose land it was, and went home. Nobody knows where Straumfjord and Hóp were; the map follows one reading of each, and the years are uncertain.",
+  "sources": [
+    "saga-of-erik-the-red",
+    "saga-of-the-greenlanders",
+    "thorfinn-karlsefni",
+    "gudrid-thorbjarnardottir",
+    "vinland",
+    "l-anse-aux-meadows"
+  ],
+  "legs": [
+    {
+      "from": "Brattahlíð",
+      "to": "Greenland west coast offing",
+      "dates": "c. 1010",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -45.95,
+          61.1
+        ],
+        [
+          -46.2,
+          61.0
+        ],
+        [
+          -46.15,
+          60.85
+        ],
+        [
+          -46.3,
+          60.65
+        ],
+        [
+          -47.4,
+          60.6
+        ],
+        [
+          -48.6,
+          60.7
+        ],
+        [
+          -49.6,
+          61.3
+        ],
+        [
+          -50.3,
+          61.9
+        ],
+        [
+          -51.5,
+          63.0
+        ],
+        [
+          -52.8,
+          64.0
+        ]
+      ],
+      "source": "Saga of Erik the Red (Wikipedia): \"Thorfinn Karlsefni, a wealthy Icelandic merchant, visits Greenland as part of a trading party in two ships. They spend the winter at Brattahlid\"; \"A group of 160 people in two ships, including Karlsefni and other Icelanders but mostly Greenlanders, set out to find the land to the west\"",
+      "note": "the course out of the fjord and up the coast is drawn as for Leif Erikson's voyage; the saga gives no course"
+    },
+    {
+      "from": "Greenland west coast offing",
+      "to": "Helluland",
+      "dates": "c. 1010",
+      "mode": "sea",
+      "line": "great-circle",
+      "confidence": "conventional",
+      "points": [
+        [
+          -52.8,
+          64.0
+        ],
+        [
+          -58.0,
+          63.2
+        ],
+        [
+          -64.0,
+          62.2
+        ]
+      ],
+      "source": "Saga of Erik the Red (Wikipedia): \"The wind carries them to a place they call Helluland, where there are large slabs of stone and many foxes\"; Thorfinn Karlsefni (Wikipedia): \"Helluland (Baffin Island) and Markland were named by Leif\"",
+      "note": "Helluland is conventionally Baffin Island"
+    },
+    {
+      "from": "Helluland",
+      "to": "Markland",
+      "dates": "c. 1010",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -64.0,
+          62.2
+        ],
+        [
+          -62.0,
+          59.5
+        ],
+        [
+          -59.0,
+          56.5
+        ],
+        [
+          -56.0,
+          54.3
+        ]
+      ],
+      "source": "Saga of Erik the Red (Wikipedia): \"then south to a wooded area they call Markland and a promontory they call Kjalarness\"",
+      "note": "Markland, the forest land, is conventionally Labrador"
+    },
+    {
+      "from": "Markland",
+      "to": "Kjalarnes",
+      "dates": "c. 1010",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -56.0,
+          54.3
+        ],
+        [
+          -55.2,
+          53.0
+        ],
+        [
+          -55.0,
+          52.0
+        ],
+        [
+          -55.2,
+          51.75
+        ]
+      ],
+      "source": "Vinland (Wikipedia): \"Sailing past landscapes of flat stones (Helluland) and forests (Markland) they rounded a cape where they saw the keel of a boat (Kjalarnes)\"; \"A 2012 article by Jónas Kristjánsson in the scientific journal Acta Archeologica, which assumes that the headland of Kjalarnes referred to in the Saga of Erik the Red is at L'Anse aux Meadows\"",
+      "note": "Kjalarnes drawn at the northern tip of Newfoundland, by Kristjánsson's reading"
+    },
+    {
+      "from": "Kjalarnes",
+      "to": "Straumfjord",
+      "dates": "c. 1010",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -55.2,
+          51.75
+        ],
+        [
+          -55.2,
+          51.4
+        ],
+        [
+          -55.4,
+          50.9
+        ],
+        [
+          -55.7,
+          50.4
+        ],
+        [
+          -56.1,
+          50.2
+        ],
+        [
+          -56.45,
+          50.0
+        ],
+        [
+          -56.75,
+          49.82
+        ]
+      ],
+      "source": "Vinland (Wikipedia): \"then continued past some extraordinarily long beaches (Furðustrandir)\"; \"the expedition landed at an inlet next to an area of strong currents (Straumfjörð), with an island just off shore (Straumsey), and they made camp\"; \"suggests that Straumfjörð refers to Sop's Arm, Newfoundland, as no other fjord in Newfoundland was found to have an island at its mouth\"",
+      "note": "down the east side of the Great Northern Peninsula into White Bay, to Sop's Arm; drawn by hand",
+      "doubt": "Where Straumfjord was is argued: Kristjánsson reads it as Sop's Arm in Newfoundland, while Rafn and the Danish scholars of the 1830s put it at Buzzards Bay, Massachusetts."
+    },
+    {
+      "from": "Straumfjord",
+      "to": "Hóp",
+      "dates": "c. 1011",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -56.75,
+          49.82
+        ],
+        [
+          -56.45,
+          50.0
+        ],
+        [
+          -56.1,
+          50.2
+        ],
+        [
+          -55.4,
+          50.2
+        ],
+        [
+          -54.3,
+          49.9
+        ],
+        [
+          -53.2,
+          49.3
+        ],
+        [
+          -52.6,
+          48.2
+        ],
+        [
+          -52.5,
+          47.2
+        ],
+        [
+          -53.0,
+          46.4
+        ],
+        [
+          -55.0,
+          46.2
+        ],
+        [
+          -57.5,
+          46.0
+        ],
+        [
+          -59.6,
+          45.85
+        ]
+      ],
+      "source": "Vinland (Wikipedia): \"while Thorfinn Karlsefni preferred to sail southward down the east coast\"; \"established a settlement on the shore of a seaside lake, protected by barrier islands and connected to the open ocean by a river which was navigable by ships only at high tide. The settlement was known as Hóp\"; \"Gustav Storm (1887) and Joseph Fischer (1902) both suggested Cape Breton\"",
+      "note": "down the east coast of Newfoundland and across to Cape Breton, Storm's and Fischer's guess for the southern limit; drawn by hand",
+      "doubt": "Hóp has never been found: Storm and Fischer put the southern limit of Norse travel at Cape Breton, Morison in southern Newfoundland, Wahlgren at Miramichi Bay and Bergthorsson at New York."
+    },
+    {
+      "from": "Hóp",
+      "to": "Straumfjord",
+      "dates": "c. 1012",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -59.6,
+          45.85
+        ],
+        [
+          -57.5,
+          46.0
+        ],
+        [
+          -55.0,
+          46.2
+        ],
+        [
+          -53.0,
+          46.4
+        ],
+        [
+          -52.5,
+          47.2
+        ],
+        [
+          -52.6,
+          48.2
+        ],
+        [
+          -53.2,
+          49.3
+        ],
+        [
+          -54.3,
+          49.9
+        ],
+        [
+          -55.4,
+          50.2
+        ],
+        [
+          -56.1,
+          50.2
+        ],
+        [
+          -56.45,
+          50.0
+        ],
+        [
+          -56.75,
+          49.82
+        ]
+      ],
+      "source": "Saga of Erik the Red (Wikipedia): \"Having lost two of their number, they decide the place is not safe and sail back north to Straumfjord\""
+    },
+    {
+      "from": "Straumfjord",
+      "to": "Markland",
+      "dates": "c. 1013",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -56.75,
+          49.82
+        ],
+        [
+          -56.45,
+          50.0
+        ],
+        [
+          -56.1,
+          50.2
+        ],
+        [
+          -55.7,
+          50.4
+        ],
+        [
+          -55.4,
+          50.9
+        ],
+        [
+          -55.2,
+          51.4
+        ],
+        [
+          -55.2,
+          51.75
+        ],
+        [
+          -55.4,
+          52.6
+        ],
+        [
+          -56.0,
+          54.3
+        ]
+      ],
+      "source": "Saga of Erik the Red (Wikipedia): \"The ship returns to Straumfjord, but amid increasing dissension they decide to return home. Karlsefni's son Snorri, born in the new land, is three years old when they leave. In Markland, they encounter five Skrælings\""
+    },
+    {
+      "from": "Markland",
+      "to": "Brattahlíð",
+      "dates": "c. 1013",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -56.0,
+          54.3
+        ],
+        [
+          -53.0,
+          56.0
+        ],
+        [
+          -49.5,
+          58.5
+        ],
+        [
+          -47.2,
+          59.8
+        ],
+        [
+          -47.4,
+          60.6
+        ],
+        [
+          -46.3,
+          60.65
+        ],
+        [
+          -46.15,
+          60.85
+        ],
+        [
+          -46.2,
+          61.0
+        ],
+        [
+          -45.95,
+          61.1
+        ]
+      ],
+      "source": "Saga of Erik the Red (Wikipedia): \"They sail back to Greenland and overwinter with Erik the Red\"; \"After a year and a half in Greenland, Karlsefni and Gudrid return to Iceland\""
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -56.85,
+      "lat": 49.78,
+      "date": "c. 1010",
+      "label": "Winter at Straumfjord",
+      "confidence": "speculative",
+      "text": "They wintered inland from a fjord with an island full of nesting birds at its mouth. They had brought grazing animals but not enough food; a stranded whale made them ill, and Thorhall the Hunter claimed it as an answer to his poem for Thor, so they threw the meat away and prayed. In spring Thorhall took nine men north to look for Vinland and was driven to Ireland, where he died a slave.",
+      "source": "Saga of Erik the Red (Wikipedia)",
+      "cite": "saga-of-erik-the-red",
+      "doubt": "Kristjánsson's Sop's Arm is one reading; Rafn put Straumfjord at Buzzards Bay, Massachusetts."
+    },
+    {
+      "kind": "event",
+      "lon": -59.85,
+      "lat": 45.95,
+      "date": "c. 1011",
+      "label": "Hóp: trade, the bull, and the fight",
+      "confidence": "speculative",
+      "text": "At Hóp a river ran through a lake to the sea, and no snow fell. People came in boats covered in animal skins; the Norse traded red cloth for pelts but would sell no swords or spears. A loose bull frightened the traders away. Three weeks later they came back in force; the Norse fled until Freydis, heavily pregnant, took up a dead man's sword and slapped it against her bare breast, and the attackers left. Two Norsemen were dead, and the settlers went back north.",
+      "source": "Saga of Erik the Red (Wikipedia)",
+      "cite": "saga-of-erik-the-red",
+      "doubt": "Where Hóp lay is unknown; this mark stands at Cape Breton, one of several places proposed for the southern limit of Norse travel."
+    },
+    {
+      "kind": "event",
+      "lon": -57.5,
+      "lat": 54.0,
+      "date": "c. 1013",
+      "label": "Two boys taken in Markland",
+      "confidence": "inferred",
+      "text": "On the way home the Norse met five people in Markland. The three adults escaped; the two boys were seized, taken to Greenland, baptised and taught Norse, and from them the Norse learned of two kings, Avaldamon and Avaldidida.",
+      "source": "Saga of Erik the Red (Wikipedia)",
+      "cite": "saga-of-erik-the-red"
+    }
+  ]
+}
