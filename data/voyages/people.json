@@ -5076,5 +5076,20 @@
       "yusuf-ibn-tashfin",
       "almoravid-dynasty"
     ]
+  },
+  "jacob-wainwright": {
+    "view": {
+      "lat": -8.0,
+      "lon": 33.0,
+      "zoom": 3.5
+    },
+    "name": "Jacob Wainwright",
+    "aka": [
+      "Yamuza"
+    ],
+    "bio": "A Yao boy, born about 1859 by one estimate, kidnapped by slavers, freed by a British ship and schooled in Bombay and at the Nassick asylum at Nashik. He joined Livingstone at about fourteen, and in 1873 helped Susi and Chuma carry his body from Ilala to the coast, reading the burial service, carving the grave tree and writing one of the few African eyewitness accounts. He took the coffin on to England and was the only African pallbearer at Westminster Abbey in April 1874. He died in April 1892.",
+    "sources": [
+      "jacob-wainwright"
+    ]
   }
 }
