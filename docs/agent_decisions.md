@@ -756,3 +756,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261210t075825z
 - vespucci-1501 stays out; Spanish Main line on #383 stays unticked Undo: add vespucci-1501 later ([#441](https://github.com/mark-brannan/portolani/pull/441))
+
+### 20261210t075838z
+- Auchagah a person on who with his map as an inferred event; Naukane an event; Beagle record runs 1830-33 only; unfixed places drawn conventional or speculative with notes Undo: drop or move the people and events ([#441](https://github.com/mark-brannan/portolani/pull/441))
