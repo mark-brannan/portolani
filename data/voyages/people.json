@@ -6479,5 +6479,393 @@
       "wp-saqqaq",
       "wp-paleo-eskimo"
     ]
+  },
+  "egeria": {
+    "name": "Egeria",
+    "aka": [
+      "Etheria",
+      "Aetheria"
+    ],
+    "bio": "A Hispano-Roman Christian woman of means who made the pilgrimage to the Holy Land about 381–384 and wrote it up for the women of her community at home, whom she called her sisters. Valerio of Bierzo, a 7th-century Galician monk, praised her and took her for a nun; she may as well have been a laywoman. Her name, her origin and even her dates were argued over once the text was found in 1884.",
+    "sources": [
+      "egeria"
+    ],
+    "view": {
+      "lat": 33,
+      "lon": 36,
+      "zoom": 4
+    }
+  },
+  "thanadelthur": {
+    "name": "Thanadelthur",
+    "aka": [
+      "Thánadëltth'ér",
+      "the Slave Woman"
+    ],
+    "bio": "A Dënesųłı̨ne (Chipewyan) woman, born about 1697, taken captive by Cree in 1713. She escaped, reached the Hudson's Bay Company's York Fort in November 1714, and spoke English, Chipewyan and Cree. Governor Knight called her Slave Woman Joan; the name she is known by comes from Dene oral tradition, published by Edward Curtis in 1920. Canada recognised her as a national historic person in 2000.",
+    "sources": [
+      "thanadelthur",
+      "dcb-thanadelthur"
+    ],
+    "death": {
+      "lon": -92.43,
+      "lat": 57,
+      "date": "5 Feb 1717",
+      "label": "Thanadelthur died at York Fort, 1717",
+      "text": "She fell ill in the winter the Dene spent at the fort and died of a fever after seven weeks, before she could go home with news of the post promised at Churchill. Knight gave her a ceremonial burial, and wrote that she was 'one of a very high Spirit and of the Firmest Resolution'.",
+      "source": "Dictionary of Canadian Biography, Thanadelthur; Wikipedia, Thanadelthur",
+      "cite": "dcb-thanadelthur",
+      "confidence": "inferred"
+    },
+    "view": {
+      "lat": 59,
+      "lon": -97,
+      "zoom": 3.5
+    }
+  },
+  "william-stuart": {
+    "name": "William Stuart",
+    "aka": [
+      "William Stewart"
+    ],
+    "bio": "A Hudson's Bay Company servant, born about 1678, who spoke Cree and was sent from York Fort in 1715 to lead the peace mission to the Chipewyans. He kept no journal and overstated how far north he went, but he was the first European to cross the Barrens towards Great Slave Lake, and the DCB gives Thanadelthur the dominant part.",
+    "sources": [
+      "dcb-william-stuart"
+    ],
+    "death": {
+      "lon": -92.43,
+      "lat": 57,
+      "date": "25 Oct 1719",
+      "label": "William Stuart died, 1719, probably at York Fort",
+      "text": "Ordered back to York to help Henry Kelsey, he broke down; Kelsey wrote that they had been forced to tie him in his bed. He died in October 1719 after more bouts of insanity. The DCB does not name the place.",
+      "source": "Dictionary of Canadian Biography, Stuart",
+      "cite": "dcb-william-stuart",
+      "confidence": "inferred"
+    },
+    "view": {
+      "lat": 59,
+      "lon": -97,
+      "zoom": 3.5
+    }
+  },
+  "hester-stanhope": {
+    "name": "Lady Hester Stanhope",
+    "bio": "Born in 1776 at Chevening, the eldest child of the 3rd Earl Stanhope, she kept house for her uncle William Pitt the Younger while he was prime minister. She left Britain for good in 1810, travelled the Levant, and dug at Ashkelon in 1815. She settled in the mountains above Sidon, where she sheltered refugees, wielded near-absolute authority over the district, and was asked for her neutrality by Ibrahim Pasha in 1832.",
+    "sources": [
+      "hester-stanhope"
+    ],
+    "death": {
+      "lon": 35.43,
+      "lat": 33.58,
+      "date": "23 Jun 1839",
+      "label": "Lady Hester Stanhope died at Joun, 1839",
+      "text": "She died in her sleep, destitute, in the abandoned monastery at Joun, eight miles from Sidon, where she had lived since Meryon left.",
+      "source": "Wikipedia, Lady Hester Stanhope",
+      "cite": "hester-stanhope",
+      "confidence": "attested"
+    },
+    "view": {
+      "lat": 34,
+      "lon": 36,
+      "zoom": 5
+    }
+  },
+  "charles-meryon": {
+    "name": "Charles Lewis Meryon",
+    "bio": "Lady Hester Stanhope's physician, who sailed with her from Portsmouth in 1810 and stayed with her in Lebanon until 1831, returning once from July 1837 to August 1838. After her death he published her Memoirs (1846) and Travels (1847), each in three volumes.",
+    "sources": [
+      "hester-stanhope",
+      "meryon-travels-2"
+    ],
+    "view": {
+      "lat": 34,
+      "lon": 36,
+      "zoom": 5
+    }
+  },
+  "ida-pfeiffer": {
+    "name": "Ida Pfeiffer",
+    "bio": "Born Ida Reyer in Vienna in 1797, she began to travel at 45, once her sons were grown: the Holy Land in 1842, Iceland in 1845, round the world in 1846–48 and again in 1851–55, by Borneo, Sumatra, California and Peru, collecting specimens for the Vienna museum. Caught up unknowingly in a plot against Queen Ranavalona I, she was expelled from Madagascar in July 1857. The Royal Geographical Society would not admit women; the geographical societies of Paris and Berlin did.",
+    "sources": [
+      "ida-pfeiffer"
+    ],
+    "death": {
+      "lon": 16.37,
+      "lat": 48.21,
+      "date": "27 Oct 1858",
+      "label": "Ida Pfeiffer died in Vienna, 1858",
+      "text": "She never recovered from the fever she caught crossing Madagascar, and died at her brother's house in Vienna. In 1892 she was moved to a place of honour in the Central Cemetery, the first woman in its section for distinguished citizens.",
+      "source": "Wikipedia, Ida Pfeiffer",
+      "cite": "ida-pfeiffer",
+      "confidence": "attested"
+    },
+    "view": {
+      "lat": 20,
+      "lon": 60,
+      "zoom": 1.5
+    }
+  },
+  "alexine-tinne": {
+    "name": "Alexine Tinne",
+    "bio": "Born in 1835, the daughter of a partner in a Liverpool firm that owned plantations and traded in slaves and sugar, she was the richest woman in the Netherlands and an early photographer. After the White Nile and the Bahr el Ghazal she lived four years in Cairo, then tried to reach the Tuareg, first from Algiers in 1868 and then from Tripoli.",
+    "sources": [
+      "alexine-tinne"
+    ],
+    "death": {
+      "lon": 12,
+      "lat": 25.35,
+      "date": "1 Aug 1869",
+      "label": "Alexine Tinne killed on the Murzuk–Ghat road, 1869",
+      "text": "Early in the morning she was cut down with two Dutch sailors of her party, allegedly by Tuareg in league with her escort, and left to bleed to death. The source gives the road, not the place; the skull stands at the middle of it.",
+      "source": "Wikipedia, Alexine Tinne",
+      "cite": "alexine-tinne",
+      "confidence": "inferred",
+      "doubt": "Why is disputed: her guides may have thought her iron water tanks held gold, or, as Erwin von Bary heard from men who were there, it was a blow against the Tuareg chief Ikhenukhen."
+    },
+    "view": {
+      "lat": 20,
+      "lon": 25,
+      "zoom": 3
+    }
+  },
+  "henriette-van-capellen": {
+    "name": "Henriette van Capellen",
+    "aka": [
+      "Harriette Tinne"
+    ],
+    "bio": "A baroness, daughter of the Dutch vice-admiral Theodorus van Capellen, and Alexine Tinne's mother. She went with her daughter up the White Nile and on to the Bahr el Ghazal, where she died. Her body was carried back to Cairo and buried in The Hague.",
+    "sources": [
+      "alexine-tinne"
+    ],
+    "death": {
+      "date": "Jul 1863",
+      "label": "Henriette van Capellen died on the Bahr el Ghazal, 1863",
+      "text": "She died in July, when fever struck the whole party on the journey towards the Azande country; the source does not say where. The year is read from the article's 1862–1864 trip.",
+      "source": "Wikipedia, Alexine Tinne",
+      "cite": "alexine-tinne"
+    },
+    "view": {
+      "lat": 10,
+      "lon": 30,
+      "zoom": 4
+    }
+  },
+  "isabella-bird": {
+    "name": "Isabella Bird",
+    "aka": [
+      "Isabella Bishop"
+    ],
+    "bio": "A clergyman's daughter from Yorkshire, born in 1831, sent abroad for her health in 1854, who wrote her travels as letters to her sister: Hawaii and the Rocky Mountains in 1873, Japan and Malaya in 1878, then, after studying medicine, India, Ladakh, Iran and Kurdistan from 1889, and up the Yangtze in 1897. She was the first woman elected a fellow of the Royal Geographical Society.",
+    "sources": [
+      "isabella-bird"
+    ],
+    "death": {
+      "lon": -3.21,
+      "lat": 55.95,
+      "date": "7 Oct 1904",
+      "label": "Isabella Bird died in Edinburgh, 1904",
+      "text": "She fell ill a few months after a journey to Morocco and died at her home in Melville Street, planning another trip to China.",
+      "source": "Wikipedia, Isabella Bird",
+      "cite": "isabella-bird",
+      "confidence": "attested"
+    },
+    "view": {
+      "lat": 38,
+      "lon": 140,
+      "zoom": 4
+    }
+  },
+  "ito-tsurukichi": {
+    "name": "Itō Tsurukichi",
+    "aka": [
+      "Ito"
+    ],
+    "bio": "Isabella Bird's interpreter and servant for the whole of her 1878 journey, a young man who spoke fairly good English when they left Tokyo and much better by study on the road. She came to depend on him for everything, though she found his manner disagreeable and knew he disliked foreigners.",
+    "sources": [
+      "unbeaten-tracks",
+      "bird-unbeaten-tracks-text"
+    ],
+    "view": {
+      "lat": 38,
+      "lon": 140,
+      "zoom": 4
+    }
+  },
+  "nellie-bly": {
+    "name": "Nellie Bly",
+    "aka": [
+      "Elizabeth Cochrane Seaman",
+      "Elizabeth Jane Cochran"
+    ],
+    "bio": "Born in 1864 at Cochran's Mills, Pennsylvania, she made her name in 1887 reporting undercover from inside a mental institution, opening the era of the 'stunt girl' reporters. After the race round the world she wrote serial novels and then went back to reporting.",
+    "sources": [
+      "nellie-bly"
+    ],
+    "death": {
+      "lon": -73.99,
+      "lat": 40.73,
+      "date": "27 Jan 1922",
+      "label": "Nellie Bly died in New York, 1922",
+      "text": "She died of pneumonia at St. Mark's Hospital, aged 57, and was buried in Woodlawn Cemetery in the Bronx.",
+      "source": "Wikipedia, Nellie Bly",
+      "cite": "nellie-bly",
+      "confidence": "attested"
+    },
+    "view": {
+      "lat": 30,
+      "lon": 0,
+      "zoom": 1.5
+    }
+  },
+  "mary-kingsley": {
+    "name": "Mary Kingsley",
+    "bio": "Born in 1862 and tied to her ailing parents until both died in 1892, she went to West Africa in 1893 and again in 1894–95. Travels in West Africa (1897) and West African Studies (1899) made her a leading voice on West African societies and on British policy there; she kept apart from the women's movement.",
+    "sources": [
+      "mary-kingsley"
+    ],
+    "death": {
+      "lon": 18.43,
+      "lat": -34.19,
+      "date": "3 Jun 1900",
+      "label": "Mary Kingsley died at Simon's Town, 1900",
+      "text": "She went to the Cape in March 1900 to nurse Boer prisoners of war at the Simon's Town hospital, caught typhoid, and asked to be left to die alone.",
+      "source": "Wikipedia, Mary Kingsley",
+      "cite": "mary-kingsley",
+      "confidence": "attested"
+    },
+    "view": {
+      "lat": 1,
+      "lon": 10,
+      "zoom": 5
+    }
+  },
+  "annie-londonderry": {
+    "name": "Annie Londonderry",
+    "aka": [
+      "Annie Cohen Kopchovsky"
+    ],
+    "bio": "Born Annie Cohen in Latvia in 1870, she came to Boston as a small child and sold newspaper advertising there. Her ride made her a lecturer and storyteller of the 'New Woman', and the New York World hired her as 'Nellie Bly, Jr.'; she later ran a clothing business in New York.",
+    "sources": [
+      "annie-londonderry"
+    ],
+    "death": {
+      "date": "11 Nov 1947",
+      "label": "Annie Londonderry died, 1947",
+      "text": "She died of a stroke at 77.",
+      "source": "Wikipedia, Annie Londonderry",
+      "cite": "annie-londonderry"
+    },
+    "view": {
+      "lat": 30,
+      "lon": 0,
+      "zoom": 1.5
+    }
+  },
+  "gertrude-bell": {
+    "name": "Gertrude Bell",
+    "bio": "Born in County Durham in 1868, the first woman to take a first in Modern History at Oxford, she travelled, climbed and dug across the Middle East and became a British political officer in the First World War. At the Cairo Conference of 1921 and after, she argued for Iraq's borders, advised King Faisal, and set up the Baghdad Archaeological Museum.",
+    "sources": [
+      "gertrude-bell"
+    ],
+    "death": {
+      "lon": 44.4,
+      "lat": 33.34,
+      "date": "12 Jul 1926",
+      "label": "Gertrude Bell died in Baghdad, 1926",
+      "text": "She was found dead of an overdose of sleeping pills; whether it was meant is unknown. She was buried the same day in the Anglican cemetery in Baghdad.",
+      "source": "Wikipedia, Gertrude Bell",
+      "cite": "gertrude-bell",
+      "confidence": "attested"
+    },
+    "view": {
+      "lat": 31,
+      "lon": 41,
+      "zoom": 4
+    }
+  },
+  "alexandra-david-neel": {
+    "name": "Alexandra David-Néel",
+    "aka": [
+      "Louise Eugénie Alexandrine Marie David"
+    ],
+    "bio": "Born in 1868, an opera singer, anarchist and Buddhist who left for India in 1911 promising to be back in nineteen months and returned in 1925. She wrote over thirty books on Tibet and its religion; Magic and Mystery in Tibet (1929) reached the Beat writers. She settled at Digne-les-Bains and lived to a hundred.",
+    "sources": [
+      "david-neel"
+    ],
+    "death": {
+      "date": "8 Sep 1969",
+      "label": "Alexandra David-Néel died, 1969",
+      "text": "She died a few weeks short of her 101st birthday.",
+      "source": "Wikipedia, Alexandra David-Néel",
+      "cite": "david-neel"
+    },
+    "view": {
+      "lat": 29.5,
+      "lon": 94,
+      "zoom": 4
+    }
+  },
+  "aphur-yongden": {
+    "name": "Aphur Yongden",
+    "bio": "A young lama she met in a Sikkimese monastery in 1914, when he was fifteen, and later adopted as her son. He went with her through Japan, Korea, China and Mongolia, helped her translate at Kumbum, walked to Lhasa with her disguised as a monk, and lived with her at Digne.",
+    "sources": [
+      "david-neel"
+    ],
+    "death": {
+      "date": "7 Oct 1955",
+      "label": "Aphur Yongden died, 1955",
+      "text": "He died suddenly of a fever and kidney failure; his ashes were kept at her house to be scattered in the Ganges with hers.",
+      "source": "Wikipedia, Alexandra David-Néel",
+      "cite": "david-neel"
+    },
+    "view": {
+      "lat": 29.5,
+      "lon": 94,
+      "zoom": 4
+    }
+  },
+  "freya-stark": {
+    "name": "Freya Stark",
+    "bio": "Born in Paris in 1893 to an English father and a mother of mixed descent, raised largely in northern Italy, she nursed in the First World War and began travelling in the East in 1927. She wrote more than two dozen books, on the Middle East, Turkey and Afghanistan, and was one of the first non-Arabs in modern times to travel the southern Arabian desert.",
+    "sources": [
+      "freya-stark"
+    ],
+    "death": {
+      "lon": 11.95,
+      "lat": 45.8,
+      "date": "9 May 1993",
+      "label": "Freya Stark died at Asolo, 1993",
+      "text": "She died at Asolo a few months after her hundredth birthday.",
+      "source": "Wikipedia, Freya Stark",
+      "cite": "freya-stark",
+      "confidence": "attested"
+    },
+    "view": {
+      "lat": 25,
+      "lon": 47,
+      "zoom": 3.5
+    }
+  },
+  "jeanne-baret": {
+    "name": "Jeanne Baret",
+    "bio": "A day labourer's daughter from Burgundy, born in 1740, housekeeper and partner to the botanist Philibert Commerson. She sailed on the Étoile in 1766 disguised as his valet, Jean Baret, and was an expert botanist in Bougainville's own account. Her sex was confirmed, by Bougainville's telling, at Tahiti in 1768. She stayed on Mauritius with Commerson, and reached France again about 1775: the first woman known to have gone round the world.",
+    "sources": [
+      "jeanne-baret"
+    ],
+    "death": {
+      "lon": 0.13,
+      "lat": 45.2,
+      "date": "5 Aug 1807",
+      "label": "Jeanne Baret died at Saint-Aulaye, 1807",
+      "text": "She settled with her husband in his village of Saint-Aulaye in the Dordogne on the money Commerson left her, and died there at 67.",
+      "source": "Wikipedia, Jeanne Baret",
+      "cite": "jeanne-baret",
+      "confidence": "attested"
+    },
+    "view": {
+      "lat": -17.5,
+      "lon": -149.5,
+      "zoom": 3
+    }
   }
 }
