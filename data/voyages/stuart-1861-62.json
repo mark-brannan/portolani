@@ -1,0 +1,258 @@
+{
+  "id": "stuart-1861-62",
+  "title": "Stuart across the continent from Adelaide to Van Diemen Gulf, 1861–62",
+  "short": "Stuart 1861",
+  "who": [
+    "john-mcdouall-stuart",
+    "william-kekwick"
+  ],
+  "when": "1861–1862",
+  "summary": "On his sixth attempt Stuart crossed the continent from south to north. The party left Adelaide in October 1861; a horse struck Stuart and trampled his hand on the first day, and he caught up five weeks later. Ten men and 71 horses left Chambers Creek on 8 January 1862 and reached Newcastle Waters on 5 April. Five tries to get through to the Victoria River failed; he went north by Daly Waters to the Roper, the Katherine and the Mary, and on 24 July reached the sea on Van Diemen Gulf, 100 km east of today's Darwin. Nearly blind with scurvy and trachoma, he was carried home much of the way on a litter between two horses.",
+  "sources": [
+    "stuart-explorations-1864",
+    "john-mcdouall-stuart",
+    "william-kekwick"
+  ],
+  "legs": [
+    {
+      "from": "Adelaide",
+      "to": "Chambers Creek",
+      "dates": "Oct 1861 – 8 Jan 1862",
+      "start": "1861-10",
+      "end": "1862-01-08",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          138.6,
+          -34.93
+        ],
+        [
+          138.7,
+          -33.6
+        ],
+        [
+          138.6,
+          -32.2
+        ],
+        [
+          138.55,
+          -30.75
+        ],
+        [
+          137.8,
+          -30.0
+        ],
+        [
+          137.3,
+          -29.75
+        ]
+      ],
+      "source": "Stuart's journals: \"on October 21st the new expedition started from Adelaide to proceed to Chambers Creek\"; John McDouall Stuart (Wikipedia): \"they did not leave Chambers Creek until 8 January 1862\"",
+      "note": "by Moolooloo in the Flinders Ranges; Wikipedia has the expedition launched at North Adelaide on 23 October; the road is a broad brush"
+    },
+    {
+      "from": "Chambers Creek",
+      "to": "Newcastle Waters",
+      "dates": "8 Jan – 5 Apr 1862",
+      "start": "1862-01-08",
+      "end": "1862-04-05",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          137.3,
+          -29.75
+        ],
+        [
+          136.0,
+          -28.4
+        ],
+        [
+          135.0,
+          -26.6
+        ],
+        [
+          134.5,
+          -25.3
+        ],
+        [
+          133.7,
+          -23.9
+        ],
+        [
+          133.46,
+          -22.0
+        ],
+        [
+          134.0,
+          -20.3
+        ],
+        [
+          134.13,
+          -19.03
+        ],
+        [
+          133.6,
+          -17.95
+        ],
+        [
+          133.42,
+          -17.38
+        ]
+      ],
+      "source": "Stuart's journals: \"On Saturday, April 5th, they camped at the east end of Newcastle Water\"; John McDouall Stuart (Wikipedia): \"The party made good time to Newcastle Waters\"",
+      "note": "along the line of his earlier journeys, by the Finke, the MacDonnell Ranges, Central Mount Stuart and Attack Creek; placed by hand"
+    },
+    {
+      "from": "Newcastle Waters",
+      "to": "Van Diemen Gulf",
+      "dates": "5 Apr – 24 Jul 1862",
+      "start": "1862-04-05",
+      "end": "1862-07-24",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          133.42,
+          -17.38
+        ],
+        [
+          133.37,
+          -16.25
+        ],
+        [
+          133.4,
+          -15.0
+        ],
+        [
+          132.7,
+          -14.6
+        ],
+        [
+          132.26,
+          -14.47
+        ],
+        [
+          131.8,
+          -13.6
+        ],
+        [
+          131.65,
+          -12.9
+        ],
+        [
+          131.75,
+          -12.2
+        ]
+      ],
+      "source": "Stuart's journals: \"Wednesday, 28th May, Daly Waters\"; \"Wednesday, 9th July, The Katherine\"; \"Monday, 14th July, The Mary, Adelaide River\"; \"was gratified and delighted to behold the water of the Indian Ocean in Van Diemen Gulf\"",
+      "note": "the journal names the camps by day; placed by hand from them"
+    },
+    {
+      "from": "Van Diemen Gulf",
+      "to": "Adelaide",
+      "dates": "Jul – Dec 1862",
+      "start": "1862-07-26",
+      "end": "1862-12",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          131.75,
+          -12.2
+        ],
+        [
+          131.65,
+          -12.9
+        ],
+        [
+          131.8,
+          -13.6
+        ],
+        [
+          132.26,
+          -14.47
+        ],
+        [
+          133.37,
+          -16.25
+        ],
+        [
+          133.42,
+          -17.38
+        ],
+        [
+          134.13,
+          -19.03
+        ],
+        [
+          133.46,
+          -22.0
+        ],
+        [
+          133.7,
+          -23.9
+        ],
+        [
+          134.5,
+          -25.3
+        ],
+        [
+          135.0,
+          -26.6
+        ],
+        [
+          136.0,
+          -28.4
+        ],
+        [
+          137.3,
+          -29.75
+        ],
+        [
+          138.55,
+          -30.75
+        ],
+        [
+          138.6,
+          -32.2
+        ],
+        [
+          138.6,
+          -34.93
+        ]
+      ],
+      "source": "Stuart's journals: \"Saturday, 6th December, Chambers Creek\"; \"Wednesday, 10th December, Mount Stuart Station. Accompanied by Mr. Chambers, proceeded to Moolooloo\"; the closing letter is dated \"Adelaide, December 18, 1862\"",
+      "note": "home the way they came; Stuart much of it on a litter"
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": 131.75,
+      "lat": -12.2,
+      "date": "24 Jul 1862",
+      "label": "The sea at Van Diemen Gulf",
+      "source": "Stuart, Explorations in Australia (1864)",
+      "cite": "stuart-explorations-1864",
+      "confidence": "attested",
+      "text": "Thring, riding ahead, called out \"The Sea!\" Stuart \"dipped my feet, and washed my face and hands in the sea\", as he had promised the Governor. He marked a tree \"JMDS\"; next day he raised the Union Jack Elizabeth Chambers had given him, and named Chambers Bay for her."
+    },
+    {
+      "kind": "event",
+      "lon": 133.42,
+      "lat": -17.38,
+      "date": "5 Apr 1862",
+      "label": "Newcastle Waters",
+      "source": "Stuart, Explorations in Australia (1864)",
+      "cite": "stuart-explorations-1864",
+      "confidence": "attested",
+      "text": "The party rested here a week. Five times Stuart and his scouts tried for a way to the Victoria River and failed; he went north instead, by a chain of waterholes to Daly Waters."
+    }
+  ]
+}
