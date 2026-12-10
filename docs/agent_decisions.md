@@ -774,3 +774,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261210t220043z
 - Ali ibn al-Hassan Shirazi is a who person in the Swahili coast record, known only from the Kilwa Chronicle legend and his bio says so, because he is the one named figure the coast's origin story has. Undo: drop ali-ibn-al-hassan-shirazi from people.json and from the record's who lists ([#445](https://github.com/mark-brannan/portolani/pull/445))
+
+### 20261210t220100z
+- The Fukuchani village in the Swahili coast record is drawn speculative though it is a dig, because the card draws evidence that is only archaeological as speculative. Undo: set the Fukuchani event's confidence to conventional ([#445](https://github.com/mark-brannan/portolani/pull/445))
