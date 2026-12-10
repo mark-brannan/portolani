@@ -2408,6 +2408,15 @@
   "james-cook": {
     "name": "James Cook",
     "bio": "A Royal Navy officer who commanded three voyages to the Pacific between 1768 and 1779: the Endeavour, which charted New Zealand and the east coast of Australia; the Resolution, which crossed the Antarctic Circle; and the Resolution again, to Hawaiʻi, the Northwest Coast and the Arctic. He was killed at Kaʻawaloa, on Kealakekua Bay, on 14 February 1779, trying to take the ruling chief Kalaniʻōpuʻu hostage over a stolen cutter.",
+    "images": [
+      {
+        "file": "Captainjamescookportrait.jpg",
+        "kind": "life",
+        "author": "Nathaniel Dance-Holland",
+        "date": "1775",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "first-voyage-of-james-cook",
       "second-voyage-of-james-cook",
@@ -2433,6 +2442,15 @@
   "joseph-banks": {
     "name": "Joseph Banks",
     "bio": "An English naturalist who sailed in the Endeavour with a party that included two Black servants, Thomas Richmond and George Dorlton, who froze to death in Tierra del Fuego in January 1769. In 1774 he introduced the Raʻiatean Mai to British society.",
+    "images": [
+      {
+        "file": "Joseph_Banks_1773_Reynolds.jpg",
+        "kind": "life",
+        "author": "Joshua Reynolds",
+        "date": "c. 1771–1773",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "first-voyage-of-james-cook",
       "mai-raiatean-man"
@@ -2446,6 +2464,16 @@
   "tupaia": {
     "name": "Tupaia",
     "bio": "A priest of the ʻarioi at the Taputapuātea marae on Raʻiatea and a star navigator, born about 1725 near Haʻamanino Harbour. In Tahiti he advised the chief Amo and Purea. He sailed with Cook as navigator, interpreter and go-between, drew a chart of the Pacific for him, and was honoured as a tohunga by some Māori in Aotearoa, who gave him a dog-skin cloak. Ten of his watercolours survive. He died at Batavia in 1770.",
+    "images": [
+      {
+        "file": "Tupaia's_map,_c._1769.jpg",
+        "kind": "map",
+        "author": "After Tupaia; given on Commons as James Cook",
+        "date": "c. 1769",
+        "licence": "Public domain",
+        "note": "No likeness is known. His chart of the islands around Tahiti, made on Cook's voyage."
+      }
+    ],
     "sources": [
       "tupaia-navigator"
     ],
@@ -2553,6 +2581,16 @@
       "Omai"
     ],
     "bio": "Born about 1751 on Raʻiatea, he left the Society Islands in 1773 on the Adventure under Tobias Furneaux and reached London in October 1774, where Banks introduced him to society. Reynolds painted him in 1776, and at Kew he took George III's hand and said 'How do, King Tosh!'. He sailed home with Cook's third voyage and was settled on Huahine in a European-style house, with two Māori boys as servants. He died there a few years later.",
+    "images": [
+      {
+        "file": "Joshua_Reynolds_-_Portrait_of_Omai.jpg",
+        "kind": "life",
+        "author": "Joshua Reynolds",
+        "date": "1776",
+        "licence": "Public domain",
+        "note": "Painted in London, where he was known as Omai."
+      }
+    ],
     "sources": [
       "mai-raiatean-man"
     ],
@@ -2588,6 +2626,15 @@
   "charles-clerke": {
     "name": "Charles Clerke",
     "bio": "Given command of the Discovery on 26 August 1775, he took over the third expedition when Cook was killed, moving into the Resolution, with Gore in the Discovery. He had caught tuberculosis in a debtors' prison, and died on his thirty-eighth birthday, 22 August 1779, on the passage from the Bering Strait to Kamchatka. He is buried at Petropavlovsk.",
+    "images": [
+      {
+        "file": "Charles_Clerke.jpg",
+        "kind": "life",
+        "author": "Nathaniel Dance",
+        "date": "1776",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "charles-clerke"
     ],
@@ -2610,6 +2657,16 @@
   "kalaniopuu": {
     "name": "Kalaniʻōpuʻu",
     "bio": "The ruling chief (aliʻi nui) of Hawaiʻi Island. He was at Kaʻawaloa, on Kealakekua Bay, on 14 February 1779, when Cook came ashore to take him hostage until the Discovery's stolen cutter was returned.",
+    "images": [
+      {
+        "file": "Kalaniʻōpuʻu_ʻAhu_ʻula_and_mahiole.jpg",
+        "kind": "artefact",
+        "author": "Mark Miller (photograph)",
+        "date": "2016",
+        "licence": "CC BY-SA 3.0",
+        "note": "No likeness. The feather cloak and helmet he gave Captain Cook in 1778, photographed in the museum that holds them."
+      }
+    ],
     "sources": [
       "death-of-james-cook"
     ],
@@ -2721,6 +2778,16 @@
     },
     "name": "Yamada Nagamasa",
     "bio": "A Japanese adventurer, born in Numazu, who settled in Ayutthaya about 1612 and from 1617 headed the Japanese quarter, Ban Yipun, of some thousand people. He rose from Khun to Okya, backed King Songtham, was made governor of Ligor in 1630, and was poisoned that year in the succession struggle after Songtham's death.",
+    "images": [
+      {
+        "file": "Yamada-Nagamasa-Portrait-Shizuoka-Sengen-Shrine.png",
+        "kind": "posthumous",
+        "author": "Unknown",
+        "date": "19th century",
+        "licence": "Public domain",
+        "note": "A portrait at the Sengen Shrine, Shizuoka, painted long after his death and possibly a copy of an earlier one; not a likeness from life."
+      }
+    ],
     "sources": [
       "yamada-nagamasa"
     ],
@@ -2744,6 +2811,16 @@
     },
     "name": "Mancio Itō",
     "bio": "The leader of the four boys of the Tenshō embassy, described as the first official Japanese emissary to Europe. Made a Knight of the Golden Spur in Rome; later a Jesuit priest. He died in Nagasaki in 1612.",
+    "images": [
+      {
+        "file": "Portrait_of_Ito_Mancio_by_Domenico_Tintoretto_1585.png",
+        "kind": "life",
+        "author": "Domenico Tintoretto",
+        "date": "1585",
+        "licence": "Public domain",
+        "note": "Painted in Venice when he was about sixteen."
+      }
+    ],
     "sources": [
       "tensho-embassy"
     ],
@@ -2766,6 +2843,16 @@
     },
     "name": "Miguel Chijiwa",
     "bio": "One of the four envoys of the Tenshō embassy. He reportedly left the Jesuits afterwards.",
+    "images": [
+      {
+        "file": "First_Japanese_Embassy_to_Europe_1586.png",
+        "kind": "scene",
+        "author": "German leaflet, Newe Zeyttung",
+        "date": "1586",
+        "licence": "Public domain",
+        "note": "No separate likeness. The four Japanese envoys as shown on a German news leaflet of 1586."
+      }
+    ],
     "sources": [
       "tensho-embassy"
     ]
@@ -2778,6 +2865,16 @@
     },
     "name": "Julião Nakaura",
     "bio": "One of the four envoys of the Tenshō embassy, later a Jesuit priest, martyred in 1633.",
+    "images": [
+      {
+        "file": "中浦ジュリアン肖像画_アンブロジアーナ図書館蔵.jpg",
+        "kind": "near",
+        "author": "Unknown (photograph by Manabu Osasa)",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "A portrait of Julião Nakaura held by the Biblioteca Ambrosiana, Milan. Commons gives no date for the painting."
+      }
+    ],
     "sources": [
       "tensho-embassy"
     ]
@@ -2790,6 +2887,16 @@
     },
     "name": "Martinho Hara",
     "bio": "One of the four envoys of the Tenshō embassy, later a Jesuit priest. He was banished from Japan and died in Macau.",
+    "images": [
+      {
+        "file": "First_Japanese_Embassy_to_Europe_1586.png",
+        "kind": "scene",
+        "author": "German leaflet, Newe Zeyttung",
+        "date": "1586",
+        "licence": "Public domain",
+        "note": "No separate likeness. The four Japanese envoys as shown on a German news leaflet of 1586."
+      }
+    ],
     "sources": [
       "tensho-embassy"
     ]
@@ -2802,6 +2909,16 @@
     },
     "name": "Hasekura Tsunenaga",
     "bio": "A samurai in the service of Date Masamune of Sendai, born in 1571, sent as envoy to the Pope and the King of Spain on the San Juan Bautista in 1613. He crossed the Pacific and Mexico, reached Madrid and Rome, was baptized in Madrid, and came home to Nagasaki in 1620. He died in 1622.",
+    "images": [
+      {
+        "file": "Hasekura_in_Rome.JPG",
+        "kind": "life",
+        "author": "Archita Ricci",
+        "date": "1615",
+        "licence": "Public domain",
+        "note": "Painted in Rome during his embassy."
+      }
+    ],
     "sources": [
       "hasekura-tsunenaga"
     ],
@@ -2873,6 +2990,15 @@
   "robert-o-hara-burke": {
     "name": "Robert O'Hara Burke",
     "bio": "An Irish-born police officer in Victoria who, with no bushcraft, was chosen in 1860 to lead the Victorian Exploring Expedition from Melbourne to the Gulf of Carpentaria, the first south-to-north crossing of the continent. He reached the Flinders River swamps, turned back, and died at Cooper Creek on the return in 1861.",
+    "images": [
+      {
+        "file": "William_Strutt,_Portrait_of_Robert_O'Hara_Burke,_1860.jpg",
+        "kind": "life",
+        "author": "William Strutt",
+        "date": "c. 1860",
+        "licence": "Public domain"
+      }
+    ],
     "sources": ["robert-o-hara-burke", "burke-and-wills-expedition"],
     "view": {
       "lat": -27.6,
@@ -2894,6 +3020,16 @@
   "william-john-wills": {
     "name": "William John Wills",
     "bio": "An English surveyor and astronomer who was second in command and kept the expedition's journal. He went to the Gulf with Burke, and died at Cooper Creek in 1861 of exhaustion and starvation after living on nardoo.",
+    "images": [
+      {
+        "file": "William_John_Wills.jpg",
+        "kind": "life",
+        "author": "Thomas Hill",
+        "date": "1860",
+        "licence": "Public domain",
+        "note": "An ambrotype."
+      }
+    ],
     "sources": ["william-john-wills", "burke-and-wills-expedition"],
     "view": {
       "lat": -27.6,
@@ -2945,6 +3081,16 @@
   "olav-bjaaland": {
     "name": "Olav Bjaaland",
     "bio": "A Norwegian ski champion from Morgedal and one of the five who reached the South Pole with Amundsen; he was the expedition's ski and sledge maker.",
+    "images": [
+      {
+        "file": "Olav_Bjaaland.jpeg",
+        "kind": "life",
+        "author": "Anders Beer Wilse",
+        "date": "1910",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": ["olav-bjaaland", "amundsen-south-pole-expedition"],
     "view": {
       "lat": -85,
@@ -2965,6 +3111,16 @@
   "sverre-hassel": {
     "name": "Sverre Hassel",
     "bio": "A Norwegian sailor and dog driver, one of the five at the South Pole on 14 December 1911.",
+    "images": [
+      {
+        "file": "SverreHassel.jpg",
+        "kind": "life",
+        "author": "Anders Beer Wilse",
+        "date": "1912",
+        "licence": "Public domain",
+        "note": "A photograph, published in Amundsen's account of the South Pole journey."
+      }
+    ],
     "sources": ["sverre-hassel", "amundsen-south-pole-expedition"],
     "view": {
       "lat": -85,
@@ -3103,6 +3259,16 @@
   "abel-tasman": {
     "name": "Abel Tasman",
     "bio": "A Dutch seafarer in the service of the East India Company. In 1642–43 he sailed from Batavia by Mauritius to Van Diemen's Land (Tasmania) and New Zealand, then to Tonga and Fiji, and home by the north coast of New Guinea, without sighting the Australian mainland.",
+    "images": [
+      {
+        "file": "Abel_Tasman_Navigateur_en_Australie_(cropped).jpg",
+        "kind": "posthumous",
+        "author": "Unknown",
+        "date": "c. 1850",
+        "licence": "Public domain",
+        "note": "A 19th-century portrait, not shown to be a likeness from life."
+      }
+    ],
     "sources": [
       "abel-tasman"
     ],
@@ -3127,6 +3293,16 @@
   "samuel-wallis": {
     "name": "Samuel Wallis",
     "bio": "A Royal Navy captain who commanded HMS Dolphin on a voyage of discovery in 1766–68. He was the first European to anchor at Tahiti, where he stayed from June to July 1767 and claimed the island for George III as \"King George the Third's Island\".",
+    "images": [
+      {
+        "file": "Portrait_of_Samuel_Wallis.jpg",
+        "kind": "life",
+        "author": "Henry Stubble",
+        "date": "c. 1785",
+        "licence": "Public domain",
+        "note": "A watercolour."
+      }
+    ],
     "sources": [
       "samuel-wallis"
     ],
@@ -3139,6 +3315,15 @@
   "bougainville": {
     "name": "Louis Antoine de Bougainville",
     "bio": "A French officer and writer who led the first French circumnavigation, in 1766–69, in the Boudeuse and the Étoile. He reached Tahiti in April 1768, nine months after Wallis, and named it Nouvelle-Cythère. His account of the voyage, with its picture of Tahiti as a gentle paradise, was widely read in Europe.",
+    "images": [
+      {
+        "file": "Ducreux_-_Louis_Antoine_de_Bougainville.jpg",
+        "kind": "life",
+        "author": "Joseph Ducreux",
+        "date": "1790",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "bougainville"
     ],
@@ -3151,6 +3336,16 @@
   "ahutoru": {
     "name": "Ahutoru",
     "bio": "A Tahitian who went aboard Bougainville's Boudeuse at Tahiti in April 1768 and sailed with her to France, where he spent eleven months in Paris. In 1770 the French shipped him home; he fell ill with smallpox on the way and died in 1771 without reaching Tahiti.",
+    "images": [
+      {
+        "file": "Portrait_d'Aoutourou.jpg",
+        "kind": "near",
+        "author": "Unknown",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "A portrait of Ahutoru (\"Aoutourou\") made in France. Commons gives no date."
+      }
+    ],
     "sources": [
       "ahutoru"
     ],
@@ -3173,6 +3368,15 @@
   "william-bligh": {
     "name": "William Bligh",
     "bio": "A Royal Navy officer who had been Cook's sailing master on the third voyage. In 1787 he took HMS Bounty to Tahiti to collect breadfruit plants. After the mutiny of 28 April 1789 he and eighteen loyal men were set adrift in the launch; he navigated some 3,600 nautical miles to Timor in 47 days without losing anyone to the sea.",
+    "images": [
+      {
+        "file": "WilliamBligh.jpeg",
+        "kind": "life",
+        "author": "Alexander Huey",
+        "date": "1814",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "william-bligh",
       "mutiny-on-the-bounty"
@@ -3186,6 +3390,16 @@
   "fletcher-christian": {
     "name": "Fletcher Christian",
     "bio": "The master's mate who led the mutiny on the Bounty on 28 April 1789. He took the ship to Tubuai and Tahiti and, with eight mutineers, Tahitian men and women, settled at Pitcairn Island in January 1790, burning the ship. He was killed there in the years after, by most accounts in 1793.",
+    "images": [
+      {
+        "file": "Fletcher_Christian2.jpg",
+        "kind": "scene",
+        "author": "Robert Dodd",
+        "date": "1790",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives; Robert Dodd's picture of the mutiny on the Bounty, published in 1790."
+      }
+    ],
     "sources": [
       "fletcher-christian",
       "pitcairn-islands"
@@ -3232,6 +3446,16 @@
   "mau-piailug": {
     "name": "Mau Piailug",
     "bio": "A master navigator of Satawal in the Caroline Islands, trained from childhood in the old way of finding islands by stars, swells and birds. In 1976 he guided the Hōkūleʻa from Hawaiʻi to Tahiti without instruments and later taught the navigation to Hawaiians, among them Nainoa Thompson. He died in 2010.",
+    "images": [
+      {
+        "file": "Mau_Piailug.gif",
+        "kind": "life",
+        "author": "Maiden Voyage Productions",
+        "date": "undated",
+        "licence": "CC BY-SA 3.0",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "mau-piailug",
       "hokulea"
@@ -3597,6 +3821,16 @@
     "view": { "lat": 48, "lon": 142, "zoom": 4 },
     "name": "Mamiya Rinzō",
     "bio": "A surveyor born in 1775 in Tsukuba District, Hitachi Province, who worked for the shogunate. In 1808 he surveyed the east coast of Sakhalin while Matsuda Denjūrō took the west, and in 1809 he went up the Amur to the Qing trading post at Deleng. Philipp Franz von Siebold published his maps in Europe in 1852.",
+    "images": [
+      {
+        "file": "Mamiya_Rinzo.jpg",
+        "kind": "posthumous",
+        "author": "Matsuoka Eikyū",
+        "date": "c. 1912",
+        "licence": "Public domain",
+        "note": "Painted some seventy years after his death."
+      }
+    ],
     "sources": ["mamiya-rinzo", "mamiya-nippon"],
     "born": {
       "lon": 140.04,
@@ -3620,6 +3854,16 @@
     "view": { "lat": 35.7, "lon": 139.7, "zoom": 5 },
     "name": "Iwakura Tomomi",
     "bio": "Ambassador extraordinary and plenipotentiary of the Meiji government's mission to the United States and Europe, 1871–73, which he led with four vice-ambassadors, Ōkubo Toshimichi, Kido Takayoshi, Itō Hirobumi and Yamaguchi Naoyoshi.",
+    "images": [
+      {
+        "file": "IWAKURA_Tomomi.jpg",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "before 1883",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": ["iwakura-mission"]
   },
   "kume-kunitake": {
@@ -3632,24 +3876,63 @@
     "view": { "lat": 35.7, "lon": 139.7, "zoom": 5 },
     "name": "Tsuda Ume",
     "bio": "One of the students who went with the Iwakura Mission, among some fifty-three students and attendants.",
+    "images": [
+      {
+        "file": "Tsuda_Umeko_Portrait_c1900.png",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "c. 1900",
+        "licence": "Public domain",
+        "note": "A photograph from the founding of her school."
+      }
+    ],
     "sources": ["iwakura-mission"]
   },
   "yamakawa-sutematsu": {
     "view": { "lat": 35.7, "lon": 139.7, "zoom": 5 },
     "name": "Yamakawa Sutematsu",
     "bio": "One of the students who went with the Iwakura Mission, among some fifty-three students and attendants.",
+    "images": [
+      {
+        "file": "Sutematsu_Oyama_blown-up.jpg",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "before 1919",
+        "licence": "Public domain",
+        "note": "A photograph, enlarged."
+      }
+    ],
     "sources": ["iwakura-mission"]
   },
   "kosa-pan": {
     "view": { "lat": 14.35, "lon": 100.57, "zoom": 5 },
     "name": "Kosa Pan",
     "bio": "Siamese ambassador sent by King Narai to Louis XIV in 1686, with two other ambassadors. Charles Le Brun painted his portrait, and his fragmentary diary of the embassy was rediscovered in Paris in the 1980s.",
+    "images": [
+      {
+        "file": "Kosa_Pan_of_Siam_Portrait_by_Antoine_Benoist_1686.png",
+        "kind": "life",
+        "author": "Antoine Benoist",
+        "date": "1686",
+        "licence": "Public domain",
+        "note": "Painted at the court of Louis XIV during his embassy."
+      }
+    ],
     "sources": ["siamese-embassy-france-1686", "kosa-pan"]
   },
   "guy-tachard": {
     "view": { "lat": 48.8, "lon": 2.1, "zoom": 5 },
     "name": "Guy Tachard",
     "bio": "A Jesuit who went with Kosa Pan's embassy to France in 1686.",
+    "images": [
+      {
+        "file": "Guy_(Pere)_Tachard_Portrait.png",
+        "kind": "life",
+        "author": "Carlo Maratta",
+        "date": "1687",
+        "licence": "Public domain"
+      }
+    ],
     "sources": ["siamese-embassy-france-1686"]
   },
   "abd-al-razzaq-samarqandi": {
@@ -3701,6 +3984,16 @@
     },
     "name": "Pêro da Covilhã",
     "bio": "A Portuguese agent of John II, fluent in Arabic and Castilian, sent out overland in 1487 with Afonso de Paiva to find where the spices came from and where Prester John lived. He reached India and, by his own later account, Sofala, and wrote home on the sea road round Africa. He reached Ethiopia about 1493, was honoured there, and was never allowed to leave; he was still there when the Portuguese embassy came in 1520, and is last heard of after 1526.",
+    "images": [
+      {
+        "file": "Pero_da_Covilhã_-_Padrão_dos_Descobrimentos.png",
+        "kind": "modern",
+        "author": "Harvey Barrison (photograph)",
+        "date": "2015",
+        "licence": "CC BY-SA 2.0",
+        "note": "No authenticated likeness survives; his effigy on the Monument to the Discoveries, Lisbon."
+      }
+    ],
     "sources": [
       "pero-da-covilha"
     ]
@@ -3718,6 +4011,16 @@
       "Askia al-Hajj Muhammad"
     ],
     "bio": "A general of Sunni Ali who in 1493 seized the Songhai throne and founded the Askia dynasty, building the largest empire in West Africa's history, with schools, standard measures and a bureaucracy. He made the hajj to Mecca in the 1490s, came home with the titles al-Hajj and khalifa, and was deposed by his son Musa in 1528.",
+    "images": [
+      {
+        "file": "ETH-BIB-Grabmal_von_Askia,_Gao-Tschadseeflug_1930-31-LBS_MH02-08-0549.tif",
+        "kind": "site",
+        "author": "Walter Mittelholzer",
+        "date": "1930–1931",
+        "licence": "Public domain",
+        "note": "No likeness. His tomb at Gao, photographed on Mittelholzer's flight to Lake Chad."
+      }
+    ],
     "sources": [
       "askia-muhammad"
     ]
@@ -3734,6 +4037,16 @@
       "Antonio Manuel Nsaku Nvunda"
     ],
     "bio": "Ambassador of the Kingdom of Kongo to the Holy See, sent by King Álvaro II in 1604, the first African ambassador to the Vatican. He went by Brazil and Spain and reached Rome on 3 January 1608, and died of illness two days later; he is buried in Santa Maria Maggiore.",
+    "images": [
+      {
+        "file": "Emanuele_Ne_Vunda_Sala_dei_Corazzieri_Palazzo_Ducale.jpg",
+        "kind": "life",
+        "author": "Agostino Taschi",
+        "date": "1615–1616",
+        "licence": "Public domain",
+        "note": "A fresco in the Quirinal Palace, Rome, painted after his embassy to the Pope."
+      }
+    ],
     "sources": [
       "ne-vunda"
     ],
@@ -3781,6 +4094,16 @@
     },
     "name": "Hugh Clapperton",
     "bio": "A Scottish naval officer who went with Walter Oudney and Dixon Denham from Tripoli to Bornu in 1822–25, then split from Denham to go west to Kano and Sokoto, the first European to see the Hausa states. He went out again in 1825 from the Bight of Benin and died at Sokoto in 1827, his servant Richard Lander the expedition's only survivor.",
+    "images": [
+      {
+        "file": "Hugh_Clapperton_-_gravé_par_Ambroise_Tardieu_-_btv1b105015438.jpg",
+        "kind": "life",
+        "author": "Ambroise Tardieu (engraver)",
+        "date": "1827",
+        "licence": "Public domain",
+        "note": "An engraving."
+      }
+    ],
     "sources": [
       "hugh-clapperton"
     ]
@@ -3793,6 +4116,16 @@
     },
     "name": "Dixon Denham",
     "bio": "An army major who joined Oudney and Clapperton at Murzuk and, with them, was among the first Europeans to see Lake Chad. At Kuka he stayed behind to survey the lake's shores and the rivers that feed it while the others went west.",
+    "images": [
+      {
+        "file": "Dixon_Denham_by_Thomas_Phillips.jpg",
+        "kind": "life",
+        "author": "Thomas Phillips",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "Phillips died in 1845."
+      }
+    ],
     "sources": [
       "hugh-clapperton"
     ]
@@ -3827,6 +4160,16 @@
     },
     "name": "René Caillié",
     "bio": "A French explorer, born 19 November 1799, the first European to see Timbuktu and return alive, after Major Gordon Laing was murdered there in 1826. He learned Arabic and the customs of Islam among the Brakna Moors, travelled alone in 1827–28 in the guise of a Muslim, and took the 9,000-franc prize of the Société de Géographie. He died on 17 May 1838.",
+    "images": [
+      {
+        "file": "René_Caillié.jpg",
+        "kind": "life",
+        "author": "Amélie Legrand de Saint-Aubin",
+        "date": "1830",
+        "licence": "Public domain",
+        "note": "A detail of a portrait."
+      }
+    ],
     "sources": [
       "rene-caillie"
     ]
@@ -3839,6 +4182,16 @@
     },
     "name": "Heinrich Barth",
     "bio": "A German scholar fluent in Arabic, Fulani, Hausa and Kanuri, who joined James Richardson's British expedition to the central Sudan in 1849. After Richardson died in March 1851 and Adolf Overweg in September 1852 he carried on alone, the first European in Adamawa, and reached Timbuktu in September 1853, where he lodged with Ahmad al-Bakkai al-Kunti. He came back to Tripoli in September 1855 after a journey of 24 degrees of latitude and 20 of longitude, and wrote the history of the Songhay empire from the African scholars he met.",
+    "images": [
+      {
+        "file": "Heinrich_Barth_H.Günter_BNF_Gallica.jpg",
+        "kind": "life",
+        "author": "Hermann Günter (?)",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "heinrich-barth"
     ]
@@ -3851,6 +4204,16 @@
     },
     "name": "David Livingstone",
     "bio": "A Scottish missionary and explorer, the first European to cross south-central Africa from coast to coast, and to see Victoria Falls, with the help of the Kololo men Sekeletu lent him. He later turned to ending the East African slave trade, and died near Lake Bangweulu in 1873, his body carried to the coast by Susi and Chuma.",
+    "images": [
+      {
+        "file": "David_Livingstone_by_Thomas_Annan.jpg",
+        "kind": "life",
+        "author": "Thomas Annan",
+        "date": "1864",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "david-livingstone"
     ],
@@ -3890,6 +4253,16 @@
     },
     "name": "Richard Francis Burton",
     "bio": "A British officer and linguist who led the 1857–58 expedition from the coast to Lake Tanganyika, with Speke second. He wrote of Bombay, the caravan leader, 'The gem of the party, however, is one Sidi Mubarak, who has taken to himself the agnomen of Bombay.'",
+    "images": [
+      {
+        "file": "Richard_Francis_Burton_by_Rischgitz,_1864.jpg",
+        "kind": "life",
+        "author": "Rischgitz",
+        "date": "1864",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "richard-francis-burton",
       "sidi-mubarak-bombay"
@@ -3903,6 +4276,16 @@
     },
     "name": "John Hanning Speke",
     "bio": "An English army officer, 4 May 1827 to 15 September 1864, who on Burton's expedition went on alone from Kazeh to be the first European to reach Lake Victoria, and who argued it was the source of the Nile. He made three expeditions to Africa, and his guides Bombay and Mabruki did much of the work.",
+    "images": [
+      {
+        "file": "John_Hanning_Speke_(1827-64)_RMG_F8616.jpg",
+        "kind": "life",
+        "author": "S. Hollyer; Southwell Brothers",
+        "date": "c. 1863",
+        "licence": "Public domain",
+        "note": "An engraving from a photograph."
+      }
+    ],
     "sources": [
       "john-hanning-speke"
     ]
@@ -3915,6 +4298,16 @@
     },
     "name": "Henry Morton Stanley",
     "bio": "A Welsh-born journalist and explorer who found Livingstone at Ujiji in 1871 and between 1874 and 1877 crossed Central Africa from east to west, exploring Lake Victoria and Lake Tanganyika and following the Lualaba to the Atlantic as the Congo. Three Englishmen and many of his African companions did not come back.",
+    "images": [
+      {
+        "file": "Henry_Morton_Stanley_1.jpg",
+        "kind": "life",
+        "author": "London Stereoscopic Company",
+        "date": "1872",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "stanley-trans-africa"
     ]
@@ -3927,6 +4320,16 @@
     },
     "name": "Kalulu",
     "bio": "An African boy Stanley had taken to England on his earlier trip and had schooled there briefly, who went with him in 1874 as his servant and died with Frank Pocock in the Livingstone Falls on the Congo in 1877.",
+    "images": [
+      {
+        "file": "Kalulu_in_a_suit_mw70351.jpg",
+        "kind": "life",
+        "author": "H. Morris",
+        "date": "1873",
+        "licence": "Public domain",
+        "note": "A carte-de-visite photograph."
+      }
+    ],
     "sources": [
       "stanley-trans-africa"
     ]
@@ -3942,6 +4345,16 @@
       "David Susi"
     ],
     "bio": "A Shupanga man, a riverman on the Zambezi, who joined Livingstone's expedition in 1863 to cut wood, served him again from 1865 and was at his bedside when he died. He and Chuma were chosen by the caravan as its leaders and took his body to the coast, then went to Britain to help edit his Last Journals. He died in 1891.",
+    "images": [
+      {
+        "file": "Susi_and_Chuma,_Africa,_ca.1870-ca.1900_(imp-cswc-GB-237-CSWC47-LS16-055).jpg",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "c. 1875",
+        "licence": "Public domain",
+        "note": "A photograph of Susi and Chuma together."
+      }
+    ],
     "sources": [
       "chuma-and-susi"
     ]
@@ -3958,6 +4371,16 @@
       "Juma"
     ],
     "bio": "A Yao man born near Lake Nyasa, sold as a boy into slavery and freed by Livingstone, who recruited him at Bombay in 1865. He and Susi led the caravan that carried Livingstone's body to the coast and went to Britain to help edit the Last Journals, which Horace Waller said made them 'actual geographers of no mean attainments'. He died in 1882.",
+    "images": [
+      {
+        "file": "Chuma.jpg",
+        "kind": "near",
+        "author": "Keith Johnston",
+        "date": "1884",
+        "licence": "Public domain",
+        "note": "A book illustration."
+      }
+    ],
     "sources": [
       "chuma-and-susi"
     ]
@@ -4007,6 +4430,16 @@
   "giovanni-da-verrazzano": {
     "name": "Giovanni da Verrazzano",
     "bio": "A Florentine navigator in the service of Francis I of France. In 1524 he sailed La Dauphine across the Atlantic and along the coast of North America from the Carolinas to Newfoundland, the first European to do so on record. His letter to the king is the only first-hand account, and its details have been questioned. On a later voyage he was killed in the Caribbean in 1528.",
+    "images": [
+      {
+        "file": "GiovanniVerrazano.jpg",
+        "kind": "imaginary",
+        "author": "Francesco Allegrini, after Giuseppe Zocchi",
+        "date": "after 1750",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives; an 18th-century engraving."
+      }
+    ],
     "death": {
       "lon": -61.55,
       "lat": 16.25,
@@ -4030,6 +4463,16 @@
   "jacques-cartier": {
     "name": "Jacques Cartier",
     "bio": "A Breton pilot from Saint-Malo sent by Francis I to find a way to the Orient and gold. In three voyages, 1534, 1535–36 and 1541–42, he explored the Gulf of St Lawrence and the river as far as the Iroquoian town of Hochelaga, where Montreal stands. He claimed the land for France, took away Donnacona and others of Stadacona, and was helped through his first winter by the people he had wronged.",
+    "images": [
+      {
+        "file": "Jacques_Cartier,_circa_1540.jpg",
+        "kind": "posthumous",
+        "author": "Unknown",
+        "date": "1848",
+        "licence": "Public domain",
+        "note": "Titled \"circa 1540\" on Commons; no authenticated likeness of Cartier survives."
+      }
+    ],
     "death": {
       "lon": -2.03,
       "lat": 48.65,
@@ -4052,6 +4495,16 @@
   "donnacona": {
     "name": "Donnacona",
     "bio": "The leader of Stadacona, a St Lawrence Iroquoian town where Quebec City now stands. Cartier met him in 1534, took his two sons Taignoagny and Domagaya to France, and in 1536 took Donnacona himself, with nine others, to meet the king. He died in France, about 1539, and none of those taken came home.",
+    "images": [
+      {
+        "file": "Postcard_of_butter_sculpture_tableau_of_the_meeting_of_Jacques_Cartier_and_Donnacona,_Franco-British_Exhibition,London,_1908.jpg",
+        "kind": "scene",
+        "author": "Unknown",
+        "date": "1908",
+        "licence": "Public domain",
+        "note": "No likeness exists. A butter-sculpture tableau of his meeting with Cartier, shown at the Franco-British Exhibition, London, on a postcard."
+      }
+    ],
     "sources": [
       "wp-donnacona"
     ],
@@ -4090,6 +4543,16 @@
   "francisco-vazquez-de-coronado": {
     "name": "Francisco Vázquez de Coronado",
     "bio": "Governor of Nueva Galicia, who led some 400 Spaniards and well over a thousand Indigenous allies north in 1540 after the reports of Cíbola. He found Zuni and Rio Grande pueblos instead of golden cities, fought the Tiguex War over a winter, and followed a guide called the Turk across the plains to Quivira, where there was no gold either. He went home in 1542.",
+    "images": [
+      {
+        "file": "Coronado-Remington_(cropped).jpg",
+        "kind": "scene",
+        "author": "Frederic Remington",
+        "date": "c. 1890s",
+        "licence": "Public domain",
+        "note": "No likeness. Remington's picture of the expedition crossing New Mexico, painted three and a half centuries later."
+      }
+    ],
     "sources": [
       "wp-coronado",
       "wp-quivira"
@@ -4127,6 +4590,16 @@
   "hernando-de-soto": {
     "name": "Hernando de Soto",
     "bio": "A Spanish conquistador who had shared in the taking of Peru. In 1539 he landed on the Florida coast with some 600 men and spent three years crossing the south-east, burning towns and taking porters and guides in chains. His men were the first Europeans to see and cross the Mississippi. He died on its banks in 1542.",
+    "images": [
+      {
+        "file": "De_Soto_by_Telfer_&_Sartain.jpg",
+        "kind": "imaginary",
+        "author": "John Sartain",
+        "date": "before 1858",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives; an engraving made three centuries later."
+      }
+    ],
     "death": {
       "lon": -91.2,
       "lat": 31.5,
@@ -4150,6 +4623,16 @@
   "samuel-de-champlain": {
     "name": "Samuel de Champlain",
     "bio": "A French geographer and navigator who founded Quebec in 1608 and spent the next twenty-seven years making the trade there work. He allied with the Innu, Algonquin and Huron-Wendat against the Iroquois, fought beside them on the lake that bears his name in 1609, and in 1615 went up the Ottawa River to Huronia.",
+    "images": [
+      {
+        "file": "Samchamprifle.jpg",
+        "kind": "near",
+        "author": "Samuel de Champlain",
+        "date": "1613",
+        "licence": "Public domain",
+        "note": "A detail of his own drawing of the fight at Lake Champlain, which shows him with his arquebus; not a close likeness."
+      }
+    ],
     "death": {
       "lon": -71.21,
       "lat": 46.81,
@@ -4172,6 +4655,16 @@
   "jacques-marquette": {
     "name": "Jacques Marquette",
     "bio": "A French Jesuit missionary at the straits of Mackinac, who spoke several Indigenous languages. In 1673 he went with Louis Jolliet down the Wisconsin and Mississippi rivers as far as the Arkansas. He fell ill on the way back, and died on the east shore of Lake Michigan in 1675 on a second journey to the Illinois.",
+    "images": [
+      {
+        "file": "Pere_Marquette_close-up.jpg",
+        "kind": "imaginary",
+        "author": "Wilhelm Lamprecht",
+        "date": "1869",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives; a painting of Marquette with Indians, made two centuries later."
+      }
+    ],
     "death": {
       "lon": -86.45,
       "lat": 44,
@@ -4195,6 +4688,16 @@
   "louis-jolliet": {
     "name": "Louis Jolliet",
     "bio": "Born at Quebec, trained by the Jesuits, and a fur trader and mapmaker. The governor, Frontenac, sent him in 1673 to find where the Mississippi led. He and Marquette reached the mouth of the Arkansas and turned back, sure it ran to the Gulf. His canoe overturned in the rapids above Montreal on the way home and his journals were lost.",
+    "images": [
+      {
+        "file": "Louis_Jolliet.JPG",
+        "kind": "modern",
+        "author": "Jean Gagnon (photograph)",
+        "date": "2009",
+        "licence": "CC BY-SA 3.0",
+        "note": "A sculpture in front of the Parliament building, Quebec."
+      }
+    ],
     "sources": [
       "wp-jolliet"
     ],
@@ -4207,6 +4710,15 @@
   "la-salle": {
     "name": "René-Robert Cavelier, Sieur de La Salle",
     "bio": "A Norman-born fur trader in New France. In 1682 he took canoes down the Mississippi to the Gulf and claimed the whole basin for France as Louisiana. He returned in 1684 by sea to found a colony at the river's mouth, missed it, landed on the Texas coast, and was killed by his own men in 1687 on the way to seek help in Illinois.",
+    "images": [
+      {
+        "file": "Cavelier_de_la_salle.jpg",
+        "kind": "posthumous",
+        "author": "Charles André Waltner",
+        "date": "1882",
+        "licence": "Public domain"
+      }
+    ],
     "death": {
       "lon": -96.1,
       "lat": 30.5,
@@ -4231,6 +4743,16 @@
   "samuel-hearne": {
     "name": "Samuel Hearne",
     "bio": "A Hudson's Bay Company clerk and mate at Fort Prince of Wales (Churchill). After two failed attempts, he walked with the Chipewyan leader Matonabbee from 1770 to 1772 to the Coppermine River and the Arctic coast, and on the way saw Great Slave Lake. He was the first European to reach the Arctic overland in North America. He also wrote of the killing of Inuit at Bloody Falls, which he saw.",
+    "images": [
+      {
+        "file": "Discovery_of_Coppermine_River_by_Samuel_Hearne,_1771,_by_Frank_Johnston,_ca._1922.jpg",
+        "kind": "scene",
+        "author": "Frank Johnston",
+        "date": "c. 1922",
+        "licence": "Public domain",
+        "note": "No likeness. Johnston's picture of Hearne reaching the Coppermine River in 1771 with Cree and Chipewyan guides."
+      }
+    ],
     "sources": [
       "wp-hearne"
     ],
@@ -4256,6 +4778,15 @@
   "alexander-mackenzie": {
     "name": "Alexander Mackenzie",
     "bio": "A Scottish fur trader of the North West Company at Fort Chipewyan. In 1789 he followed the river now called the Mackenzie to the Arctic Ocean. In 1793, going up the Peace and down by the Fraser and the Bella Coola trails with Indigenous guides, he reached the Pacific, the first crossing of North America north of Mexico on record.",
+    "images": [
+      {
+        "file": "Alexander_MacKenzie_by_Thomas_Lawrence_(c.1800).jpg",
+        "kind": "life",
+        "author": "Thomas Lawrence",
+        "date": "c. 1800",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "wp-mackenzie"
     ],
@@ -4268,6 +4799,15 @@
   "meriwether-lewis": {
     "name": "Meriwether Lewis",
     "bio": "A Virginian army captain and President Jefferson's private secretary, who with William Clark led the Corps of Discovery from St Louis to the Pacific and back in 1804–06. He later became governor of Louisiana Territory and died in 1809.",
+    "images": [
+      {
+        "file": "Meriwether_Lewis-Charles_Willson_Peale.jpg",
+        "kind": "life",
+        "author": "Charles Willson Peale",
+        "date": "c. 1807",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "wp-lewis-clark"
     ],
@@ -4280,6 +4820,15 @@
   "william-clark": {
     "name": "William Clark",
     "bio": "A Virginian army officer who with Meriwether Lewis led the Corps of Discovery and drew its maps. York, whom he held in slavery from boyhood, travelled with him throughout; Clark did not free York until some years after they returned.",
+    "images": [
+      {
+        "file": "William_Clark-Charles_Willson_Peale.jpg",
+        "kind": "life",
+        "author": "Charles Willson Peale",
+        "date": "1810",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "wp-lewis-clark",
       "wp-york"
@@ -4293,6 +4842,16 @@
   "sacagawea": {
     "name": "Sacagawea",
     "bio": "A Lemhi Shoshone woman taken as a girl by the Hidatsa, and married to the French-Canadian trader Toussaint Charbonneau. She went with the Corps of Discovery from Fort Mandan with her infant son, interpreted with the Shoshone, and helped to get the horses at the Continental Divide that took the party over the mountains. Her presence told the nations they met that the party came in peace.",
+    "images": [
+      {
+        "file": "Sacagawea_Detail_Lewis_&_Clark_at_Three_Forks_(cropped).jpg",
+        "kind": "imaginary",
+        "author": "Edgar Samuel Paxson",
+        "date": "early 20th century",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives; a detail of a mural of Lewis and Clark at Three Forks, in the Montana capitol."
+      }
+    ],
     "death": {
       "lon": -100.5,
       "lat": 45.5,
@@ -4340,6 +4899,16 @@
   "john-c-fremont": {
     "name": "John C. Frémont",
     "bio": "A US Army topographical engineer who led several surveys of the West. On his second expedition, 1843–44, he went west by the Oregon Trail to the Columbia, south through the Great Basin and over the Sierra Nevada in midwinter, and back by the Old Spanish Trail. His report, with the map Charles Preuss drew, did much to turn settlers' eyes west. Kit Carson was his guide.",
+    "images": [
+      {
+        "file": "John_C._Frémont_-_Brady-Handy.jpg",
+        "kind": "life",
+        "author": "Mathew Brady",
+        "date": "c. 1855–1865",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "wp-fremont",
       "baugh-fremont-1843-44"
@@ -4353,6 +4922,16 @@
   "kit-carson": {
     "name": "Kit Carson",
     "bio": "A Missouri-born mountain man and trapper, married to Arapaho and later Cheyenne women, who guided Frémont on three expeditions. In later years he served as an Indian agent and as an army officer, and led the campaign against the Navajo that ended in their forced march to Bosque Redondo.",
+    "images": [
+      {
+        "file": "Kit_Carson_photograph_restored.jpg",
+        "kind": "life",
+        "author": "Mathew Brady or Levin C. Handy",
+        "date": "c. 1860s",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "wp-kit-carson"
     ],
@@ -4406,6 +4985,16 @@
   "tisquantum": {
     "name": "Tisquantum (Squanto)",
     "bio": "A Patuxet man from what is now Plymouth, Massachusetts. In 1614 Thomas Hunt seized him with some two dozen others and sold them at Málaga. He got to England, where he lived for some years, and came back to New England in 1619 to find his people dead of disease. He then lived with the Wampanoag, and in 1621 the Pilgrims at Plymouth, whose site was his people's, relied on him as interpreter and guide. He died in 1622.",
+    "images": [
+      {
+        "file": "Squantoteaching.png",
+        "kind": "imaginary",
+        "author": "The German Kali Works",
+        "date": "1911",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives; an advertisement showing him teaching the colonists to plant corn."
+      }
+    ],
     "death": {
       "lon": -69.95,
       "lat": 41.67,
@@ -4429,6 +5018,16 @@
   "pocahontas": {
     "name": "Pocahontas (Matoaka, Amonute)",
     "bio": "A daughter of Wahunsenaca, the paramount chief of the Powhatan, in Tsenacommacah, where the English settled at Jamestown. Taken captive by the English in 1613, she was converted, took the name Rebecca, and married the planter John Rolfe in 1614. In 1616 the Virginia Company took her, Rolfe and their infant son to England to show the colony's promise. She was received at court and painted, and died at Gravesend in March 1617 as they set out for home.",
+    "images": [
+      {
+        "file": "NPG_65_61_Pocahontas.tif",
+        "kind": "near",
+        "author": "After Simon van de Passe",
+        "date": "after 1616",
+        "licence": "Public domain",
+        "note": "A copy of the engraving made in England in 1616."
+      }
+    ],
     "death": {
       "lon": 0.37,
       "lat": 51.44,
@@ -4453,6 +5052,16 @@
     "name": "The Four Indian Kings",
     "group": true,
     "bio": "Three Mohawk chiefs and a Mahican, Tee Yee Neen Ho Ga Row (Hendrick), Sa Ga Yeath Qua Pieth Tow, Ho Nee Yeath Taw No Row and Etow Oh Koam, whom Peter Schuyler took to London in 1710 to ask Queen Anne for help against the French and for missionaries. They were received by the Queen on 20 April and had their portraits painted by John Verelst; the English called them kings, a title their own people did not use.",
+    "images": [
+      {
+        "file": "The_Four_Indian_Kings_(BM_Am2006,Prt.1).jpg",
+        "kind": "near",
+        "author": "John Simon, after Jan Verelst",
+        "date": "c. 1750",
+        "licence": "Public domain",
+        "note": "A mezzotint of one of the four, Sa Ga Yeath Qua Pieth Tow, King of the Maquas, after Verelst's portraits painted in London."
+      }
+    ],
     "sources": [
       "wp-four-mohawk-kings"
     ],
@@ -4536,6 +5145,16 @@
   "vasco-nunez-de-balboa": {
     "name": "Vasco Núñez de Balboa",
     "bio": "A Spanish colonist who stowed away from Hispaniola in 1510, took over the settlement at Santa María la Antigua del Darién, and in 1513 led about 190 Spaniards and some hundreds of Indigenous allies and porters across the isthmus of Panama. He was the first European to see the Pacific from the Americas. Governor Pedrarias Dávila had him beheaded for treason in 1519.",
+    "images": [
+      {
+        "file": "Retrato_de_Vasco_Nuñez_de_Balboa_(1475-1517)_-_Anónimo.jpg",
+        "kind": "posthumous",
+        "author": "Unknown, after an 18th-century engraving",
+        "date": "19th century",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives."
+      }
+    ],
     "sources": [
       "wp-balboa"
     ],
@@ -4548,6 +5167,16 @@
   "hernan-cortes": {
     "name": "Hernán Cortés",
     "bio": "A Spanish conquistador from Extremadura who left Cuba in 1519 against the governor's orders. With about 500 men, and with Tlaxcalan and other Indigenous armies that were the bulk of his force, he overthrew the Mexica empire at Tenochtitlan in 1521. Smallpox did much of the killing. He later governed New Spain and died near Seville in 1547.",
+    "images": [
+      {
+        "file": "Hernán_Cortés_anónimo.jpg",
+        "kind": "posthumous",
+        "author": "Unknown",
+        "date": "17th century",
+        "licence": "Public domain",
+        "note": "In the Museo Naval, Madrid."
+      }
+    ],
     "death": {
       "lon": -6.06,
       "lat": 37.39,
@@ -4571,6 +5200,16 @@
   "malinche": {
     "name": "Malinche (Doña Marina, Malintzin)",
     "bio": "A Nahua woman, born near the Gulf coast and sold as a girl to Maya traders, who spoke Nahuatl and Maya. Given to Cortés at Potonchán in 1519, she became his interpreter and adviser through the conquest, and bore his son Martín. Her place in Mexican memory is divided: traitor to some, to others a young woman in a situation that left her few choices. The date and place of her death are not firmly known.",
+    "images": [
+      {
+        "file": "Malinche_Tlaxcala_cropped.jpg",
+        "kind": "near",
+        "author": "Unknown, Lienzo de Tlaxcala",
+        "date": "16th century",
+        "licence": "Public domain",
+        "note": "A native image of the time, not a likeness: Malinche beside Cortés."
+      }
+    ],
     "sources": [
       "wp-malinche",
       "wp-conquest-aztec"
@@ -4584,6 +5223,16 @@
   "moctezuma-ii": {
     "name": "Moctezuma II",
     "bio": "The tlatoani, ruler, of the Mexica at Tenochtitlan from 1502. He received Cortés in November 1519 and was held by the Spanish in his own palace. He died in June 1520, as the city rose against the Spanish.",
+    "images": [
+      {
+        "file": "Moctezuma_Xocoyotzin.png",
+        "kind": "posthumous",
+        "author": "Attributed to Antonio Rodríguez",
+        "date": "c. 1680",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives; a portrait painted a century and a half later."
+      }
+    ],
     "death": {
       "lon": -99.13,
       "lat": 19.43,
@@ -4607,6 +5256,16 @@
   "francisco-pizarro": {
     "name": "Francisco Pizarro",
     "bio": "A Spanish conquistador from Trujillo, who had served under Balboa. He led about 180 men from Panama in 1531, took the Sapa Inca Atahualpa at Cajamarca in 1532, and held the Inca empire in his hands from 1533. His allies included Indigenous enemies of the Inca; the civil war between Atahualpa and his brother Huáscar had already weakened the empire. He was killed in Lima in 1541 by followers of his old partner Almagro.",
+    "images": [
+      {
+        "file": "Portrait_of_Francisco_Pizarro.jpg",
+        "kind": "posthumous",
+        "author": "Amable-Paul Coutan",
+        "date": "1834–1835",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives; a portrait painted three centuries later."
+      }
+    ],
     "death": {
       "lon": -77.03,
       "lat": -12.05,
@@ -4629,6 +5288,16 @@
   "atahualpa": {
     "name": "Atahualpa",
     "bio": "The last Sapa Inca who ruled the whole empire. He had just defeated his half-brother Huáscar in a civil war when Pizarro's men took him at Cajamarca on 16 November 1532. He filled a room with gold and twice over with silver for his freedom, and was executed by garrotte in July 1533 after a Spanish trial.",
+    "images": [
+      {
+        "file": "Atahuallpa,_Inca_XIIII_From_Berlin_Ethnologisches_Museum,_Staatliche_Museen,_Berlin,_Germany.png",
+        "kind": "posthumous",
+        "author": "Anonymous, Cusco School",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "From a series of Inca kings; not a likeness from life."
+      }
+    ],
     "death": {
       "lon": -78.52,
       "lat": -7.16,
@@ -4653,6 +5322,16 @@
   "francisco-de-orellana": {
     "name": "Francisco de Orellana",
     "bio": "A Spanish conquistador from Trujillo, who took part in the conquest of Peru. In 1541 he was a captain in Gonzalo Pizarro's search for the cinnamon country east of Quito, and when the party ran short of food he went ahead down the Napo with about fifty men and a boat. They did not turn back, and reached the Atlantic by the whole length of the Amazon in 1542, the first European voyage down it. He died on a second attempt in 1546.",
+    "images": [
+      {
+        "file": "Francisco_de_Orellana_Portrait.jpg",
+        "kind": "posthumous",
+        "author": "Unknown",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "Not shown to be a likeness from life."
+      }
+    ],
     "sources": [
       "wp-orellana",
       "wp-carvajal"
@@ -4666,6 +5345,15 @@
   "alexander-von-humboldt": {
     "name": "Alexander von Humboldt",
     "bio": "A Prussian naturalist who spent five years, 1799 to 1804, in Spanish America with Aimé Bonpland, measuring, collecting and mapping from Venezuela to Mexico. He climbed Chimborazo, traced the Casiquiare Channel between the Orinoco and the Amazon basin, and wrote of the whole as one connected system, a view that shaped ecology. He drew on Indigenous guides, on the knowledge of local people, and on earlier Spanish work, and condemned slavery in what he saw.",
+    "images": [
+      {
+        "file": "Stieler,_Joseph_Karl_-_Alexander_von_Humboldt_-_1843.jpg",
+        "kind": "life",
+        "author": "Joseph Karl Stieler",
+        "date": "1843",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "wp-humboldt"
     ],
@@ -4678,6 +5366,16 @@
   "aime-bonpland": {
     "name": "Aimé Bonpland",
     "bio": "A French botanist and physician who travelled with Humboldt in 1799–1804 and collected thousands of plants, many new to Europeans. He settled in South America afterwards, was held for some years in Paraguay by its ruler, and died in Argentina in 1858.",
+    "images": [
+      {
+        "file": "Aimé_Bonpland_daguerreotype.jpg",
+        "kind": "life",
+        "author": "Unattributed",
+        "date": "1850",
+        "licence": "Public domain",
+        "note": "A daguerreotype."
+      }
+    ],
     "sources": [
       "wp-bonpland"
     ],
@@ -4690,6 +5388,16 @@
   "pedro-alvares-cabral": {
     "name": "Pedro Álvares Cabral",
     "bio": "A Portuguese nobleman who in March 1500 took thirteen ships out of Lisbon for India. He stood well out into the Atlantic and sighted the coast of Brazil on 22 April, and claimed it for the crown. He went on to Calicut and back, with only half his fleet.",
+    "images": [
+      {
+        "file": "Pedro_Álvares_Cabral_-_steel_engraving_by_American_Bank_Note_Company.jpg",
+        "kind": "posthumous",
+        "author": "Unknown (steel engraving, American Bank Note Company)",
+        "date": "19th century",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives."
+      }
+    ],
     "sources": [
       "wp-cabral",
       "wp-caminha"
@@ -4727,6 +5435,16 @@
   "amerigo-vespucci": {
     "name": "Amerigo Vespucci",
     "bio": "A Florentine merchant and navigator who took part in voyages to the coast of South America in 1499–1500 and in Portuguese ones after. His letters said the land was a new continent, not Asia, and the cartographer Martin Waldseemüller named it America after him in 1507. His own accounts of his voyages, in particular one in 1497, are doubted by historians.",
+    "images": [
+      {
+        "file": "Americ,_Vespuce,_(BM_1879,1213.270).jpg",
+        "kind": "posthumous",
+        "author": "Unknown (British Museum print)",
+        "date": "c. 1584",
+        "licence": "Public domain",
+        "note": "A print made some seventy years after his death."
+      }
+    ],
     "sources": [
       "wp-vespucci"
     ],
@@ -4753,6 +5471,16 @@
   "henry-morgan": {
     "name": "Henry Morgan",
     "bio": "A Welsh-born privateer based at Port Royal, Jamaica, who with a commission from the English governor attacked Spanish towns on the Main. His men sacked Panama in January 1671, after peace between England and Spain had been signed in Madrid the year before. He was arrested, sent to London, and sent back as lieutenant governor of Jamaica.",
+    "images": [
+      {
+        "file": "Morgan,Henry.jpg",
+        "kind": "near",
+        "author": "After Alexandre Exquemelin, Piratas de la América",
+        "date": "1681",
+        "licence": "Public domain",
+        "note": "An engraving in a book by one of his own men; not a close likeness."
+      }
+    ],
     "sources": [
       "wp-henry-morgan"
     ],
@@ -4860,6 +5588,16 @@
       "Yuhanna al-Asad"
     ],
     "bio": "Al-Hasan ibn Muhammad al-Wazzan, born in Granada about 1494 and raised in Fez, a diplomat for its sultan, captured by Spanish corsairs in 1518 and given to Pope Leo X, who had him baptised Johannes Leo de Medicis. His Description of Africa, finished in 1526 and printed in 1550, was Europe's standard book on Africa for centuries. Whether he ended his life in Rome or went back to North Africa is not known.",
+    "images": [
+      {
+        "file": "Sebastiano_del_Piombo_Portrait_of_a_Humanist.jpg",
+        "kind": "near",
+        "author": "Sebastiano del Piombo",
+        "date": "1520",
+        "licence": "Public domain",
+        "note": "The sitter is not known; Dietrich Rauchenberger has suggested it may be Leo Africanus."
+      }
+    ],
     "sources": [
       "leo-africanus"
     ],
@@ -4901,6 +5639,16 @@
     },
     "name": "James Bruce",
     "bio": "A Scottish laird and traveller, 1730 to 1794, who reached the source of the Blue Nile in 1770 and was the first European to trace it down to the White Nile. London doubted his Travels to Discover the Source of the Nile, published in 1790; it has since been shown substantially accurate. He brought the Book of Enoch back to Europe.",
+    "images": [
+      {
+        "file": "JamesBruce.jpg",
+        "kind": "near",
+        "author": "Samuel Freeman, after David Martin",
+        "date": "19th century",
+        "licence": "Public domain",
+        "note": "An engraving after a painting."
+      }
+    ],
     "sources": [
       "james-bruce"
     ]
@@ -4916,6 +5664,16 @@
       "Sheikh Ibrahim Ibn Abdallah"
     ],
     "bio": "A Swiss traveller, 1784 to 1817, who as Sheikh Ibrahim Ibn Abdallah was the first modern European to see Petra and Abu Simbel, and made the hajj to Mecca. Hired to cross the Sahara to Timbuktu, he died in Cairo still waiting for a caravan, and was buried as a Muslim.",
+    "images": [
+      {
+        "file": "Bildnis_Johann_Ludwig_Burckhardt_HMB_1947-221.jpg",
+        "kind": "near",
+        "author": "Maurice Babey (photograph)",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "A portrait in the Historisches Museum Basel; its painter is not given on Commons."
+      }
+    ],
     "sources": [
       "johann-ludwig-burckhardt"
     ],
@@ -4951,6 +5709,16 @@
     },
     "name": "Samuel Baker",
     "bio": "An English explorer, engineer and big-game hunter, 1821 to 1893, the first European to reach Lake Albert, with Florence, in 1864. From 1869 to 1873 he governed the Equatorial Nile for the Khedive Ismail, against the slave trade.",
+    "images": [
+      {
+        "file": "Samuel_White_Baker.jpg",
+        "kind": "life",
+        "author": "Thomas Dewell Scott",
+        "date": "1865",
+        "licence": "Public domain",
+        "note": "A portrait print."
+      }
+    ],
     "sources": [
       "samuel-baker"
     ]
@@ -4967,6 +5735,16 @@
       "Sass Flóra"
     ],
     "bio": "Born in Transylvania in 1841, orphaned in the revolution of 1848, and sold as a slave at Vidin in 1859, where Samuel Baker took her. She went with him up the Nile, held the expedition together at Gondokoro, and was with him at Lake Albert and the Murchison Falls in 1864 and on the Equatoria campaign. They married in London in 1865. She died in Devon in 1916.",
+    "images": [
+      {
+        "file": "Baker,_Lady_Florence,_Maull_&_Co.,_BNF_Gallica.jpg",
+        "kind": "life",
+        "author": "Maull & Co.",
+        "date": "c. 1875",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "florence-baker"
     ]
@@ -4983,6 +5761,16 @@
       "Dyrregu"
     ],
     "bio": "A Hausa man, born about 1840 at Dambanas in Kantché, enslaved as a boy, freed by Overweg and taken on by Barth, with whom he crossed the Sahara and went to Europe in 1855. In London he dictated his life and 52 tales to James Frederick Schön for Magana Hausa, the first printed book in Hausa. He went home in 1864 and worked as an interpreter and teacher until his death in 1912.",
+    "images": [
+      {
+        "file": "Portrait_de_Dorugu_à_Berlin_en_1856.jpg",
+        "kind": "life",
+        "author": "Wilhelm Fechner",
+        "date": "1856",
+        "licence": "Public domain",
+        "note": "Taken in Berlin."
+      }
+    ],
     "sources": [
       "dorugu"
     ],
@@ -5165,6 +5953,16 @@
       "Thupa Inka Yupanki"
     ],
     "bio": "The tenth Sapa Inca, from 1471 to 1493, son of Pachacuti. As crown prince he led the armies north through what is now Ecuador and took Chan Chan; as ruler he conquered Chimor. Chroniclers credit him with a voyage into the Pacific on rafts.",
+    "images": [
+      {
+        "file": "Brooklyn_Museum_-_Tupac_Yupanqui,_Eleventh_Inca,_1_of_14_Portraits_of_Inca_Kings_-_overall.jpg",
+        "kind": "posthumous",
+        "author": "Unknown, Cusco School",
+        "date": "1750–1800",
+        "licence": "Public domain",
+        "note": "One of fourteen portraits of Inca kings; not a likeness from life."
+      }
+    ],
     "sources": [
       "topa-inca-yupanqui"
     ],
@@ -5237,6 +6035,16 @@
     },
     "name": "Pedro Sarmiento de Gamboa",
     "bio": "A Spanish soldier who came to Peru in 1557, took up Inca stories of gold in lands to the west, and proposed the voyage of 1567. He was bitterly disappointed not to command it and sailed as cosmographer under Mendaña, urging a colony in the Solomons. He later wrote a History of the Incas, which tells of Túpac Inca Yupanqui's voyage.",
+    "images": [
+      {
+        "file": "Pedro_Sarmiento_de_Gamboa_(RPS_16-11-2014)_Alcalá_de_Henares.png",
+        "kind": "modern",
+        "author": "Raimundo Pastor (photograph)",
+        "date": "2014",
+        "licence": "CC BY-SA 4.0",
+        "note": "No authenticated likeness survives; a bronze relief bust at Alcalá de Henares."
+      }
+    ],
     "sources": [
       "alvaro-de-mendana",
       "topa-inca-yupanqui"
@@ -5253,6 +6061,16 @@
       "Isabel Barreto de Castro"
     ],
     "bio": "A Galician woman, wife of Mendaña, who sailed on his voyage of 1595 and on his death became governor and adelantada, one of the first women known to hold the office of admiral. With Quirós she brought the last ship and about a hundred survivors to Manila; the crew accused her of cruelty. She married again, crossed the Pacific to Mexico, and fought for her rights to the Solomons.",
+    "images": [
+      {
+        "file": "Découverte_de_la_Terre_107.jpg",
+        "kind": "imaginary",
+        "author": "Léon Benett",
+        "date": "1878",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives; an illustration for Jules Verne's Découverte de la terre."
+      }
+    ],
     "sources": [
       "isabel-barreto",
       "alvaro-de-mendana"
@@ -5278,6 +6096,15 @@
     },
     "name": "Philip Carteret",
     "bio": "A Jersey-born Royal Navy officer, seigneur of Trinity, who sailed round the world with Byron in 1764–66 and then commanded the Swallow alongside Wallis. Parted from him at the Strait of Magellan, he found Pitcairn, passed the Solomons and named New Ireland. The voyage ruined his health, and he got little reward.",
+    "images": [
+      {
+        "file": "Philip_Carteret_(1733-1796).jpg",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "18th century",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "philip-carteret",
       "hms-swallow-1745"
@@ -5309,6 +6136,15 @@
       "La Pérouse"
     ],
     "bio": "A French naval officer who joined the navy at fifteen and in 1785 was given a scientific voyage round the Pacific. His ships called at Chile, Hawaiʻi, Alaska, California, Macau, Korea, Kamchatka, Samoa, Tonga and Botany Bay, and were wrecked on the reefs of Vanikoro.",
+    "images": [
+      {
+        "file": "Jean-François_de_Galaup_de_La_Pérouse_jeune.jpg",
+        "kind": "life",
+        "author": "Geneviève Brossard de Beaulieu",
+        "date": "1778",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "la-perouse"
     ],
@@ -5341,6 +6177,16 @@
     },
     "name": "George Vancouver",
     "bio": "A Royal Navy officer who sailed as a boy on Cook's second and third voyages and in 1791–95 led the expedition that charted the north-west coast of America, from Oregon to Alaska, and spent three winters in Hawaiʻi. He died in obscurity in 1798, before his account was finished.",
+    "images": [
+      {
+        "file": "Probably_George_Vancouver_from_NPG.jpg",
+        "kind": "life",
+        "author": "Anonymous",
+        "date": "c. 1796–1798",
+        "licence": "Public domain",
+        "note": "The National Portrait Gallery titles it \"probably\" Vancouver."
+      }
+    ],
     "sources": [
       "george-vancouver",
       "vancouver-expedition"
@@ -5393,6 +6239,15 @@
     },
     "name": "Matthew Flinders",
     "bio": "A Royal Navy officer from Lincolnshire who sailed with Bligh, proved with George Bass that Van Diemen's Land was an island, and in 1801–03 led the first close circumnavigation of the Australian mainland, a name he did most to spread. Held by the French on Mauritius for six and a half years on his way home, he died the day after his book was published.",
+    "images": [
+      {
+        "file": "Toussaint_Antoine_DE_CHAZAL_DE_Chamerel_-_Portrait_of_Captain_Matthew_Flinders,_RN,_1774-1814_-_Google_Art_Project.jpg",
+        "kind": "life",
+        "author": "Toussaint Antoine de Chazal de Chamerel",
+        "date": "c. 1806–1807",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "matthew-flinders"
     ],
@@ -5428,6 +6283,16 @@
       "Boongaree"
     ],
     "bio": "An Awabakal man from the Broken Bay and Central Coast country north of Sydney, explorer, entertainer and leader. He sailed with Flinders to Norfolk Island in 1798 and Hervey Bay in 1799, went round the continent in the Investigator as go-between, the first Australian-born person to do so, and sailed with Phillip Parker King in 1818. Macquarie named him chief of the Broken Bay people in 1815.",
+    "images": [
+      {
+        "file": "Augustus_Earle_Portrait_of_Bungaree.jpg",
+        "kind": "life",
+        "author": "Augustus Earle",
+        "date": "1826",
+        "licence": "Public domain",
+        "note": "With Fort Macquarie, Sydney Harbour, behind him."
+      }
+    ],
     "sources": [
       "bungaree"
     ],
@@ -5470,6 +6335,15 @@
     },
     "name": "Nicolas Baudin",
     "bio": "A French navigator from the Île de Ré, a commoner who rose from the merchant navy and led botanical voyages before Napoleon gave him the expedition of 1800 to New Holland. He met Flinders at Encounter Bay in 1802 and died of tuberculosis at Mauritius on the way home.",
+    "images": [
+      {
+        "file": "Nicolas_Baudin_André-Joseph_Mécou_after_Joseph_Jauffret.jpg",
+        "kind": "life",
+        "author": "André-Joseph Mécou, after Joseph Jauffret",
+        "date": "1800",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "nicolas-baudin",
       "baudin-expedition"
@@ -5546,6 +6420,16 @@
     },
     "name": "Étienne Brûlé",
     "bio": "Sent by Champlain as a youth to live among the Algonquin and the Wendat, he learned their language and ways and became Champlain’s interpreter. He was probably the first European to see the Great Lakes, and went down the Susquehanna to Chesapeake Bay. He wrote nothing himself. In 1629 he helped the Kirke brothers take Quebec for England, and in 1633 he was killed at Toanché; why is not known.",
+    "images": [
+      {
+        "file": "Étienne_Brûlé_-_The_Old_Mill_Inn,_Toronto.JPG",
+        "kind": "site",
+        "author": "PFHLai (photograph)",
+        "date": "2007",
+        "licence": "CC BY-SA 3.0",
+        "note": "No likeness exists. A plaque to Brûlé at the Old Mill Inn, Toronto."
+      }
+    ],
     "sources": [
       "wp-brule"
     ],
@@ -5621,6 +6505,16 @@
     },
     "name": "Henry Kelsey",
     "bio": "Apprenticed to the Hudson’s Bay Company at seventeen, a youth \"delighting much in Indians’ company\", he went inland from York Factory in 1690–92 with the Cree and was the first European to see the northern Plains, their buffalo and their grizzlies. He later governed York Factory and all the company’s posts on the bay.",
+    "images": [
+      {
+        "file": "Henry_Kelsey_sees_the_buffalo_on_the_western_plains.jpg",
+        "kind": "scene",
+        "author": "Charles William Jefferys",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "No likeness. Jefferys's picture of Kelsey seeing the buffalo on the western plains."
+      }
+    ],
     "sources": [
       "wp-kelsey"
     ],
@@ -5648,6 +6542,16 @@
     },
     "name": "Pierre Gaultier de Varennes, sieur de La Vérendrye",
     "bio": "A soldier of New France, wounded at Malplaquet, then a farmer and fur trader. From 1731 he and his sons built posts from Rainy Lake to Lake Winnipeg looking for the River of the West, and in 1738 he reached the Mandan on the upper Missouri. Two of his sons went on to see the Rockies.",
+    "images": [
+      {
+        "file": "Pierre_Gaultier_de_Varennes_et_de_la_Verendrye.JPG",
+        "kind": "modern",
+        "author": "Jean Bailleul, sculptor; Jean Gagnon, photograph",
+        "date": "2009",
+        "licence": "CC BY-SA 3.0",
+        "note": "A sculpture in front of the Parliament building, Quebec."
+      }
+    ],
     "sources": [
       "wp-verendrye"
     ],
@@ -5687,6 +6591,15 @@
     },
     "name": "Zebulon Montgomery Pike",
     "bio": "A United States Army officer who led two expeditions into the Louisiana Purchase: up the Mississippi in 1805–06, and in 1806–07 to the southern Rockies, where the Spanish took him in New Mexico. His account of them was translated across Europe. Pikes Peak is named for him. He was killed as a brigadier general at York in 1813.",
+    "images": [
+      {
+        "file": "ZebulonPikeByPeale.jpg",
+        "kind": "life",
+        "author": "Charles Willson Peale",
+        "date": "1808",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "wp-pike",
       "wp-pike-expedition"
@@ -5833,6 +6746,16 @@
     },
     "name": "Jedediah Strong Smith",
     "bio": "A trapper of Ashley’s company and later a partner in it, he found South Pass for the Oregon Trail, led the first Americans overland to California and back across the Sierra and the Great Basin, and went up the coast to Oregon. His map of the West was used by Frémont. He was killed by Comanche on the Cimarron in 1831.",
+    "images": [
+      {
+        "file": "Jedediah_Smith.jpg",
+        "kind": "posthumous",
+        "author": "A friend of Smith, from memory",
+        "date": "c. 1835",
+        "licence": "Public domain",
+        "note": "Drawn after his death."
+      }
+    ],
     "sources": [
       "wp-jedediah-smith"
     ],
@@ -5868,6 +6791,15 @@
       "Bull’s Robe"
     ],
     "bio": "Born into slavery in Virginia, the son of the white planter who held him, and freed by him. A mountain man in Ashley’s company, he lived eight or nine years with the Crow, who called him Bull’s Robe, and rose among them. In the Gold Rush he found the pass through the Sierra Nevada that bears his name. His dictated life was printed in 1856.",
+    "images": [
+      {
+        "file": "James_Beckwourth.jpg",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "c. 1856",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "wp-beckwourth"
     ],
@@ -5929,6 +6861,15 @@
     },
     "name": "Gonzalo Jiménez de Quesada",
     "bio": "A lawyer of Granada, chief magistrate of the Santa Marta expedition, who led its march inland in 1536–37, conquered the Muisca and founded Bogotá. A cousin of both Cortés and Pizarro, he was the conquest’s historian and gave the New Kingdom of Granada its first laws. Old and in debt, he led a costly failed search for El Dorado in the Llanos in 1569–72.",
+    "images": [
+      {
+        "file": "Gonzalo_Jimenez_de_Quesada.jpg",
+        "kind": "posthumous",
+        "author": "Unknown",
+        "date": "19th century",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "wp-quesada"
     ],
@@ -5976,6 +6917,16 @@
     },
     "name": "Pedro de Valdivia",
     "bio": "An Extremaduran soldier of the wars in Italy and Flanders who served the Pizarros in Peru, then led the conquest of Chile from 1540: he founded Santiago, Concepción and Valdivia and was its first governor. He was tried in Lima for living openly with Inés Suárez, and gave her up to keep his office. The Mapuche under his former page Lautaro killed him after Tucapel in 1553.",
+    "images": [
+      {
+        "file": "Pedro_de_Valdivia.jpg",
+        "kind": "posthumous",
+        "author": "Federico de Madrazo y Kuntz",
+        "date": "1854",
+        "licence": "Public domain",
+        "note": "Painted three centuries after his death."
+      }
+    ],
     "sources": [
       "wp-valdivia"
     ],
@@ -6011,6 +6962,16 @@
       "Inés de Suárez"
     ],
     "bio": "A widow from Plasencia who came to the Americas looking for her husband and found him dead. She went with Valdivia to Chile as his companion and led the defence of Santiago in 1541. Parted from him by order of the court in Lima, she married his captain Rodrigo de Quiroga and lived out her life in Santiago.",
+    "images": [
+      {
+        "file": "Ines_de_Suarez_2.JPG",
+        "kind": "imaginary",
+        "author": "José Mercedes Ortega",
+        "date": "1897",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives; a painting made three centuries later."
+      }
+    ],
     "sources": [
       "wp-ines-suarez"
     ],
@@ -6126,6 +7087,16 @@
     },
     "name": "Pedro de Ursúa",
     "bio": "A Navarrese conquistador who put down Bayano’s Cimarron revolt in Panama by a false truce and founded Pamplona in New Granada. He led the 1560 expedition down the Amazon for El Dorado and was murdered on it by Aguirre and Guzmán.",
+    "images": [
+      {
+        "file": "Pedro_de_Ursua.jpg",
+        "kind": "near",
+        "author": "Unknown",
+        "date": "16th century",
+        "licence": "Public domain",
+        "note": "A miniature; not shown to be from life."
+      }
+    ],
     "sources": [
       "wp-ursua"
     ],
@@ -6184,6 +7155,16 @@
       "O’run-del’lico"
     ],
     "bio": "A Yahgan youth of about fourteen whom FitzRoy took to England in 1830, saying he had bought him for a button. Schooled at Walthamstow and presented at court, he was brought home on the Beagle in 1833 and chose to stay. Missionaries found him still speaking English at Wulaia in 1855; after the killing of missionaries there in 1859 he denied any part in it.",
+    "images": [
+      {
+        "file": "Jemmy_Button.jpg",
+        "kind": "life",
+        "author": "Robert FitzRoy",
+        "date": "1839",
+        "licence": "Public domain",
+        "note": "Two views from FitzRoy's Narrative."
+      }
+    ],
     "sources": [
       "wp-jemmy-button",
       "wp-yokcushlu"
@@ -6209,6 +7190,16 @@
       "Yok’cushly"
     ],
     "bio": "A Kawésqar girl of about nine taken hostage by the Beagle’s crew in 1830 and named Fuegia Basket after the makeshift boat the sailors built. In England she was schooled and met Queen Adelaide; on the voyage home she was married to El’leparu. She lived on in Tierra del Fuego and told her story to the missionary Thomas Bridges in 1873.",
+    "images": [
+      {
+        "file": "Yokcushlu_of_The_Three_Fuegians.jpg",
+        "kind": "life",
+        "author": "John Hayter",
+        "date": "c. 1831",
+        "licence": "Public domain",
+        "note": "Shown as Yokcushlu, the youngest of the three Fuegians FitzRoy brought to England."
+      }
+    ],
     "sources": [
       "wp-yokcushlu"
     ],
@@ -6268,6 +7259,16 @@
     },
     "name": "Robert FitzRoy",
     "bio": "Captain of the Beagle, who took four Fuegians to England in 1830 meaning them to be educated and sent home as interpreters and missionaries, and brought three home on the second voyage with Charles Darwin aboard.",
+    "images": [
+      {
+        "file": "Robert_Fitzroy.jpg",
+        "kind": "posthumous",
+        "author": "Charles Hemus, after Herman John Schmidt",
+        "date": "c. 1910",
+        "licence": "Public domain",
+        "note": "A photograph of a lithograph made long after his death."
+      }
+    ],
     "sources": [
       "wp-beagle-second-voyage",
       "wp-jemmy-button"
@@ -6281,6 +7282,16 @@
     },
     "name": "Charles Darwin",
     "bio": "A graduate of twenty-two who sailed on the Beagle’s second voyage as naturalist. He wrote of the Fuegians he met with a contempt he did not show the three aboard, and of Jemmy Button’s change in 1834 with grief.",
+    "images": [
+      {
+        "file": "Charles_Darwin_portrait.jpg",
+        "kind": "life",
+        "author": "Herbert Rose Barraud",
+        "date": "1881",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "wp-beagle-second-voyage"
     ]
@@ -6568,6 +7579,15 @@
   "hester-stanhope": {
     "name": "Lady Hester Stanhope",
     "bio": "Born in 1776 at Chevening, the eldest child of the 3rd Earl Stanhope, she kept house for her uncle William Pitt the Younger while he was prime minister. She left Britain for good in 1810, travelled the Levant, and dug at Ashkelon in 1815. She settled in the mountains above Sidon, where she sheltered refugees, wielded near-absolute authority over the district, and was asked for her neutrality by Ibrahim Pasha in 1832.",
+    "images": [
+      {
+        "file": "Lady_Hester_Stanhope_by_Beeche.jpg",
+        "kind": "life",
+        "author": "William Beechey",
+        "date": "1816",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "hester-stanhope"
     ],
@@ -6590,6 +7610,15 @@
   "charles-meryon": {
     "name": "Charles Lewis Meryon",
     "bio": "Lady Hester Stanhope's physician, who sailed with her from Portsmouth in 1810 and stayed with her in Lebanon until 1831, returning once from July 1837 to August 1838. After her death he published her Memoirs (1846) and Travels (1847), each in three volumes.",
+    "images": [
+      {
+        "file": "Charles_Lewis_Meryon.jpg",
+        "kind": "life",
+        "author": "Arminius Mayer",
+        "date": "1840s",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "hester-stanhope",
       "meryon-travels-2"
@@ -6625,6 +7654,16 @@
   "alexine-tinne": {
     "name": "Alexine Tinne",
     "bio": "Born in 1835, the daughter of a partner in a Liverpool firm that owned plantations and traded in slaves and sugar, she was the richest woman in the Netherlands and an early photographer. After the White Nile and the Bahr el Ghazal she lived four years in Cairo, then tried to reach the Tuareg, first from Algiers in 1868 and then from Tripoli.",
+    "images": [
+      {
+        "file": "Alexandrine_Tinne_gefotografeerd_door_Robert_Jefferson_Bingham.jpg",
+        "kind": "life",
+        "author": "Robert Jefferson Bingham",
+        "date": "c. 1859–1861",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "alexine-tinne"
     ],
@@ -6673,6 +7712,16 @@
       "Isabella Bishop"
     ],
     "bio": "A clergyman's daughter from Yorkshire, born in 1831, sent abroad for her health in 1854, who wrote her travels as letters to her sister: Hawaii and the Rocky Mountains in 1873, Japan and Malaya in 1878, then, after studying medicine, India, Ladakh, Iran and Kurdistan from 1889, and up the Yangtze in 1897. She was the first woman elected a fellow of the Royal Geographical Society.",
+    "images": [
+      {
+        "file": "Isabella_Bird_portrait.jpg",
+        "kind": "life",
+        "author": "G. P. Putnam's Sons",
+        "date": "1899",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "isabella-bird"
     ],
@@ -6715,6 +7764,16 @@
       "Elizabeth Jane Cochran"
     ],
     "bio": "Born in 1864 at Cochran's Mills, Pennsylvania, she made her name in 1887 reporting undercover from inside a mental institution, opening the era of the 'stunt girl' reporters. After the race round the world she wrote serial novels and then went back to reporting.",
+    "images": [
+      {
+        "file": "Nellie_Bly_2.jpg",
+        "kind": "life",
+        "author": "H. J. Myers",
+        "date": "c. 1890",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "nellie-bly"
     ],
@@ -6737,6 +7796,15 @@
   "mary-kingsley": {
     "name": "Mary Kingsley",
     "bio": "Born in 1862 and tied to her ailing parents until both died in 1892, she went to West Africa in 1893 and again in 1894–95. Travels in West Africa (1897) and West African Studies (1899) made her a leading voice on West African societies and on British policy there; she kept apart from the women's movement.",
+    "images": [
+      {
+        "file": "Mary_Kingsley01.jpg",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "c. 1890–1900",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "mary-kingsley"
     ],
@@ -6762,6 +7830,16 @@
       "Annie Cohen Kopchovsky"
     ],
     "bio": "Born Annie Cohen in Latvia in 1870, she came to Boston as a small child and sold newspaper advertising there. Her ride made her a lecturer and storyteller of the 'New Woman', and the New York World hired her as 'Nellie Bly, Jr.'; she later ran a clothing business in New York.",
+    "images": [
+      {
+        "file": "Annielondonderry.jpg",
+        "kind": "life",
+        "author": "William J. Root",
+        "date": "1890s",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "annie-londonderry"
     ],
@@ -6806,6 +7884,16 @@
       "Louise Eugénie Alexandrine Marie David"
     ],
     "bio": "Born in 1868, an opera singer, anarchist and Buddhist who left for India in 1911 promising to be back in nineteen months and returned in 1925. She wrote over thirty books on Tibet and its religion; Magic and Mystery in Tibet (1929) reached the Beat writers. She settled at Digne-les-Bains and lived to a hundred.",
+    "images": [
+      {
+        "file": "Alexandra_David-Néel,_also_know_as_Louise_Eugenie_Alexandrine_Marie_David_19th_century_(cropped).gif",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "19th century",
+        "licence": "Public domain",
+        "note": "A photograph of her as a young woman."
+      }
+    ],
     "sources": [
       "david-neel"
     ],
@@ -6844,6 +7932,15 @@
   "freya-stark": {
     "name": "Freya Stark",
     "bio": "Born in Paris in 1893 to an English father and a mother of mixed descent, raised largely in northern Italy, she nursed in the First World War and began travelling in the East in 1927. She wrote more than two dozen books, on the Middle East, Turkey and Afghanistan, and was one of the first non-Arabs in modern times to travel the southern Arabian desert.",
+    "images": [
+      {
+        "file": "Dame_Freya_Madeline_Stark_(1923).jpg",
+        "kind": "life",
+        "author": "Herbert Arnould Olivier",
+        "date": "1923",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "freya-stark"
     ],
@@ -7142,6 +8239,16 @@
       "Rai Bahadur Kishen Singh"
     ],
     "bio": "A Survey of India explorer from Milam, cousin of Nain Singh, code-named A–K; a schoolteacher before he was trained at Dehradun. He went with the Kailash–Manasarovar survey of 1869, to Shigatse and Lhasa in 1871–72 and with Forsyth's mission to Yarkand and Kashgar in 1873–74, and in 1878–82 made the four-year journey through Tibet to Dunhuang and back by the Mekong and Salween. He retired in 1885 and was made Rai Bahadur.",
+    "images": [
+      {
+        "file": "Kishen_Singh.png",
+        "kind": "life",
+        "author": "The Modern Review",
+        "date": "1912",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "kishen-singh",
       "walker-1885"
@@ -7172,6 +8279,16 @@
     },
     "name": "Sarat Chandra Das",
     "bio": "A Bengali scholar of Tibetan, headmaster of the Bhutia Boarding School at Darjeeling from 1874, who went to Tashilhunpo in 1879 and again in 1881–82, when he also reached Lhasa, with the lama Ugyen Gyatso. He brought back some two hundred Tibetan and Sanskrit books, made a Tibetan–English dictionary, and was for a time a British spy; the Tibetans who had befriended him suffered for it.",
+    "images": [
+      {
+        "file": "Sarat_Chandra_Das,_C.I.E._photo_from_Journey_to_Lhasa_and_Central_Tibet_(page_10_crop).jpg",
+        "kind": "life",
+        "author": "Unknown, in his Journey to Lhasa and Central Tibet",
+        "date": "1902",
+        "licence": "Public domain",
+        "note": "A photograph from his own book."
+      }
+    ],
     "sources": [
       "sarat-chandra-das",
       "das-1902"
@@ -7248,6 +8365,16 @@
       "Prjevalsky"
     ],
     "bio": "A Russian officer and geographer who made four journeys into Central Asia from 1870, through northern Tibet, the Koko Nor country and Dzungaria, though he never reached Lhasa. He described the wild horse and gazelle named after him; his first journey brought the General Staff intelligence of Yakub Beg's Muslim rising in western China.",
+    "images": [
+      {
+        "file": "Nikolay_Przhevalsky_photoportrait_and_signature.jpg",
+        "kind": "life",
+        "author": "V. Klasen",
+        "date": "1888",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "nikolay-przhevalsky",
       "przhevalsky-1879"
@@ -7282,6 +8409,16 @@
     },
     "name": "Sven Hedin",
     "bio": "A Swedish geographer and explorer who made four expeditions to Central Asia between 1893 and 1935, crossing the Taklamakan, finding Loulan and mapping the Transhimalaya. His own accounts are vivid and not always accurate, and his sympathy for Nazi Germany later darkened his name.",
+    "images": [
+      {
+        "file": "Sven_Hedin_01.jpg",
+        "kind": "life",
+        "author": "Bain News Service (Library of Congress)",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "sven-hedin",
       "hedin-1925"
@@ -7400,6 +8537,16 @@
       "Wang Tao-shih"
     ],
     "bio": "An itinerant Daoist monk from Shanxi who made himself caretaker of the Mogao caves, found the walled-up Library Cave in 1900, and paid for his restoration of the caves by selling its manuscripts to Stein, Pelliot and others for a fraction of their worth. He is both revered and reviled.",
+    "images": [
+      {
+        "file": "Wang_Yuanlu.jpg",
+        "kind": "life",
+        "author": "Aurel Stein",
+        "date": "1921",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "wang-yuanlu",
       "dunhuang-manuscripts"
@@ -7418,6 +8565,16 @@
   "edward-john-eyre": {
     "name": "Edward John Eyre",
     "bio": "An English overlander and explorer who came to Sydney young, took up sheep before he was eighteen, and drove stock overland to Adelaide in 1838. In 1840–41, with Wylie, he was the first European to cross the head of the Great Australian Bight and the Nullarbor by land. As Governor of Jamaica he put down the Morant Bay rebellion of 1865: up to 439 people were killed in the reprisals, and the attempts to prosecute him in England for it failed.",
+    "images": [
+      {
+        "file": "Edward_John_Eyre.jpg",
+        "kind": "life",
+        "author": "H. Hering",
+        "date": "c. 1865",
+        "licence": "Public domain",
+        "note": "An engraving after a photograph by H. Hering."
+      }
+    ],
     "sources": ["edward-john-eyre", "eyre-journals-1845"],
     "view": {
       "lat": -32.5,
@@ -7458,6 +8615,15 @@
   "charles-sturt": {
     "name": "Charles Sturt",
     "bio": "A British officer and explorer who went down the Murrumbidgee and the Murray to the sea in 1829–30, showing that the western rivers all flow into the Murray, and led the expedition of 1844–46 into central Australia in search of an inland sea. Scurvy and the desert broke his health; he went home to England and is buried at Cheltenham, where he died in 1869.",
+    "images": [
+      {
+        "file": "Charles_Sturt_by_John_Michael_Crossland_lowres_color.jpg",
+        "kind": "life",
+        "author": "John Michael Crossland",
+        "date": "1853",
+        "licence": "Public domain"
+      }
+    ],
     "sources": ["charles-sturt", "sturt-narrative-1849"],
     "view": {
       "lat": -28.5,
@@ -7518,6 +8684,15 @@
   "john-mcdouall-stuart": {
     "name": "John McDouall Stuart",
     "bio": "A Scottish explorer who was Sturt's draughtsman on the expedition of 1844–46. On his sixth expedition, in 1861–62, he crossed the continent from Adelaide to Van Diemen Gulf. Nearly blind, he went to Britain in 1864 and died in London in 1866.",
+    "images": [
+      {
+        "file": "John_McDouall_Stuart_(Portrait).jpg",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "c. 1860",
+        "licence": "Public domain"
+      }
+    ],
     "sources": ["john-mcdouall-stuart", "stuart-explorations-1864"],
     "view": {
       "lat": -22.0,
@@ -7528,6 +8703,16 @@
   "ludwig-leichhardt": {
     "name": "Ludwig Leichhardt",
     "bio": "A Prussian-born naturalist who came to Sydney in 1842. His overland journey of 1844–45 from the Darling Downs to Port Essington won him the Patron's Medal of the Royal Geographical Society and a share of the Paris society's prize. A second attempt failed in 1847, and in 1848 he set out to cross the continent and was never seen again.",
+    "images": [
+      {
+        "file": "Ludwig_Leichhardt_by_Isobel_Fox_1846_SL_DG_P1-4.jpg",
+        "kind": "life",
+        "author": "Isobel Fox",
+        "date": "1846",
+        "licence": "Public domain",
+        "note": "A pencil drawing."
+      }
+    ],
     "sources": ["ludwig-leichhardt", "leichhardt-journal-1847"],
     "view": {
       "lat": -19.0,
@@ -7666,6 +8851,15 @@
   "william-kekwick": {
     "name": "William Kekwick",
     "bio": "A Quaker from East Ham, in Essex, who came to South Australia in 1840 and was Stuart's second in command on four expeditions, among them the crossing of 1861–62.",
+    "images": [
+      {
+        "file": "William_Darton_Kekwick,_c1860.jpg",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "c. 1860",
+        "licence": "Public domain"
+      }
+    ],
     "sources": ["william-kekwick", "stuart-explorations-1864"],
     "view": {
       "lat": -17.4,
@@ -7731,6 +8925,16 @@
   "francis-crozier": {
     "name": "Francis Crozier",
     "bio": "An Irish naval officer of six polar expeditions, who had commanded Terror on James Clark Ross's Antarctic voyage. Franklin's second-in-command, he led the 105 survivors off the ships on 26 April 1848, and disappeared.",
+    "images": [
+      {
+        "file": "FrancisCrozier.jpg",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "1845",
+        "licence": "Public domain",
+        "note": "A daguerreotype taken on HMS Erebus at Greenhithe."
+      }
+    ],
     "sources": [
       "francis-crozier",
       "franklin-lost-expedition"
@@ -7744,6 +8948,16 @@
   "james-fitzjames": {
     "name": "James Fitzjames",
     "bio": "Commander of Erebus under Franklin, and probably the writer of both Victory Point notes. He signed the last one beside Crozier on 25 April 1848, and was not seen again.",
+    "images": [
+      {
+        "file": "James_Fitzjames.jpg",
+        "kind": "life",
+        "author": "Richard Beard",
+        "date": "1845",
+        "licence": "Public domain",
+        "note": "A daguerreotype."
+      }
+    ],
     "sources": [
       "franklin-lost-expedition"
     ],
@@ -7756,6 +8970,16 @@
   "charles-francis-hall": {
     "name": "Charles Francis Hall",
     "bio": "A Cincinnati engraver and newspaperman who became an Arctic explorer to learn Franklin's fate. He lived among the Inuit on Baffin Island and at Repulse Bay with his guides Ipirvik and Taqulittuq, and gathered hundreds of pages of Inuit testimony, before leading the Polaris expedition for the North Pole in 1871.",
+    "images": [
+      {
+        "file": "Charles_Francis_Hall_only_known_photo_(cropped).jpg",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "1870",
+        "licence": "Public domain",
+        "note": "The only known photograph of him."
+      }
+    ],
     "sources": [
       "charles-francis-hall",
       "polaris-expedition",
@@ -7785,6 +9009,16 @@
       "Joe"
     ],
     "bio": "An Inuk guide and hunter, called Joe by the whalers of Cumberland Sound; with his wife Taqulittuq the best-known and most widely travelled Inuit of the 1860s and 1870s. He worked with Hall from 1860 on the Frobisher and Franklin searches and the Polaris expedition, and on the floe in 1872–73 his hunting, with Hans Hendrik's, fed all nineteen. He later guided Schwatka, and died in the Arctic in 1881.",
+    "images": [
+      {
+        "file": "Ebierbing_Smithsonian_(profile).jpg",
+        "kind": "life",
+        "author": "T. W. Smillie",
+        "date": "c. 1873",
+        "licence": "Public domain",
+        "note": "A photograph; shown as Ebierbing."
+      }
+    ],
     "sources": [
       "ipirvik",
       "taqulittuq",
@@ -7803,6 +9037,16 @@
       "Hannah"
     ],
     "bio": "An Inuk interpreter and guide from Cape Searle in Cumberland Sound, who learned English from a whaler and was received by Queen Victoria in 1853. She was Hall's translator from 1860, on both his Franklin searches and the Polaris; she and their daughter Panik were among the nineteen on the floe. She died at Groton, Connecticut, on 31 December 1876.",
+    "images": [
+      {
+        "file": "Tookoolito_Nourse_(profile).jpg",
+        "kind": "life",
+        "author": "T. W. Smillie",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "A photograph; shown as Tookoolito."
+      }
+    ],
     "sources": [
       "taqulittuq",
       "ipirvik",
@@ -7817,6 +9061,16 @@
   "hans-hendrik": {
     "name": "Hans Hendrik",
     "bio": "A Greenlandic Inuk hunter whose skill had kept Kane's and Hayes's expeditions from starving. He joined Polaris at Upernavik in 1871 with his wife and three children, and on the floe his hunting and Ipirvik's fed the party.",
+    "images": [
+      {
+        "file": "Hans_Hendrik_1883.jpg",
+        "kind": "life",
+        "author": "Ida Falander",
+        "date": "1883",
+        "licence": "Public domain",
+        "note": "An engraved portrait; Commons credits Ida Falander (1883)."
+      }
+    ],
     "sources": [
       "polaris-expedition",
       "ipirvik"
@@ -7830,6 +9084,16 @@
   "fridtjof-nansen": {
     "name": "Fridtjof Nansen",
     "bio": "A Norwegian zoologist and skier who led the first crossing of the Greenland ice cap in 1888, east to west so there was no way back. He reached a record 86°14′N on his Fram expedition of 1893–96, and in his last decade was the League of Nations' High Commissioner for Refugees.",
+    "images": [
+      {
+        "file": "Fridtjof_Nansen_LOC_03377u-3.jpg",
+        "kind": "life",
+        "author": "Henry Van der Weyde",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "fridtjof-nansen"
     ],
@@ -7855,6 +9119,16 @@
   "ole-nilsen-ravna": {
     "name": "Ole Nilsen Ravna",
     "bio": "A Northern Sámi reindeer herder from Karasjok, 46 and with a family when he skied across Greenland with Nansen; in storms at sea he and Balto read the New Testament. He went back to Greenland in 1905 with Knud Rasmussen to start reindeer herding there.",
+    "images": [
+      {
+        "file": "No-nb_bldsa_1c042.jpg",
+        "kind": "life",
+        "author": "Ludwik Szaciński",
+        "date": "before 1888",
+        "licence": "Public domain",
+        "note": "A photograph from the Greenland expedition."
+      }
+    ],
     "sources": [
       "ole-nilsen-ravna",
       "fridtjof-nansen"
@@ -7868,6 +9142,16 @@
   "otto-sverdrup": {
     "name": "Otto Sverdrup",
     "bio": "A Norwegian sea captain, later a forester, who crossed Greenland with Nansen, captained the Fram, and in 1898–1902 charted the islands west of Ellesmere Island by Inuit methods.",
+    "images": [
+      {
+        "file": "Otto_Sverdrup_-_F._Nansen.jpg",
+        "kind": "life",
+        "author": "Fridtjof Nansen",
+        "date": "1893–1896",
+        "licence": "Public domain",
+        "note": "A photograph taken on the first Fram voyage."
+      }
+    ],
     "sources": [
       "otto-sverdrup",
       "fridtjof-nansen"
@@ -7905,6 +9189,16 @@
   "robert-peary": {
     "name": "Robert Peary",
     "bio": "A US Navy civil engineer who went to the Arctic again and again from 1886, learning Inuit ways of travel and dress and relying on the Inuit as hunters and dog drivers. He claimed the North Pole on 6 April 1909; it is now thought unlikely that he reached it. He fathered children with Aleqasina, whom he took up with when she was about 14.",
+    "images": [
+      {
+        "file": "Robert_Peary_by_Hampton,_1909.jpg",
+        "kind": "life",
+        "author": "Benjamin B. Hampton",
+        "date": "1909",
+        "licence": "Public domain",
+        "note": "A photogravure of Peary in furs."
+      }
+    ],
     "sources": [
       "robert-peary",
       "peary-expedition-1908"
@@ -7918,6 +9212,16 @@
   "matthew-henson": {
     "name": "Matthew Henson",
     "bio": "An African-American explorer, born in Maryland in 1866, who went to sea at twelve and was with Peary on seven Arctic voyages over 23 years: navigator, craftsman and dog driver, who mastered the Inuit language; the Inuit called him Mahri-Pahluk. He said he was the first at the place they took for the Pole. His one child, Anauakaq, was born to Akatingwah in 1906. Long overlooked, he was reburied at Arlington in 1988.",
+    "images": [
+      {
+        "file": "Matthew_Henson_1910.jpg",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "1910",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "matthew-henson",
       "robert-peary"
@@ -7985,6 +9289,16 @@
   "ross-marvin": {
     "name": "Ross Marvin",
     "bio": "A member of Peary's 1908–09 expedition who led a supporting party north on the sea ice to 86°38′N and turned back on 26 March 1909 with Kudlooktoo and Harrigan.",
+    "images": [
+      {
+        "file": "Ross_Marvin.jpg",
+        "kind": "life",
+        "author": "George Borup",
+        "date": "1911",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "peary-expedition-1908",
       "robert-peary"
@@ -8009,6 +9323,16 @@
   "robert-falcon-scott": {
     "name": "Robert Falcon Scott",
     "bio": "A British naval officer who led the Discovery expedition of 1901–04, which reached 82°S and found the polar plateau, and the Terra Nova expedition of 1910–13. He reached the South Pole on 17 January 1912, less than five weeks after Amundsen, and died on the way back.",
+    "images": [
+      {
+        "file": "Scott_of_the_Antarctic_(bw)_(cropped).jpg",
+        "kind": "life",
+        "author": "Maull & Fox",
+        "date": "1905",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "robert-falcon-scott",
       "terra-nova-expedition"
@@ -8032,6 +9356,16 @@
   "edward-wilson-explorer": {
     "name": "Edward Wilson",
     "bio": "An English physician, naturalist and artist, Scott's companion on the Discovery expedition's march to 82°S. On the Terra Nova he conceived the winter journey of 1911 to Cape Crozier for emperor penguin eggs, and made it with Bowers and Cherry-Garrard. He died with Scott.",
+    "images": [
+      {
+        "file": "Edward_Adrian_Wilson_by_Ponting_c1911.jpg",
+        "kind": "life",
+        "author": "Herbert Ponting",
+        "date": "1911",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "edward-wilson-explorer",
       "terra-nova-expedition"
@@ -8058,6 +9392,16 @@
       "Birdie"
     ],
     "bio": "A lieutenant of the Royal Indian Marine, Birdie to the expedition, who went to Cape Crozier with Wilson in the winter of 1911 and was one of the five Scott chose on 3 January 1912 to go on to the Pole.",
+    "images": [
+      {
+        "file": "Henry_Bowers.jpg",
+        "kind": "life",
+        "author": "Herbert Ponting",
+        "date": "1911",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "henry-bowers",
       "terra-nova-expedition"
@@ -8084,6 +9428,16 @@
       "Titus"
     ],
     "bio": "A British cavalry officer wounded in the Boer War, who paid £1,000 to join Scott and was put in charge of the ponies.",
+    "images": [
+      {
+        "file": "Lawrence_Oates_c1911.jpg",
+        "kind": "life",
+        "author": "Herbert Ponting",
+        "date": "1911",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "lawrence-oates",
       "terra-nova-expedition"
@@ -8107,6 +9461,16 @@
   "edgar-evans": {
     "name": "Edgar Evans",
     "bio": "A Welsh petty officer of the Royal Navy, the polar party's sledge and tent man, of whom Scott wrote that he was \"a giant worker\".",
+    "images": [
+      {
+        "file": "Edgar_Evans.jpg",
+        "kind": "life",
+        "author": "Herbert Ponting",
+        "date": "1911",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "edgar-evans",
       "terra-nova-expedition"
@@ -8130,6 +9494,16 @@
   "ernest-shackleton": {
     "name": "Ernest Shackleton",
     "bio": "An Anglo-Irish explorer, born in County Kildare, who marched to 82°S with Scott and Wilson on the Discovery expedition and to 88°23′S on his own Nimrod expedition. His Endurance expedition failed to cross Antarctica and brought its men home without loss of life. He died of a heart attack on his ship Quest at South Georgia on 5 January 1922.",
+    "images": [
+      {
+        "file": "Ernest_Henry_Shackleton_Nadar.jpg",
+        "kind": "life",
+        "author": "Nadar",
+        "date": "before 1910",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "ernest-shackleton",
       "imperial-trans-antarctic-expedition"
@@ -8143,6 +9517,16 @@
   "frank-worsley": {
     "name": "Frank Worsley",
     "bio": "A New Zealand merchant officer from Akaroa, known for finding small Pacific islands, who captained Endurance and navigated the James Caird to South Georgia, then crossed its mountains with Shackleton and Crean.",
+    "images": [
+      {
+        "file": "Frank_Worsley.jpg",
+        "kind": "life",
+        "author": "Frank Hurley",
+        "date": "c. 1914–1916",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "frank-worsley",
       "imperial-trans-antarctic-expedition"
@@ -8159,6 +9543,16 @@
       "Tomás Ó Cuirín"
     ],
     "bio": "An Irish seaman of three Antarctic expeditions. On Scott's he walked 35 miles alone over the Barrier to save Edward Evans's life; on Shackleton's he commanded the Stancomb Wills in all but name, sailed in the James Caird and crossed South Georgia.",
+    "images": [
+      {
+        "file": "Tom_Crean,_Scott's_Antarctic_Expedition,_c1911.jpg",
+        "kind": "life",
+        "author": "Herbert Ponting",
+        "date": "c. 1911",
+        "licence": "Public domain",
+        "note": "A photograph."
+      }
+    ],
     "sources": [
       "tom-crean",
       "imperial-trans-antarctic-expedition",
@@ -8271,6 +9665,16 @@
       "Giovanni Caboto"
     ],
     "bio": "An Italian navigator, a citizen of Venice from 1476 and probably a trader in the eastern Mediterranean, who moved to England. Under Henry VII's patent he sailed from Bristol in 1497 and reached North America, the first European known to explore its coast since the Norse, and was given a pension of £20 a year. He sailed again in 1498 with five ships, and what became of him is not known.",
+    "images": [
+      {
+        "file": "JohnCabotPainting.jpg",
+        "kind": "imaginary",
+        "author": "Giustino Menescardi",
+        "date": "1762",
+        "licence": "Public domain",
+        "note": "No authenticated likeness survives; a painting made two and a half centuries later."
+      }
+    ],
     "sources": [
       "john-cabot"
     ],
@@ -8299,6 +9703,16 @@
       "William Barents"
     ],
     "bio": "A Dutch cartographer and navigator from Terschelling who made three voyages to find a north-east passage to China. The first two reached Novaya Zemlya and the Kara Sea and were turned back by ice; on the third his crew found Bear Island and Spitsbergen, then wintered on Novaya Zemlya, and he died in the boats on the way home. The Barents Sea is named after him.",
+    "images": [
+      {
+        "file": "Barents.jpg",
+        "kind": "near",
+        "author": "Unknown",
+        "date": "16th–17th century",
+        "licence": "Public domain",
+        "note": "A portrait engraving."
+      }
+    ],
     "sources": [
       "willem-barentsz"
     ],
@@ -8332,6 +9746,16 @@
   "jacob-van-heemskerck": {
     "name": "Jacob van Heemskerck",
     "bio": "An Amsterdam naval officer who captained one of the two ships of Barentsz's third voyage and shared the winter on Novaya Zemlya. He later fought the Spanish and was killed at his victory at Gibraltar in 1607.",
+    "images": [
+      {
+        "file": "Jacob_van_Heemskerk_-_Project_Gutenberg_eText_17468.jpg",
+        "kind": "posthumous",
+        "author": "Unknown",
+        "date": "1873",
+        "licence": "Public domain",
+        "note": "A book illustration."
+      }
+    ],
     "sources": [
       "jacob-van-heemskerck",
       "willem-barentsz"
@@ -8363,6 +9787,16 @@
   "henry-hudson": {
     "name": "Henry Hudson",
     "bio": "An English navigator who made four voyages for a northern passage to Asia: in 1607 and 1608 for the Muscovy Company, to Spitsbergen and Novaya Zemlya; in 1609 for the Dutch East India Company, up the river now named after him; and in 1610 into Hudson Strait and Hudson Bay, where his crew mutinied and set him adrift. Almost nothing is known of his early life.",
+    "images": [
+      {
+        "file": "Last_Voyage_Of_Henry_Hudson.jpg",
+        "kind": "scene",
+        "author": "John Collier",
+        "date": "1881",
+        "licence": "Public domain",
+        "note": "No likeness of Hudson is known. Collier's painting of the mutineers setting him adrift."
+      }
+    ],
     "sources": [
       "henry-hudson"
     ],
@@ -8523,6 +9957,16 @@
   "georg-wilhelm-steller": {
     "name": "Georg Wilhelm Steller",
     "bio": "A German physician and naturalist who joined the Great Northern Expedition and sailed with Bering in 1741. Ten hours on Kayak Island made him the first naturalist to describe Alaska's plants and animals; wrecked on Bering Island, he nursed the survivors and described the sea otter, the fur seal and the sea cow, extinct within 27 years. He died of a fever at Tyumen on his way back to St Petersburg.",
+    "images": [
+      {
+        "file": "Georg_Wilhelm_Steller_Sea_Otter_Illustration_1751.jpg",
+        "kind": "source",
+        "author": "After Georg Wilhelm Steller",
+        "date": "1751",
+        "licence": "Public domain",
+        "note": "No likeness of Steller is known. A sea otter engraved after his own drawing."
+      }
+    ],
     "sources": [
       "georg-wilhelm-steller",
       "great-northern-expedition"
@@ -8557,6 +10001,16 @@
       "Gustavus Vassa"
     ],
     "bio": "Kidnapped as a child, by his own account from an Igbo village in what is now southern Nigeria, and sold to Barbados and Virginia, he was bought by a Royal Navy lieutenant, served through the Seven Years' War, and bought his freedom in 1766. As a free seaman he sailed to the Arctic in 1773. In London he became one of the Sons of Africa, and his autobiography of 1789, The Interesting Narrative, went through nine editions in his lifetime and helped turn Britain against the slave trade.",
+    "images": [
+      {
+        "file": "Olaudah_Equiano_-_Project_Gutenberg_eText_15399.png",
+        "kind": "life",
+        "author": "Unknown",
+        "date": "1789",
+        "licence": "Public domain",
+        "note": "The frontispiece of his Interesting Narrative."
+      }
+    ],
     "sources": [
       "olaudah-equiano"
     ],
@@ -8608,6 +10062,15 @@
       "Constantine John Phipps, 2nd Baron Mulgrave"
     ],
     "bio": "A Royal Navy officer and politician, Joseph Banks's friend from Eton, who had sailed to Newfoundland with Banks in 1766. He volunteered to command the 1773 voyage towards the North Pole, and his book of 1774 gave the first scientific descriptions of the polar bear and the ivory gull. He later sat in Parliament and held political office.",
+    "images": [
+      {
+        "file": "Captain_Constantine_John_Phipps,_1744-92,_2nd_Baron_Mulgrave_RMG_BHC2872.tiff",
+        "kind": "life",
+        "author": "Ozias Humphry",
+        "date": "c. 1779",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "constantine-phipps",
       "phipps-expedition-1773"
@@ -8632,6 +10095,15 @@
   "horatio-nelson": {
     "name": "Horatio Nelson",
     "bio": "A Norfolk rector's son who joined the Navy in 1771 through his uncle Maurice Suckling, who at his request got him a place on the 1773 Arctic voyage as coxswain of the Carcass's boats. The story of the boy chasing a polar bear across the ice was Lutwidge's, told from 1800. He became one of the most celebrated admirals in history and died at Trafalgar in 1805.",
+    "images": [
+      {
+        "file": "HoratioNelson1.jpg",
+        "kind": "life",
+        "author": "Lemuel Francis Abbott",
+        "date": "1799",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "horatio-nelson",
       "phipps-expedition-1773"
