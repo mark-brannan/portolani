@@ -3156,7 +3156,6 @@ function boxHit(at, hw, hh, tile, proj, rect) {
 }
 // The bare hubs a scene drew (a sheet whose chart has no rose, drawn with its lines meeting at a point), held to the
 // earth: { at: [lon, lat], tile }. Nothing is drawn on one; a click on the hub opens the tile that says why.
-// `chart` is the sheet's chart as its source names it, "Carte Pisane" or "Vesconte (1311)".
 export const drawnHubs = (scene) => (scene.bareHubs ?? []).map((h) => ({ at: [h.lon, h.lat], tile: hubTile(h.source) }));
 export const hubTile = (source) => ({ note: true, title: `${chartName(source)}: no rose`, drawn: 'Only the point where the lines meet.', real: 'No chart before the Catalan Atlas of 1375 is known to carry a compass rose; the chartmaker marked only the point where the lines meet. A rose drawn here is lent from a later chart.' });
 const HUB_HIT = 48; // half the side of a bare hub's hit box, canvas px: as big as a small rose
