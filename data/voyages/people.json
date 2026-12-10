@@ -6450,5 +6450,34 @@
     "sources": [
       "wp-makassan-contact"
     ]
+  },
+  "gulf-traders": {
+    "view": {
+      "lat": 27,
+      "lon": 52,
+      "zoom": 3.5
+    },
+    "name": "The merchants of Ur and the Gulf traders",
+    "group": true,
+    "bio": "The merchants and shipmasters of Sumer, Dilmun, Magan and Meluhha, who carried copper, wood, pearls, carnelian and wool up and down the Persian Gulf more than four thousand years ago. Their names are mostly lost; the texts speak of them by their cities and their cargoes.",
+    "sources": [
+      "wp-dilmun",
+      "wp-magan",
+      "wp-meluhha"
+    ]
+  },
+  "saqqaq-people": {
+    "view": {
+      "lat": 70,
+      "lon": -70,
+      "zoom": 2.5
+    },
+    "name": "The Saqqaq",
+    "group": true,
+    "bio": "The earliest known culture of southern Greenland, from about 2500 BC to about 800 BC. Their ancestors came out of north-east Siberia, and the Saqqaq lived in small tents, hunting seals and seabirds. They are not the forebears of the Kalaallit, the Greenlanders of today.",
+    "sources": [
+      "wp-saqqaq",
+      "wp-paleo-eskimo"
+    ]
   }
 }
