@@ -715,8 +715,7 @@ const PLAIN_SPRITES = [
   { id: 'cartouche', kind: 'cartouche', style: 'plain' },
   ...TOWERS.map((t) => ({ id: t.id, kind: 'town', style: t.style ?? 'tower' })),
 ].map((s) => ({ ...s, key: `plain/${s.id}`, pack: 'plain', file: null }));
-// A land figure is drawn only where a chart's set lists it, so one cut but on no set (Dulcert's Africa, south of his
-// sheet) is neither offered, chosen nor fetched: a chip that changes nothing is not shown.
+// A land figure is drawn only where a chart's set lists it, so one cut but on no set is neither offered, chosen nor fetched: a chip that changes nothing is not shown.
 const LISTED_FIGURES = new Set(CURATED.flatMap((c) => (c.ornaments ?? []).filter((f) => f.kind === 'figure' && f.sprite).map((f) => f.sprite)));
 const spriteList = (manifests) => [
   ...PACK_NAMES.flatMap((pack) => manifests[pack].sprites.filter((s) => s.kind !== 'figure' || LISTED_FIGURES.has(s.id)).map((s) => ({ ...s, key: `${pack}/${s.id}`, pack, colour: manifests[pack].colour ?? 'source' }))),

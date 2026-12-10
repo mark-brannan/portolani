@@ -27,6 +27,7 @@ const DULCERT = CURATED.find((c) => c.source === 'Dulcert, 1339');
 test("Dulcert's set is his land figures, each cut from his chart and named, inside his sheet", () => {
   const own = DULCERT.ornaments;
   assert.ok(own.length >= 6, 'six or more figures');
+  for (const id of ['musa', 'camel', 'nubia', 'elephant', 'red-sea', 'sheba']) assert.ok(own.some((f) => f.sprite === `dulcert-${id}`), `his Africa: ${id}`);
   for (const f of own) {
     assert.equal(f.kind, 'figure');
     assert.match(f.sprite, /^dulcert-/);

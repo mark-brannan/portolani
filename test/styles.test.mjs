@@ -59,9 +59,9 @@ test('listSprites keys every sprite by pack, ids that repeat across packs apart,
   assert.equal(new Set(keys).size, keys.length, 'a key repeats');
   for (const s of list) assert.equal(s.key, `${s.pack}/${s.id}`);
   for (const k of ['vivid/serpent-a', 'scanned/serpent-a', 'plain/rose', 'plain/cartouche', 'plain/tower']) assert.ok(keys.includes(k), k);
-  // a land figure no chart's set lists (Dulcert's Africa, south of his sheet) is not offered
+  // a land figure no chart's set lists is not offered; every one cut is listed
   const unlisted = manifests.scanned.sprites.filter((s) => s.kind === 'figure' && !keys.includes(`scanned/${s.id}`));
-  assert.deepEqual(unlisted.map((s) => s.id).sort(), ['dulcert-camel', 'dulcert-elephant', 'dulcert-musa', 'dulcert-nubia', 'dulcert-red-sea', 'dulcert-sheba']);
+  assert.deepEqual(unlisted.map((s) => s.id).sort(), []);
   assert.equal(list.length, manifests.vivid.sprites.length + manifests.scanned.sprites.length - unlisted.length + manifests.debry.sprites.length + manifests.kitab.sprites.length + 12);
   assert.deepEqual(list.filter((s) => s.pack === 'plain').map((s) => [s.id, s.kind, s.style, s.file]), [['rose', 'rose', 'plain', null], ['cartouche', 'cartouche', 'plain', null],
     ...['tower', 'tower-round', 'tower-gate', 'tower-spire', 'tower-dome'].map((id) => [id, 'town', 'tower', null]),
