@@ -235,7 +235,7 @@ test('a bare chart keeps its seeded figures, lent and named so in their tiles; w
   assert.ok(mine.length > 0, 'the sheet keeps its seeded ships and monsters');
   for (const f of mine) assert.equal(f.lent, 'Dulcert (1339)', `${f.sprite.id} is lent`);
   const marks = figureHits(anchorScene(scene, data), viewProjection(view), { x0: 0, y0: 0, x1: W, y1: H }, view.zoom);
-  assert.ok(marks.some((m) => /^Dulcert \(1339\) drew no (ship|sea monster) at sea; this one is lent\./.test(m.tile.text)), 'a lent figure\'s tile says so');
+  assert.ok(marks.some((m) => /^Dulcert \(1339\) drew no (ships at sea|sea monsters); this one is lent\./.test(m.tile.text)), 'a lent figure\'s tile says so');
   const off = (await createScene(env, { view, scale: 'off', historical: false })).scene;
   assert.ok([...off.monsters, ...off.ships].every((f) => !f.lent), 'nothing is lent with historical accuracy off');
 });

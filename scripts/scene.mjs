@@ -3182,7 +3182,7 @@ const FIGURE_FROM = { 'carta-marina': 'Olaus Magnus, Carta Marina, 1539', catala
 export function figureTile(s, lent) {
   const from = s.id.startsWith('ship-w-') ? 'Master W with the Key, about 1475 to 1490' : FIGURE_FROM[s.style];
   const text = !from ? null : s.pack === 'vivid' ? `Redrawn after ${from}.` : `Cut from ${from}.`;
-  const note = lent && `${lent} drew no ${s.kind === 'ship' ? 'ship' : 'sea monster'} at sea; this one is lent.`;
+  const note = lent && `${lent} drew no ${s.kind === 'ship' ? 'ships at sea' : 'sea monsters'}; this one is lent.`;
   return { title: s.kind === 'ship' ? 'A ship' : 'A sea monster', text: [note, text].filter(Boolean).join(' ') || null, ...(s.source?.page && { cited: { url: s.source.page, title: 'The scan' } }) };
 }
 // The ships and sea monsters a placed scene drew (anchorScene's), as pickMark marks in `proj`'s px: the sprite's box,
