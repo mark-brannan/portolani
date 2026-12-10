@@ -1,0 +1,214 @@
+{
+  "id": "nansen-greenland-1888",
+  "title": "Nansen, Balto and Ravna across Greenland, 1888",
+  "short": "Nansen across Greenland",
+  "who": [
+    "fridtjof-nansen",
+    "samuel-balto",
+    "ole-nilsen-ravna",
+    "otto-sverdrup",
+    "oluf-christian-dietrichson",
+    "kristian-kristiansen"
+  ],
+  "when": "1888–1889",
+  "summary": "Nansen meant to cross the Greenland ice cap from the empty east coast to the settled west, so that the only way was forward. Nordenskiöld told him the Sámi of Finnmark were the best travellers on snow, and he took two, Samuel Balto and Ole Nilsen Ravna, with Otto Sverdrup, Oluf Christian Dietrichson and Kristian Kristiansen. The sealer Jason put them into their boats off Sermilik Fjord on 17 July 1888; the ice carried them 380 km south before they landed, and they rowed north among the floes to Umivik Bay. From there they set out on 15 August for Christianhaab, turned west for Godthaab on 26 August, crossed the summit at 2,719 m, and came down to a fjord on 26 September. Nansen and Sverdrup rowed a boat made of sledges, willows and the tent to Godthaab on 3 October, 49 days from the coast. No ship called until April; they wintered there and left on the Hvidbjørnen on 15 April 1889.",
+  "sources": [
+    "fridtjof-nansen",
+    "samuel-balto",
+    "ole-nilsen-ravna",
+    "otto-sverdrup"
+  ],
+  "legs": [
+    {
+      "from": "Ísafjörður",
+      "to": "off Sermilik Fjord",
+      "dates": "3 Jun – 17 Jul 1888",
+      "start": "1888-06-03",
+      "end": "1888-07-17",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -23.1,
+          66.3
+        ],
+        [
+          -26.0,
+          66.4
+        ],
+        [
+          -31.0,
+          66.0
+        ],
+        [
+          -35.5,
+          65.5
+        ],
+        [
+          -37.0,
+          65.3
+        ]
+      ],
+      "source": "Fridtjof Nansen (Wikipedia): \"The sealer Jason picked up Nansen's party on 3 June 1888 from the Icelandic port of Ísafjörður. They sighted the Greenland coast a week later, but thick pack ice hindered progress. With the coast still 20 kilometres (12 mi) away, Nansen decided to launch the small boats. They were within sight of Sermilik Fjord on 17 July\"",
+      "note": "the sealer's weeks in the pack are not drawn; the boats left her about 20 km off the coast"
+    },
+    {
+      "from": "off Sermilik Fjord",
+      "to": "Umivik Bay, by the drift south and the row north",
+      "dates": "17 Jul – 11 Aug 1888",
+      "start": "1888-07-17",
+      "end": "1888-08-11",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -37.0,
+          65.3
+        ],
+        [
+          -38.6,
+          64.6
+        ],
+        [
+          -40.0,
+          63.6
+        ],
+        [
+          -41.6,
+          62.6
+        ],
+        [
+          -41.9,
+          62.3
+        ],
+        [
+          -41.2,
+          62.9
+        ],
+        [
+          -40.6,
+          63.6
+        ],
+        [
+          -40.0,
+          64.15
+        ]
+      ],
+      "source": "Fridtjof Nansen (Wikipedia): \"By 29 July, they found themselves 380 kilometres (240 mi) south of the point where they left the ship. That day they finally reached land but were too far south to begin the crossing\"; \"The party battled northward along the coast through the ice floes for the next 12 days\"; \"The party reached Umivik Bay on 11 August, after covering 200 kilometres (120 mi)\"",
+      "note": "the landing of 29 July is reckoned from the 380 km and Umivik Bay is placed by hand; the drift and the row are drawn offshore"
+    },
+    {
+      "from": "Umivik Bay",
+      "to": "the head of a fjord above Godthaab",
+      "dates": "15 Aug – 26 Sep 1888",
+      "start": "1888-08-15",
+      "end": "1888-09-26",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -40.0,
+          64.15
+        ],
+        [
+          -41.5,
+          64.6
+        ],
+        [
+          -43.5,
+          65.0
+        ],
+        [
+          -45.5,
+          64.9
+        ],
+        [
+          -47.5,
+          64.6
+        ],
+        [
+          -49.5,
+          64.3
+        ],
+        [
+          -50.3,
+          64.2
+        ]
+      ],
+      "source": "Fridtjof Nansen (Wikipedia): \"They set out on the evening of 15 August, heading north-west towards Christianhaab\"; \"He ordered a change of course due west, towards Godthaab\" (26 August); \"They continued climbing until 11 September and reached a height of 2,719 metres (8,921 ft) above sea level\"; \"On 26 September, they battled their way down the edge of a fjord westward towards Godthaab\"",
+      "note": "north-west until 26 August, then west; the track and the fjord's head are placed by hand"
+    },
+    {
+      "from": "the fjord",
+      "to": "Godthaab",
+      "dates": "29 Sep – 3 Oct 1888",
+      "start": "1888-09-29",
+      "end": "1888-10-03",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -50.3,
+          64.2
+        ],
+        [
+          -50.6,
+          64.17
+        ],
+        [
+          -51.1,
+          64.12
+        ],
+        [
+          -51.5,
+          64.1
+        ],
+        [
+          -51.75,
+          64.17
+        ]
+      ],
+      "source": "Fridtjof Nansen (Wikipedia): \"Sverdrup constructed a makeshift boat out of parts of the sledges, willows, and their tent. Three days later, Nansen and Sverdrup began the last stage of the journey, rowing down the fjord. On 3 October, they reached Godthaab\"",
+      "note": "rowed down the fjord by Nansen and Sverdrup; the article does not name the fjord, and the one drawn is placed by hand. The other four came on 12 October"
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": -41.9,
+      "lat": 62.3,
+      "date": "29 Jul 1888",
+      "label": "Ashore at last, 380 km too far south",
+      "source": "Fridtjof Nansen (Wikipedia)",
+      "cite": "fridtjof-nansen",
+      "confidence": "inferred",
+      "text": "After days of drifting south, camped on the ice, they reached land, rested, and rowed back north. On the first day of the row they met a large Inuit encampment near Cape Steen Bille, and met the people of the coast again as they went. The place is reckoned from the distance."
+    },
+    {
+      "kind": "event",
+      "lon": -45.5,
+      "lat": 64.9,
+      "date": "11 Sep 1888",
+      "label": "The top of the ice cap, 2,719 m",
+      "source": "Fridtjof Nansen (Wikipedia)",
+      "cite": "fridtjof-nansen",
+      "confidence": "inferred",
+      "text": "Nights at −45 °C on the summit; from there the way sloped down, but fresh snow made the sledges drag like sand. The place is drawn on the line, not read from a source."
+    },
+    {
+      "kind": "landfall",
+      "lon": -51.75,
+      "lat": 64.17,
+      "date": "3 Oct 1888",
+      "label": "Godthaab: the first crossing of Greenland",
+      "source": "Fridtjof Nansen (Wikipedia)",
+      "cite": "fridtjof-nansen",
+      "confidence": "attested",
+      "text": "The Danish representative greeted Nansen with the news that he had his doctorate. The six wintered at Godthaab, today's Nuuk, and sailed on the Hvidbjørnen on 15 April 1889; Ole Nilsen Ravna's article has them in Copenhagen on 21 May."
+    }
+  ]
+}

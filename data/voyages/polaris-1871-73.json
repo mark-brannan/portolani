@@ -1,0 +1,334 @@
+{
+  "id": "polaris-1871-73",
+  "title": "Hall's Polaris expedition and the ice floe, 1871–73",
+  "short": "Hall, Polaris and the floe",
+  "who": [
+    "charles-francis-hall",
+    "ipirvik",
+    "taqulittuq",
+    "hans-hendrik"
+  ],
+  "when": "1871–1873",
+  "summary": "Charles Francis Hall, who had searched for Franklin among the Inuit, took the US Navy's Polaris north for the Pole in June 1871 with his guides from those years, Ipirvik and Taqulittuq, and their daughter Panik; Hans Hendrik, a Greenlandic hunter, joined at Upernavik with his wife and three children. Polaris reached 82°29′N, a record for a ship, and wintered at Thank God Harbor. Hall fell ill after a cup of coffee on his return from a sledge trip and died on 8 November, accusing the ship's doctor among others. The next summer's try for the Pole failed. Turning south, Polaris ran aground on an iceberg in Smith Sound, and in the night of 15 October 1872 the pack broke up under the people working on the ice: by morning Tyson, Meyer, six seamen, the cook, the steward and all the Inuit were adrift on a floe. They drifted some 1,800 miles south for six months, kept alive by the seals Ipirvik and Hans Hendrik killed, until the sealer Tigress took them off on 30 April 1873. The fourteen left on Polaris ran her aground near Etah, wintered there with the help of the Etah Inuit, and were picked up by a whaler in 1873.",
+  "sources": [
+    "polaris-expedition",
+    "charles-francis-hall",
+    "ipirvik",
+    "taqulittuq"
+  ],
+  "legs": [
+    {
+      "from": "New York",
+      "to": "Upernavik",
+      "dates": "29 Jun – 18 Aug 1871",
+      "start": "1871-06-29",
+      "end": "1871-08-18",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -73.95,
+          40.5
+        ],
+        [
+          -72.5,
+          40.6
+        ],
+        [
+          -71.7,
+          41.05
+        ],
+        [
+          -72.1,
+          41.3
+        ],
+        [
+          -71.0,
+          40.9
+        ],
+        [
+          -66.0,
+          42.5
+        ],
+        [
+          -58.0,
+          45.5
+        ],
+        [
+          -52.3,
+          46.6
+        ],
+        [
+          -52.4,
+          47.5
+        ],
+        [
+          -51.0,
+          49.5
+        ],
+        [
+          -52.0,
+          58.0
+        ],
+        [
+          -54.0,
+          64.0
+        ],
+        [
+          -54.4,
+          68.5
+        ],
+        [
+          -56.3,
+          70.0
+        ],
+        [
+          -56.5,
+          72.7
+        ]
+      ],
+      "source": "Polaris expedition (Wikipedia): \"Even before leaving the Brooklyn Navy Yard on June 29, 1871\"; \"The ship stopped in New London, Connecticut, to pick up a replacement assistant engineer, and left on July 3. By the time the ship reached St. John's in Newfoundland\"; \"On August 18, the ship reached Upernavik, where they picked up Hendrik\"",
+      "note": "by New London, St John's and Disko Island, where the supply ship Congress met them; the course between is drawn by hand"
+    },
+    {
+      "from": "Upernavik",
+      "to": "Thank God Harbor",
+      "dates": "Aug – 10 Sep 1871",
+      "start": "1871-08-18",
+      "end": "1871-09-10",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -56.5,
+          72.7
+        ],
+        [
+          -62.0,
+          75.0
+        ],
+        [
+          -70.5,
+          76.0
+        ],
+        [
+          -73.0,
+          77.2
+        ],
+        [
+          -73.6,
+          78.2
+        ],
+        [
+          -73.0,
+          78.7
+        ],
+        [
+          -71.0,
+          79.3
+        ],
+        [
+          -68.5,
+          79.9
+        ],
+        [
+          -68.5,
+          80.4
+        ],
+        [
+          -67.5,
+          80.7
+        ],
+        [
+          -65.0,
+          81.1
+        ],
+        [
+          -63.0,
+          81.5
+        ],
+        [
+          -62.5,
+          81.85
+        ],
+        [
+          -60.5,
+          82.2
+        ],
+        [
+          -59.5,
+          82.45
+        ],
+        [
+          -61.3,
+          82.0
+        ],
+        [
+          -61.7,
+          81.65
+        ]
+      ],
+      "source": "Polaris expedition (Wikipedia): \"Polaris proceeded north through Smith Sound and the Nares Strait\"; \"By September 2, Polaris had reached her furthest parallel north, 82° 29′ N\"; \"Polaris sailed into Thank God Harbor on September 10 and anchored for the winter on the shore of northern Greenland\"",
+      "note": "up the Nares Strait by hand; the furthest north is the article's latitude, its longitude placed in the strait"
+    },
+    {
+      "from": "Thank God Harbor",
+      "to": "Newman Bay, and back",
+      "dates": "10 – 24 Oct 1871",
+      "start": "1871-10-10",
+      "end": "1871-10-24",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -61.7,
+          81.65
+        ],
+        [
+          -61.0,
+          81.9
+        ],
+        [
+          -60.5,
+          82.1
+        ]
+      ],
+      "source": "Polaris expedition (Wikipedia): \"Hall took two sleds with first mate Chester and the native guides Ipirvik and Hendrik, leaving on October 10\"; \"Upon their return on October 24, Hall suddenly fell ill after drinking a cup of coffee\"; Charles Francis Hall (Wikipedia): \"upon returning to the ship from a sledging expedition with an Inuk guide to a fjord which he named Newman Bay\"",
+      "note": "Newman Bay is placed by hand; the return is the same way"
+    },
+    {
+      "from": "Thank God Harbor",
+      "to": "Smith Sound, west of the Humboldt Glacier",
+      "dates": "Aug – 15 Oct 1872",
+      "start": "1872-08",
+      "end": "1872-10-15",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -61.7,
+          81.65
+        ],
+        [
+          -63.0,
+          81.5
+        ],
+        [
+          -65.0,
+          81.1
+        ],
+        [
+          -67.5,
+          80.7
+        ],
+        [
+          -68.5,
+          80.4
+        ],
+        [
+          -68.5,
+          79.9
+        ],
+        [
+          -69.5,
+          79.2
+        ]
+      ],
+      "source": "Polaris expedition (Wikipedia): \"With the expedition's main goal abandoned, Polaris turned south for home. In Smith Sound, west of the Humboldt Glacier, she ran aground on a shallow iceberg and could not be freed. On the night of October 15, with an iceberg threatening the ship\"",
+      "note": "the place where she was held is drawn by hand from the article's words"
+    },
+    {
+      "from": "Smith Sound, on the floe",
+      "to": "off Newfoundland: the Tigress",
+      "dates": "16 Oct 1872 – 30 Apr 1873",
+      "start": "1872-10-16",
+      "end": "1873-04-30",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -69.5,
+          79.2
+        ],
+        [
+          -73.8,
+          78.4
+        ],
+        [
+          -74.0,
+          77.6
+        ],
+        [
+          -70.0,
+          75.5
+        ],
+        [
+          -63.0,
+          71.0
+        ],
+        [
+          -59.5,
+          67.0
+        ],
+        [
+          -58.0,
+          63.0
+        ],
+        [
+          -56.5,
+          58.0
+        ],
+        [
+          -54.5,
+          54.0
+        ],
+        [
+          -53.5,
+          52.5
+        ]
+      ],
+      "source": "Polaris expedition (Wikipedia): \"When morning came, the group, consisting of Tyson, Meyer, six of the seamen, the cook, the steward and all of the Inuit, found themselves stranded on an ice floe\"; \"the men were actually on the Canadian side of the strait\"; \"The group drifted over 1,800 miles (2,900 km) on the ice floe for the next six months before being rescued off the coast of Newfoundland by the whaler Tigress on April 30, 1873\"",
+      "note": "the article gives the ends and the Canadian side of Davis Strait; the drift between is the usual drawing down Baffin Bay and the Labrador coast, and the rescue is placed off northern Newfoundland by hand"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -59.5,
+      "lat": 82.45,
+      "date": "2 Sep 1871",
+      "label": "82°29′N: the furthest north by ship",
+      "source": "Polaris expedition (Wikipedia)",
+      "cite": "polaris-expedition",
+      "confidence": "attested",
+      "text": "A record at the time. Hall and Tyson wanted to press on; Budington, the sailing master, would not risk the ship, and they turned back to winter at Thank God Harbor. The longitude is placed by hand."
+    },
+    {
+      "kind": "event",
+      "lon": -69.5,
+      "lat": 79.2,
+      "date": "15–16 Oct 1872",
+      "label": "Smith Sound: nineteen left on the floe",
+      "source": "Polaris expedition (Wikipedia)",
+      "cite": "polaris-expedition",
+      "confidence": "inferred",
+      "text": "With the ship nipped, stores were thrown onto the ice; in the night the pack broke. The castaways could see Polaris eight to ten miles off and waved a black cloth, but she did not come. The Inuit built igloos; Ipirvik and Hans Hendrik hunted seal for all of them."
+    },
+    {
+      "kind": "landfall",
+      "lon": -53.5,
+      "lat": 52.5,
+      "date": "30 Apr 1873",
+      "label": "Off Newfoundland: the Tigress",
+      "source": "Polaris expedition (Wikipedia)",
+      "cite": "polaris-expedition",
+      "confidence": "inferred",
+      "text": "After six months and some 1,800 miles on the ice, all nineteen were taken off by the sealer. At the inquiry Ipirvik and Taqulittuq backed Hall's own belief that he had been poisoned; their evidence was discounted. The place is placed by hand from \"off the coast of Newfoundland\"."
+    }
+  ]
+}

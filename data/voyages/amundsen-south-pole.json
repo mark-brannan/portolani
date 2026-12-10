@@ -23,12 +23,12 @@
     {
       "from": "Framheim",
       "to": "82°S depot",
-      "dates": "14 Feb – 8 Mar 1911",
-      "start": "1911-02-14",
+      "dates": "10 Feb – 8 Mar 1911",
+      "start": "1911-02-10",
       "end": "1911-03-08",
       "mode": "land",
       "line": "rhumb",
-      "confidence": "attested",
+      "confidence": "inferred",
       "points": [
         [
           -164.0,
@@ -47,8 +47,8 @@
           -82.0
         ]
       ],
-      "source": "Wikipedia, Amundsen's South Pole expedition: depots at 80° (14 February), 81° (3 March) and 82° S (8 March)",
-      "note": "the meridian is a broad brush; only the latitudes are the record's"
+      "source": "Amundsen's South Pole expedition (Wikipedia): \"For the first journey, to begin on 10 February, Amundsen chose Prestrud, Helmer Hanssen and Johansen\"; \"The party reached 80° S on 14 February\"; \"on 3 March the party reached 81° S, where they established a second depot\"; \"they halted at 82° S on 8 March\"",
+      "note": "two journeys, out to 80° and home by 16 February, then out again on 22 February to 81° and 82°; drawn as one line. Only the latitudes are the record's; the meridian is a broad brush"
     },
     {
       "from": "82°S depot",
@@ -73,14 +73,14 @@
           -85.6
         ]
       ],
-      "source": "Wikipedia, Amundsen's South Pole expedition: the polar journey began 19 October; the Barrier edge was reached 17 November and the glacier summit at 85°36′S",
+      "source": "Amundsen's South Pole expedition (Wikipedia): \"On 19 October 1911 the five men, with four sledges and fifty-two dogs, began their journey\"; \"reached their 82° S depot on 5 November\"; \"On 17 November they reached the edge of the Barrier\"; \"Upon reaching 10,600 feet (3,200 m) at the summit of the glacier, at 85° 36′ S\"",
       "note": "the longitudes are not read from a source; the line runs up the meridian of the depots"
     },
     {
       "from": "Axel Heiberg Glacier summit",
       "to": "South Pole",
-      "dates": "Nov – 14 Dec 1911",
-      "start": "1911-11",
+      "dates": "25 Nov – 14 Dec 1911",
+      "start": "1911-11-25",
       "end": "1911-12-14",
       "mode": "land",
       "line": "rhumb",
@@ -99,14 +99,14 @@
           -89.9
         ]
       ],
-      "source": "Wikipedia, Amundsen's South Pole expedition: Pole reached about 3 pm on 14 December; camp at Polheim",
+      "source": "Amundsen's South Pole expedition (Wikipedia): \"Bad weather prevented their departure until 25 November\"; \"On 8 December the Norwegians passed Shackleton's Farthest South record of 88° 23′\"; \"on the following day, 14 December 1911, with the concurrence of his comrades Amundsen travelled in front of the sledges, and at around 3 pm the party reached the vicinity of the South Pole\"",
       "note": "at 90°S every meridian meets; the longitude here is only where the line is drawn"
     },
     {
       "from": "South Pole",
       "to": "Framheim",
-      "dates": "Dec 1911 – 25 Jan 1912",
-      "start": "1911-12-14",
+      "dates": "18 Dec 1911 – 25 Jan 1912",
+      "start": "1911-12-18",
       "end": "1912-01-25",
       "mode": "land",
       "line": "rhumb",
@@ -129,8 +129,8 @@
           -78.6
         ]
       ],
-      "source": "Wikipedia, Amundsen's South Pole expedition: back at Framheim at 4 am on 25 January 1912, 99 days out",
-      "note": "drawn on the way out; the return track is not read separately"
+      "source": "Amundsen's South Pole expedition (Wikipedia): \"On 18 December, the party began the journey back to Framheim\"; \"on 25 January, at 4 am, they reached Framheim\"; \"The journey to the pole and back had taken 99 days\"",
+      "note": "drawn on the way out, which the cairns marked for the return"
     }
   ],
   "events": [
@@ -142,7 +142,8 @@
       "label": "Framheim, on the Bay of Whales",
       "source": "Wikipedia, Amundsen's South Pole expedition",
       "cite": "amundsen-south-pole-expedition",
-      "text": "The hut was finished in late January 1911 on the Great Ice Barrier (the Ross Ice Shelf). The place is drawn to the bay, not surveyed from a source."
+      "text": "The roof was on by 21 January 1911 and the hut finished six days later, on the Great Ice Barrier (the Ross Ice Shelf), 2.2 nautical miles from the ship. The place is drawn to the bay, not surveyed from a source.",
+      "confidence": "inferred"
     },
     {
       "kind": "landfall",
@@ -152,7 +153,8 @@
       "label": "The South Pole: the Norwegian flag",
       "source": "Wikipedia, Amundsen's South Pole expedition",
       "cite": "amundsen-south-pole-expedition",
-      "text": "Amundsen, Bjaaland, Hanssen, Hassel and Wisting reached the Pole at about 3 pm and camped at Polheim near it."
+      "text": "Amundsen, Bjaaland, Hanssen, Hassel and Wisting reached the Pole at about 3 pm and planted the Norwegian flag. For three days they fixed the position, skiing out to box the Pole, and left a tent, Polheim, with equipment for Scott and a letter to King Haakon that Amundsen asked Scott to deliver.",
+      "confidence": "attested"
     }
   ]
 }
