@@ -1,0 +1,113 @@
+{
+  "id": "leichhardt-1848",
+  "title": "Leichhardt's last expedition, 1848: lost",
+  "short": "Leichhardt 1848",
+  "who": [
+    "ludwig-leichhardt",
+    "wommai",
+    "billy-bombat"
+  ],
+  "when": "1848",
+  "summary": "In 1848 Leichhardt set out from the Condamine to cross the continent to the Swan River, with Adolph Classen, Arthur Hentig, Donald Stuart, Thomas Hands and two Aboriginal guides from Port Stephens, Wommai and Billy Bombat, and seven horses, 20 mules and 50 bullocks. They were last seen on 3 April 1848 at the Cogoon run, west of Roma. Nothing more is known for certain. Trees marked \"L\" were later found on the Barcoo and the Flinders, a Wallumbilla story told of a party killed on the Maranoa, and a brass plate marked \"LUDWIG LEICHHARDT 1848\" turned up near Sturt Creek, just inside Western Australia. The line west is one guess among several.",
+  "sources": [
+    "ludwig-leichhardt"
+  ],
+  "legs": [
+    {
+      "from": "the Cogoon run, west of Roma",
+      "to": "Sturt Creek, where the nameplate was found",
+      "dates": "after 3 Apr 1848",
+      "start": "1848-04-03",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "speculative",
+      "points": [
+        [
+          148.6,
+          -26.55
+        ],
+        [
+          146.6,
+          -25.3
+        ],
+        [
+          145.47,
+          -24.42
+        ],
+        [
+          143.0,
+          -22.0
+        ],
+        [
+          140.5,
+          -20.0
+        ],
+        [
+          137.5,
+          -19.0
+        ],
+        [
+          134.0,
+          -18.6
+        ],
+        [
+          131.0,
+          -18.6
+        ],
+        [
+          128.95,
+          -18.9
+        ]
+      ],
+      "source": "Ludwig Leichhardt (Wikipedia): \"It also suggested that he was following a northern arc from Moreton Bay in Queensland to the Swan River in Western Australia, following the headwaters of rivers\"",
+      "note": "a guess drawn through the Barcoo \"L\" tree toward the nameplate; the course is not known",
+      "doubt": "Wikipedia gives rival endings: a Wallumbilla account of a party killed on the Maranoa, a death in the Great Sandy Desert, and the nameplate near Sturt Creek, two thirds of the way across"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 148.6,
+      "lat": -26.55,
+      "date": "3 Apr 1848",
+      "label": "Last seen: the Cogoon run",
+      "source": "Ludwig Leichhardt (Wikipedia)",
+      "cite": "ludwig-leichhardt",
+      "confidence": "attested",
+      "text": "The party was last seen at Allan Macpherson's Cogoon run, an outlying part of Mount Abundance station, west of Roma."
+    },
+    {
+      "kind": "event",
+      "lon": 145.47,
+      "lat": -24.42,
+      "date": "21 Apr 1858",
+      "label": "A tree marked \"L\" on the Barcoo",
+      "source": "Ludwig Leichhardt (Wikipedia)",
+      "cite": "ludwig-leichhardt",
+      "confidence": "inferred",
+      "text": "Augustus Gregory's search party found a tree marked \"L\" beside the Barcoo, near what is now Blackall. Whether Leichhardt cut it is not known."
+    },
+    {
+      "kind": "event",
+      "lon": 128.95,
+      "lat": -18.9,
+      "date": "c. 1900",
+      "label": "The nameplate near Sturt Creek",
+      "source": "Ludwig Leichhardt (Wikipedia)",
+      "cite": "ludwig-leichhardt",
+      "confidence": "inferred",
+      "text": "An Aboriginal stockman found a small brass plate marked \"LUDWIG LEICHHARDT 1848\" on a partly burnt shotgun in a boab tree marked \"L\". It was authenticated in 2006 and is in the National Museum of Australia."
+    },
+    {
+      "kind": "event",
+      "lon": 148.0,
+      "lat": -26.9,
+      "date": "Reported 1874",
+      "label": "The Wallumbilla account: the Maranoa",
+      "source": "Ludwig Leichhardt (Wikipedia)",
+      "cite": "ludwig-leichhardt",
+      "confidence": "speculative",
+      "text": "In a letter of 1874 a Darling Downs station owner, W. P. Gordon, set down a Wallumbilla story of a white man with mules and bullocks whose whole party was killed on the Maranoa many years before. If it was Leichhardt, his goods may have been traded far to the west."
+    }
+  ]
+}

@@ -7414,5 +7414,295 @@
       "cite": "wang-yuanlu",
       "confidence": "attested"
     }
+  },
+  "edward-john-eyre": {
+    "name": "Edward John Eyre",
+    "bio": "An English overlander and explorer who came to Sydney young, took up sheep before he was eighteen, and drove stock overland to Adelaide in 1838. In 1840–41, with Wylie, he was the first European to cross the head of the Great Australian Bight and the Nullarbor by land. As Governor of Jamaica he put down the Morant Bay rebellion of 1865: up to 439 people were killed in the reprisals, and the attempts to prosecute him in England for it failed.",
+    "sources": ["edward-john-eyre", "eyre-journals-1845"],
+    "view": {
+      "lat": -32.5,
+      "lon": 128.0,
+      "zoom": 4
+    }
+  },
+  "wylie": {
+    "name": "Wylie",
+    "bio": "A Mineng Noongar man of King George Sound (Mammang-Koort), born about 1825. Eyre took him to Adelaide by sea in 1840, at about fifteen. On the walk round the Bight he stayed with Eyre after Baxter's death and found him food and water, saving his life. He lived on at Albany with a medal and a pension Eyre got for him; a sketch of him with his wife in 1852 is the last record of him.",
+    "sources": ["wylie-explorer", "eyre-journals-1845"],
+    "view": {
+      "lat": -33.5,
+      "lon": 122.0,
+      "zoom": 5
+    }
+  },
+  "john-baxter": {
+    "name": "John Baxter",
+    "bio": "An Irish convict, transported in 1826 for receiving a stolen brooch, who worked for Eyre from 1833 as overseer and friend, and went with him on nearly all his droving and exploring. He was shot in camp on the Nullarbor in 1841.",
+    "sources": ["john-baxter-explorer", "eyre-journals-1845"],
+    "view": {
+      "lat": -32.45,
+      "lon": 125.55,
+      "zoom": 5
+    },
+    "death": {
+      "lon": 125.55,
+      "lat": -32.45,
+      "date": "29 Apr 1841",
+      "label": "Baxter shot on the Nullarbor, 1841",
+      "confidence": "inferred",
+      "text": "Shot in the chest at night by Yarry and Joey as they made off with the stores, near the coast south of present-day Caiguna. Eyre could not dig a grave in the sheet rock and left him wrapped in a blanket; a memorial stands where his bones were found, about 3 km from the cliffs.",
+      "source": "John Baxter (explorer) (Wikipedia)",
+      "cite": "john-baxter-explorer"
+    }
+  },
+  "charles-sturt": {
+    "name": "Charles Sturt",
+    "bio": "A British officer and explorer who went down the Murrumbidgee and the Murray to the sea in 1829–30, showing that the western rivers all flow into the Murray, and led the expedition of 1844–46 into central Australia in search of an inland sea. Scurvy and the desert broke his health; he went home to England and is buried at Cheltenham, where he died in 1869.",
+    "sources": ["charles-sturt", "sturt-narrative-1849"],
+    "view": {
+      "lat": -28.5,
+      "lon": 140.5,
+      "zoom": 4
+    }
+  },
+  "james-poole": {
+    "name": "James Poole",
+    "bio": "Sturt's assistant on the expedition of 1844–46, who scouted the country ahead from the Darling. Scurvy took hold of him at the Depot Glen, and he was being sent home when he died.",
+    "sources": ["sturt-narrative-1849"],
+    "view": {
+      "lat": -29.68,
+      "lon": 141.93,
+      "zoom": 5
+    },
+    "death": {
+      "lon": 141.93,
+      "lat": -29.68,
+      "date": "16 Jul 1845",
+      "label": "Poole dies leaving the Depot Glen, 1845",
+      "confidence": "inferred",
+      "text": "He died suddenly at three in the afternoon, a few miles out with the party going home, and was buried at the Depot under a tree cut \"J. P. 1845\". The mark stands at the Depot.",
+      "source": "Sturt, Narrative of an Expedition into Central Australia (1849)",
+      "cite": "sturt-narrative-1849"
+    }
+  },
+  "topar": {
+    "name": "Topar",
+    "bio": "A Barkandji man of the Menindee lakes on the Darling, born about 1826. As a boy of about eight he saw Mitchell's men kill his kin in 1835. In 1844, at eighteen, he led Sturt into the Barrier Range; Sturt admired him and called him treacherous by turns. Topar Hill and Little Topar, east of Broken Hill, are named for him.",
+    "sources": ["topar", "sturt-narrative-1849"],
+    "view": {
+      "lat": -31.95,
+      "lon": 141.8,
+      "zoom": 5
+    }
+  },
+  "toonda": {
+    "name": "Toonda",
+    "bio": "A man of the Darling, of Cawndilla by the Menindee lakes, who joined Sturt on the lower Darling in 1844, more than 200 miles from his home, and travelled with him up the river. Sturt thought him more intelligent than any native he had met; he grew attached to the surgeon Browne, and stayed with his own people when the party struck into the desert.",
+    "sources": ["sturt-narrative-1849"],
+    "view": {
+      "lat": -33.0,
+      "lon": 142.4,
+      "zoom": 5
+    }
+  },
+  "nadbuck": {
+    "name": "Nadbuck",
+    "bio": "A man of Lake Victoria on the Murray who guided the party up the Murray and the Darling in 1844. Sturt called him a merry old man and \"a perfect politician in his way\". He left them at Laidley's Ponds, and came to see them again as they passed on the way home.",
+    "sources": ["sturt-narrative-1849"],
+    "view": {
+      "lat": -34.0,
+      "lon": 141.4,
+      "zoom": 5
+    }
+  },
+  "john-mcdouall-stuart": {
+    "name": "John McDouall Stuart",
+    "bio": "A Scottish explorer who was Sturt's draughtsman on the expedition of 1844–46. On his sixth expedition, in 1861–62, he crossed the continent from Adelaide to Van Diemen Gulf. Nearly blind, he went to Britain in 1864 and died in London in 1866.",
+    "sources": ["john-mcdouall-stuart", "stuart-explorations-1864"],
+    "view": {
+      "lat": -22.0,
+      "lon": 133.5,
+      "zoom": 4
+    }
+  },
+  "ludwig-leichhardt": {
+    "name": "Ludwig Leichhardt",
+    "bio": "A Prussian-born naturalist who came to Sydney in 1842. His overland journey of 1844–45 from the Darling Downs to Port Essington won him the Patron's Medal of the Royal Geographical Society and a share of the Paris society's prize. A second attempt failed in 1847, and in 1848 he set out to cross the continent and was never seen again.",
+    "sources": ["ludwig-leichhardt", "leichhardt-journal-1847"],
+    "view": {
+      "lat": -19.0,
+      "lon": 140.0,
+      "zoom": 4
+    },
+    "death": {
+      "date": "after 3 Apr 1848",
+      "text": "Last seen at the Cogoon run, west of Roma, on 3 April 1848. Where and how he and his party died is not known.",
+      "source": "Ludwig Leichhardt (Wikipedia)",
+      "cite": "ludwig-leichhardt"
+    }
+  },
+  "harry-brown-explorer": {
+    "name": "Harry Brown",
+    "bio": "An Awabakal man from Newcastle, son of Ngoakoro, born about 1820, who worked as a house servant and on whaling ships. He guided Leichhardt's expeditions of 1844–45 and 1846–47, hunting, finding water and talking with the peoples they met; on the second he led the party home when Leichhardt lost his way. He searched for Leichhardt with Hely in 1852, and died at Newcastle in 1854 of burns from a fall into a fire.",
+    "sources": ["harry-brown-explorer", "leichhardt-journal-1847"],
+    "view": {
+      "lat": -20.0,
+      "lon": 145.0,
+      "zoom": 4
+    }
+  },
+  "charley-fisher": {
+    "name": "Charley Fisher",
+    "bio": "A Wiradjuri man from Bathurst, a trooper in the Border Police at Moreton Bay, whom Leichhardt took on there in 1844 as a guide with Harry Brown. He once struck Leichhardt in the face in a quarrel. Gilbert's diary wonders whether he had troubled a woman of the people on the Mitchell the day before the attack.",
+    "sources": ["harry-brown-explorer", "john-gilbert-naturalist", "ludwig-leichhardt"],
+    "view": {
+      "lat": -20.0,
+      "lon": 145.0,
+      "zoom": 4
+    }
+  },
+  "john-gilbert-naturalist": {
+    "name": "John Gilbert",
+    "bio": "An English naturalist, born in London about 1812, who collected birds and mammals in Western Australia for John Gould and joined Leichhardt's expedition in 1844. Many Australian animals were first described from his specimens.",
+    "sources": ["john-gilbert-naturalist", "leichhardt-journal-1847"],
+    "view": {
+      "lat": -16.05,
+      "lon": 141.75,
+      "zoom": 5
+    },
+    "death": {
+      "lon": 141.75,
+      "lat": -16.05,
+      "date": "28 Jun 1845",
+      "label": "Gilbert killed on the Mitchell River, 1845",
+      "confidence": "inferred",
+      "doubt": "Whether a spear killed him is disputed: Leichhardt found only a small wound by the neck, and he may have been shot by his own party in the dark",
+      "text": "Killed in a night attack on the camp near the Mitchell River delta, in Kokopera country. The mark stands at the journal's latitude for the camp; its longitude is placed by hand.",
+      "source": "John Gilbert (naturalist) (Wikipedia)",
+      "cite": "john-gilbert-naturalist"
+    }
+  },
+  "wommai": {
+    "name": "Wommai",
+    "bio": "An Aboriginal man from Port Stephens, one of the two guides on Leichhardt's last expedition of 1848. He was lost with the party.",
+    "sources": ["ludwig-leichhardt"],
+    "view": {
+      "lat": -26.55,
+      "lon": 148.6,
+      "zoom": 5
+    }
+  },
+  "billy-bombat": {
+    "name": "Billy Bombat",
+    "bio": "An Aboriginal man from Port Stephens, one of the two guides on Leichhardt's last expedition of 1848. He was lost with the party.",
+    "sources": ["ludwig-leichhardt"],
+    "view": {
+      "lat": -26.55,
+      "lon": 148.6,
+      "zoom": 5
+    }
+  },
+  "thomas-mitchell": {
+    "name": "Thomas Mitchell",
+    "bio": "A Scottish soldier of the Peninsular War who was Surveyor General of New South Wales from 1828. He led four expeditions into the interior; on the third his men killed Aboriginal people at Mount Dispersion, and on the fourth, in 1845–46, with Yuranigh, he looked for a river to the Gulf of Carpentaria.",
+    "sources": ["thomas-mitchell-explorer", "mitchell-journal-1848"],
+    "view": {
+      "lat": -25.0,
+      "lon": 146.5,
+      "zoom": 4
+    }
+  },
+  "yuranigh": {
+    "name": "Yuranigh",
+    "bio": "A Wiradjuri man from Boree, born about 1820, who was Mitchell's guide in 1845–46. Mitchell called him his \"guide, companion, counsellor and friend\", and named Yuranigh's Ponds on the Barcoo for him. He did not like Sydney and went to work as a stockman. He died in 1850 and was buried by his people near Molong, his grave marked by four carved trees.",
+    "sources": ["yuranigh", "grave-of-yuranigh", "mitchell-journal-1848"],
+    "view": {
+      "lat": -24.3,
+      "lon": 145.5,
+      "zoom": 5
+    },
+    "death": {
+      "lon": 148.9,
+      "lat": -33.12,
+      "date": "1850",
+      "label": "Yuranigh dies near Molong, 1850",
+      "confidence": "inferred",
+      "text": "He died at the old Gamboola station, near Molong; his people buried him there and carved four trees around the grave, a mark of a man of standing. The grave is 3 km south-east of Molong.",
+      "source": "Grave of Yuranigh (Wikipedia)",
+      "cite": "grave-of-yuranigh"
+    }
+  },
+  "edmund-kennedy": {
+    "name": "Edmund Kennedy",
+    "bio": "A surveyor from Guernsey who was Mitchell's second in 1845–46 and in 1847 showed that Mitchell's Victoria was the Barcoo, running to Cooper's Creek. In 1848 he led the Cape York expedition, on which he was killed. He wrote that he hoped the Aboriginal people would \"soon be exterminated\".",
+    "sources": ["edmund-kennedy"],
+    "view": {
+      "lat": -12.5,
+      "lon": 143.0,
+      "zoom": 5
+    },
+    "death": {
+      "lon": 142.6,
+      "lat": -10.95,
+      "date": "Dec 1848",
+      "label": "Kennedy speared near the Escape River, 1848",
+      "confidence": "inferred",
+      "text": "Followed for days, he was speared several times near the Escape River, about 20 miles from the tip of Cape York, and died in Jackey Jackey's arms. The mark stands on the river.",
+      "source": "Edmund Kennedy (Wikipedia)",
+      "cite": "edmund-kennedy"
+    }
+  },
+  "jackey-jackey": {
+    "name": "Jackey Jackey",
+    "aka": ["Galmahra", "Galmarra"],
+    "bio": "Galmahra, born about 1833, grew up at Jerrys Plains near Muswellbrook, most likely Wonnarua; to his people the Songman. He guided Kennedy up Cape York in 1848, tended him as he died, and walked alone to the ship Ariel, then guided it back for the others. The colony gave him a silver breastplate and £50 he never touched. He died in 1854 after falling into a campfire on the way to Albury. Jackey Jackey later became a slur.",
+    "sources": ["jackey-jackey", "edmund-kennedy"],
+    "view": {
+      "lat": -11.5,
+      "lon": 142.6,
+      "zoom": 5
+    }
+  },
+  "william-kekwick": {
+    "name": "William Kekwick",
+    "bio": "A Quaker from East Ham, in Essex, who came to South Australia in 1840 and was Stuart's second in command on four expeditions, among them the crossing of 1861–62.",
+    "sources": ["william-kekwick", "stuart-explorations-1864"],
+    "view": {
+      "lat": -17.4,
+      "lon": 133.4,
+      "zoom": 5
+    }
+  },
+  "esau-khan": {
+    "name": "Esau Khan",
+    "bio": "A camel driver, a Muslim from Kalat, one of the four from the Indian subcontinent who left Melbourne with the Burke and Wills expedition in 1860.",
+    "sources": ["burke-and-wills-expedition"],
+    "view": {
+      "lat": -34.0,
+      "lon": 143.0,
+      "zoom": 5
+    }
+  },
+  "dick-barkinji": {
+    "name": "Dick Barkinji",
+    "aka": ["Mountain"],
+    "bio": "A Paakantyi (Barkindji) man of the Darling who guided Burke's advance party north from Menindee in 1860. Later, carrying despatches with Trooper Lyons and MacPherson when they were lost and starving, he brought them to the care of local Aboriginal people and walked eight days back to camp. The Governor of Victoria gave him a brass plate and five sovereigns.",
+    "sources": ["dick-barkinji", "burke-and-wills-expedition"],
+    "view": {
+      "lat": -31.0,
+      "lon": 142.0,
+      "zoom": 5
+    }
+  },
+  "yandruwandha": {
+    "name": "The Yandruwandha",
+    "group": true,
+    "bio": "The people of Cooper Creek. In 1861 they fed Burke, Wills and King with fish, padlu and nardoo, and gave them shelter; King lived with one clan for about a month until he was found. Howitt gave three breastplates for the \"Humanity shewn to the Explorers\" to Tchukulow, Mungalee and Carrawaw.",
+    "sources": ["burke-and-wills-expedition", "yandruwandha"],
+    "view": {
+      "lat": -27.7,
+      "lon": 141.0,
+      "zoom": 5
+    }
   }
 }

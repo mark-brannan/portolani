@@ -1,0 +1,315 @@
+{
+  "id": "sturt-1844-46",
+  "title": "Sturt's Central Australian expedition, 1844–46",
+  "short": "Sturt 1844",
+  "who": [
+    "charles-sturt",
+    "john-mcdouall-stuart",
+    "james-poole",
+    "topar",
+    "toonda",
+    "nadbuck"
+  ],
+  "when": "1844–1846",
+  "summary": "Sturt went looking for an inland sea. He left Adelaide in August 1844 with fifteen men, sheep, drays and a boat, up the Murray and the Darling to Laidley's Ponds (Menindee), guided along the rivers by Nadbuck of Lake Victoria and Toonda of the Darling. Topar, a young Barkandji man, led him into the Barrier Range. Heat and drought held the party at the Depot Glen, near today's Milparinka, from January to July 1845. James Poole, his assistant, worn down by scurvy, died as he set out for home on 16 July and was buried at the Depot. From a stockade he called Fort Grey, Sturt crossed the Stony Desert that bears his name, turned back near the Simpson Desert on 8 September, and in October found Cooper's Creek. Too ill with scurvy to ride, he was brought home by the surgeon Browne, and reached Adelaide on 19 January 1846. John McDouall Stuart, later to cross the continent, was his draughtsman.",
+  "sources": [
+    "sturt-narrative-1849",
+    "charles-sturt",
+    "topar"
+  ],
+  "legs": [
+    {
+      "from": "Adelaide",
+      "to": "Laidley's Ponds (Menindee)",
+      "dates": "Aug – Oct 1844",
+      "start": "1844-08-10",
+      "end": "1844-10",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          138.6,
+          -34.93
+        ],
+        [
+          139.6,
+          -34.4
+        ],
+        [
+          140.3,
+          -34.15
+        ],
+        [
+          141.1,
+          -34.1
+        ],
+        [
+          141.92,
+          -34.11
+        ],
+        [
+          142.2,
+          -33.3
+        ],
+        [
+          142.42,
+          -32.39
+        ]
+      ],
+      "source": "Sturt's Narrative: \"on the 10th of August I attended a public breakfast ... on the occasion of our quitting the capital\"; Charles Sturt (Wikipedia): \"They travelled along the Murray and Darling rivers\"",
+      "note": "Moorundi, the Murray and the Darling are the record; the camps are not placed one by one"
+    },
+    {
+      "from": "Laidley's Ponds",
+      "to": "the Depot Glen",
+      "dates": "17 Oct 1844 – 27 Jan 1845",
+      "start": "1844-10-17",
+      "end": "1845-01-27",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          142.42,
+          -32.39
+        ],
+        [
+          141.8,
+          -32.05
+        ],
+        [
+          141.47,
+          -31.95
+        ],
+        [
+          141.6,
+          -31.0
+        ],
+        [
+          141.8,
+          -30.3
+        ],
+        [
+          141.93,
+          -29.68
+        ]
+      ],
+      "source": "Sturt's Narrative: \"left the Darling on the 17th\"; \"which I shall henceforth call the \\\"Depot,\\\" on the 27th of January, 1845\"",
+      "note": "by the Barrier Range, where Topar led; the creeks north of it are placed by hand"
+    },
+    {
+      "from": "the Depot Glen",
+      "to": "the farthest north, near the Simpson Desert",
+      "dates": "17 Jul – 8 Sep 1845",
+      "start": "1845-07-17",
+      "end": "1845-09-08",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          141.93,
+          -29.68
+        ],
+        [
+          141.2,
+          -29.05
+        ],
+        [
+          140.6,
+          -28.5
+        ],
+        [
+          140.2,
+          -27.6
+        ],
+        [
+          139.7,
+          -26.6
+        ],
+        [
+          139.2,
+          -25.7
+        ],
+        [
+          138.0,
+          -24.67
+        ]
+      ],
+      "source": "Sturt's Narrative: \"They were not struck again until the 17th of July\"; \"we were in 24 degrees 40 minutes 0 seconds S., and on the 138th meridian, when we stopped on the 8th\"",
+      "note": "Fort Grey, then north-west over the Stony Desert and up Eyre Creek; the turning point is Sturt's own reckoning"
+    },
+    {
+      "from": "the farthest north",
+      "to": "Fort Grey",
+      "dates": "Sep – early Oct 1845",
+      "start": "1845-09-09",
+      "end": "1845-10-08",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          138.0,
+          -24.67
+        ],
+        [
+          139.2,
+          -25.7
+        ],
+        [
+          139.7,
+          -26.6
+        ],
+        [
+          140.2,
+          -27.6
+        ],
+        [
+          140.6,
+          -28.5
+        ],
+        [
+          141.2,
+          -29.05
+        ]
+      ],
+      "source": "Sturt's Narrative: \"I shook hands with Mr. Browne about half-past eight on the morning of the 9th of October, and left the depot camp at Fort Grey\"",
+      "note": "back the way they had come"
+    },
+    {
+      "from": "Fort Grey",
+      "to": "Cooper's Creek, and back",
+      "dates": "9 Oct – Nov 1845",
+      "start": "1845-10-09",
+      "end": "1845-11",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          141.2,
+          -29.05
+        ],
+        [
+          140.6,
+          -28.5
+        ],
+        [
+          140.37,
+          -27.73
+        ],
+        [
+          141.2,
+          -27.8
+        ],
+        [
+          142.0,
+          -27.93
+        ],
+        [
+          141.2,
+          -28.6
+        ],
+        [
+          141.2,
+          -29.05
+        ]
+      ],
+      "source": "Sturt's Narrative: \"I struck Cooper's Creek in lat. 27 degrees 44 minutes, and in long. 140 degrees 22 minutes, and traced it upwards to lat. 27 degrees 56 minutes, and long. 142 degrees 0 minutes\"",
+      "note": "by Strzelecki's Creek to the Cooper; the way back to Fort Grey is drawn as a broad brush"
+    },
+    {
+      "from": "Fort Grey",
+      "to": "Adelaide",
+      "dates": "Nov 1845 – 19 Jan 1846",
+      "start": "1845-11",
+      "end": "1846-01-19",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          141.2,
+          -29.05
+        ],
+        [
+          141.93,
+          -29.68
+        ],
+        [
+          141.6,
+          -31.0
+        ],
+        [
+          142.42,
+          -32.39
+        ],
+        [
+          141.92,
+          -34.11
+        ],
+        [
+          140.3,
+          -34.15
+        ],
+        [
+          139.6,
+          -34.4
+        ],
+        [
+          138.6,
+          -34.93
+        ]
+      ],
+      "source": "Sturt's Narrative: \"on the 6th of December, at 5 p.m., we commenced our retreat\"; \"I reached my home at midnight on the 19th of January\"",
+      "note": "by the Depot Glen and the Darling to Moorundi, where Sturt went ahead"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 141.47,
+      "lat": -31.95,
+      "date": "Oct 1844",
+      "label": "The Barrier Range: Topar leads",
+      "source": "Topar (Wikipedia)",
+      "cite": "topar",
+      "text": "Topar, about eighteen, a Barkandji man of the Menindee lakes, led Sturt into the Barrier Range to its water and food. As a boy he had seen Mitchell's men kill at least three of his kin in 1835. His path opened the range to the stations and, later, the Broken Hill mines."
+    },
+    {
+      "kind": "event",
+      "lon": 141.93,
+      "lat": -29.68,
+      "date": "27 Jan – 17 Jul 1845",
+      "label": "The Depot Glen: six months held by the heat",
+      "source": "Sturt, Narrative of an Expedition into Central Australia (1849)",
+      "cite": "sturt-narrative-1849",
+      "confidence": "attested",
+      "text": "The party waited for rain. Sturt called it \"This ruinous detention\". To keep the men busy he had them build a pyramid of stones on the Red Hill above the camp; \"I little thought ... that I was erecting Mr. Poole's monument\". Poole is buried under a tree at the Depot, cut \"J. P. 1845\"."
+    },
+    {
+      "kind": "event",
+      "lon": 138.0,
+      "lat": -24.67,
+      "date": "8 Sep 1845",
+      "label": "The farthest north",
+      "source": "Sturt, Narrative of an Expedition into Central Australia (1849)",
+      "cite": "sturt-narrative-1849",
+      "confidence": "inferred",
+      "text": "Sand ridge after sand ridge, and no water ahead. Sturt reckoned his place as 24°40'S on the 138th meridian, \"rather more than midway between\" Mount Arden and the Gulf, and turned back."
+    },
+    {
+      "kind": "event",
+      "lon": 140.37,
+      "lat": -27.73,
+      "date": "Oct 1845",
+      "label": "Cooper's Creek",
+      "source": "Sturt, Narrative of an Expedition into Central Australia (1849)",
+      "cite": "sturt-narrative-1849",
+      "confidence": "attested",
+      "text": "Sturt named it for Mr. Cooper, the judge of South Australia, and traced it up from 140°22'E to 142°E. He found the people along it numerous."
+    }
+  ]
+}
