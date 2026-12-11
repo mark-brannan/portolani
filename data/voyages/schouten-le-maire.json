@@ -1,0 +1,158 @@
+{
+  "id": "schouten-le-maire",
+  "title": "Schouten and Le Maire round Cape Horn to Tonga and Batavia, 1615–16",
+  "short": "Schouten and Le Maire",
+  "who": ["jacob-le-maire", "willem-schouten"],
+  "when": "1615–1616",
+  "summary": "Isaac Le Maire, forced out of the Dutch East India Company, set up his own Australian Company to find a way to the Pacific and the Spice Islands outside the company's charter; his instructions forbade the Strait of Magellan even if no other way were found. His son Jacob went in charge of trade and Willem Schouten of Hoorn as master. The Eendracht and the Hoorn left Texel on 14 June 1615; the Hoorn was lost in a fire on the way. The Eendracht found the strait now named for Le Maire and on 29 January 1616 rounded Cape Horn, named for the lost ship and Schouten's town, which proved Tierra del Fuego was not a continent. She crossed the Pacific in a fairly straight line by the Tuamotus; her people were the first Westerners at the northern islands of Tonga in April and were welcomed on Futuna and Alofi; and she followed the north coasts of New Ireland and New Guinea to Ternate and Batavia. There, on 28 October, Coen of the company seized the ship and arrested both men for breaking its monopoly. Le Maire died on the way home.",
+  "sources": ["wp-jacob-le-maire", "wp-willem-schouten", "wp-isaac-le-maire"],
+  "legs": [
+    {
+      "from": "Texel",
+      "to": "Cape Horn, by the Le Maire Strait",
+      "dates": "14 Jun 1615 – 29 Jan 1616",
+      "start": "1615-06-14",
+      "end": "1616-01-29",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Jacob Le Maire (Wikipedia): 'On 14 June 1615 Jacob le Maire and Willem Schouten sailed from Texel'; 'On 29 January 1616 they rounded Cape Horn'; Le Maire Strait (Wikipedia): they 'discovered the strait in 1616 ... shortly before their discovery of Cape Horn'",
+      "note": "The pages read name no port of call in the Atlantic, nor where the Hoorn burned; the line is drawn by hand. Willem Schouten (Wikipedia) gives the sailing from Texel as 1 July 1615.",
+      "points": [[4.75,53.0], [4.2,52.8], [2.6,51.7], [1.6,51.05], [-1,50.2], [-4,49.8], [-7,48.5], [-11,44], [-16,36], [-20,27], [-23,17], [-22,8], [-25,-2], [-32,-12], [-40,-24], [-50,-36], [-58,-44], [-63.5,-50], [-65.2,-53.5], [-64.9,-54.6], [-64.9,-55.2], [-66.2,-56.15], [-67.3,-56.2]]
+    },
+    {
+      "from": "Cape Horn",
+      "to": "the Juan Fernández Islands",
+      "dates": "29 Jan – early Mar 1616",
+      "start": "1616-01-29",
+      "end": "1616-03",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Jacob Le Maire (Wikipedia): 'After failing to moor at the Juan Fernández Islands in early March'",
+      "note": "Willem Schouten (Wikipedia): his younger brother Jan Schouten died on 9 March 1616, after they left Juan Fernández.",
+      "points": [[-67.3,-56.2], [-71,-56.6], [-76,-53], [-79,-46], [-80,-38], [-79.3,-33.8]]
+    },
+    {
+      "from": "the Juan Fernández Islands",
+      "to": "the Tuamotus",
+      "dates": "Mar – Apr 1616",
+      "start": "1616-03",
+      "end": "1616-04",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Jacob Le Maire (Wikipedia): 'the ships crossed the Pacific in a fairly straight line, visiting several of the Tuamotus'; Willem Schouten (Wikipedia): 'encountering a number of atolls in the Tuamotu Islands, including Puka-Puka, Manihi, Rangiroa and Takapoto'",
+      "points": [[-79.3,-33.8], [-90,-28], [-105,-21], [-120,-17], [-133,-15.2], [-138.8,-14.75], [-142.5,-14.6], [-145.1,-14.5], [-146.1,-14.3], [-147.6,-14.9]]
+    },
+    {
+      "from": "the Tuamotus",
+      "to": "the northern islands of Tonga",
+      "dates": "Apr – 21 Apr 1616",
+      "start": "1616-04",
+      "end": "1616-04-21",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Jacob Le Maire (Wikipedia): 'Between 21 and 24 April 1616 they were the first Westerners to visit the (Northern) Tonga islands'",
+      "points": [[-147.6,-14.9], [-155,-15.5], [-163,-15.8], [-170,-15.9], [-173.6,-15.9]]
+    },
+    {
+      "from": "the northern islands of Tonga",
+      "to": "the Hoorn Islands, Futuna and Alofi",
+      "dates": "24 – 28 Apr 1616",
+      "start": "1616-04-24",
+      "end": "1616-04-28",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Jacob Le Maire (Wikipedia): 'On 28 April they discovered the Hoorn Islands (Futuna and Alofi)'",
+      "points": [[-173.6,-15.9], [-174.6,-15.6], [-175.8,-15.0], [-177.3,-14.45], [-178.0,-14.2]]
+    },
+    {
+      "from": "the Hoorn Islands",
+      "to": "the Schouten Islands, by New Ireland and New Guinea",
+      "dates": "12 May – 24 Jul 1616",
+      "start": "1616-05-12",
+      "end": "1616-07-24",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Jacob Le Maire (Wikipedia): 'They then followed the north coasts of New Ireland and New Guinea and visited adjacent islands, including, on 24 July, what became known as the Schouten Islands'",
+      "points": [[-178.0,-14.2], [175,-11], [167,-7.5], [159,-4.5], [154.5,-3.6], [152.5,-2.3], [150.8,-2.0], [149,-2.3], [147,-3.1], [145,-3.6], [143,-3.0], [141,-2.4], [139,-1.6], [137.3,-0.6], [136.0,-0.5]]
+    },
+    {
+      "from": "the Schouten Islands",
+      "to": "Ternate",
+      "dates": "24 Jul – 12 Sep 1616",
+      "start": "1616-07-24",
+      "end": "1616-09-12",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Jacob Le Maire (Wikipedia): 'They reached the northern Moluccas in August and finally Ternate, the headquarters of the VOC, on 12 September 1616'",
+      "note": "The way round the north of Halmahera is drawn by hand.",
+      "points": [[136.0,-0.5], [133.5,0.2], [131,0.9], [129.5,2.6], [128.4,3.0], [127.6,2.5], [127.4,1.6], [127.45,0.9]]
+    },
+    {
+      "from": "Ternate",
+      "to": "Batavia",
+      "dates": "Sep – 28 Oct 1616",
+      "start": "1616-09",
+      "end": "1616-10-28",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Jacob Le Maire (Wikipedia): 'The Eendracht sailed on to Java and reached Batavia on 28 October'",
+      "note": "The way from Ternate to Java is drawn by hand.",
+      "points": [[127.45,0.9], [127.0,-0.4], [126.6,-2.1], [125.4,-3.0], [124,-5.5], [121.5,-6.8], [118.5,-6.9], [115.5,-6.0], [112,-5.6], [109,-5.6], [107.4,-5.85], [106.8,-6.0]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -67.27,
+      "lat": -56.1,
+      "date": "29 Jan 1616",
+      "label": "Cape Horn rounded and named",
+      "source": "Jacob Le Maire (Wikipedia); Willem Schouten (Wikipedia)",
+      "cite": "wp-jacob-le-maire",
+      "text": "They named the cape for the Hoorn, lost in a fire, and for the town of Hoorn where Schouten was born. Le Maire proposed that the strait they had come through be named for him, and the ship's council agreed; the Relation, taking Schouten's side, says it should rather have been called Willem Schouten Strait. Rounding the cape proved that Tierra del Fuego was not a continent.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -173.78,
+      "lat": -15.95,
+      "date": "21 – 24 Apr 1616",
+      "label": "Northern Tonga: Tafahi, Niuatoputapu, Niuafoʻou",
+      "source": "Jacob Le Maire (Wikipedia)",
+      "cite": "wp-jacob-le-maire",
+      "text": "The first Westerners to visit the northern Tongan islands named them Cocos Island (Tafahi), Traitors Island (Niuatoputapu) and the Island of Good Hope (Niuafoʻou). The names are theirs; the pages read do not tell what happened at Niuatoputapu.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -178.13,
+      "lat": -14.28,
+      "date": "28 Apr – 12 May 1616",
+      "label": "Futuna and Alofi, the Hoorn Islands",
+      "source": "Jacob Le Maire (Wikipedia)",
+      "cite": "wp-jacob-le-maire",
+      "text": "They found Futuna and Alofi, which they named the Hoorn Islands, were very well received, and stayed two weeks.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 106.81,
+      "lat": -6.13,
+      "date": "28 Oct 1616",
+      "label": "Batavia: the ship seized",
+      "source": "Jacob Le Maire (Wikipedia)",
+      "cite": "wp-jacob-le-maire",
+      "text": "They reached Batavia with 84 of the 87 men of both ships. Jan Pieterszoon Coen of the company held that they had broken its monopoly, arrested Le Maire and Schouten and confiscated the Eendracht. Released, they went home with Joris van Spilbergen's fleet. A Dutch court later found for Isaac Le Maire, who got back his son's journals and published them.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

@@ -1,0 +1,121 @@
+{
+  "id": "choe-bu",
+  "title": "Choe Bu's drift to China and the road home, 1488",
+  "short": "Choe Bu",
+  "who": ["choe-bu"],
+  "when": "1488",
+  "summary": "Choe Bu, a Joseon official checking the registers of escaped slaves on Jeju, learned on 12 February 1488 that his father had died, and sailed at once for the mainland to mourn him, with a party of 43. A storm of fourteen days blew the ship across the sea; pirates among islands robbed them and threw away their oars and anchor. On 28 February they sighted the coast of Zhejiang near Taizhou, where villagers and soldiers took them for Japanese pirates and nearly killed them; Choe, who spoke no Chinese, argued for their lives in written Chinese. The Ming courier service carried them north by Ningbo and Hangzhou, then up the Grand Canal by Suzhou, the Lüliang rapids, Linqing and Dezhou, to Beijing on 9 May. The court gave them fine clothes, and on 3 June they left by land for Liaodong, crossing the Yalu into Korea on 12 July. His diary, written for King Seongjong, is a rare outsider's view of Ming China; Choe was executed in a purge in 1504.",
+  "sources": ["wp-choe-bu"],
+  "legs": [
+    {
+      "from": "Jeju",
+      "to": "the Zhejiang coast near Taizhou",
+      "dates": "Feb – 28 Feb 1488",
+      "start": "1488-02",
+      "end": "1488-02-28",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Choe Bu (Wikipedia): 'Choe's ship was blown far off course during a violent storm that lasted 14 days, his ship aimlessly drifting off towards China until reaching the Chinese coast off of Taizhou, Zhejiang, near Ningbo'; 'Choe's crew spotted a near-deserted strip of Zhejiang coastline on 28 February'",
+      "note": "Adrift: the course and the islands where pirates robbed them are not known; the line is drawn by hand.",
+      "points": [[126.5,33.6], [126.1,33.55], [125.9,33.2], [125.2,32.2], [124.0,31.0], [122.9,29.9], [122.3,29.2], [122.05,29.0]]
+    },
+    {
+      "from": "the Zhejiang coast",
+      "to": "Hangzhou, by Ningbo",
+      "dates": "28 Feb – Mar 1488",
+      "start": "1488-02-28",
+      "end": "1488-03-25",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Choe Bu (Wikipedia): taken to Taizhou Battalion; 'reached Jiantiao Battalion on 8 March; on the next day, they travelled by boat across Sanmen Bay'; 'When the party reached Ningbo on that day'; 'The party stayed in Hangzhou for another two days before departing on 25 March'",
+      "note": "The landing place and the road are drawn by hand by the towns the page names.",
+      "points": [[121.95,29.0], [121.5,29.05], [121.6,29.3], [121.55,29.87], [121.25,30.17], [120.58,30.0], [120.17,30.25]]
+    },
+    {
+      "from": "Hangzhou",
+      "to": "Beijing, by the Grand Canal",
+      "dates": "25 Mar – 9 May 1488",
+      "start": "1488-03-25",
+      "end": "1488-05-09",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Choe Bu (Wikipedia): 'it would take the party 43 days from 25 March to 9 May to travel from Hangzhou to Beijing'; Suzhou 28 March; 'the Lüliang Rapids on 13 April'; 'the bustling cities of Linqing and Dezhou'; 'reaching Tongzhou District ... they left their courier ships and traveled by donkey and foot towards the capital'",
+      "note": "By canal and river: drawn as a land leg. Between the towns the page names, the line follows the canal by hand.",
+      "points": [[120.17,30.25], [120.3,30.9], [120.6,31.3], [120.3,31.6], [119.95,31.8], [119.43,32.39], [119.0,33.0], [118.6,33.8], [117.85,34.25], [117.2,34.35], [116.6,35.4], [116.0,36.0], [115.7,36.84], [116.3,37.45], [116.9,38.3], [116.95,39.1], [116.66,39.9], [116.4,39.9]]
+    },
+    {
+      "from": "Beijing",
+      "to": "the Yalu River",
+      "dates": "3 Jun – 12 Jul 1488",
+      "start": "1488-06-03",
+      "end": "1488-07-12",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Choe Bu (Wikipedia): on 3 June 'the party swiftly departed from Beijing'; 'The party reached the capital of Liaodong on 2 July, left four days later on 6 July, and on 12 July Choe's party finally crossed the Yalu River and entered Joseon Korea'",
+      "note": "The road by the Shanhai Pass is the usual way to Liaodong, not named on the page; the capital of Liaodong is drawn at Liaoyang.",
+      "points": [[116.4,39.9], [117.9,39.95], [119.0,39.95], [119.75,40.0], [120.8,40.6], [121.6,41.3], [122.6,41.2], [123.17,41.27], [123.8,40.9], [124.4,40.2]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 126.52,
+      "lat": 33.5,
+      "date": "12 Feb 1488",
+      "label": "Jeju: news of his father's death",
+      "source": "Choe Bu (Wikipedia)",
+      "cite": "wp-choe-bu",
+      "text": "A family slave from Naju came with word that Choe's father had died. As his Confucian duty required, he left his post at once to begin the mourning, and sailed for the mainland with a crew of 43 Koreans.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": 121.95,
+      "lat": 29.0,
+      "date": "28 Feb 1488",
+      "label": "Zhejiang: taken for Japanese pirates",
+      "source": "Choe Bu (Wikipedia)",
+      "cite": "wp-choe-bu",
+      "text": "Six Chinese boats surrounded them and their crews robbed the ship, sure the Koreans were Japanese pirates. In heavy rain the Koreans made a dash for the shore and walked for days looking for the courier road, until soldiers found them and nearly killed them too. Choe, who could not speak Chinese, made his case in 'brush conversations', writing in Chinese, until they were taken to Taizhou Battalion. The mark stands on the coast near Sanmen Bay; the page does not give the place.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 120.17,
+      "lat": 30.25,
+      "date": "Mar 1488",
+      "label": "Hangzhou: 'a different world'",
+      "source": "Choe Bu (Wikipedia)",
+      "cite": "wp-choe-bu",
+      "text": "'It truly seems a different world, as people say ... The markets pile up gold and silver; the people amass beautiful clothes and ornaments. Foreign ships stand as thick as the teeth of a comb.' Here he learned of the smuggling of sandalwood, pepper and perfumes past the ban on private sea trade.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 120.6,
+      "lat": 31.3,
+      "date": "28 Mar 1488",
+      "label": "Suzhou: 'an urban center of the southeast'",
+      "source": "Choe Bu (Wikipedia)",
+      "cite": "wp-choe-bu",
+      "text": "'Shops and markets one after another lined both river banks, and merchant junks were crowded together ... merchantmen and junks from Henan, Hebei, and Fujian gather like clouds.' He found the north, by contrast, poor: thatched hovels, copper cash and bandits.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 124.4,
+      "lat": 40.12,
+      "date": "12 Jul 1488",
+      "label": "Across the Yalu, home",
+      "source": "Choe Bu (Wikipedia)",
+      "cite": "wp-choe-bu",
+      "text": "Within a month of his return King Seongjong sent an embassy to the Ming court to thank it for the party's treatment, and asked Choe for a written account. His diary, the Geumnam pyohaerok, was printed in Korea in 1569 and several times in Japan.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

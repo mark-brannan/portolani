@@ -1,0 +1,60 @@
+{
+  "id": "jeoly-1691",
+  "title": "Jeoly carried from Bencoolen to England, 1691",
+  "short": "Jeoly",
+  "who": ["jeoly", "william-dampier"],
+  "when": "1691",
+  "summary": "Jeoly came from the island of Miangas. He and his mother were captured by slave traders and taken to Mindanao, where an Englishman, Mr Moody, bought them for sixty dollars; ownership passed to William Dampier, then at the end of his years with the buccaneers. Jeoly was tattooed, and Dampier meant to make money by showing him in England. When his mother died Jeoly wrapped himself in her clothes and could not be consoled. At Bencoolen in Sumatra, where Dampier was gunner of the English fort and the governor would not let him go, Jeoly was shipped first on the Defence, bound for England, and Dampier slipped out of the fort at midnight to join him. They came round the Cape of Good Hope and anchored in the Downs on 16 September 1691. Dampier, penniless, sold Jeoly, who was shown to crowds at the Blue Boar Inn on Fleet Street as a 'prince' and died of smallpox three months later.",
+  "sources": ["wp-william-dampier", "russell-dampier-1889"],
+  "legs": [
+    {
+      "from": "Bencoolen",
+      "to": "the Downs",
+      "dates": "Jan – 16 Sep 1691",
+      "start": "1691-01",
+      "end": "1691-09-16",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "W. Clark Russell, William Dampier (1889): 'On January 2nd, 1691, a ship named the Defence, bound for England, dropped anchor in Bencoolen Road'; 'on the 16th of the same month \"we lufft in,\" says Dampier, \"for the Downs, where we anchored.\"'; William Dampier (Wikipedia): 'Dampier returned to England in 1691 via the Cape of Good Hope'",
+      "note": "The day they sailed and the course are not in the pages read; the line is drawn by hand.",
+      "points": [[102.2,-3.9], [100,-6.5], [92,-14], [75,-24], [55,-32], [35,-36], [22,-36.5], [15,-33], [5,-22], [-6,-12], [-14,-1], [-20,8], [-21.5,15], [-24,22], [-25,36], [-16,45], [-7,48.6], [-4,49.8], [-1,50.25], [1.0,50.9], [1.45,51.2]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 124.25,
+      "lat": 7.22,
+      "date": "before 1691",
+      "label": "Mindanao: bought for sixty dollars",
+      "source": "William Dampier (Wikipedia); W. Clark Russell, William Dampier (1889)",
+      "cite": "wp-william-dampier",
+      "text": "Jeoly and his mother, captured by slave traders, were brought to Mindanao and bought for sixty dollars by a Mr Moody, who later passed them to Dampier. The mark stands on the island's west coast; the pages read do not say where on Mindanao.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 102.26,
+      "lat": -3.8,
+      "date": "Jan 1691",
+      "label": "Bencoolen: shipped on the Defence",
+      "source": "W. Clark Russell, William Dampier (1889)",
+      "cite": "russell-dampier-1889",
+      "text": "The governor of the English fort would not release Dampier, his gunner. Jeoly was carefully shipped first; then one midnight Dampier crept out through a porthole of the fort and ran to the beach, where a boat was waiting to take him to the Defence.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -0.107,
+      "lat": 51.514,
+      "date": "1691",
+      "label": "Fleet Street: shown as a 'prince'",
+      "source": "William Dampier (Wikipedia)",
+      "cite": "wp-william-dampier",
+      "text": "Short of money, Dampier sold Jeoly, who was exhibited to large crowds at the Blue Boar Inn on Fleet Street as a 'prince' until he died of smallpox three months later. False stories about him were written afterwards, among them his title, 'Prince Giolo'.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}
