@@ -1,0 +1,139 @@
+{
+  "id": "yermak",
+  "title": "Yermak over the Urals to Qashliq, 1582–85",
+  "short": "Yermak",
+  "who": [
+    "yermak-timofeyevich"
+  ],
+  "when": "1582–1585",
+  "summary": "A Cossack ataman hired by the Stroganov merchants to take the lands along the Tobol and the Irtysh, which the Tsar had granted them on paper, from the Siberian khan Kuchum. He set out from a Stroganov fort on the Chusovaya, carried their goods over the Urals on their backs, went down the Tura, and at the Chuvash Cape in October 1582 beat Kuchum's nephew Mahmet-kul and took Qashliq, the khan's capital: the start of the Russian conquest of Siberia. Ivan the Terrible pardoned the Cossacks and sent help, but they ran short of powder and food. In August of 1584 or 1585, lured up the Irtysh by a false report of Bukharan merchants, Yermak's party was surprised asleep on an island in a storm, and by the legend he drowned in his armour. The two chief sources, the Stroganov Chronicle and the Sinodnik, may be biased, and his life is overgrown with legend.",
+  "sources": [
+    "yermak-timofeyevich"
+  ],
+  "legs": [
+    {
+      "from": "the Chusovaya",
+      "to": "the Tura",
+      "dates": "1 Sep – Oct 1582",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          57.8,
+          58.3
+        ],
+        [
+          58.6,
+          58.1
+        ],
+        [
+          59.4,
+          58.0
+        ],
+        [
+          59.97,
+          57.9
+        ],
+        [
+          61.5,
+          57.9
+        ],
+        [
+          63.0,
+          58.05
+        ]
+      ],
+      "source": "Yermak (Wikipedia): from a frontier fort on the Chusovaya on 1 September 1582, carrying their goods over the Urals in two months, to the Tura; the passes and rivers between are not told",
+      "doubt": "Other sources start the campaign in 1579 or 1581.",
+      "start": "1582-09-01"
+    },
+    {
+      "from": "the Tura",
+      "to": "Qashliq",
+      "dates": "Oct 1582",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          63.0,
+          58.05
+        ],
+        [
+          64.5,
+          57.7
+        ],
+        [
+          65.53,
+          57.15
+        ],
+        [
+          66.4,
+          57.4
+        ],
+        [
+          67.2,
+          57.9
+        ],
+        [
+          68.25,
+          58.2
+        ],
+        [
+          68.4,
+          58.12
+        ]
+      ],
+      "source": "Yermak (Wikipedia): they followed the Tura to the edge of Kuchum's realm and soon reached Qashliq; the way by the Tobol to the Irtysh is the geography, not the text"
+    },
+    {
+      "from": "Qashliq",
+      "to": "an island in the Irtysh",
+      "dates": "Aug 1584",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          68.4,
+          58.12
+        ],
+        [
+          68.7,
+          58.0
+        ],
+        [
+          69.05,
+          57.95
+        ]
+      ],
+      "source": "Yermak (Wikipedia): in August 1584 he went up the Irtysh to free Bukharan merchants said to be held by Kuchum, found the report false, and camped on a small island between two branches of the river on the night of 4–5 August; the island is not named, and the line ends a little way up the Irtysh from Qashliq",
+      "doubt": "The article gives his death as 5 or 6 August 1585 in its opening and as the night of 4–5 August 1584 in its account."
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 68.3,
+      "lat": 58.17,
+      "date": "23–26 Oct 1582",
+      "label": "The Chuvash Cape, 1582",
+      "text": "On 23 October 1582 the Cossacks met Mahmet-kul's Tatars at the Chuvash Cape; three days of fighting, and their musket fire, won them Qashliq, the khan's capital. The town was empty of food, and four days later its people came back.",
+      "source": "Yermak Timofeyevich (Wikipedia)",
+      "cite": "yermak-timofeyevich",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 68.4,
+      "lat": 58.12,
+      "date": "1583",
+      "label": "Furs for the Tsar, 1583",
+      "text": "Yermak sent Ivan Kolzo to Moscow with fifty men, letters and furs. Kolzo had a price on his head, but Ivan, overjoyed at the news, pardoned the Cossacks and sent reinforcements, which arrived exhausted and sick with scurvy.",
+      "source": "Yermak Timofeyevich (Wikipedia)",
+      "cite": "yermak-timofeyevich",
+      "confidence": "attested"
+    }
+  ]
+}

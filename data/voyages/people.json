@@ -9152,5 +9152,440 @@
       "lon": 30.0,
       "zoom": 3
     }
+  },
+  "odoric-of-pordenone": {
+    "view": {
+      "lat": 30.0,
+      "lon": 80.0,
+      "zoom": 2
+    },
+    "name": "Odoric of Pordenone",
+    "aka": [
+      "Odorico da Pordenone",
+      "Odoric of Friuli"
+    ],
+    "bio": "A Franciscan friar from Friuli who travelled for more than ten years through Persia, India, the islands and China, three of them at Khanbaliq, and dictated his Relatio at Padua in 1330. He died at Udine the next year and was beatified in 1755.",
+    "sources": [
+      "odoric-of-pordenone"
+    ],
+    "born": {
+      "lon": 12.66,
+      "lat": 45.96,
+      "date": "c. 1280",
+      "place": "Villanova, Pordenone, Friuli",
+      "label": "Odoric born near Pordenone, c. 1280",
+      "text": "Born at Villanova, now part of Pordenone. A forensic study of his body in 2002 put his age at death at about fifty, so about 1280.",
+      "source": "Odoric of Pordenone (Wikipedia)",
+      "cite": "odoric-of-pordenone",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 13.24,
+      "lat": 46.06,
+      "date": "14 January 1331",
+      "label": "Odoric died at Udine, 1331",
+      "text": "Taken ill at Pisa on his way to the Pope at Avignon, he went home to Friuli and died on 14 January 1331. The source names Friuli, not the town; it puts his funeral and his tomb at Udine, and the skull stands there.",
+      "source": "Odoric of Pordenone (Wikipedia)",
+      "cite": "odoric-of-pordenone",
+      "confidence": "inferred"
+    }
+  },
+  "james-of-ireland": {
+    "view": {
+      "lat": 30.0,
+      "lon": 80.0,
+      "zoom": 2
+    },
+    "name": "James of Ireland",
+    "bio": "A friar who was Odoric's companion for at least part of his journey. He was at Odoric's funeral, and the city of Udine paid him two marks, 'for the love of God and Odoric'.",
+    "sources": [
+      "odoric-of-pordenone"
+    ]
+  },
+  "niccolo-de-conti": {
+    "view": {
+      "lat": 18.0,
+      "lon": 80.0,
+      "zoom": 3
+    },
+    "name": "Niccolò de' Conti",
+    "bio": "A Venetian merchant from Chioggia who spent twenty-five years in the Islamic world, India and Southeast Asia, travelling in Muslim merchants' ships with his Indian wife and children. Poggio Bracciolini's record of his account, made in 1444, is one of the best descriptions of the East by a fifteenth-century traveller.",
+    "sources": [
+      "niccolo-de-conti"
+    ],
+    "born": {
+      "lon": 12.28,
+      "lat": 45.22,
+      "date": "c. 1395",
+      "place": "Chioggia",
+      "label": "Conti born at Chioggia, c. 1395",
+      "source": "Niccolò de' Conti (Wikipedia)",
+      "cite": "niccolo-de-conti",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "1469",
+      "label": "Conti died, 1469",
+      "text": "He died in 1469, a respected merchant of Venice; the place is not given in the source read.",
+      "source": "Niccolò de' Conti (Wikipedia)",
+      "cite": "niccolo-de-conti",
+      "confidence": "attested"
+    }
+  },
+  "fernao-mendes-pinto": {
+    "view": {
+      "lat": 20.0,
+      "lon": 95.0,
+      "zoom": 2
+    },
+    "name": "Fernão Mendes Pinto",
+    "bio": "A Portuguese adventurer of a poor family who went to India in 1537 and spent twenty-one years in the East as a soldier, trader, captive, envoy and, for a while, a Jesuit. His Peregrinação, published in 1614, is a byword for tall tales; much of it can be checked, much cannot.",
+    "sources": [
+      "fernao-mendes-pinto"
+    ],
+    "born": {
+      "lon": -8.68,
+      "lat": 40.17,
+      "date": "c. 1509",
+      "place": "Montemor-o-Velho",
+      "label": "Mendes Pinto born at Montemor-o-Velho, c. 1509",
+      "source": "Fernão Mendes Pinto (Wikipedia)",
+      "cite": "fernao-mendes-pinto",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": -9.17,
+      "lat": 38.66,
+      "date": "8 July 1583",
+      "place": "Pragal, Almada",
+      "label": "Mendes Pinto died at Pragal, 1583",
+      "text": "He died on 8 July 1583 on his farm at Pragal, bought in 1562.",
+      "source": "Fernão Mendes Pinto (Wikipedia)",
+      "cite": "fernao-mendes-pinto",
+      "confidence": "attested"
+    }
+  },
+  "francis-xavier": {
+    "view": {
+      "lat": 20.0,
+      "lon": 110.0,
+      "zoom": 2
+    },
+    "name": "Francis Xavier",
+    "aka": [
+      "Francisco de Jasso y Azpilicueta",
+      "Saint Francis Xavier"
+    ],
+    "bio": "A Navarrese priest, one of the first seven Jesuits, who sailed for India in 1541 as the Pope's nuncio and the Portuguese king's missionary, and worked in Goa, the Pearl Fishery Coast, Malacca and the Moluccas. He led the first Christian mission to Japan in 1549 and died off the coast of China in 1552. He also proposed the Goa Inquisition to the king.",
+    "sources": [
+      "francis-xavier"
+    ],
+    "born": {
+      "lon": -1.2,
+      "lat": 42.59,
+      "date": "7 April 1506",
+      "place": "Castle of Xavier, Navarre",
+      "label": "Xavier born in the Castle of Xavier, 1506",
+      "source": "Francis Xavier (Wikipedia)",
+      "cite": "francis-xavier",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 112.78,
+      "lat": 21.68,
+      "date": "early December 1552",
+      "place": "Shangchuan Island",
+      "label": "Xavier died on Shangchuan, 1552",
+      "text": "Waiting in a hut for a man who had agreed to smuggle him to the mainland, he fell ill and died with only António, a Chinese companion, beside him. His body went to Malacca and in 1554 to Goa.",
+      "source": "Francis Xavier (Wikipedia)",
+      "cite": "francis-xavier",
+      "confidence": "attested",
+      "doubt": "His feast is kept on 3 December, but it is not clear that this is the day he died."
+    }
+  },
+  "anjiro": {
+    "view": {
+      "lat": 25.0,
+      "lon": 115.0,
+      "zoom": 3
+    },
+    "name": "Anjirō",
+    "aka": [
+      "Yajirō",
+      "Paulo de Santa Fé"
+    ],
+    "bio": "A samurai of Satsuma who fled Japan after killing a man and sought out Francis Xavier at Malacca. Baptized at Goa as Paulo de Santa Fé, the first recorded Japanese Christian, he went home with Xavier in 1549 as interpreter. Left to lead the Kagoshima Christians, he was driven out by persecution, took to piracy, and died a wakō on a raid in China.",
+    "sources": [
+      "anjiro"
+    ],
+    "death": {
+      "date": "after 1551",
+      "label": "Anjirō died on a raid in China",
+      "text": "He died a wakō pirate on a raid in China; the source gives no year or place.",
+      "source": "Anjirō (Wikipedia)",
+      "cite": "anjiro",
+      "confidence": "attested"
+    }
+  },
+  "anthony-jenkinson": {
+    "view": {
+      "lat": 48.0,
+      "lon": 50.0,
+      "zoom": 3
+    },
+    "name": "Anthony Jenkinson",
+    "bio": "An English merchant and traveller for the Muscovy Company and the Crown, one of the first Englishmen in Russia and Central Asia. He went to Bukhara in 1558–59, to Shah Tahmasp at Qazvin in 1562, was the first English ambassador to Russia, and met Ivan the Terrible several times. His map of Russia and Tartary went into Ortelius's atlas.",
+    "sources": [
+      "anthony-jenkinson",
+      "jenkinson-early-voyages"
+    ],
+    "born": {
+      "lon": -0.92,
+      "lat": 52.48,
+      "date": "1529",
+      "place": "Market Harborough, Leicestershire",
+      "label": "Jenkinson born at Market Harborough, 1529",
+      "source": "Anthony Jenkinson (Wikipedia)",
+      "cite": "anthony-jenkinson",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "1610 or 1611",
+      "label": "Jenkinson died, 1610/11",
+      "text": "He died in 1610 or 1611 and was buried on 16 February 1611 at Holy Trinity Church, Teigh, in Rutland.",
+      "source": "Anthony Jenkinson (Wikipedia)",
+      "cite": "anthony-jenkinson",
+      "confidence": "attested"
+    }
+  },
+  "matteo-ricci": {
+    "view": {
+      "lat": 30.0,
+      "lon": 115.0,
+      "zoom": 3
+    },
+    "name": "Matteo Ricci",
+    "aka": [
+      "Lì Mǎdòu",
+      "利玛窦"
+    ],
+    "bio": "An Italian Jesuit trained in mathematics under Clavius who went to Goa in 1578, reached Macau in 1582, settled in China the next year and reached the Ming court at Beijing in 1601. He mastered classical Chinese, made the 1602 world map Kunyu Wanguo Quantu, and with Xu Guangqi put Euclid into Chinese. He also owned African slaves and served the Portuguese as a slave catcher.",
+    "sources": [
+      "matteo-ricci"
+    ],
+    "born": {
+      "lon": 13.45,
+      "lat": 43.3,
+      "date": "6 October 1552",
+      "place": "Macerata, Papal States",
+      "label": "Ricci born at Macerata, 1552",
+      "source": "Matteo Ricci (Wikipedia)",
+      "cite": "matteo-ricci",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 116.39,
+      "lat": 39.91,
+      "date": "11 May 1610",
+      "place": "Beijing",
+      "label": "Ricci died at Beijing, 1610",
+      "text": "He died in Beijing aged 57. Foreigners who died in China were to be buried at Macau, but the Wanli Emperor granted a burial plot in Beijing, now the Zhalan Cemetery.",
+      "source": "Matteo Ricci (Wikipedia)",
+      "cite": "matteo-ricci",
+      "confidence": "attested"
+    }
+  },
+  "xu-guangqi": {
+    "view": {
+      "lat": 34.0,
+      "lon": 118.0,
+      "zoom": 4
+    },
+    "name": "Xu Guangqi",
+    "aka": [
+      "Paul Siu",
+      "Hsü Kuang-ch’i"
+    ],
+    "bio": "A Ming agronomist, astronomer, mathematician and minister from Shanghai, baptized Paul in 1603, one of the Three Pillars of Chinese Catholicism. With Ricci he translated the first part of Euclid’s Elements into Chinese, wrote the Complete Treatise on Agriculture, and from 1629 led the calendar reform with the Jesuits.",
+    "sources": [
+      "xu-guangqi",
+      "three-pillars"
+    ],
+    "born": {
+      "lon": 121.49,
+      "lat": 31.23,
+      "date": "24 April 1562",
+      "place": "Shanghai",
+      "label": "Xu Guangqi born at Shanghai, 1562",
+      "source": "Xu Guangqi (Wikipedia)",
+      "cite": "xu-guangqi",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "8 November 1633",
+      "label": "Xu Guangqi died, 1633",
+      "text": "Adam Schall von Bell stayed with him in his last illness and took his body home to Shanghai, where his tomb is in Guangqi Park. The place he died is not given in the source read.",
+      "source": "Xu Guangqi (Wikipedia)",
+      "cite": "xu-guangqi",
+      "confidence": "attested"
+    }
+  },
+  "li-zhizao": {
+    "view": {
+      "lat": 34.0,
+      "lon": 118.0,
+      "zoom": 4
+    },
+    "name": "Li Zhizao",
+    "aka": [
+      "Li Chih-tsao"
+    ],
+    "bio": "A Ming official of Hangzhou, one of the Three Pillars of Chinese Catholicism, baptized Leon at Beijing in 1610. He helped make Ricci’s world map of 1602, translated Western science and mathematics into Chinese, brought the Jesuits to Hangzhou, and in 1625 first published the text of the Nestorian Stele.",
+    "sources": [
+      "three-pillars",
+      "kunyu-wanguo-quantu"
+    ],
+    "death": {
+      "date": "1 November 1630",
+      "label": "Li Zhizao died, 1630",
+      "text": "He died on 1 November 1630; the place is not given in the source read.",
+      "source": "Three Pillars of Chinese Catholicism (Wikipedia)",
+      "cite": "three-pillars",
+      "confidence": "attested"
+    }
+  },
+  "yermak-timofeyevich": {
+    "view": {
+      "lat": 58.0,
+      "lon": 63.0,
+      "zoom": 4
+    },
+    "name": "Yermak Timofeyevich",
+    "aka": [
+      "Yermak"
+    ],
+    "bio": "A Don Cossack ataman, once a porter in the Stroganovs' river fleet and then a river pirate, whose taking of Qashliq in 1582 began the Russian conquest of Siberia. Little of his life is sure; he is a hero of Russian folklore.",
+    "sources": [
+      "yermak-timofeyevich"
+    ],
+    "born": {
+      "date": "c. 1532",
+      "place": "by the Chusovaya River",
+      "label": "Yermak born by the Chusovaya, c. 1532",
+      "text": "The only account of his upbringing is the Cherepanov Chronicle, compiled by a Tobolsk coachman in 1760, long after his death.",
+      "source": "Yermak Timofeyevich (Wikipedia)",
+      "cite": "yermak-timofeyevich",
+      "confidence": "inferred"
+    },
+    "death": {
+      "lon": 69.05,
+      "lat": 57.95,
+      "date": "5 or 6 August 1585",
+      "place": "the Irtysh, above Qashliq",
+      "label": "Yermak drowned in the Irtysh",
+      "text": "Kuchum's men forded the river at midnight in the storm and killed all but three. Wounded, his boats washed away, Yermak tried to swim the river and sank in the armour the Tsar had given him. The island is not named in the source read, and the skull stands a little way up the Irtysh from Qashliq.",
+      "source": "Yermak Timofeyevich (Wikipedia)",
+      "cite": "yermak-timofeyevich",
+      "confidence": "speculative",
+      "doubt": "The same article tells the ambush on the night of 4–5 August 1584."
+    }
+  },
+  "bento-de-gois": {
+    "view": {
+      "lat": 37.0,
+      "lon": 82.0,
+      "zoom": 3
+    },
+    "name": "Bento de Góis",
+    "aka": [
+      "Benedict Goës",
+      "Abdullah Isái"
+    ],
+    "bio": "A soldier from the Azores who joined the Jesuits at Goa as a lay brother, served at Akbar's court, and in 1603–05 became the first European known to go overland from India to China. His journey proved that Cathay and China were one country.",
+    "sources": [
+      "bento-de-gois"
+    ],
+    "born": {
+      "lon": -25.43,
+      "lat": 37.72,
+      "date": "1562",
+      "place": "Vila Franca do Campo, São Miguel, Azores",
+      "label": "Góis born at Vila Franca do Campo, 1562",
+      "source": "Bento de Góis (Wikipedia)",
+      "cite": "bento-de-gois",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 98.49,
+      "lat": 39.73,
+      "date": "11 April 1607",
+      "place": "Suzhou (Jiuquan), Gansu",
+      "label": "Góis died at Suzhou, 1607",
+      "text": "Held at the border town for more than a year and spending all he had, he was found sick almost to death by Giovanni Fernandes, the brother Ricci sent, and died eleven days later. Ricci thought he may have been poisoned. His fellow travellers shared out his goods and destroyed his journal.",
+      "source": "Bento de Góis (Wikipedia)",
+      "cite": "bento-de-gois",
+      "confidence": "attested"
+    }
+  },
+  "isaac-the-armenian": {
+    "view": {
+      "lat": 37.0,
+      "lon": 82.0,
+      "zoom": 3
+    },
+    "name": "Isaac the Armenian",
+    "bio": "An Armenian living at Lahore whom Bento de Góis hired in place of the servants given him at Agra. He went with Góis to the end at Suzhou, recovered his papers, told the story to Ricci at Beijing, and went home to India by Macau and the Strait of Singapore.",
+    "sources": [
+      "bento-de-gois"
+    ]
+  },
+  "antonio-de-andrade": {
+    "view": {
+      "lat": 29.0,
+      "lon": 78.0,
+      "zoom": 4
+    },
+    "name": "António de Andrade",
+    "aka": [
+      "António d'Andrade",
+      "Andrada"
+    ],
+    "bio": "A Portuguese Jesuit in India from 1600, head of the mission at Agra, who crossed the Himalaya into Tibet in 1624 and founded the first Catholic mission there at Tsaparang. He was later Father-Superior at Goa and a deputy of the Goa Inquisition, and was murdered there in 1634.",
+    "sources": [
+      "antonio-de-andrade"
+    ],
+    "born": {
+      "lon": -7.91,
+      "lat": 39.92,
+      "date": "1580",
+      "place": "Oleiros, Portugal",
+      "label": "Andrade born at Oleiros, 1580",
+      "source": "António de Andrade (Wikipedia)",
+      "cite": "antonio-de-andrade",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 73.91,
+      "lat": 15.5,
+      "date": "19 March 1634",
+      "place": "Goa",
+      "label": "Andrade murdered at Goa, 1634",
+      "text": "Poisoned on 4 March 1634, he died in agony on the 19th. The Inquisition found that disgruntled Jesuits of the college had murdered him; the matter was hushed up, and later Jesuit accounts made him a martyr.",
+      "source": "António de Andrade (Wikipedia)",
+      "cite": "antonio-de-andrade",
+      "confidence": "inferred"
+    }
+  },
+  "manuel-marques": {
+    "view": {
+      "lat": 29.0,
+      "lon": 78.0,
+      "zoom": 4
+    },
+    "name": "Manuel Marques",
+    "bio": "A Jesuit brother who went with António de Andrade from Delhi with the Badrinath pilgrims and over the Mana Pass into Tibet in 1624.",
+    "sources": [
+      "antonio-de-andrade"
+    ]
   }
 }

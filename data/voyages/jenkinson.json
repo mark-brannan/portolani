@@ -1,0 +1,563 @@
+{
+  "id": "jenkinson",
+  "title": "Anthony Jenkinson from Moscow to Bukhara and back, 1558–59",
+  "short": "Jenkinson",
+  "who": [
+    "anthony-jenkinson"
+  ],
+  "when": "1558–1559",
+  "summary": "An English merchant of the Muscovy Company who set out from Moscow on 23 April 1558 with the Tsar's letters, hoping to reach Cathay. With Richard and Robert Johnson he went down the Oka and the Volga to Kazan and Astrakhan, crossed the northern Caspian in a boat of their own, the first Englishmen on that sea, and went on by caravan through the Turkmen steppe to Vezir, Urgench and Bukhara, which he reached on 23 December. War and robbers closed the roads to China and India, and he turned back on 8 March 1559 with ambassadors from Bukhara, Balkh and Urgench for the Tsar, and was in Moscow on 2 September. His map of the region went into Ortelius's atlas. He went to Persia, to the Shah at Qazvin, in 1562; that journey is not drawn.",
+  "sources": [
+    "anthony-jenkinson",
+    "jenkinson-early-voyages"
+  ],
+  "legs": [
+    {
+      "from": "Moscow",
+      "to": "Nizhny Novgorod",
+      "dates": "23 Apr – May 1558",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          37.62,
+          55.75
+        ],
+        [
+          38.75,
+          55.1
+        ],
+        [
+          39.74,
+          54.63
+        ],
+        [
+          41.4,
+          54.94
+        ],
+        [
+          42.05,
+          55.57
+        ],
+        [
+          44.0,
+          56.33
+        ]
+      ],
+      "source": "Morgan and Coote (1886): from Moscow on 23 April 1558 down the Moskva and the Oka by Kolomna, Ryazan, Kasimov and Murom, to Nizhny Novgorod on the eleventh day",
+      "start": "1558-04-23"
+    },
+    {
+      "from": "Nizhny Novgorod",
+      "to": "Kazan",
+      "dates": "May – 29 May 1558",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          44.0,
+          56.33
+        ],
+        [
+          45.5,
+          56.1
+        ],
+        [
+          47.25,
+          56.13
+        ],
+        [
+          48.5,
+          55.85
+        ],
+        [
+          49.11,
+          55.79
+        ]
+      ],
+      "source": "Morgan and Coote (1886): after eight days with the new governor of Astrakhan and his 500 boats, down the Volga to Kazan on 29 May",
+      "end": "1558-05-29"
+    },
+    {
+      "from": "Kazan",
+      "to": "Astrakhan",
+      "dates": "13 Jun – 14 Jul 1558",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          49.11,
+          55.79
+        ],
+        [
+          49.2,
+          55.3
+        ],
+        [
+          48.4,
+          54.33
+        ],
+        [
+          50.1,
+          53.2
+        ],
+        [
+          48.0,
+          52.0
+        ],
+        [
+          46.03,
+          51.53
+        ],
+        [
+          45.0,
+          50.0
+        ],
+        [
+          44.55,
+          48.7
+        ],
+        [
+          45.9,
+          48.0
+        ],
+        [
+          47.0,
+          47.0
+        ],
+        [
+          48.04,
+          46.35
+        ]
+      ],
+      "source": "Morgan and Coote (1886): from Kazan on 13 June, past the mouth of the Kama and through the Nogai country, to Astrakhan on 14 July",
+      "start": "1558-06-13",
+      "end": "1558-07-14"
+    },
+    {
+      "from": "Astrakhan",
+      "to": "Mangishlak",
+      "dates": "6 Aug – 3 Sep 1558",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          48.7,
+          45.6
+        ],
+        [
+          49.8,
+          46.0
+        ],
+        [
+          51.0,
+          46.5
+        ],
+        [
+          52.2,
+          46.6
+        ],
+        [
+          52.5,
+          46.1
+        ],
+        [
+          52.2,
+          45.6
+        ],
+        [
+          51.4,
+          45.4
+        ],
+        [
+          50.95,
+          45.05
+        ]
+      ],
+      "source": "Morgan and Coote (1886): in a boat of their own from Astrakhan on 6 August, into the Caspian on the 10th, by the mouth of the Yaik and the Emba, then south across the shallow gulf to the Mangishlak shore, where a storm put them ashore on 3 September; the Volga delta is not drawn",
+      "start": "1558-08-06",
+      "end": "1558-09-03"
+    },
+    {
+      "from": "Mangishlak",
+      "to": "Vezir",
+      "dates": "14 Sep – Oct 1558",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          51.1,
+          45.0
+        ],
+        [
+          52.5,
+          44.6
+        ],
+        [
+          54.5,
+          44.0
+        ],
+        [
+          56.0,
+          43.0
+        ],
+        [
+          57.4,
+          41.9
+        ],
+        [
+          57.9,
+          41.8
+        ]
+      ],
+      "source": "Morgan and Coote (1886): from 14 September with a caravan of a thousand camels, twenty days in the desert to the lake he took for a Caspian gulf, then three days to Vezir (Sellizure), the capital of Khwarazm",
+      "start": "1558-09-14"
+    },
+    {
+      "from": "Vezir",
+      "to": "Urgench",
+      "dates": "14 – 16 Oct 1558",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          57.9,
+          41.8
+        ],
+        [
+          58.6,
+          42.1
+        ],
+        [
+          59.15,
+          42.32
+        ]
+      ],
+      "source": "Morgan and Coote (1886): from Vezir on 14 October to the old city of Urgench on the second day, where he stayed a month",
+      "start": "1558-10-14",
+      "end": "1558-10-16"
+    },
+    {
+      "from": "Urgench",
+      "to": "Bukhara",
+      "dates": "Nov – 23 Dec 1558",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          59.15,
+          42.32
+        ],
+        [
+          59.8,
+          41.9
+        ],
+        [
+          60.75,
+          41.69
+        ],
+        [
+          61.6,
+          41.0
+        ],
+        [
+          62.9,
+          40.2
+        ],
+        [
+          64.42,
+          39.77
+        ]
+      ],
+      "source": "Morgan and Coote (1886): up the dry bed of the old Oxus, across the river, by Kath on 7 December, and three days of fighting robbers in the desert, to Bukhara on 23 December 1558",
+      "end": "1558-12-23"
+    },
+    {
+      "from": "Bukhara",
+      "to": "Urgench",
+      "dates": "8 – 25 Mar 1559",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          64.42,
+          39.77
+        ],
+        [
+          62.9,
+          40.2
+        ],
+        [
+          61.6,
+          41.0
+        ],
+        [
+          60.75,
+          41.69
+        ],
+        [
+          59.8,
+          41.9
+        ],
+        [
+          59.15,
+          42.32
+        ]
+      ],
+      "source": "Morgan and Coote (1886): from Bukhara on 8 March 1559 with a caravan of 600 camels, seventeen days across the desert to Urgench on the 25th",
+      "start": "1559-03-08",
+      "end": "1559-03-25"
+    },
+    {
+      "from": "Urgench",
+      "to": "Mangishlak",
+      "dates": "– 23 Apr 1559",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          59.15,
+          42.32
+        ],
+        [
+          58.6,
+          42.1
+        ],
+        [
+          57.9,
+          41.8
+        ],
+        [
+          57.4,
+          41.9
+        ],
+        [
+          56.0,
+          43.0
+        ],
+        [
+          54.5,
+          44.0
+        ],
+        [
+          52.5,
+          44.6
+        ],
+        [
+          51.1,
+          45.0
+        ]
+      ],
+      "source": "Morgan and Coote (1886): on 23 April back on the Caspian shore, where their boat had neither anchor, cable nor sail",
+      "end": "1559-04-23"
+    },
+    {
+      "from": "Mangishlak",
+      "to": "Astrakhan",
+      "dates": "– 28 May 1559",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          50.95,
+          45.05
+        ],
+        [
+          51.4,
+          45.4
+        ],
+        [
+          52.2,
+          45.6
+        ],
+        [
+          52.5,
+          46.1
+        ],
+        [
+          52.2,
+          46.6
+        ],
+        [
+          51.0,
+          46.5
+        ],
+        [
+          49.8,
+          46.0
+        ],
+        [
+          48.7,
+          45.6
+        ]
+      ],
+      "source": "Morgan and Coote (1886): with six ambassadors and twenty-five freed Russian slaves, a cotton sail and a bought anchor, to Astrakhan on 28 May",
+      "end": "1559-05-28"
+    },
+    {
+      "from": "Astrakhan",
+      "to": "Kazan",
+      "dates": "10 Jun – Jul 1559",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          48.04,
+          46.35
+        ],
+        [
+          47.0,
+          47.0
+        ],
+        [
+          45.9,
+          48.0
+        ],
+        [
+          44.55,
+          48.7
+        ],
+        [
+          45.0,
+          50.0
+        ],
+        [
+          46.03,
+          51.53
+        ],
+        [
+          48.0,
+          52.0
+        ],
+        [
+          50.1,
+          53.2
+        ],
+        [
+          48.4,
+          54.33
+        ],
+        [
+          49.2,
+          55.3
+        ],
+        [
+          49.11,
+          55.79
+        ]
+      ],
+      "source": "Morgan and Coote (1886): from Astrakhan on 10 June with an escort of a hundred gunners, six weeks up the Volga to Kazan",
+      "start": "1559-06-10"
+    },
+    {
+      "from": "Kazan",
+      "to": "Moscow",
+      "dates": "7 Aug – 2 Sep 1559",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          49.11,
+          55.79
+        ],
+        [
+          48.5,
+          55.85
+        ],
+        [
+          47.25,
+          56.13
+        ],
+        [
+          45.5,
+          56.1
+        ],
+        [
+          44.0,
+          56.33
+        ],
+        [
+          42.05,
+          55.57
+        ],
+        [
+          41.4,
+          54.94
+        ],
+        [
+          39.74,
+          54.63
+        ],
+        [
+          38.75,
+          55.1
+        ],
+        [
+          37.62,
+          55.75
+        ]
+      ],
+      "source": "Morgan and Coote (1886): from Kazan on 7 August by water to Murom, then by land to Moscow on 2 September, after a year, five months and nine days",
+      "start": "1559-08-07",
+      "end": "1559-09-02"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 48.04,
+      "lat": 46.35,
+      "date": "July 1558",
+      "label": "Famine at Astrakhan, 1558",
+      "text": "He found Astrakhan in famine and then plague, the dead Nogais unburied over the island; he could have bought a thousand children from their parents for a loaf apiece. A Tatar girl, Aura Soltana, whom he brought home, joined the court of Queen Elizabeth.",
+      "source": "Morgan and Coote, Early Voyages (1886); Anthony Jenkinson (Wikipedia)",
+      "cite": "jenkinson-early-voyages",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 49.8,
+      "lat": 46.0,
+      "date": "10 Aug 1558",
+      "label": "The first Englishmen on the Caspian, 1558",
+      "text": "On 10 August the three Englishmen came out of the Volga delta into the Caspian, the first of their nation on that sea, and sounded and charted its northern coasts. Off the Yaik a party of thirty robbers boarded them looking for infidels, and a Tatar mullah swore them away.",
+      "source": "Morgan and Coote, Early Voyages (1886)",
+      "cite": "jenkinson-early-voyages",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 64.42,
+      "lat": 39.77,
+      "date": "23 Dec 1558",
+      "label": "Bukhara, and the road to Cathay shut, 1558",
+      "text": "He spent three and a half months at Bukhara and saw its king, Abdullah Khan, who went to war without paying his debts. The roads to China and India were well known but closed by war and banditry, and he left shortly before the army of Samarkand came to besiege the city.",
+      "source": "Morgan and Coote, Early Voyages (1886); Anthony Jenkinson (Wikipedia)",
+      "cite": "jenkinson-early-voyages",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 37.62,
+      "lat": 55.75,
+      "date": "2 Sep 1559",
+      "label": "A yak’s tail for the Tsar, 1559",
+      "text": "Back in Moscow he gave Ivan IV a yak’s tail and a Tatar drum, and brought before him the six ambassadors and the twenty-five freed Russian slaves.",
+      "source": "Morgan and Coote, Early Voyages (1886)",
+      "cite": "jenkinson-early-voyages",
+      "confidence": "attested"
+    }
+  ]
+}
