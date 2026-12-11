@@ -816,3 +816,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t212910z
 - The Varangians to Constantinople drawn as Harald Hardrada's journey, the Guard told in his summary and tile, rather than a third arrow over the same rivers Undo: swap harald-hardrada for a Varangian Guard migration arrow ([#463](https://github.com/mark-brannan/portolani/pull/463))
+
+### 20261211t212923z
+- The Volga route shares the Birka-to-Lake-Ilmen legs of the route to the Greeks by sameAs, the first sameAs between two migrations Undo: give volga-trade-route its own copies of the Baltic legs ([#463](https://github.com/mark-brannan/portolani/pull/463))
