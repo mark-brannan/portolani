@@ -810,3 +810,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t203909z
 - Return legs that retrace an outbound course (Dampier along north New Guinea, the galleon through the Philippine islands) repeat its points reversed, since sameAs copies only in its own direction Undo: a reversed sameAs, which needs a schema change ([#461](https://github.com/mark-brannan/portolani/pull/461))
+
+### 20261211t210509z
+- Vega drawn round Eurasia to Stockholm, Gjøa Kristiania to San Francisco; Netsilik and Chukchi as group people; McClure and Rae as tiles on the Gjøa record; five Vega people of the expedition's list; Suez Canal a land leg; index after Isabella Bird and Hedin; Oslofjord start at Drøbak ([#462](https://github.com/mark-brannan/portolani/pull/462))
