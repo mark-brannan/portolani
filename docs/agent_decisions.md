@@ -786,3 +786,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t081621z
 - urban test samples Seattle's icon on standOf's 4x4 grid over one drawn width, not two widths: two widths fails z8 and z9 (25/36, 24/36) Undo: revert the test commit ([#455](https://github.com/mark-brannan/portolani/pull/455))
+
+### 20261211t190335z
+- Mendes Pinto's whole-book doubt sits on the Red Sea leg and the Great Wall mark; specific disputes (Japan 1543, Kagoshima 1549) carry their own doubt Undo: move the doubt in mendes-pinto.json ([#458](https://github.com/mark-brannan/portolani/pull/458))
