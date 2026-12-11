@@ -801,3 +801,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t202613z
 - manila-galleon is a sub-record after urdaneta-tornaviaje, sharing its Pacific legs by sameAs, with a group person manila-galleon-crews in who Undo: delete manila-galleon.json and manila-galleon-crews ([#461](https://github.com/mark-brannan/portolani/pull/461))
+
+### 20261211t202627z
+- River, canal and lake travel (Mekong, Tonle Sap, Grand Canal) is drawn as land legs with a note, as hasekura-embassy does through the Philippine islands Undo: drop the land mode and the notes; route by sea where a coast allows ([#461](https://github.com/mark-brannan/portolani/pull/461))
