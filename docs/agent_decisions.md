@@ -783,3 +783,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261210t220133z
 - The Swahili coast record's span ends at 1505, the Portuguese taking Kilwa; the Omani and Zanzibar era is left out. Undo: extend swahili-coast-trade past 1505 with the Omani and Zanzibar era ([#445](https://github.com/mark-brannan/portolani/pull/445))
+
+### 20261211t081621z
+- urban test samples Seattle's icon on standOf's 4x4 grid over one drawn width, not two widths: two widths fails z8 and z9 (25/36, 24/36) Undo: revert the test commit ([#455](https://github.com/mark-brannan/portolani/pull/455))
