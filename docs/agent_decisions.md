@@ -819,3 +819,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t212923z
 - The Volga route shares the Birka-to-Lake-Ilmen legs of the route to the Greeks by sameAs, the first sameAs between two migrations Undo: give volga-trade-route its own copies of the Baltic legs ([#463](https://github.com/mark-brannan/portolani/pull/463))
+
+### 20261211t212937z
+- Amber knight's road ends on the Sambian coast (inferred, per the German article from Pliny's 600 miles); Harald's 1066 death has no place drawn, as #450 and #451; amber legs carry ISO start 54 and end 68 for the play calendar ([#463](https://github.com/mark-brannan/portolani/pull/463))
