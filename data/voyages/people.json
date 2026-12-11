@@ -10054,5 +10054,67 @@
       "source": "Choe Bu (Wikipedia)",
       "cite": "wp-choe-bu"
     }
+  },
+  "amber-knight": {
+    "view": {
+      "lat": 51,
+      "lon": 18,
+      "zoom": 4
+    },
+    "name": "Nero's amber knight",
+    "bio": "A Roman of the equestrian order, never named, sent by Julianus, who managed the gladiatorial shows for the emperor Nero, to fetch amber from the coast of Germany. He travelled its coast and markets and brought back enough to deck out the games, the largest piece thirteen pounds. Pliny the Elder, who tells the story, says he was still living.",
+    "sources": [
+      "pliny-nh-37-11"
+    ]
+  },
+  "rus-merchants": {
+    "view": {
+      "lat": 54,
+      "lon": 36,
+      "zoom": 3
+    },
+    "name": "The Rus merchants",
+    "group": true,
+    "bio": "Traders and raiders, most of them from coastal eastern Sweden by the scholarly consensus, who settled in north-western Russia in the early 9th century and worked the rivers south: furs, honey and slaves down the Volga to the Volga Bulghars, the Khazars and the caliphate, and fur, honey and wax down the Dnieper to Byzantium, for Arab silver and Byzantine wine, cloth and glass. Arab writers describe them, ibn Khordadbeh, ibn Rustah and Ibn Fadlan among them; whether the Rus were Norse or Slav has long been argued between Normanists and anti-Normanists. Some went on into the emperor's Varangian Guard.",
+    "sources": [
+      "volga-trade-route",
+      "varangians-to-greeks",
+      "varangian-guard"
+    ]
+  },
+  "harald-hardrada": {
+    "view": {
+      "lat": 52,
+      "lon": 24,
+      "zoom": 3
+    },
+    "name": "Harald Hardrada",
+    "aka": [
+      "Harald Sigurdsson",
+      "Harald III of Norway"
+    ],
+    "bio": "A Norwegian prince who spent fifteen years in exile after his half-brother Olaf's defeat at Stiklestad in 1030: a captain for Yaroslav the Wise in Kievan Rus', then a commander of the Varangian Guard at Constantinople, fighting at sea, in Asia Minor, Sicily, southern Italy and Bulgaria. He came home rich in 1045–46, was king of Norway from 1046, and claimed the Danish and then the English throne. Adam of Bremen called him the 'Thunderbolt of the North'.",
+    "sources": [
+      "harald-hardrada",
+      "varangian-guard"
+    ],
+    "born": {
+      "lon": 10.25,
+      "lat": 60.17,
+      "date": "1015 or 1016",
+      "place": "Ringerike, Norway",
+      "label": "Harald born in Ringerike, 1015",
+      "text": "Born to Åsta Gudbrandsdatter and her second husband Sigurd Syr, a petty king of Ringerike, in 1015 or possibly 1016.",
+      "source": "Harald Hardrada (Wikipedia)",
+      "cite": "harald-hardrada",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "25 September 1066",
+      "label": "Harald killed at Stamford Bridge, 1066",
+      "text": "Killed invading England, in a surprise attack by Harold Godwinson at the Battle of Stamford Bridge; historians often take his death as the end of the Viking Age.",
+      "source": "Harald Hardrada (Wikipedia)",
+      "cite": "harald-hardrada"
+    }
   }
 }

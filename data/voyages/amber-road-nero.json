@@ -1,0 +1,133 @@
+{
+  "id": "amber-road-nero",
+  "title": "Nero's knight on the Amber Road, Carnuntum to the Baltic coast, AD 54–68",
+  "short": "Amber Road, Nero's knight",
+  "who": [
+    "amber-knight"
+  ],
+  "when": "AD 54–68",
+  "summary": "Pliny the Elder tells it: a Roman knight, never named, was sent by Julianus, who ran a gladiatorial show for the emperor Nero, to fetch amber from the coast of Germany, some 600 Roman miles from Carnuntum on the Danube. He went round the markets and the coast, and brought back so much that the nets guarding the podium from the wild beasts were studded with amber, and on one day the arms, the litters and all the gear of the show were amber; the largest lump weighed thirteen pounds. Nero reigned from AD 54 to 68; Pliny gives no year, and gives the two ends and the distance, not the road. It is drawn by the Roman Amber Road as the articles have it: north from Carnuntum up the March through the Moravian Gate, then by the Vistula country to the Baltic, ending on the Sambian coast, which lies about that far from Carnuntum. Only this Roman journey is drawn; the road's far older use in the Bronze Age is not.",
+  "sources": [
+    "pliny-nh-37-11",
+    "amber-road",
+    "bernsteinstrasse",
+    "carnuntum",
+    "nero"
+  ],
+  "legs": [
+    {
+      "from": "Carnuntum",
+      "to": "the Moravian Gate",
+      "dates": "AD 54–68",
+      "start": "54",
+      "end": "68",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Bernsteinstraße (German Wikipedia): the Roman road crossed the Danube at Carnuntum and very probably followed the March and went through the Moravian Gate; Pliny names no road",
+      "points": [
+        [
+          16.86,
+          48.11
+        ],
+        [
+          16.95,
+          48.45
+        ],
+        [
+          17.13,
+          48.85
+        ],
+        [
+          17.45,
+          49.3
+        ],
+        [
+          17.95,
+          49.62
+        ]
+      ]
+    },
+    {
+      "from": "the Moravian Gate",
+      "to": "the Sambian coast",
+      "dates": "AD 54–68",
+      "start": "54",
+      "end": "68",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Amber Road (Wikipedia) and Bernsteinstraße (German Wikipedia): north through Poland, likely by Biskupin, along the Vistula and its tributaries to the Baltic near Truso, and to the Sambian coast; the stations between are the usual drawing",
+      "doubt": "The English article's shortest road ran by Wrocław and the Kłodzko valley, and only less often through the Moravian Gate; the German article thinks the Moravian Gate very likely for the Roman road.",
+      "points": [
+        [
+          17.95,
+          49.62
+        ],
+        [
+          18.15,
+          50.4
+        ],
+        [
+          18,
+          51.4
+        ],
+        [
+          17.73,
+          52.79
+        ],
+        [
+          18.6,
+          53.45
+        ],
+        [
+          19.42,
+          54.15
+        ],
+        [
+          19.95,
+          54.6
+        ],
+        [
+          20.1,
+          54.88
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 16.86,
+      "lat": 48.11,
+      "date": "AD 54–68",
+      "label": "Carnuntum, 600 miles from the amber coast",
+      "source": "Pliny, Natural History 37.11; Carnuntum (Wikipedia)",
+      "cite": "pliny-nh-37-11",
+      "text": "A Roman legionary fortress on the Danube, where the main arm of the Amber Road crossed the river and amber from the north was brought to traders who sold it in Italy. Pliny measures from here: the coast of Germany that the amber comes from is about 600 miles away, 'a fact which has been only very recently ascertained'.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": 20.1,
+      "lat": 54.88,
+      "date": "AD 54–68",
+      "label": "The amber coast",
+      "source": "Pliny, Natural History 37.11; Bernsteinstraße (German Wikipedia)",
+      "cite": "pliny-nh-37-11",
+      "text": "The knight traversed 'the coasts of that country' and visited its markets. Pliny names no place; the Sambian coast is about 600 Roman miles, some 900 km, from Carnuntum, and so is taken to be where the amber came from.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 12.48,
+      "lat": 41.89,
+      "date": "AD 54–68",
+      "label": "Amber for Nero's games, Rome",
+      "source": "Pliny, Natural History 37.11",
+      "cite": "pliny-nh-37-11",
+      "text": "He brought back amber 'in such vast quantities' that the nets protecting the podium from the wild beasts were studded with it, and on one day the arms, the litters and all the apparatus of the show were amber. The largest piece he brought to Rome weighed thirteen pounds. Pliny says the knight was still living when he wrote.",
+      "confidence": "attested"
+    }
+  ]
+}

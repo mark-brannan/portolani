@@ -1,0 +1,628 @@
+{
+  "id": "harald-hardrada",
+  "title": "Harald Hardrada, from Stiklestad to the Varangian Guard and home, 1030–1046",
+  "short": "Harald Hardrada",
+  "who": [
+    "harald-hardrada"
+  ],
+  "when": "1030–1046",
+  "summary": "The Varangians to Constantinople, told through one of the Guard's most prominent members. Wounded at Stiklestad in 1030, the fifteen-year-old Harald fled over the mountains to Sweden and reached Kievan Rus' a year later, where Yaroslav the Wise made him a captain. In 1033 or 1034 he went on south to Constantinople with about 500 men and joined the Varangian Guard, the emperor's bodyguard of Norsemen and Rus', formally set up after Vladimir of Kiev sent 6,000 warriors to Basil II in 988. He fought against Arab pirates at sea, in Asia Minor and as far as the Euphrates, in Sicily under George Maniakes from 1038, in southern Italy, and against the Bulgarian rising of 1041; the sagas also take him to Jerusalem. He sent his wealth to Yaroslav for safe keeping, was imprisoned in the turmoil after Michael IV died, escaped in 1042, and returned to Kiev, where he married Yaroslav's daughter Elisabeth. In early 1045 he sailed home from Staraya Ladoga to Sigtuna with a ship heavy with gold, and in 1046 became joint king of Norway. His article gives no road south, so that is drawn by the river route to the Greeks; the way home in 1045 is as the article gives it. He was killed invading England in 1066.",
+  "sources": [
+    "harald-hardrada",
+    "varangian-guard",
+    "varangians-to-greeks"
+  ],
+  "legs": [
+    {
+      "from": "Stiklestad",
+      "to": "the Swedish coast",
+      "dates": "Jul–autumn 1030",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Harald Hardrada (Wikipedia): after the battle he hid on a remote farm in eastern Norway and then went over the mountains to Sweden; the farm and the place in Sweden are not named, and the line ends on the Uppland coast for the drawing only",
+      "points": [
+        [
+          11.56,
+          63.8
+        ],
+        [
+          12.6,
+          63.45
+        ],
+        [
+          14.6,
+          63.18
+        ],
+        [
+          16.5,
+          62
+        ],
+        [
+          17.6,
+          60.8
+        ],
+        [
+          18.55,
+          60.3
+        ]
+      ]
+    },
+    {
+      "from": "the Swedish coast",
+      "to": "the mouth of the Neva",
+      "dates": "1030–31",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Harald Hardrada (Wikipedia): he reached Kievan Rus' a year after Stiklestad; the crossing is drawn by the usual way into the Gulf of Finland, as on the route from the Varangians to the Greeks",
+      "points": [
+        [
+          18.55,
+          60.3
+        ],
+        [
+          19.5,
+          59.9
+        ],
+        [
+          21,
+          59.75
+        ],
+        [
+          23.5,
+          59.8
+        ],
+        [
+          26.5,
+          59.95
+        ],
+        [
+          28.8,
+          60
+        ],
+        [
+          29.7,
+          59.98
+        ]
+      ]
+    },
+    {
+      "from": "the mouth of the Neva",
+      "to": "Staraya Ladoga",
+      "dates": "first half of 1031",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Harald Hardrada (Wikipedia): he likely spent part of his time in Staraya Ladoga, arriving in the first half of 1031; up the Neva and across Lake Ladoga is the usual way there",
+      "points": [
+        [
+          29.7,
+          59.98
+        ],
+        [
+          30.2,
+          59.93
+        ],
+        [
+          30.6,
+          59.85
+        ],
+        [
+          31.03,
+          59.95
+        ],
+        [
+          31.7,
+          60.1
+        ],
+        [
+          32.3,
+          60.13
+        ],
+        [
+          32.3,
+          60
+        ]
+      ]
+    },
+    {
+      "from": "Staraya Ladoga",
+      "to": "Kiev",
+      "dates": "1033 or 1034",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Harald Hardrada (Wikipedia): after a few years in Rus' he moved on south to Constantinople; the article gives no road, and the line takes the river route from the Varangians to the Greeks",
+      "points": [
+        [
+          32.3,
+          60
+        ],
+        [
+          32.02,
+          59.45
+        ],
+        [
+          31.27,
+          58.52
+        ],
+        [
+          31.4,
+          58.05
+        ],
+        [
+          31.12,
+          57.15
+        ],
+        [
+          31.63,
+          56.5
+        ],
+        [
+          31.2,
+          55.6
+        ],
+        [
+          31.88,
+          54.78
+        ],
+        [
+          30.33,
+          53.9
+        ],
+        [
+          30.4,
+          52.36
+        ],
+        [
+          30.52,
+          50.45
+        ]
+      ]
+    },
+    {
+      "from": "Kiev",
+      "to": "the Dnieper estuary",
+      "dates": "1033 or 1034",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Route from the Varangians to the Greeks (Wikipedia): down the Dnieper past the rapids to the estuary; Harald's own road is not recorded",
+      "points": [
+        [
+          30.52,
+          50.45
+        ],
+        [
+          31.46,
+          49.75
+        ],
+        [
+          33.42,
+          49.07
+        ],
+        [
+          35.04,
+          48.46
+        ],
+        [
+          35.1,
+          47.85
+        ],
+        [
+          34.4,
+          47.57
+        ],
+        [
+          32.6,
+          46.63
+        ],
+        [
+          31.4,
+          46.55
+        ]
+      ]
+    },
+    {
+      "from": "the Dnieper estuary",
+      "to": "Constantinople",
+      "dates": "1033 or 1034",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Route from the Varangians to the Greeks (Wikipedia): along the west shore of the Black Sea to Constantinople; Harald's own course is not recorded",
+      "points": [
+        [
+          31.4,
+          46.55
+        ],
+        [
+          30.9,
+          46
+        ],
+        [
+          30.2,
+          45.3
+        ],
+        [
+          29.9,
+          44.6
+        ],
+        [
+          29.2,
+          43.6
+        ],
+        [
+          28.8,
+          42.6
+        ],
+        [
+          29,
+          41.6
+        ],
+        [
+          29.12,
+          41.23
+        ],
+        [
+          28.98,
+          41.01
+        ]
+      ]
+    },
+    {
+      "from": "Constantinople",
+      "to": "the Dnieper estuary",
+      "dates": "1042",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Harald Hardrada (Wikipedia): he escaped into the Bosphorus with two ships and sailed into the Black Sea, and was back in Rus' later in 1042; the way across is reckoned",
+      "points": [
+        [
+          28.98,
+          41.01
+        ],
+        [
+          29.12,
+          41.23
+        ],
+        [
+          29,
+          41.6
+        ],
+        [
+          28.8,
+          42.6
+        ],
+        [
+          29.2,
+          43.6
+        ],
+        [
+          29.9,
+          44.6
+        ],
+        [
+          30.2,
+          45.3
+        ],
+        [
+          30.9,
+          46
+        ],
+        [
+          31.4,
+          46.55
+        ]
+      ]
+    },
+    {
+      "from": "the Dnieper estuary",
+      "to": "Kiev",
+      "dates": "1042",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Harald Hardrada (Wikipedia): he arrived back in Kievan Rus' later in 1042, and was in Kiev; up the Dnieper is reckoned",
+      "points": [
+        [
+          31.4,
+          46.55
+        ],
+        [
+          32.6,
+          46.63
+        ],
+        [
+          34.4,
+          47.57
+        ],
+        [
+          35.1,
+          47.85
+        ],
+        [
+          35.04,
+          48.46
+        ],
+        [
+          33.42,
+          49.07
+        ],
+        [
+          31.46,
+          49.75
+        ],
+        [
+          30.52,
+          50.45
+        ]
+      ]
+    },
+    {
+      "from": "Kiev",
+      "to": "Novgorod",
+      "dates": "1042–45",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Harald Hardrada (Wikipedia): he set out westward from Novgorod in early 1045; how he came there from Kiev is not given, and the line goes back up the river route",
+      "points": [
+        [
+          30.52,
+          50.45
+        ],
+        [
+          30.4,
+          52.36
+        ],
+        [
+          30.33,
+          53.9
+        ],
+        [
+          31.88,
+          54.78
+        ],
+        [
+          31.2,
+          55.6
+        ],
+        [
+          31.63,
+          56.5
+        ],
+        [
+          31.12,
+          57.15
+        ],
+        [
+          31.4,
+          58.05
+        ],
+        [
+          31.27,
+          58.52
+        ]
+      ]
+    },
+    {
+      "from": "Novgorod",
+      "to": "Staraya Ladoga",
+      "dates": "early 1045",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Harald Hardrada (Wikipedia): 'departing from Novgorod (Holmgard) to Staraya Ladoga (Aldeigjuborg) where he obtained a ship'",
+      "points": [
+        [
+          31.27,
+          58.52
+        ],
+        [
+          31.68,
+          59.13
+        ],
+        [
+          32.02,
+          59.45
+        ],
+        [
+          32.3,
+          60
+        ]
+      ]
+    },
+    {
+      "from": "Staraya Ladoga",
+      "to": "the mouth of the Neva",
+      "dates": "1045",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Harald Hardrada (Wikipedia): 'His journey went through Lake Ladoga, down the Neva River'",
+      "points": [
+        [
+          32.3,
+          60
+        ],
+        [
+          32.3,
+          60.13
+        ],
+        [
+          31.7,
+          60.1
+        ],
+        [
+          31.03,
+          59.95
+        ],
+        [
+          30.6,
+          59.85
+        ],
+        [
+          30.2,
+          59.93
+        ],
+        [
+          29.7,
+          59.98
+        ]
+      ]
+    },
+    {
+      "from": "the mouth of the Neva",
+      "to": "the Swedish skerries",
+      "dates": "1045",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Harald Hardrada (Wikipedia): 'and then into the Gulf of Finland and the Baltic Sea'",
+      "points": [
+        [
+          29.7,
+          59.98
+        ],
+        [
+          28.8,
+          60
+        ],
+        [
+          26.5,
+          59.95
+        ],
+        [
+          23.5,
+          59.8
+        ],
+        [
+          21,
+          59.75
+        ],
+        [
+          19.5,
+          59.6
+        ],
+        [
+          18.9,
+          59.6
+        ],
+        [
+          18.6,
+          59.45
+        ]
+      ]
+    },
+    {
+      "from": "the Swedish skerries",
+      "to": "Sigtuna",
+      "dates": "late 1045 or early 1046",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Harald Hardrada (Wikipedia): he arrived in Sigtuna, probably at the end of 1045 or early in 1046; the way in from the sea is reckoned",
+      "points": [
+        [
+          18.6,
+          59.45
+        ],
+        [
+          18.3,
+          59.4
+        ],
+        [
+          18,
+          59.5
+        ],
+        [
+          17.72,
+          59.62
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 11.56,
+      "lat": 63.8,
+      "date": "29 July 1030",
+      "label": "Stiklestad, 1030",
+      "source": "Harald Hardrada (Wikipedia)",
+      "cite": "harald-hardrada",
+      "text": "Harald, fifteen, fought beside his half-brother Olaf Haraldsson, who was trying to win back the Norwegian throne from Cnut. Olaf was killed and Harald badly wounded; with the help of Rögnvald Brusason he got away to a remote farm in eastern Norway to heal.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 32.3,
+      "lat": 60,
+      "date": "first half of 1031",
+      "label": "Staraya Ladoga, in Yaroslav's service",
+      "source": "Harald Hardrada (Wikipedia)",
+      "cite": "harald-hardrada",
+      "text": "He likely spent part of his time in Staraya Ladoga, Aldeigjuborg, arriving in the first half of 1031. Grand Prince Yaroslav the Wise, short of commanders, made him a captain, and he fought in Yaroslav's campaign against the Poles in 1031.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 28.98,
+      "lat": 41.01,
+      "date": "1033 or 1034",
+      "label": "Constantinople, into the Varangian Guard",
+      "source": "Harald Hardrada (Wikipedia); Varangian Guard (Wikipedia)",
+      "cite": "harald-hardrada",
+      "text": "Harald and about 500 men came to Constantinople, Miklagard, and joined the Varangian Guard. By Snorri Sturluson's account he became leader over all the Varangians. The Guard's earliest members were Rus'; it was formally set up under Basil II after Vladimir of Kiev sent him 6,000 men in 988.",
+      "doubt": "The Harald Hardrada article has him reach Constantinople probably in 1033 or 1034; the Varangian Guard article says he arrived in 1035.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 15.3,
+      "lat": 37.06,
+      "date": "1038–1041",
+      "label": "Syracuse, with Maniakes in Sicily",
+      "source": "Harald Hardrada (Wikipedia)",
+      "cite": "harald-hardrada",
+      "text": "In 1038 he joined George Maniakes's expedition to retake Sicily from the Saracens, fought beside Norman mercenaries at Messina and Rometta, and played a vital part in taking Syracuse. Snorri says he captured four towns on the island.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 28.98,
+      "lat": 41.01,
+      "date": "1041–1042",
+      "label": "Prison, a deposed emperor, and the chain",
+      "source": "Harald Hardrada (Wikipedia)",
+      "cite": "harald-hardrada",
+      "text": "In the turmoil after Michael IV's death he was arrested, the sources disagree why, and got out during the revolt against Michael V; the sagas say he blinded the deposed emperor himself. Refused leave to go home, he escaped into the Bosphorus with two ships; the second was wrecked on the iron chain across the strait, and his own rode over it into the Black Sea.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 30.52,
+      "lat": 50.45,
+      "date": "1042–1045",
+      "label": "Kiev, his fortune and his marriage",
+      "source": "Harald Hardrada (Wikipedia)",
+      "cite": "harald-hardrada",
+      "text": "He had sent the wealth he won in the east to Yaroslav for safe keeping. Back in Kiev he married Yaroslav's daughter Elisabeth, Ellisif in the Norse sources; Snorri takes a love poem Harald wrote in Byzantine service to be for her.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 17.72,
+      "lat": 59.62,
+      "date": "late 1045 or early 1046",
+      "label": "Sigtuna, a ship heavy with gold",
+      "source": "Harald Hardrada (Wikipedia)",
+      "cite": "harald-hardrada",
+      "text": "He reached Sigtuna in Sweden, probably at the end of 1045 or early in 1046. His skald Tjodolv Arnorsson says his ship was unbalanced by its load of gold. In 1046 he came to terms with his nephew Magnus the Good and ruled Norway jointly with him.",
+      "confidence": "attested"
+    }
+  ]
+}
