@@ -372,7 +372,7 @@ for (const [old, mountains, wash, written] of [
     assert.equal(await value(page, 'mountains'), mountains);
     assert.equal(await value(page, 'mountainWash'), wash);
     await page.mouse.move(400, 400); await page.mouse.wheel(0, -120); // the page rewrites the hash
-    await page.waitForFunction(() => !/relief=|mountains=(colour|ink)\b/.test(location.hash), null, { timeout: 60000 });
+    await page.waitForFunction(() => !/map=6\.50\//.test(location.hash) && !/relief=|mountains=(colour|ink)\b/.test(location.hash), null, { timeout: 60000 });
     const q = await params(page);
     assert.deepEqual({ mountains: q.get('mountains'), mountainwash: q.get('mountainwash') }, { mountains: null, mountainwash: null, ...written });
   });
