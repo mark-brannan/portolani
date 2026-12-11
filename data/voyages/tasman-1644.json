@@ -1,0 +1,88 @@
+{
+  "id": "tasman-1644",
+  "title": "Tasman's second voyage, to New Guinea and the north coast of Australia, 1644",
+  "short": "Tasman 1644",
+  "who": ["abel-tasman"],
+  "when": "1644",
+  "summary": "Tasman left Batavia on 30 January 1644 with three ships, the Limmen, the Zeemeeuw and the tender Braek, to find whether a channel ran between New Guinea and the land the Dutch called New Holland. He followed the south coast of New Guinea east, but turned before he found the Torres Strait. He went on round the Gulf of Carpentaria and west along the north coast of Australia, charting it and noting the land and its people, and was back in Batavia in August. No journal or log of this voyage survives. The track is known from the Bonaparte map, drawn after 1644 from the charts of both his voyages, which shows the Banda Islands, the south coast of New Guinea and much of the north coast of Australia, with the land about the Torres Strait left unexamined.",
+  "sources": ["abel-tasman", "abel-tasman-nl"],
+  "legs": [
+    {
+      "from": "Batavia",
+      "to": "the Banda Islands",
+      "dates": "30 Jan – Feb 1644",
+      "start": "1644-01-30",
+      "end": "1644-02",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Abel Tasman (Wikipedia): 'Tasman left Batavia on 30 January 1644'; 'Of his second voyage, the map shows the Banda Islands'",
+      "note": "No log survives; the course to Banda and its date are drawn by hand.",
+      "points": [[106.8,-6.02], [107.0,-5.85], [107.5,-5.8], [108.5,-5.7], [111.5,-5.4], [114.5,-6.2], [117,-6.4], [119.8,-6.9], [122.5,-6.4], [124.5,-6.2], [126.5,-5.3], [128,-4.8], [129.8,-4.6]]
+    },
+    {
+      "from": "the Banda Islands",
+      "to": "the Torres Strait, where he turned",
+      "dates": "1644",
+      "start": "1644-02",
+      "end": "1644-04",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Abel Tasman (Wikipedia): 'He followed the south coast of New Guinea eastwards in an attempt to find a passage to the eastern side of New Holland. However, he missed the Torres Strait'",
+      "note": "The end is on the Bonaparte map; the course between and the months are drawn by hand.",
+      "points": [[129.8,-4.6], [131.3,-5.8], [132.6,-6.6], [134.4,-7.4], [136.5,-8.1], [138.4,-8.9], [140.2,-9.3], [141.2,-9.8], [141.5,-10.4]]
+    },
+    {
+      "from": "the Torres Strait",
+      "to": "the north coast of Australia, by the Gulf of Carpentaria",
+      "dates": "1644",
+      "start": "1644-04",
+      "end": "1644-07",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Abel Tasman (Wikipedia): 'continued his voyage by following the shore of the Gulf of Carpentaria westwards along the north Australian coast. He mapped the north coast of Australia'; Abel Tasman (Dutch Wikipedia): 'zette zijn reis westwaarts voort langs de noordkust van Australië, die hij volledig in kaart bracht' (went on west along the north coast of Australia, which he mapped completely)",
+      "note": "The line follows the coast as the Bonaparte map does; where along the Kimberley he left it is not in the pages read, and the line ends off Cape Londonderry by our choice.",
+      "points": [[141.5,-10.4], [141.5,-11.8], [141.4,-13.5], [141.2,-15.2], [140.5,-16.9], [139.4,-16.9], [138.1,-16.3], [137.1,-15.4], [137.0,-14.6], [137.0,-13.4], [137.2,-12.2], [136.5,-11.4], [135,-11.6], [133.4,-11.0], [132,-10.85], [130.6,-10.95], [129.6,-11.5], [129.0,-12.6], [128.4,-13.7], [127.4,-13.5], [126.8,-13.3]]
+    },
+    {
+      "from": "the Kimberley coast",
+      "to": "Batavia",
+      "dates": "– Aug 1644",
+      "start": "1644-07",
+      "end": "1644-08",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Abel Tasman (Wikipedia): 'He arrived back in Batavia about seven months later, in August 1644'",
+      "note": "The way home is not in the pages read; the line runs south of the islands to the Sunda Strait, by our choice.",
+      "points": [[126.8,-13.3], [124,-12.6], [120,-11.4], [115,-10.2], [110,-9.3], [107,-8.3], [104.8,-7.5], [105.1,-6.95], [105.4,-6.55], [105.6,-6.2], [105.9,-5.92], [106.4,-5.92], [106.8,-6.02]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 106.81,
+      "lat": -6.13,
+      "date": "30 Jan 1644",
+      "label": "Batavia: three ships to find the channel",
+      "source": "Abel Tasman (Wikipedia)",
+      "cite": "abel-tasman",
+      "text": "Tasman sailed with the Limmen, the Zeemeeuw and the tender Braek, under orders from the company's council at Batavia to find whether a channel ran between New Guinea and the Australian continent.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 141.8,
+      "lat": -10.2,
+      "date": "1644",
+      "label": "The Torres Strait missed",
+      "source": "Abel Tasman (Wikipedia)",
+      "cite": "abel-tasman",
+      "text": "He missed the strait between New Guinea and Australia. On the Bonaparte map the land about it is shown unexamined, though he had been ordered to look for a channel there.",
+      "confidence": "inferred"
+    }
+  ],
+  "kind": "voyage"
+}

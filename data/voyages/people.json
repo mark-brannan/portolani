@@ -9785,5 +9785,274 @@
       "hokulea",
       "kealaikahiki-2022-voyage"
     ]
+  },
+  "andres-de-urdaneta": {
+    "view": {
+      "lat": 25,
+      "lon": -175,
+      "zoom": 2
+    },
+    "name": "Andrés de Urdaneta",
+    "bio": "A Basque navigator who at seventeen sailed as Elcano's page on the Loaísa expedition to the Spice Islands and stayed there more than eight years. He settled in New Spain, became an Augustinian friar, and in 1564–65 went with Legazpi to the Philippines as adviser. He found and plotted the way back east across the Pacific, the route the Manila galleons used for 250 years, and founded the first churches in Cebu.",
+    "sources": [
+      "wp-andres-de-urdaneta"
+    ],
+    "born": {
+      "lon": -2.18,
+      "lat": 43.05,
+      "date": "1508",
+      "place": "near Ordizia (Villafranca), Gipuzkoa",
+      "label": "Urdaneta born near Ordizia, 1508",
+      "source": "Andrés de Urdaneta (Wikipedia)",
+      "cite": "wp-andres-de-urdaneta",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": -99.13,
+      "lat": 19.43,
+      "date": "3 Jun 1568",
+      "place": "the friary, Mexico City",
+      "label": "Urdaneta died at Mexico City, 1568",
+      "text": "His superior refused his request to go back to the Philippines because of his age, and he died at the friary in Mexico City.",
+      "source": "Andrés de Urdaneta (Wikipedia)",
+      "cite": "wp-andres-de-urdaneta",
+      "confidence": "attested"
+    }
+  },
+  "felipe-de-salcedo": {
+    "view": {
+      "lat": 25,
+      "lon": -175,
+      "zoom": 2
+    },
+    "name": "Felipe de Salcedo",
+    "bio": "A grandson of Miguel López de Legazpi, who sailed with his brother Juan de Salcedo on their grandfather's expedition to the Philippines in 1564. At seventeen he commanded the San Pedro, the largest ship, on the first crossing back to Mexico in 1565, with Urdaneta as chief adviser.",
+    "sources": [
+      "wp-andres-de-urdaneta",
+      "wp-miguel-lopez-de-legazpi"
+    ]
+  },
+  "manila-galleon-crews": {
+    "view": {
+      "lat": 18,
+      "lon": -170,
+      "zoom": 2
+    },
+    "name": "The crews of the Manila galleons",
+    "group": true,
+    "bio": "The vast majority of the men who sailed the galleons between Manila and Acapulco were Filipinos, many of them farmers, street children or vagrants press-ganged into service. The officers and skilled hands were usually Spaniards, many of them Basques. Filipinos who jumped ship or stayed made up most of the free Asian settlers in Mexico.",
+    "sources": [
+      "wp-manila-galleon"
+    ]
+  },
+  "jacob-le-maire": {
+    "view": {
+      "lat": -30,
+      "lon": -120,
+      "zoom": 2
+    },
+    "name": "Jacob Le Maire",
+    "bio": "The eldest son of Isaac Le Maire, a founder of the Dutch East India Company who broke with it. Jacob led the trading side of his father's expedition of 1615–16, found the strait named for him and rounded Cape Horn with Willem Schouten, and crossed the Pacific to the Moluccas, where the company seized his ship.",
+    "sources": [
+      "wp-jacob-le-maire",
+      "wp-isaac-le-maire"
+    ],
+    "born": {
+      "date": "c. 1585",
+      "place": "Antwerp or Amsterdam",
+      "text": "Born in either Antwerp or Amsterdam, one of 22 children of Isaac Le Maire and Maria Walraven; thought to be the eldest son.",
+      "source": "Jacob Le Maire (Wikipedia)",
+      "cite": "wp-jacob-le-maire"
+    },
+    "death": {
+      "lon": 46.5,
+      "lat": -27.5,
+      "date": "22 Dec 1616",
+      "place": "at sea near Madagascar",
+      "label": "Le Maire died at sea on the way home, 1616",
+      "text": "Sent home from Batavia aboard the Amsterdam with Joris van Spilbergen's fleet, he died on the way, near Madagascar; Spilbergen was at his deathbed and took his report. The pages give no closer place; the mark stands at sea off the south of the island.",
+      "source": "Jacob Le Maire (Wikipedia); Isaac Le Maire (Wikipedia)",
+      "cite": "wp-jacob-le-maire",
+      "confidence": "inferred"
+    }
+  },
+  "willem-schouten": {
+    "view": {
+      "lat": -30,
+      "lon": -120,
+      "zoom": 2
+    },
+    "name": "Willem Schouten",
+    "aka": [
+      "Willem Cornelisz Schouten"
+    ],
+    "bio": "A ship master of Hoorn who had sailed for the Dutch East India Company, and took an equal share with Isaac Le Maire in the expedition of 1615–16. As master of the Eendracht he was the first to sail the Cape Horn route into the Pacific. The journal of the voyage was published under his name in 1618, and Tasman later used his charts of the north coast of New Guinea.",
+    "sources": [
+      "wp-willem-schouten"
+    ],
+    "born": {
+      "lon": 5.06,
+      "lat": 52.64,
+      "date": "c. 1567",
+      "place": "Hoorn, Holland",
+      "label": "Schouten born at Hoorn, c. 1567",
+      "source": "Willem Schouten (Wikipedia)",
+      "cite": "wp-willem-schouten",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "1625",
+      "text": "He sailed again for the company and died off the coast of Madagascar on one of those voyages.",
+      "source": "Willem Schouten (Wikipedia)",
+      "cite": "wp-willem-schouten"
+    }
+  },
+  "william-dampier": {
+    "view": {
+      "lat": -15,
+      "lon": 120,
+      "zoom": 2.5
+    },
+    "name": "William Dampier",
+    "bio": "An English buccaneer, navigator and naturalist, the first person to sail round the world three times and the first Englishman to explore parts of Australia. His A New Voyage Round the World (1697) won him command of the Roebuck. He gave English many first words, avocado, barbecue and chopsticks among them, wrote with contempt of the Aboriginal people he met, and sold Jeoly, a tattooed man he had brought from the East Indies, to be exhibited in London.",
+    "sources": [
+      "wp-william-dampier"
+    ],
+    "born": {
+      "lon": -2.65,
+      "lat": 50.91,
+      "date": "1651",
+      "place": "Hymerford House, East Coker, Somerset",
+      "label": "Dampier born at East Coker, 1651",
+      "text": "He was baptised on 5 September 1651; the day of his birth is not recorded.",
+      "source": "William Dampier (Wikipedia)",
+      "cite": "wp-william-dampier",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": -0.09,
+      "lat": 51.516,
+      "date": "Mar 1715",
+      "place": "the parish of St Stephen Coleman Street, London",
+      "label": "Dampier died in London, 1715",
+      "text": "He died in the parish of St Stephen Coleman Street; the date, the circumstances and his grave are unknown. His will was proven on 23 March 1715, and he is assumed to have died earlier that month, almost £2,000 in debt.",
+      "source": "William Dampier (Wikipedia)",
+      "cite": "wp-william-dampier",
+      "confidence": "inferred"
+    }
+  },
+  "jeoly": {
+    "view": {
+      "lat": 5,
+      "lon": 115,
+      "zoom": 2.5
+    },
+    "name": "Jeoly",
+    "bio": "A tattooed man from the island of Miangas who, with his mother, was captured by slave traders and taken to Mindanao, bought there for sixty dollars, and passed to William Dampier. Dampier brought him to England in 1691 and, penniless, sold him; he was exhibited in London as a \"prince\" and died of smallpox three months later. False stories were written about him afterwards, among them the title \"Prince Giolo\".",
+    "sources": [
+      "wp-william-dampier",
+      "russell-dampier-1889"
+    ],
+    "born": {
+      "lon": 126.58,
+      "lat": 5.56,
+      "place": "Miangas",
+      "label": "Jeoly's island, Miangas",
+      "text": "He was originally from Miangas; the pages read give no date.",
+      "source": "William Dampier (Wikipedia)",
+      "cite": "wp-william-dampier",
+      "confidence": "inferred"
+    },
+    "death": {
+      "text": "He died of smallpox three months after Dampier sold him to the Blue Boar Inn on Fleet Street, where he was exhibited; the pages read give no date or place.",
+      "source": "William Dampier (Wikipedia)",
+      "cite": "wp-william-dampier"
+    }
+  },
+  "hyecho": {
+    "view": {
+      "lat": 30,
+      "lon": 80,
+      "zoom": 2.5
+    },
+    "name": "Hyecho",
+    "aka": [
+      "Hyech'o",
+      "Prajñāvikrama"
+    ],
+    "bio": "A Buddhist monk of Silla who studied esoteric Buddhism in Tang China under Śubhakarasiṃha and Vajrabodhi, who called him one of six living people well trained in the five sections of the canon. About 723 he went to India by sea and came back overland through Central Asia. His Memoir of a Pilgrimage to the Five Kingdoms of India, the first known travel book in Chinese by a Korean, was lost until a fragment turned up at Dunhuang in 1908.",
+    "sources": [
+      "wp-hyecho",
+      "wp-wang-ocheonchukguk-jeon"
+    ],
+    "born": {
+      "date": "704",
+      "text": "Born some time between 700 and 704 in Silla; the pages read give no place.",
+      "source": "Hyech'o (Wikipedia)",
+      "cite": "wp-hyecho"
+    },
+    "death": {
+      "date": "787",
+      "text": "The pages read give the year only.",
+      "source": "Hyech'o (Wikipedia)",
+      "cite": "wp-hyecho"
+    }
+  },
+  "zhou-daguan": {
+    "view": {
+      "lat": 18,
+      "lon": 110,
+      "zoom": 3
+    },
+    "name": "Zhou Daguan",
+    "aka": [
+      "Chou Ta-kuan",
+      "Zhou Jianguan",
+      "Zhou Dake"
+    ],
+    "bio": "A Yuan diplomat from Yongjia (Wenzhou) who went with the embassy to Cambodia of 1296 and stayed eleven months at Angkor. His The Customs of Cambodia, written within fifteen years of his return, is the only surviving first-hand account of daily life in the Khmer Empire. In later life he called himself the Thatched Courtyard Recluse; he may have lived until the 1350s.",
+    "sources": [
+      "wp-zhou-daguan",
+      "wp-customs-of-cambodia"
+    ],
+    "born": {
+      "lon": 120.65,
+      "lat": 28,
+      "date": "c. 1270",
+      "place": "Yongjia (Wenzhou), Zhejiang",
+      "label": "Zhou Daguan, of Yongjia, c. 1270",
+      "text": "He was a native of Yongjia, a name often used in his time for Wenzhou.",
+      "source": "Zhou Daguan (Wikipedia)",
+      "cite": "wp-zhou-daguan",
+      "confidence": "inferred"
+    }
+  },
+  "choe-bu": {
+    "view": {
+      "lat": 35,
+      "lon": 122,
+      "zoom": 3
+    },
+    "name": "Choe Bu",
+    "bio": "A Joseon scholar-official of the Tamjin Choe clan who helped compile the Dongguk Tonggam, a history of Korea, in 1485. Shipwrecked in China in 1488, he wrote the Geumnam pyohaerok, a diary of his journey home through Ming China. He was banished in the First Literati Purge of 1498 and executed in the Second in 1504; in 1506 the court cleared his name and gave him posthumous honours.",
+    "sources": [
+      "wp-choe-bu"
+    ],
+    "born": {
+      "lon": 126.71,
+      "lat": 35.03,
+      "date": "1454",
+      "place": "Naju, Jeolla",
+      "label": "Choe Bu born at Naju, 1454",
+      "source": "Choe Bu (Wikipedia)",
+      "cite": "wp-choe-bu",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "1504",
+      "text": "Executed in the Second Literati Purge under Yeonsangun; the page gives no place.",
+      "source": "Choe Bu (Wikipedia)",
+      "cite": "wp-choe-bu"
+    }
   }
 }

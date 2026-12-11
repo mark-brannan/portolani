@@ -8,7 +8,9 @@
   "when": "1642–1643",
   "summary": "The Dutch East India Company sent Tasman from Batavia to find the southern continent. He sailed far south of Australia, found Van Diemen's Land and the west coast of New Zealand, lost four men to the Māori in Golden Bay without landing, and went on to Tonga and Fiji. He came home by the north coast of New Guinea, a run not drawn here, and never saw the mainland of Australia.",
   "sources": [
-    "abel-tasman"
+    "abel-tasman",
+    "wp-ngati-tumatakokiri",
+    "wp-golden-bay"
   ],
   "legs": [
     {
@@ -202,6 +204,17 @@
       "cite": "abel-tasman",
       "text": "Local Māori, of Ngāti Tūmatakōkiri, attacked a boat of the Zeehaen's crew as it passed between the ships, killing four. Tasman did not land and left the bay.",
       "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 172.95,
+      "lat": -40.82,
+      "date": "18 – 19 Dec 1642",
+      "label": "Mohua, from the shore: Ngāti Tūmatakōkiri meet the strangers",
+      "source": "Ngāti Tūmatakōkiri (Wikipedia); Golden Bay / Mohua (Wikipedia); Abel Tasman (Wikipedia)",
+      "cite": "wp-ngati-tumatakokiri",
+      "text": "Ngāti Tūmatakōkiri had held the north-west of the South Island since the early 1600s, and probably lived in family groups scattered along this bay, which Māori called Mohua. When two ships anchored off it, they sent out two waka and challenged them with the pūkāea or pūtātara, trumpets, and with incantations; the ship answered with a trumpet and fired a cannon at the waka. The next morning many waka came out, one rammed a boat passing between the ships, and four Dutch sailors died; one of the iwi's war party was shot. The ships had anchored off a major growing area in the middle of the kūmara season, and the archaeologist Ian Barber suggests the iwi were protecting a field under tapu where they took the Dutch to be landing. In 2017 descendants of Ngāti Tūmatakōkiri took part in marking 375 years since the meeting.",
+      "confidence": "attested"
     },
     {
       "kind": "landfall",

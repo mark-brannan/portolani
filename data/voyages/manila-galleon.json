@@ -1,0 +1,90 @@
+{
+  "id": "manila-galleon",
+  "title": "The Manila galleon, Cavite to Acapulco and back, 1565–1815",
+  "short": "Manila galleon",
+  "who": ["manila-galleon-crews"],
+  "when": "1565–1815",
+  "summary": "From 1565 to 1815 one or two galleons a year sailed between Manila and Acapulco on the route Urdaneta had opened. They left Cavite in Manila Bay at the end of June or the first week of July, went north to the westerlies and took at least four months to cross to Mexico, the course drawn here on Urdaneta's own track. By the 18th century they kept a less northerly course and made their landfall somewhere between Point Conception and Cape San Lucas. The way back from Acapulco ran in lower latitudes, nearer the equator, with a stop in the Marianas, through the San Bernardino Strait to Cavite by June or July. Westward went American silver, which bought Chinese silk and porcelain, Indian ivory and stones, and Moluccan cloves; eastward came the cargoes of Asia, and enslaved people from across Asia sold in Mexico. Most of the crews were Filipinos, many of them press-ganged. The Cortes of Cádiz ended the route in 1813 and the trade stopped in 1815.",
+  "sources": ["wp-manila-galleon"],
+  "legs": [
+    {
+      "id": "cavite-san-bernardino",
+      "from": "Cavite",
+      "to": "the San Bernardino Strait",
+      "dates": "late Jun – early Jul",
+      "start": "1565",
+      "end": "1815",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Manila galleon (Wikipedia): 'The galleons set sail from Cavite, in Manila Bay, at the end of June or the first week of July'",
+      "note": "The page names the strait only for the way in; the way out through the islands is drawn the same way, by our choice.",
+      "points": [[120.88,14.5], [120.72,14.42], [120.55,14.3], [120.6,13.9], [120.85,13.62], [121.3,13.5], [121.8,13.2], [122.4,12.85], [123,12.55], [123.6,12.6], [123.85,12.55], [124.15,12.52], [124.25,12.6], [124.5,12.75], [125,12.9]]
+    },
+    { "sameAs": "urdaneta-tornaviaje/pacific-to-california", "dates": "1565–1815" },
+    { "sameAs": "urdaneta-tornaviaje/california-acapulco", "dates": "1565–1815" },
+    {
+      "id": "acapulco-san-bernardino",
+      "from": "Acapulco",
+      "to": "the San Bernardino Strait",
+      "dates": "1565–1815",
+      "start": "1565",
+      "end": "1815",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Manila galleon (Wikipedia): 'The return route from Acapulco passes through lower latitudes closer to the equator, stopping over in the Marianas, then sailing onwards through the San Bernardino Strait off Cape Espiritu Santo in Samar'",
+      "note": "The line between Acapulco and Guam is drawn by hand.",
+      "points": [[-99.95,16.75], [-104,15.5], [-115,14], [-130,13.5], [-150,13.2], [-170,13.2], [170,13.3], [155,13.4], [145.2,13.3], [144.55,13.35], [138,13], [131,12.8], [126,12.6], [125,12.9]]
+    },
+    {
+      "from": "the San Bernardino Strait",
+      "to": "Cavite",
+      "dates": "by Jun – Jul",
+      "start": "1565",
+      "end": "1815",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Manila galleon (Wikipedia): 'and then to Manila Bay and anchoring again off Cavite by June or July'",
+      "note": "The way through the islands is drawn by hand.",
+      "points": [[125,12.9], [124.5,12.75], [124.25,12.6], [124.15,12.52], [123.85,12.55], [123.6,12.6], [123,12.55], [122.4,12.85], [121.8,13.2], [121.3,13.5], [120.85,13.62], [120.6,13.9], [120.55,14.3], [120.72,14.42], [120.88,14.5]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 120.9,
+      "lat": 14.48,
+      "date": "1565–1815",
+      "label": "Cavite: the galleons built, loaded and manned",
+      "source": "Manila galleon (Wikipedia)",
+      "cite": "wp-manila-galleon",
+      "text": "Most of the galleons were built and loaded at Cavite, of Philippine hardwoods, with sails from Ilocos and rigging of Manila hemp. The vast majority of each crew were Filipinos, many of them farmers, street children or vagrants press-ganged into service; the officers and skilled hands were usually Spaniards, many of them Basques. Filipinos who settled in Mexico, crew who jumped ship among them, were most of the free Asian settlers there.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 144.75,
+      "lat": 13.45,
+      "date": "1565–1815",
+      "label": "The Marianas: the stop on the way back",
+      "source": "Manila galleon (Wikipedia)",
+      "cite": "wp-manila-galleon",
+      "text": "The galleons bound from Acapulco for Manila ran west in low latitudes and stopped over in the Marianas before the San Bernardino Strait. The mark stands at Guam, which the page does not name.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": -99.88,
+      "lat": 16.85,
+      "date": "1565–1815",
+      "label": "Acapulco: the China Road",
+      "source": "Manila galleon (Wikipedia)",
+      "cite": "wp-manila-galleon",
+      "text": "In New Spain the galleon was La Nao de China, the China Ship. Its cargo went by mule train on the China Road to Mexico City and on to Veracruz, for the treasure fleet to Spain. About 80% of what went back to Manila was from the Americas: silver, cochineal, sweet potato, maize, tomato, tobacco, cacao.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}
