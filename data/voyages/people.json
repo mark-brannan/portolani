@@ -9587,5 +9587,203 @@
     "sources": [
       "antonio-de-andrade"
     ]
+  },
+  "yasuke": {
+    "view": {
+      "lat": 35.0,
+      "lon": 136.0,
+      "zoom": 4
+    },
+    "name": "Yasuke",
+    "bio": "An African man who came to Japan in 1579 in the service of the Jesuit Alessandro Valignano and in 1581 entered the service of Oda Nobunaga, the first foreigner on record to be given the rank of samurai. He fought at the Honnō-ji in 1582, was spared and handed back to the Jesuits, and is not heard of afterwards. His birth name and birthplace are unknown.",
+    "sources": [
+      "yasuke"
+    ],
+    "born": {
+      "date": "c. 1555",
+      "label": "Yasuke born, c. 1555",
+      "text": "The Shinchō Kōki took him to be twenty-six or twenty-seven in 1581. A 1627 account calls him a servant from Mozambique.",
+      "source": "Wikipedia, Yasuke",
+      "cite": "yasuke",
+      "confidence": "inferred",
+      "doubt": "Thomas Lockley has proposed that he was of the Dinka people of what is now South Sudan."
+    },
+    "death": {
+      "date": "after 1582",
+      "label": "Yasuke’s end unknown",
+      "text": "Fróis wrote five months after the Honnō-ji that he was alive; no later source names him. He may have died at the Battle of Okitanawate.",
+      "source": "Wikipedia, Yasuke",
+      "cite": "yasuke",
+      "confidence": "attested"
+    }
+  },
+  "alessandro-valignano": {
+    "view": {
+      "lat": 25.0,
+      "lon": 115.0,
+      "zoom": 3
+    },
+    "name": "Alessandro Valignano",
+    "bio": "An Italian Jesuit of Chieti, made Visitor of the Jesuit missions in the Indies in 1573, who oversaw them from Macau and made three long visits to Japan, in 1579–83, 1590–92 and 1598–1603. He set the missionaries to learn Japanese, founded seminaries for Japanese priests, began the Tenshō embassy to Europe, and founded St Paul’s College at Macau.",
+    "sources": [
+      "alessandro-valignano"
+    ],
+    "born": {
+      "lon": 14.17,
+      "lat": 42.35,
+      "date": "Feb 1539",
+      "place": "Chieti, Kingdom of Naples",
+      "label": "Valignano born at Chieti, 1539",
+      "source": "Wikipedia, Alessandro Valignano",
+      "cite": "alessandro-valignano",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 113.54,
+      "lat": 22.2,
+      "date": "20 Jan 1606",
+      "label": "Valignano dies at Macau, 1606",
+      "text": "He died at Macau and was buried at St Paul’s College.",
+      "source": "Wikipedia, Alessandro Valignano",
+      "cite": "alessandro-valignano",
+      "confidence": "attested"
+    }
+  },
+  "daikokuya-kodayu": {
+    "view": {
+      "lat": 52.0,
+      "lon": 150.0,
+      "zoom": 2
+    },
+    "name": "Daikokuya Kōdayū",
+    "bio": "A ship’s captain of Shiroko in Ise, castaway on Amchitka in 1783, who crossed Siberia to St Petersburg, was received by Catherine the Great, and came home in 1792 with Adam Laxman’s embassy, nearly ten years after he sailed. He lived out his life in Edo, where his account of Russia went into Katsuragawa Hoshū’s Hokusa Bunryaku and fed the Dutch learning of the day.",
+    "sources": [
+      "daikokuya-kodayu",
+      "daikokuya-kodayu-ja"
+    ],
+    "born": {
+      "lon": 136.6,
+      "lat": 34.86,
+      "date": "1751",
+      "place": "Wakamatsu, Ise Province (now Suzuka, Mie)",
+      "label": "Kōdayū born at Wakamatsu, Ise, 1751",
+      "source": "Wikipedia, Daikokuya Kōdayū",
+      "cite": "daikokuya-kodayu",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 139.74,
+      "lat": 35.69,
+      "date": "28 May 1828",
+      "label": "Kōdayū dies at Edo, 1828",
+      "text": "He was given a house at the shogunate’s herb garden in Banchō, Edo, and lived there the rest of his life. The articles give the date, not the place of his death; the mark stands at Banchō.",
+      "source": "Japanese Wikipedia, 大黒屋光太夫",
+      "cite": "daikokuya-kodayu-ja",
+      "confidence": "inferred"
+    }
+  },
+  "nakahama-manjiro": {
+    "view": {
+      "lat": 30.0,
+      "lon": -170.0,
+      "zoom": 2
+    },
+    "name": "Nakahama Manjirō",
+    "aka": [
+      "John Manjirō",
+      "John Mung"
+    ],
+    "bio": "A Tosa fisherman wrecked on Torishima in 1841 and rescued by an American whaler, who went to school in Fairhaven, Massachusetts, sailed as a whaler, dug gold in California and came home in 1851. Made a hatamoto, he interpreted and translated in the opening of Japan, sailed on the Kanrin Maru to the United States in 1860, translated Bowditch’s American Practical Navigator, and taught at the Tokyo Imperial University.",
+    "sources": [
+      "john-manjiro"
+    ],
+    "born": {
+      "lon": 132.96,
+      "lat": 32.78,
+      "date": "27 Jan 1827",
+      "place": "Naka-no-hama, Tosa Province (now Tosashimizu, Kōchi)",
+      "label": "Manjirō born at Naka-no-hama, 1827",
+      "source": "Wikipedia, Nakahama Manjirō",
+      "cite": "john-manjiro",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "12 Nov 1898",
+      "label": "Manjirō died, 1898",
+      "text": "The article gives no place. His grave was in the Zōshigaya Cemetery in Tokyo until American air raids destroyed it in the Second World War.",
+      "source": "Wikipedia, Nakahama Manjirō",
+      "cite": "john-manjiro",
+      "confidence": "attested"
+    }
+  },
+  "enrique-of-malacca": {
+    "view": {
+      "lat": 6.0,
+      "lon": 112.0,
+      "zoom": 3
+    },
+    "name": "Enrique of Malacca",
+    "aka": [
+      "Henrique de Malaca"
+    ],
+    "bio": "A Malay man enslaved by Magellan, probably at the taking of Malacca in 1511, who went with him to Europe and on the voyage of 1519 as his interpreter. Left behind at Cebu on 1 May 1521 and never named in a document again, he may have been the first person to go round the world.",
+    "sources": [
+      "enrique-of-malacca"
+    ],
+    "born": {
+      "date": "c. 1493",
+      "label": "Enrique born, c. 1493",
+      "text": "Magellan’s will of 1519 makes him about twenty-six and a native of Malacca, where he was captured; Pigafetta calls him a native of Sumatra.",
+      "source": "Wikipedia, Enrique of Malacca",
+      "cite": "enrique-of-malacca",
+      "confidence": "inferred",
+      "doubt": "The Filipino historian Carlos Quirino held that he was a Visayan from Cebu."
+    }
+  },
+  "hekenukumai-busby": {
+    "view": {
+      "lat": -35.0,
+      "lon": 174.0,
+      "zoom": 3
+    },
+    "name": "Hekenukumai Busby",
+    "aka": [
+      "Sir Hector Busby",
+      "Hec Busby",
+      "Heke-nuku-mai-nga-iwi Puhipi"
+    ],
+    "bio": "A Māori navigator and waka builder of Te Rarawa and Ngāti Kahu, a leading figure in the revival of Polynesian wayfinding. He built 26 traditional waka, among them Te Aurere, the first waka hourua of modern times in Aotearoa, which has sailed over 30,000 nautical miles in the Pacific, and Ngahiraka-Mai-Tawhiti, with which it reached Rapa Nui in 2012.",
+    "sources": [
+      "hector-busby",
+      "te-aurere-rarotonga-1992"
+    ],
+    "born": {
+      "date": "1 Aug 1932",
+      "label": "Hekenukumai Busby born, 1932",
+      "source": "Wikipedia, Hector Busby",
+      "cite": "hector-busby",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "11 May 2019",
+      "label": "Hekenukumai Busby died, 2019",
+      "source": "Wikipedia, Hector Busby",
+      "cite": "hector-busby",
+      "confidence": "attested"
+    }
+  },
+  "hokulea-crews": {
+    "view": {
+      "lat": 0.0,
+      "lon": -150.0,
+      "zoom": 2
+    },
+    "name": "The crews of Hōkūleʻa and Hikianalia",
+    "group": true,
+    "bio": "The crews who sail the Polynesian Voyaging Society’s canoes Hōkūleʻa and Hikianalia, a different crew on each leg of a long voyage. Their captains and navigators, most of them living, are named in each voyage’s text.",
+    "sources": [
+      "hokulea",
+      "kealaikahiki-2022-voyage"
+    ]
   }
 }

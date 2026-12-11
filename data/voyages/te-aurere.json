@@ -1,0 +1,534 @@
+{
+  "id": "te-aurere",
+  "title": "Te Aurere sails the Polynesian Triangle, 1992–2013",
+  "short": "Te Aurere",
+  "who": [
+    "hekenukumai-busby",
+    "mau-piailug"
+  ],
+  "when": "1992–2013",
+  "summary": "The first waka hourua, double-hulled voyaging canoe, built in Aotearoa New Zealand in modern times, made of kauri by Hekenukumai Busby in 1991 after he watched Hōkūleʻa sail into Waitangi in 1985. In 1992, with Stanley Conrad as captain and Mau Piailug as navigator, it sailed 1,800 nautical miles in 24 days to Rarotonga for the sixth Festival of Pacific Arts. In 1995 it was shipped to Tahiti, led a fleet of revived canoes through the Te Avamoa passage to Taputapuātea on Raʻiātea, and sailed with them by Nuku Hiva to Hawaiʻi, navigated by Jack Thatcher and Piripi Evans, then home by Rarotonga. In 2012–13 it sailed with Busby’s second waka, Ngahiraka-Mai-Tawhiti, to Rapa Nui and back: Waka Tapu, the voyage that closed the Polynesian Triangle.",
+  "sources": [
+    "te-aurere-rarotonga-1992",
+    "te-aurere-hawaii-1995",
+    "te-aurere-rapa-nui-2012",
+    "waka-tapu",
+    "pvs-1992-rarotonga",
+    "hector-busby",
+    "hokulea"
+  ],
+  "legs": [
+    {
+      "from": "Aurere Beach",
+      "to": "Ngatangiia, Rarotonga",
+      "dates": "Sep – 22 Oct 1992",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          173.55,
+          -34.88
+        ],
+        [
+          175.5,
+          -33.5
+        ],
+        [
+          178.5,
+          -31.0
+        ],
+        [
+          -177.0,
+          -28.5
+        ],
+        [
+          -170.0,
+          -25.5
+        ],
+        [
+          -164.0,
+          -22.8
+        ],
+        [
+          -160.2,
+          -21.5
+        ],
+        [
+          -159.71,
+          -21.27
+        ]
+      ],
+      "source": "Te Papa, Te Aurere voyage to Rarotonga 1992: \"Te Aurere and crew set off from Aurere Beach\"; \"Te Aurere arrives at Rarotonga after travelling 1,800 nautical miles in 24 days. The waka hourua and crew are welcomed into Ngatangiia harbour\"; 1992 Voyage (PVS): \"The canoe arrived in Rarotonga a day after the vaka pageant, on October 22\". The course is drawn by hand",
+      "note": "The PVS account has it leaving from Taipa Beach, also on Doubtless Bay"
+    },
+    {
+      "from": "Papeʻete",
+      "to": "Taputapuātea, Raʻiātea",
+      "dates": "Mar 1995",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -149.6,
+          -17.47
+        ],
+        [
+          -150.3,
+          -17.1
+        ],
+        [
+          -150.95,
+          -16.8
+        ],
+        [
+          -151.2,
+          -16.85
+        ],
+        [
+          -151.33,
+          -16.9
+        ]
+      ],
+      "source": "Te Papa, Te Aurere voyage to Hawai‘i 1995: \"Te Aurere is transported on a ship to Pape‘ete in Tahiti because it’s the cyclone season\"; \"Te Aurere sails to Huahine and onwards to Ra‘iātea, where it will meet the other waka hourua at Taputapuātea\"; Waka Tapu (Te Puia): \"in March 1995, it led a fleet of waka to Taputapuātea Marae\". The shipping to Tahiti is not drawn"
+    },
+    {
+      "from": "Raʻiātea",
+      "to": "Tautira, Tahiti",
+      "dates": "Mar 1995",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -151.33,
+          -16.9
+        ],
+        [
+          -150.6,
+          -17.2
+        ],
+        [
+          -149.7,
+          -17.42
+        ],
+        [
+          -149.3,
+          -17.5
+        ],
+        [
+          -149.12,
+          -17.7
+        ]
+      ],
+      "source": "Te Papa, Te Aurere voyage to Hawai‘i 1995: \"The women disembark at Tautira Beach in Tahiti\"; Hōkūleʻa (Wikipedia): \"Then all the canoes returned to Tahiti, sailed to Nuku Hiva in the Marquesas and on to Hawaiʻi.\""
+    },
+    {
+      "from": "Tautira, Tahiti",
+      "to": "Nuku Hiva",
+      "dates": "6–15 Apr 1995",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -149.12,
+          -17.7
+        ],
+        [
+          -148.0,
+          -16.0
+        ],
+        [
+          -145.0,
+          -13.0
+        ],
+        [
+          -142.0,
+          -10.2
+        ],
+        [
+          -140.1,
+          -8.97
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): \"Tautira, Tahiti, Society Islands – Taiohae Bay, Nuku Hiva, Marquesas Islands: 6 April 1995 to 15 April 1995\"; Te Papa, Te Aurere voyage to Hawai‘i 1995: \"Te Aurere crew members with Nuku Hiva locals, Marquesas, 1995\"",
+      "note": "The dates are Hōkūleʻa’s; the canoes sailed as a fleet"
+    },
+    {
+      "from": "Nuku Hiva",
+      "to": "Hawaiʻi Island",
+      "dates": "20 Apr – May 1995",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -140.1,
+          -8.97
+        ],
+        [
+          -140.45,
+          -8.95
+        ],
+        [
+          -141.5,
+          -6.0
+        ],
+        [
+          -146.0,
+          5.0
+        ],
+        [
+          -149.5,
+          13.0
+        ],
+        [
+          -152.5,
+          18.8
+        ],
+        [
+          -154.6,
+          19.75
+        ],
+        [
+          -154.97,
+          19.76
+        ]
+      ],
+      "source": "Te Papa, Te Aurere voyage to Hawai‘i 1995: \"Jack Thatcher and Piripi Evans are the navigators on Te Aurere\"; \"They know they are in the latitude of Hawai‘i when Māhutonga sits at its own height above the horizon. They turn west to ‘fish up the island’\"; \"Te Aurere arrives on the island of Hawai‘i\". The landing place is not named; the line ends off Hilo, where Hōkūleʻa came in on 7 May"
+    },
+    {
+      "from": "Hawaiʻi Island",
+      "to": "Oʻahu",
+      "dates": "May 1995",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -154.97,
+          19.76
+        ],
+        [
+          -155.05,
+          20.05
+        ],
+        [
+          -155.5,
+          20.4
+        ],
+        [
+          -156.0,
+          21.05
+        ],
+        [
+          -156.66,
+          21.03
+        ],
+        [
+          -156.95,
+          21.0
+        ],
+        [
+          -157.3,
+          21.0
+        ],
+        [
+          -157.6,
+          21.2
+        ],
+        [
+          -157.86,
+          21.27
+        ]
+      ],
+      "source": "Te Papa, Te Aurere voyage to Hawai‘i 1995: \"Te Aurere arrives on the island of Hawai‘i before sailing to Moloka‘i, then onwards to O‘ahu.\" The anchorages are not named"
+    },
+    {
+      "from": "Oʻahu",
+      "to": "Rarotonga",
+      "dates": "1995",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -157.86,
+          21.27
+        ],
+        [
+          -158.5,
+          15.0
+        ],
+        [
+          -159.5,
+          0.0
+        ],
+        [
+          -160.0,
+          -15.0
+        ],
+        [
+          -159.78,
+          -20.95
+        ]
+      ],
+      "source": "Te Papa, Te Aurere voyage to Hawai‘i 1995: \"Te Aurere and crew now set off home to Aotearoa via Rarotonga.\" No dates or course are given"
+    },
+    {
+      "from": "Rarotonga",
+      "to": "Aurere Beach",
+      "dates": "1995",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -159.78,
+          -21.5
+        ],
+        [
+          -164.0,
+          -24.0
+        ],
+        [
+          -171.0,
+          -28.0
+        ],
+        [
+          -178.0,
+          -32.0
+        ],
+        [
+          176.0,
+          -34.0
+        ],
+        [
+          173.55,
+          -34.88
+        ]
+      ],
+      "source": "Te Papa, Te Aurere voyage to Hawai‘i 1995: \"Te Aurere and crew now set off home to Aotearoa via Rarotonga.\" No dates or course are given"
+    },
+    {
+      "from": "Auckland",
+      "to": "Tubuaʻi",
+      "dates": "17 Aug – Sep 2012",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          174.9,
+          -36.8
+        ],
+        [
+          175.3,
+          -36.4
+        ],
+        [
+          177.5,
+          -34.5
+        ],
+        [
+          -178.0,
+          -31.0
+        ],
+        [
+          -170.0,
+          -27.5
+        ],
+        [
+          -160.0,
+          -25.0
+        ],
+        [
+          -152.0,
+          -24.0
+        ],
+        [
+          -149.45,
+          -23.42
+        ]
+      ],
+      "source": "Waka Tapu (Te Puia): \"On 17 August 2012, two traditional double-hulled Māori sailing canoes ... departed Auckland\"; Te Papa, Te Aurere voyage to Rapa Nui 2012: \"These storms turn a planned 24-day journey into a 43-day journey\"; \"On day 43, Te Aurere and Ngahiraka-Mai-Tawhiti are welcomed into the Tubuaʻi area\". The course is drawn by hand"
+    },
+    {
+      "from": "Tubuaʻi",
+      "to": "Mangareva",
+      "dates": "Oct 2012",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -149.45,
+          -23.42
+        ],
+        [
+          -145.0,
+          -23.6
+        ],
+        [
+          -140.0,
+          -23.6
+        ],
+        [
+          -136.0,
+          -23.3
+        ],
+        [
+          -135.0,
+          -23.2
+        ]
+      ],
+      "source": "Te Papa, Te Aurere voyage to Rapa Nui 2012: \"Te Aurere and Ngahiraka-Mai-Tawhiti make good time when they travel 800 nautical miles in 20 days from Tubua‘i towards Mangareva. But near the end of the journey, they must sail directly into the wind.\" The month is reckoned from the days given"
+    },
+    {
+      "from": "Mangareva",
+      "to": "Rapa Nui",
+      "dates": "Nov – 28 Nov 2012",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -135.0,
+          -23.2
+        ],
+        [
+          -128.0,
+          -25.0
+        ],
+        [
+          -120.0,
+          -26.3
+        ],
+        [
+          -113.0,
+          -27.0
+        ],
+        [
+          -110.0,
+          -27.3
+        ],
+        [
+          -109.2,
+          -27.15
+        ]
+      ],
+      "source": "Te Papa, Te Aurere voyage to Rapa Nui 2012: \"There, they will stop for a week before starting on the next part of the journey to Rapa Nui\"; \"On 28 November 2012, Te Aurere and Ngahiraka-Mai-Tawhiti enter Ahu Tongariki – the eastern waters of Rapa Nui.\""
+    },
+    {
+      "from": "Rapa Nui",
+      "to": "Rarotonga",
+      "dates": "Dec 2012 – 2013",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -109.45,
+          -27.05
+        ],
+        [
+          -118.0,
+          -21.0
+        ],
+        [
+          -130.0,
+          -14.5
+        ],
+        [
+          -140.0,
+          -11.5
+        ],
+        [
+          -148.0,
+          -15.0
+        ],
+        [
+          -155.0,
+          -19.0
+        ],
+        [
+          -159.78,
+          -20.95
+        ]
+      ],
+      "source": "Te Papa, Te Aurere voyage to Rapa Nui 2012: \"After leaving Rapa Nui, Te Aurere and Ngahiraka-Mai-Tawhiti meet up between the Marquesas and Tuamotu islands, on the way to Rarotonga. While they wait for a cyclone to pass, the crews relax\". The line passes between the Marquesas and the Tuamotus"
+    },
+    {
+      "from": "Rarotonga",
+      "to": "Aurere Beach",
+      "dates": "2013 – 18 May 2013",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -159.78,
+          -21.5
+        ],
+        [
+          -164.0,
+          -24.0
+        ],
+        [
+          -171.0,
+          -28.0
+        ],
+        [
+          -178.0,
+          -32.0
+        ],
+        [
+          176.0,
+          -34.0
+        ],
+        [
+          173.55,
+          -34.88
+        ]
+      ],
+      "source": "Te Papa, Te Aurere voyage to Rapa Nui 2012: \"Te Aurere and Ngahiraka-Mai-Tawhiti return to Aurere Beach on 18 May 2013.\""
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": -159.73,
+      "lat": -21.24,
+      "date": "22 Oct 1992",
+      "label": "Ngatangiia: Te Aurere comes in a day late",
+      "source": "Te Papa, Te Aurere voyage to Rarotonga 1992",
+      "cite": "te-aurere-rarotonga-1992",
+      "text": "On the way Mau Piailug steered north-west; the support boat, with Hekenukumai Busby aboard, told the waka to turn east to keep to the sail plan, and it ran into a storm. After two storms the crew vowed to follow Mau. They saw land after 23 days and came in a day after the pageant of sixteen canoes that closed the sixth Festival of Pacific Arts.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -151.37,
+      "lat": -16.84,
+      "date": "Mar 1995",
+      "label": "Taputapuātea: the tapu lifted",
+      "source": "Te Papa, Te Aurere voyage to Hawai‘i 1995",
+      "cite": "te-aurere-hawaii-1995",
+      "text": "Taputapuātea was where navigators met from across the Pacific until a fight six hundred years ago, when two Māori tohunga were killed. Busby helped lift the tapu left from it, and Te Aurere led the fleet through the Te Avamoa passage. Terissa Busby and Hiria Rutene sailed as the first women on Te Aurere.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -109.32,
+      "lat": -27.07,
+      "date": "6 Dec 2012",
+      "label": "Anakena, Rapa Nui: the Triangle closed",
+      "source": "Te Papa, Te Aurere voyage to Rapa Nui 2012",
+      "cite": "te-aurere-rapa-nui-2012",
+      "text": "The two waka came into the waters of Ahu Tongariki on 28 November and waited six days for Busby to arrive. On 6 December thousands gathered at Anakena for the welcome, Māori from Aotearoa among them. Waka Tapu was the first voyage of modern times to reach all three corners of the Polynesian Triangle.",
+      "confidence": "attested"
+    }
+  ]
+}
