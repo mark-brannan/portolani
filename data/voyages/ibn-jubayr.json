@@ -6,7 +6,7 @@
     "ibn-jubayr"
   ],
   "when": "1183–1185",
-  "summary": "A secretary to the Almohad governor of Granada who left on 3 February 1183, with a physician of the city, on the pilgrimage to Mecca. A Genoese ship took him from Ceuta past the Balearics, Sardinia, Sicily and Crete to Alexandria; he went on through Saladin's Egypt, crossed the Red Sea, and came home by Baghdad, Mosul, Damascus and the Crusader port of Acre, spending 32 days in the Kingdom of Jerusalem, then by sea to Sicily, which he reached in December 1184, and to al-Andalus in 1185. His journal, the model of the Arabic rihla, describes the Lighthouse of Alexandria, Muslims farming under the Franks, and the Norman kingdom of William II. The way out of Egypt is drawn by the Nile and Aydhab, a port he passed through; the order of the towns on the way home is the usual reading, and his landfall in al-Andalus is not given.",
+  "summary": "A secretary to the Almohad governor of Granada who left on 3 February 1183, with a physician of the city, on the pilgrimage to Mecca. A Genoese ship took him from Ceuta past the Balearics, Sardinia, Sicily and Crete to Alexandria; he went on through Saladin's Egypt, crossed the Red Sea, and came home by Baghdad, Mosul, Damascus and the Crusader port of Acre, spending 32 days in the Kingdom of Jerusalem, then by sea to Sicily, which he reached in December 1184, and to al-Andalus in 1185. His journal, the model of the Arabic rihla, describes the Lighthouse of Alexandria, Muslims farming under the Franks, and the Norman kingdom of William II. The way out of Egypt is drawn by the Nile and Aydhab, a port he passed through; the order of the towns on the way home is the usual reading, and his landfalls in Sicily and al-Andalus are not given: the lines make land at Messina and Almería by the editor's choice.",
   "sources": [
     "ibn-jubayr",
     "aydhab"
@@ -344,12 +344,12 @@
     },
     {
       "from": "Acre",
-      "to": "Messina",
+      "to": "Sicily",
       "dates": "autumn – Dec 1184",
       "mode": "sea",
       "line": "spline",
-      "confidence": "inferred",
-      "source": "Ibn Jubayr (Wikipedia): thirteen days at anchor at Acre 'awaiting a favorable wind', then on a Genoese ship to Sicily, where he was from December 1184; a shipwreck on the way home is not placed",
+      "confidence": "conventional",
+      "source": "Ibn Jubayr (Wikipedia): thirteen days at anchor at Acre 'awaiting a favorable wind', then on a Genoese ship to Sicily, where he was from December 1184; the sources name no port, and the landfall at Messina is the editor's choice; a shipwreck on the way home is not placed",
       "points": [
         [
           35.0,
@@ -391,13 +391,13 @@
       "end": "1184-12"
     },
     {
-      "from": "Messina",
+      "from": "Sicily",
       "to": "Palermo",
       "dates": "Dec 1184 – Jan 1185",
       "mode": "land",
       "line": "spline",
       "confidence": "conventional",
-      "source": "Ibn Jubayr (Wikipedia): in Sicily from December 1184 to January 1185, at Palermo; the way along the island is not given",
+      "source": "Ibn Jubayr (Wikipedia): in Sicily from December 1184 to January 1185, at Palermo; the way along the island is not given, and the line starts at Messina, where the leg before it makes land",
       "points": [
         [
           15.55,
@@ -424,7 +424,7 @@
       "mode": "sea",
       "line": "spline",
       "confidence": "conventional",
-      "source": "Ibn Jubayr (Wikipedia): 'He returned in 1185 by way of Sicily' on a Genoese ship; the landfall in al-Andalus is not given, and the line ends off Almería",
+      "source": "Ibn Jubayr (Wikipedia): 'He returned in 1185 by way of Sicily' on a Genoese ship; the landfall in al-Andalus is not given, and the line ends off Almería, the editor's choice",
       "points": [
         [
           13.4,
@@ -461,13 +461,13 @@
       ]
     },
     {
-      "from": "Almería",
+      "from": "the coast",
       "to": "Granada",
       "dates": "1185",
       "mode": "land",
       "line": "spline",
       "confidence": "conventional",
-      "source": "Ibn Jubayr (Wikipedia): home in 1185; the road from the coast is the usual one",
+      "source": "Ibn Jubayr (Wikipedia): home to Granada in 1185; neither his landing nor the road up from the coast is given, and the line runs from Almería, where the leg before it ends, by the editor's choice",
       "points": [
         [
           -2.46,
