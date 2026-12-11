@@ -8824,5 +8824,243 @@
       "lon": -170,
       "zoom": 2
     }
+  },
+  "al-masudi": {
+    "name": "Al-Masudi",
+    "aka": [
+      "Abu al-Hasan Ali ibn al-Husayn al-Mas'udi"
+    ],
+    "bio": "A historian and geographer of Baghdad, called the Herodotus of the Arabs, who travelled for most of his life: Persia, Armenia and the Caspian, Arabia, Syria and Egypt, the Indus and western India, and East Africa more than once, on the Indian Ocean, the Red Sea, the Mediterranean and the Caspian. His Meadows of Gold, drafted in 947, joins universal history to geography, and is an early source on the Rus, the Khazars and the Byzantines.",
+    "sources": [
+      "al-masudi",
+      "sprenger-meadows-of-gold"
+    ],
+    "born": {
+      "lon": 44.37,
+      "lat": 33.31,
+      "date": "c. 896",
+      "place": "Baghdad",
+      "label": "Al-Masudi born at Baghdad, c. 896",
+      "text": "He was born in Baghdad, a descendant of Abdullah ibn Masud, a companion of the Prophet; the year is approximate.",
+      "source": "Al-Masudi (Wikipedia)",
+      "cite": "al-masudi",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "956",
+      "label": "Al-Masudi dies, 956",
+      "text": "He died in 956, having divided his last years between Syria and Egypt; the place is not recorded.",
+      "source": "Al-Masudi (Wikipedia)",
+      "cite": "al-masudi",
+      "confidence": "attested"
+    },
+    "view": {
+      "lat": 15.0,
+      "lon": 58.0,
+      "zoom": 3
+    }
+  },
+  "ibn-hawqal": {
+    "name": "Ibn Hawqal",
+    "aka": [
+      "Abu al-Qasim Muhammad ibn Hawqal al-Nasibi"
+    ],
+    "bio": "A merchant geographer of Nisibis, raised in Baghdad, who travelled for about thirty years from 943, from the Indus to the Atlantic, and wrote The Face of the Earth (Surat al-Ard) in 977. He met the geographer al-Istakhri on his travels and built his book on al-Istakhri's, adding what he had seen: al-Andalus, Sicily, the Saharan trade of Sijilmasa, the 360 languages of the Caucasus, and a map of Sind.",
+    "sources": [
+      "ibn-hawqal",
+      "ibn-hauqal-de"
+    ],
+    "born": {
+      "lon": 41.21,
+      "lat": 37.07,
+      "place": "Nisibis, Upper Mesopotamia",
+      "label": "Ibn Hawqal born at Nisibis",
+      "text": "Born in Nisibis; the year is not known.",
+      "source": "Ibn Hawqal (Wikipedia)",
+      "cite": "ibn-hawqal",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "after 978",
+      "label": "Ibn Hawqal dies, after 978",
+      "text": "His writings show him alive in AH 368, AD 978; when and where he died is not known.",
+      "source": "Ibn Hawqal (Wikipedia)",
+      "cite": "ibn-hawqal",
+      "confidence": "attested"
+    },
+    "view": {
+      "lat": 34.0,
+      "lon": 10.0,
+      "zoom": 3
+    }
+  },
+  "ibrahim-ibn-yaqub": {
+    "name": "Ibrahim ibn Yaqub",
+    "aka": [
+      "Ibrahim ibn Yaqub al-Israili al-Turtushi",
+      "Avraham ben Yaakov"
+    ],
+    "bio": "A traveller of Tortosa in al-Andalus, of Jewish birth; whether he stayed a Jew or became a Muslim is argued. Probably a merchant, perhaps also an envoy and a spy, he travelled in central Europe for the caliph of Córdoba in the 960s and 970s. His book is lost but survives in extracts in al-Bakri: the first reliable description of Mieszko I's Poland, the first mention of Prague, the Vikings of Hedeby and the Obodrite fortress of Mecklenburg.",
+    "sources": [
+      "ibrahim-ibn-yaqub",
+      "ibrahim-ibn-yaqub-de"
+    ],
+    "view": {
+      "lat": 50.0,
+      "lon": 12.0,
+      "zoom": 4
+    }
+  },
+  "nasir-khusraw": {
+    "name": "Nasir Khusraw",
+    "aka": [
+      "Nasir-i Khusraw",
+      "Naser-e Khosrow"
+    ],
+    "bio": "A Persian poet, philosopher and Ismaili missionary, a financial administrator at Merv under the Seljuks until a dream at about 41 turned him to the pilgrimage. His seven years on the road, 1046 to 1052, are the Safarnama, the Book of Travels. Made a missionary for Khurasan in Fatimid Cairo, he was driven from home by Sunni hostility and spent his last decades at Yamgan in Badakhshan, where the Ismailis of Badakhshan revere him as their founder.",
+    "sources": [
+      "nasir-khusraw",
+      "safarnama",
+      "le-strange-nasir-diary"
+    ],
+    "born": {
+      "lon": 68.18,
+      "lat": 37.41,
+      "date": "1004",
+      "place": "Qubadiyan",
+      "label": "Nasir Khusraw born at Qubadiyan, 1004",
+      "text": "Born in 1004 at Qubadiyan, Qubodiyon in Tajikistan today, in a family of government officials and landowners.",
+      "source": "Nasir Khusraw (Wikipedia)",
+      "cite": "nasir-khusraw",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 70.85,
+      "lat": 36.85,
+      "date": "between 1072 and 1088",
+      "label": "Nasir Khusraw dies at Yamgan",
+      "text": "He died at Yamgan in Badakhshan between 1072 and 1088, and is buried at Hadrat-i Sayyid on the eastern side of the Kokcha valley.",
+      "source": "Nasir Khusraw (Wikipedia)",
+      "cite": "nasir-khusraw",
+      "confidence": "inferred"
+    },
+    "view": {
+      "lat": 32.0,
+      "lon": 45.0,
+      "zoom": 3
+    }
+  },
+  "ibn-jubayr": {
+    "name": "Ibn Jubayr",
+    "aka": [
+      "Ibn Jubair",
+      "Ibn Jobair"
+    ],
+    "bio": "An Arab poet and geographer of al-Andalus, secretary to the Almohad governor of Granada, whose journal of the pilgrimage of 1183–85 is the model of the rihla: Saladin's Egypt, the holy cities, Baghdad, Muslims living under the Crusaders, and Norman Sicily. Later writers copied it, Ibn Battuta's editor among them. He went east twice more, in 1189–91 and 1217, without writing it down.",
+    "sources": [
+      "ibn-jubayr"
+    ],
+    "born": {
+      "lon": -0.38,
+      "lat": 39.47,
+      "date": "1 Sep 1145",
+      "place": "Valencia",
+      "label": "Ibn Jubayr born at Valencia, 1145",
+      "text": "Born on 1 September 1145 in the taifa of Valencia, to an Arab family of the Kinanah tribe; he studied at Xàtiva.",
+      "source": "Ibn Jubayr (Wikipedia)",
+      "cite": "ibn-jubayr",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 29.92,
+      "lat": 31.2,
+      "date": "29 Nov 1217",
+      "label": "Ibn Jubayr dies at Alexandria, 1217",
+      "text": "He died at Alexandria on 29 November 1217, on his third journey east.",
+      "source": "Ibn Jubayr (Wikipedia)",
+      "cite": "ibn-jubayr",
+      "confidence": "attested"
+    },
+    "view": {
+      "lat": 33.0,
+      "lon": 20.0,
+      "zoom": 3
+    }
+  },
+  "sidi-ali-reis": {
+    "name": "Sidi Ali Reis",
+    "aka": [
+      "Seydi Ali Reis",
+      "Katib-i Rumi"
+    ],
+    "bio": "An Ottoman admiral and navigator, born at Galata, who served in every major Mediterranean campaign from Rhodes in 1522 and commanded the left wing at Preveza in 1538. Made admiral of the Indian Ocean fleet in 1552, he lost it to the Portuguese and a storm and came home overland from Gujarat. He wrote the Mirror of Countries about that journey and the Muhit, a book of navigation, astronomy and pilot's directions.",
+    "sources": [
+      "seydi-ali-reis",
+      "vambery-sidi-ali-reis"
+    ],
+    "born": {
+      "lon": 28.97,
+      "lat": 41.025,
+      "date": "1498",
+      "place": "Galata, Constantinople",
+      "label": "Sidi Ali Reis born at Galata, 1498",
+      "text": "Born at Galata, across the Golden Horn from Constantinople, to a family from Sinop; his father and grandfather ran the naval arsenal.",
+      "source": "Seydi Ali Reis (Wikipedia)",
+      "cite": "seydi-ali-reis",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 28.97,
+      "lat": 41.01,
+      "date": "Jan 1563",
+      "label": "Sidi Ali Reis dies at Constantinople, 1563",
+      "text": "He died in Constantinople in January 1563.",
+      "source": "Seydi Ali Reis (Wikipedia)",
+      "cite": "seydi-ali-reis",
+      "confidence": "attested",
+      "doubt": "The preface of the Turkish publisher in Vambéry's translation gives AH 980, 1572, and has him made treasurer of Diyarbakir first."
+    },
+    "view": {
+      "lat": 32.0,
+      "lon": 60.0,
+      "zoom": 3
+    }
+  },
+  "evliya-celebi": {
+    "name": "Evliya Çelebi",
+    "aka": [
+      "Dervish Mehmed Zilli"
+    ],
+    "bio": "An Ottoman courtier, son of the court jeweller, who could recite the Quran by heart and refused any post that would stop him travelling. For over forty years from 1640 he went through the empire and beyond, Crimea, Persia, Austria and Egypt, and wrote the ten volumes of the Seyahatnâme, part reportage and part tall tale, with samples of some thirty Turkic dialects and the only written Ubykh outside linguistics.",
+    "sources": [
+      "evliya-celebi",
+      "evliya-celebi-de",
+      "seyahatname"
+    ],
+    "born": {
+      "lon": 28.97,
+      "lat": 41.01,
+      "date": "25 Mar 1611",
+      "place": "Constantinople",
+      "label": "Evliya Çelebi born at Constantinople, 1611",
+      "text": "Born in Constantinople on 25 March 1611 to a wealthy family from Kütahya; both parents were attached to the Ottoman court.",
+      "source": "Evliya Çelebi (Wikipedia)",
+      "cite": "evliya-celebi",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "1684",
+      "label": "Evliya Çelebi dies, 1684",
+      "text": "He died in 1684; whether in Constantinople or in Cairo, where he spent his last years, is unclear.",
+      "source": "Evliya Çelebi (Wikipedia)",
+      "cite": "evliya-celebi",
+      "confidence": "attested",
+      "doubt": "The Seyahatnâme article gives his dates as 1611–1682."
+    },
+    "view": {
+      "lat": 38.0,
+      "lon": 30.0,
+      "zoom": 3
+    }
   }
 }

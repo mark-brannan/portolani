@@ -1,0 +1,523 @@
+{
+  "id": "ibn-jubayr",
+  "title": "Ibn Jubayr's pilgrimage, Granada to Mecca, Baghdad and Sicily, 1183–85",
+  "short": "Ibn Jubayr",
+  "who": [
+    "ibn-jubayr"
+  ],
+  "when": "1183–1185",
+  "summary": "A secretary to the Almohad governor of Granada who left on 3 February 1183, with a physician of the city, on the pilgrimage to Mecca. A Genoese ship took him from Ceuta past the Balearics, Sardinia, Sicily and Crete to Alexandria; he went on through Saladin's Egypt, crossed the Red Sea, and came home by Baghdad, Mosul, Damascus and the Crusader port of Acre, spending 32 days in the Kingdom of Jerusalem, then by sea to Sicily, which he reached in December 1184, and to al-Andalus in 1185. His journal, the model of the Arabic rihla, describes the Lighthouse of Alexandria, Muslims farming under the Franks, and the Norman kingdom of William II. The way out of Egypt is drawn by the Nile and Aydhab, a port he passed through; the order of the towns on the way home is the usual reading, and his landfall in al-Andalus is not given.",
+  "sources": [
+    "ibn-jubayr",
+    "aydhab"
+  ],
+  "legs": [
+    {
+      "from": "Granada",
+      "to": "Ceuta",
+      "dates": "Feb 1183",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Ibn Jubayr (Wikipedia): he left Granada on 3 February 1183 and crossed the Strait of Gibraltar to Ceuta; the road to the strait is not given",
+      "points": [
+        [
+          -3.6,
+          37.18
+        ],
+        [
+          -4.4,
+          36.9
+        ],
+        [
+          -5.1,
+          36.4
+        ],
+        [
+          -5.6,
+          36.02
+        ],
+        [
+          -5.32,
+          35.89
+        ]
+      ],
+      "start": "1183-02-03"
+    },
+    {
+      "from": "Ceuta",
+      "to": "Alexandria",
+      "dates": "24 Feb – 26 Mar 1183",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Ibn Jubayr (Wikipedia): on a Genoese ship from 24 February, past the Balearic Islands to the west coast of Sardinia, a storm between Sardinia and Sicily, then past Sicily and Crete and south to the African coast, at Alexandria on 26 March",
+      "points": [
+        [
+          -5.25,
+          35.97
+        ],
+        [
+          -3.0,
+          36.3
+        ],
+        [
+          0.8,
+          38.2
+        ],
+        [
+          3.0,
+          38.95
+        ],
+        [
+          6.5,
+          39.2
+        ],
+        [
+          8.0,
+          39.4
+        ],
+        [
+          8.25,
+          38.75
+        ],
+        [
+          9.4,
+          38.6
+        ],
+        [
+          11.0,
+          38.2
+        ],
+        [
+          11.6,
+          37.2
+        ],
+        [
+          13.0,
+          36.4
+        ],
+        [
+          16.0,
+          36.0
+        ],
+        [
+          21.0,
+          35.0
+        ],
+        [
+          24.5,
+          34.6
+        ],
+        [
+          26.5,
+          33.0
+        ],
+        [
+          28.5,
+          31.7
+        ],
+        [
+          29.85,
+          31.25
+        ]
+      ],
+      "start": "1183-02-24",
+      "end": "1183-03-26"
+    },
+    {
+      "from": "Alexandria",
+      "to": "Cairo",
+      "dates": "Apr 1183",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Ibn Jubayr (Wikipedia): 'After a stay of eight days, he set off to Cairo. He reached Cairo three days later.'",
+      "points": [
+        [
+          29.92,
+          31.2
+        ],
+        [
+          30.5,
+          30.8
+        ],
+        [
+          31.0,
+          30.4
+        ],
+        [
+          31.24,
+          30.04
+        ]
+      ]
+    },
+    {
+      "from": "Cairo",
+      "to": "Aydhab",
+      "dates": "1183",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "ʿAydhab (Wikipedia): 'caravans connected it to Aswan and other cities on the Nile. The travellers ibn Jubayr and ibn Battuta both passed through the town'; the line goes up the Nile and across the desert",
+      "points": [
+        [
+          31.24,
+          30.04
+        ],
+        [
+          31.1,
+          28.6
+        ],
+        [
+          31.2,
+          27.2
+        ],
+        [
+          32.3,
+          26.2
+        ],
+        [
+          32.76,
+          25.9
+        ],
+        [
+          34.4,
+          24.2
+        ],
+        [
+          36.45,
+          22.33
+        ]
+      ]
+    },
+    {
+      "from": "Aydhab",
+      "to": "Jeddah",
+      "dates": "1183",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "ʿAydhab (Wikipedia): 'ʿAydhab was close to Jiddah and linked by a regular ferry'",
+      "points": [
+        [
+          36.55,
+          22.3
+        ],
+        [
+          37.8,
+          21.9
+        ],
+        [
+          39.12,
+          21.5
+        ]
+      ]
+    },
+    {
+      "from": "Jeddah",
+      "to": "Mecca",
+      "dates": "1183",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Ibn Jubayr (Wikipedia): he made the pilgrimage to Mecca from 1183 to 1185; the last stage from the port is the usual road",
+      "points": [
+        [
+          39.17,
+          21.49
+        ],
+        [
+          39.5,
+          21.45
+        ],
+        [
+          39.83,
+          21.42
+        ]
+      ]
+    },
+    {
+      "from": "Mecca",
+      "to": "Baghdad",
+      "dates": "1184",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Ibn Jubayr (Wikipedia): 'Ibn Jubayr also travelled to Medina, Mecca, Damascus, Mosul, Acre, and Baghdad'; the order and the desert road are the usual reading",
+      "points": [
+        [
+          39.83,
+          21.42
+        ],
+        [
+          39.61,
+          24.47
+        ],
+        [
+          41.5,
+          27.0
+        ],
+        [
+          43.4,
+          29.8
+        ],
+        [
+          44.4,
+          32.03
+        ],
+        [
+          44.37,
+          33.31
+        ]
+      ]
+    },
+    {
+      "from": "Baghdad",
+      "to": "Damascus",
+      "dates": "1184",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Ibn Jubayr (Wikipedia): Mosul and Damascus are on his road; the way between them is the usual reading",
+      "points": [
+        [
+          44.37,
+          33.31
+        ],
+        [
+          43.7,
+          34.6
+        ],
+        [
+          43.13,
+          36.34
+        ],
+        [
+          41.2,
+          36.9
+        ],
+        [
+          38.5,
+          36.4
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          36.75,
+          35.13
+        ],
+        [
+          36.29,
+          33.51
+        ]
+      ]
+    },
+    {
+      "from": "Damascus",
+      "to": "Acre",
+      "dates": "1184",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Ibn Jubayr (Wikipedia): through Tibnin into the Kingdom of Jerusalem, 'Our way lay through continuous farms and ordered settlements, whose inhabitants were all Muslims', to Acre",
+      "points": [
+        [
+          36.29,
+          33.51
+        ],
+        [
+          35.8,
+          33.35
+        ],
+        [
+          35.41,
+          33.2
+        ],
+        [
+          35.07,
+          32.93
+        ]
+      ]
+    },
+    {
+      "from": "Acre",
+      "to": "Messina",
+      "dates": "autumn – Dec 1184",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Ibn Jubayr (Wikipedia): thirteen days at anchor at Acre 'awaiting a favorable wind', then on a Genoese ship to Sicily, where he was from December 1184; a shipwreck on the way home is not placed",
+      "points": [
+        [
+          35.0,
+          32.95
+        ],
+        [
+          33.5,
+          33.6
+        ],
+        [
+          31.5,
+          34.2
+        ],
+        [
+          28.0,
+          34.6
+        ],
+        [
+          24.0,
+          34.5
+        ],
+        [
+          20.0,
+          36.0
+        ],
+        [
+          16.6,
+          37.5
+        ],
+        [
+          15.65,
+          38.0
+        ],
+        [
+          15.62,
+          38.2
+        ]
+      ],
+      "end": "1184-12"
+    },
+    {
+      "from": "Messina",
+      "to": "Palermo",
+      "dates": "Dec 1184 – Jan 1185",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Ibn Jubayr (Wikipedia): in Sicily from December 1184 to January 1185, at Palermo; the way along the island is not given",
+      "points": [
+        [
+          15.55,
+          38.19
+        ],
+        [
+          14.9,
+          38.05
+        ],
+        [
+          14.0,
+          38.02
+        ],
+        [
+          13.36,
+          38.12
+        ]
+      ]
+    },
+    {
+      "from": "Palermo",
+      "to": "al-Andalus",
+      "dates": "1185",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Ibn Jubayr (Wikipedia): 'He returned in 1185 by way of Sicily' on a Genoese ship; the landfall in al-Andalus is not given, and the line ends off Almería",
+      "points": [
+        [
+          13.4,
+          38.17
+        ],
+        [
+          12.6,
+          38.3
+        ],
+        [
+          11.5,
+          38.1
+        ],
+        [
+          8.0,
+          37.8
+        ],
+        [
+          3.0,
+          37.4
+        ],
+        [
+          -1.0,
+          36.9
+        ],
+        [
+          -2.1,
+          36.6
+        ],
+        [
+          -2.47,
+          36.8
+        ]
+      ]
+    },
+    {
+      "from": "Almería",
+      "to": "Granada",
+      "dates": "1185",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Ibn Jubayr (Wikipedia): home in 1185; the road from the coast is the usual one",
+      "points": [
+        [
+          -2.46,
+          36.84
+        ],
+        [
+          -3.0,
+          37.0
+        ],
+        [
+          -3.6,
+          37.18
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 29.92,
+      "lat": 31.2,
+      "date": "26 Mar 1183",
+      "label": "The Lighthouse of Alexandria, 1183",
+      "source": "Ibn Jubayr (Wikipedia)",
+      "cite": "ibn-jubayr",
+      "text": "He saw the Lighthouse still standing: 'It can be seen for more than seventy miles and is of great antiquity ... Description of it falls short, the eyes fail to comprehend it.' The customs men angered him by taking alms-tax from every pilgrim.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 35.07,
+      "lat": 32.93,
+      "date": "1184",
+      "label": "Thirteen days at Acre, 1184",
+      "source": "Ibn Jubayr (Wikipedia)",
+      "cite": "ibn-jubayr",
+      "text": "He spent 32 days in the Kingdom of Jerusalem, thirteen at anchor at Acre. Muslim farmers there, he wrote, paid half their crops and a poll-tax to the Franks and were otherwise left alone, and their hearts were 'seduced' by a justice they did not have under Muslim landlords.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 13.36,
+      "lat": 38.12,
+      "date": "Dec 1184 – Jan 1185",
+      "label": "In Norman Palermo, 1184–85",
+      "source": "Ibn Jubayr (Wikipedia)",
+      "cite": "ibn-jubayr",
+      "text": "He passed Stromboli's fire at night and described Palermo, 'built in the Cordova style', where the Christian women went veiled like Muslim women, and the Muslims of William II's kingdom losing their faith.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}
