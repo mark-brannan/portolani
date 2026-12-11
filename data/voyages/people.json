@@ -6547,6 +6547,20 @@
       "wp-paleo-eskimo"
     ]
   },
+  "swahili-merchants": {
+    "view": { "lat": -5.0, "lon": 40.0, "zoom": 3 },
+    "name": "The Swahili merchants",
+    "aka": ["Waungwana"],
+    "group": true,
+    "bio": "The townspeople of the East African coast, from southern Somalia to Mozambique, descended from Bantu-speaking farmers and fishers and mixed over centuries with Persian, Arab and Indian traders. Middlemen between the interior and the Indian Ocean, they sent out gold, ivory and timber for cloth, beads and porcelain; their Bantu language, full of Arabic words, became East Africa's lingua franca. No merchant of theirs is named in this record.",
+    "sources": ["wp-swahili-people", "wp-swahili-coast"]
+  },
+  "ali-ibn-al-hassan-shirazi": {
+    "view": { "lat": -8.96, "lon": 39.52, "zoom": 6 },
+    "name": "Ali ibn al-Hassan Shirazi",
+    "bio": "The founder of Kilwa in the legend the Kilwa Chronicle tells: one of seven sons of a ruler of Shiraz by an Abyssinian slave, driven from his inheritance by his brothers, who sailed from Hormuz to Mogadishu and on down the coast to buy the island of Kilwa. He is known only from that legend, the head of the coast's Shirazi origin story.",
+    "sources": ["wp-kilwa-sultanate"]
+  },
   "egeria": {
     "name": "Egeria",
     "aka": [
