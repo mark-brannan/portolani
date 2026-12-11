@@ -792,3 +792,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t190349z
 - Leg dates between two dated points are written as the bracketing span (after 1318, 1537-39, 1546-47) rather than a guessed year Undo: edit the leg dates ([#458](https://github.com/mark-brannan/portolani/pull/458))
+
+### 20261211t193537z
+- hokulea-crews group record stands in who for malama-honua and kealaikahiki-2022, whose people are living te-aurere is one record for the 1992, 1995 and 2012-13 voyages legs ending at an unnamed port are drawn to a likely harbour and graded conventional ([#460](https://github.com/mark-brannan/portolani/pull/460))
