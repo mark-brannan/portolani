@@ -1,0 +1,901 @@
+{
+  "id": "malama-honua",
+  "title": "Hōkūleʻa’s Mālama Honua voyage round the world, 2014–17",
+  "short": "Mālama Honua",
+  "who": [
+    "hokulea-crews"
+  ],
+  "when": "2014–2017",
+  "summary": "On 18 May 2014 Hōkūleʻa and its sister canoe Hikianalia sailed from Oʻahu on Mālama Honua, a three-year circumnavigation of the earth, and Hōkūleʻa came home to Magic Island, Oʻahu, on 17 June 2017: 47,000 nautical miles, with stops at 85 ports in 26 countries. The line goes through the places the leg list names, month by month, across the South Pacific, by the Great Barrier Reef, Bali and Mauritius to South Africa, St Helena, the Caribbean and the east coast of North America, and home through the Panama Canal by the Galápagos, Rapa Nui and Tahiti. The ports of the Samoan and Aotearoa stays, South Africa and Brazil are not named, nor the Great Lakes journey of 2016, which is not drawn.",
+  "sources": [
+    "hokulea"
+  ],
+  "legs": [
+    {
+      "from": "Oʻahu",
+      "to": "Tahiti",
+      "dates": "May – Jun 2014",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -157.86,
+          21.27
+        ],
+        [
+          -156.0,
+          15.0
+        ],
+        [
+          -153.0,
+          5.0
+        ],
+        [
+          -150.5,
+          -6.0
+        ],
+        [
+          -149.6,
+          -15.0
+        ],
+        [
+          -149.6,
+          -17.47
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): \"On 18 May 2014 Hōkūle‘a and its sister vessel, Hikianalia, embarked from Oahu\"; the leg list: \"Hawaiʻi – Tahiti\". The month of arrival is not given"
+    },
+    {
+      "from": "Tahiti",
+      "to": "Apia, Samoa",
+      "dates": "2014",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -149.6,
+          -17.47
+        ],
+        [
+          -155.0,
+          -16.5
+        ],
+        [
+          -163.0,
+          -15.0
+        ],
+        [
+          -169.0,
+          -14.0
+        ],
+        [
+          -171.76,
+          -13.8
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"Tahiti – Samoa\"; \"Apia and Phoenix Islands\". The Phoenix Islands are not drawn"
+    },
+    {
+      "from": "Apia",
+      "to": "Tutuila",
+      "dates": "2014",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -171.76,
+          -13.8
+        ],
+        [
+          -171.0,
+          -14.1
+        ],
+        [
+          -170.68,
+          -14.36
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"Tutuila to Aotearoa\""
+    },
+    {
+      "from": "Tutuila",
+      "to": "Aotearoa",
+      "dates": "to Apr 2015",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -170.68,
+          -14.36
+        ],
+        [
+          -174.0,
+          -20.0
+        ],
+        [
+          -178.0,
+          -27.0
+        ],
+        [
+          177.0,
+          -32.0
+        ],
+        [
+          174.4,
+          -35.1
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"Tutuila to Aotearoa\"; \"Aotearoa I\"; \"Polynesia, May 2014 – April 2015\". No port is named; the line ends off the Bay of Islands"
+    },
+    {
+      "from": "Aotearoa",
+      "to": "Sydney",
+      "dates": "May 2015",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          174.4,
+          -35.1
+        ],
+        [
+          172.6,
+          -34.2
+        ],
+        [
+          165.0,
+          -34.0
+        ],
+        [
+          156.0,
+          -34.0
+        ],
+        [
+          151.3,
+          -33.84
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"[Australia and] Indian Ocean, May 2015 – December 2016\"; \"Including Sydney\""
+    },
+    {
+      "from": "Sydney",
+      "to": "the Great Barrier Reef",
+      "dates": "Jul 2015",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          151.3,
+          -33.84
+        ],
+        [
+          152.2,
+          -33.5
+        ],
+        [
+          153.4,
+          -31.5
+        ],
+        [
+          154.0,
+          -28.5
+        ],
+        [
+          154.0,
+          -26.0
+        ],
+        [
+          152.5,
+          -21.5
+        ],
+        [
+          148.8,
+          -18.0
+        ],
+        [
+          146.4,
+          -16.5
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"July 2015: Great Barrier Reef\". No place on the reef is named"
+    },
+    {
+      "from": "the Great Barrier Reef",
+      "to": "Bali",
+      "dates": "Aug 2015",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          146.4,
+          -16.5
+        ],
+        [
+          145.9,
+          -14.0
+        ],
+        [
+          144.3,
+          -12.0
+        ],
+        [
+          143.0,
+          -10.9
+        ],
+        [
+          142.3,
+          -10.62
+        ],
+        [
+          141.5,
+          -10.35
+        ],
+        [
+          139.0,
+          -10.0
+        ],
+        [
+          134.0,
+          -10.0
+        ],
+        [
+          128.0,
+          -11.0
+        ],
+        [
+          123.0,
+          -11.4
+        ],
+        [
+          120.5,
+          -10.8
+        ],
+        [
+          117.5,
+          -9.6
+        ],
+        [
+          116.0,
+          -9.0
+        ],
+        [
+          115.3,
+          -8.9
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"August 2015: Bali\". The way through Torres Strait is drawn by hand"
+    },
+    {
+      "from": "Bali",
+      "to": "Mauritius",
+      "dates": "Sep 2015",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          115.3,
+          -8.9
+        ],
+        [
+          110.0,
+          -11.0
+        ],
+        [
+          95.0,
+          -14.5
+        ],
+        [
+          80.0,
+          -17.5
+        ],
+        [
+          65.0,
+          -19.5
+        ],
+        [
+          58.0,
+          -19.7
+        ],
+        [
+          57.45,
+          -19.95
+        ],
+        [
+          57.45,
+          -20.12
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"September 2015: Mauritius\". The port is not named; the line ends off Port Louis"
+    },
+    {
+      "from": "Mauritius",
+      "to": "South Africa",
+      "dates": "Nov 2015",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          57.45,
+          -20.12
+        ],
+        [
+          52.0,
+          -25.0
+        ],
+        [
+          45.0,
+          -28.5
+        ],
+        [
+          37.0,
+          -31.5
+        ],
+        [
+          30.0,
+          -33.5
+        ],
+        [
+          24.0,
+          -35.0
+        ],
+        [
+          20.0,
+          -35.3
+        ],
+        [
+          18.3,
+          -34.4
+        ],
+        [
+          18.4,
+          -33.85
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"November 2015: South Africa\". The port is not named; the line ends at Cape Town"
+    },
+    {
+      "from": "South Africa",
+      "to": "St Helena",
+      "dates": "Jan 2016",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          18.4,
+          -33.85
+        ],
+        [
+          15.0,
+          -30.0
+        ],
+        [
+          5.0,
+          -22.0
+        ],
+        [
+          -5.73,
+          -15.88
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"January 2016 St. Helena, en route to Brazil\""
+    },
+    {
+      "from": "St Helena",
+      "to": "US Virgin Islands",
+      "dates": "Jan – Mar 2016",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -5.73,
+          -15.88
+        ],
+        [
+          -20.0,
+          -10.0
+        ],
+        [
+          -33.0,
+          -5.0
+        ],
+        [
+          -40.0,
+          1.0
+        ],
+        [
+          -50.0,
+          8.0
+        ],
+        [
+          -57.0,
+          14.5
+        ],
+        [
+          -61.5,
+          18.3
+        ],
+        [
+          -63.6,
+          18.3
+        ],
+        [
+          -64.6,
+          18.2
+        ],
+        [
+          -64.93,
+          18.3
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"January 2016 St. Helena, en route to Brazil\"; \"March 2016 US Virgin Islands in the Caribbean\". The Brazilian port is not named and is not drawn; the line passes off the coast"
+    },
+    {
+      "from": "US Virgin Islands",
+      "to": "Havana",
+      "dates": "Mar 2016",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -64.93,
+          18.3
+        ],
+        [
+          -66.5,
+          18.75
+        ],
+        [
+          -68.5,
+          19.6
+        ],
+        [
+          -70.0,
+          20.0
+        ],
+        [
+          -71.5,
+          20.3
+        ],
+        [
+          -73.7,
+          20.6
+        ],
+        [
+          -75.5,
+          21.7
+        ],
+        [
+          -77.5,
+          22.7
+        ],
+        [
+          -79.8,
+          23.5
+        ],
+        [
+          -82.36,
+          23.18
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"March 2016 Havana, Cuba\". The way between is drawn by hand"
+    },
+    {
+      "from": "Havana",
+      "to": "Cape Canaveral",
+      "dates": "Apr 2016",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -82.36,
+          23.18
+        ],
+        [
+          -80.5,
+          24.1
+        ],
+        [
+          -79.8,
+          25.5
+        ],
+        [
+          -79.9,
+          27.0
+        ],
+        [
+          -80.4,
+          28.4
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"April 2016 interior waterways of Florida\"; \"April 2016 NASA Kennedy Space Center\". The Florida waterways are not drawn"
+    },
+    {
+      "from": "Cape Canaveral",
+      "to": "New York",
+      "dates": "May – Jun 2016",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -80.4,
+          28.4
+        ],
+        [
+          -79.5,
+          31.0
+        ],
+        [
+          -76.5,
+          34.0
+        ],
+        [
+          -75.2,
+          35.5
+        ],
+        [
+          -74.8,
+          37.5
+        ],
+        [
+          -74.0,
+          39.0
+        ],
+        [
+          -73.7,
+          40.2
+        ],
+        [
+          -73.9,
+          40.45
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"May 2016 Washington, D.C.\"; \"June 2016 New York City\". The way up the Chesapeake to Washington is not drawn"
+    },
+    {
+      "from": "New York",
+      "to": "Nova Scotia",
+      "dates": "Jun – Aug 2016",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -73.9,
+          40.45
+        ],
+        [
+          -73.0,
+          40.4
+        ],
+        [
+          -71.5,
+          40.85
+        ],
+        [
+          -70.0,
+          40.95
+        ],
+        [
+          -69.5,
+          41.3
+        ],
+        [
+          -69.6,
+          42.0
+        ],
+        [
+          -69.8,
+          43.0
+        ],
+        [
+          -68.3,
+          44.0
+        ],
+        [
+          -67.0,
+          44.3
+        ],
+        [
+          -66.4,
+          44.6
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"June 2016 Rhode Island, Connecticut, Massachusetts, New Hampshire and Maine\"; \"July 2016 Mystic Seaport\"; \"July 2016 Martha's Vineyard\"; \"July 2016 Mt. Desert Island, Maine\"; \"August 2016 Nova Scotia and the Bay of Fundy\". The stops in New England are not drawn one by one"
+    },
+    {
+      "from": "Nova Scotia",
+      "to": "Miami",
+      "dates": "Oct – Dec 2016",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -66.4,
+          44.6
+        ],
+        [
+          -66.8,
+          43.8
+        ],
+        [
+          -67.5,
+          42.5
+        ],
+        [
+          -69.0,
+          41.0
+        ],
+        [
+          -73.0,
+          38.5
+        ],
+        [
+          -75.4,
+          36.9
+        ],
+        [
+          -75.3,
+          35.0
+        ],
+        [
+          -77.5,
+          32.5
+        ],
+        [
+          -79.7,
+          29.5
+        ],
+        [
+          -79.8,
+          27.0
+        ],
+        [
+          -80.05,
+          25.77
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"October 2016 Virginia (dry docked for maintenance, and on display)\"; \"December 2016 Miami\""
+    },
+    {
+      "from": "Miami",
+      "to": "Colón",
+      "dates": "Dec 2016 – Jan 2017",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -80.05,
+          25.77
+        ],
+        [
+          -80.5,
+          24.3
+        ],
+        [
+          -83.0,
+          23.5
+        ],
+        [
+          -85.3,
+          21.7
+        ],
+        [
+          -84.5,
+          18.5
+        ],
+        [
+          -82.0,
+          14.0
+        ],
+        [
+          -80.5,
+          11.0
+        ],
+        [
+          -79.92,
+          9.42
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"December 2016 towards the Panama Canal\"; \"January 2017 'reached Panama this week'\". The way is drawn by hand"
+    },
+    {
+      "from": "Colón",
+      "to": "Balboa",
+      "dates": "Jan 2017",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -79.92,
+          9.36
+        ],
+        [
+          -79.75,
+          9.2
+        ],
+        [
+          -79.6,
+          9.0
+        ],
+        [
+          -79.55,
+          8.95
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"January 2017 Back in the Pacific after two-day transit through the Panama Canal\""
+    },
+    {
+      "from": "Balboa",
+      "to": "the Galápagos",
+      "dates": "Feb 2017",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -79.5,
+          8.85
+        ],
+        [
+          -79.5,
+          7.0
+        ],
+        [
+          -83.0,
+          3.0
+        ],
+        [
+          -88.0,
+          0.0
+        ],
+        [
+          -90.3,
+          -0.79
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"February 2017 Galapagos\". No harbour is named; the line ends off Santa Cruz"
+    },
+    {
+      "from": "the Galápagos",
+      "to": "Rapa Nui",
+      "dates": "Mar 2017",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -90.3,
+          -0.79
+        ],
+        [
+          -95.0,
+          -8.0
+        ],
+        [
+          -102.0,
+          -18.0
+        ],
+        [
+          -107.0,
+          -24.5
+        ],
+        [
+          -109.45,
+          -27.12
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"March 2017 Rapa Nui\""
+    },
+    {
+      "from": "Rapa Nui",
+      "to": "Tahiti",
+      "dates": "Apr 2017",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -109.45,
+          -27.12
+        ],
+        [
+          -120.0,
+          -24.5
+        ],
+        [
+          -132.0,
+          -21.0
+        ],
+        [
+          -143.0,
+          -18.5
+        ],
+        [
+          -149.0,
+          -17.4
+        ],
+        [
+          -149.6,
+          -17.47
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"April 2017 Tahiti\""
+    },
+    {
+      "from": "Tahiti",
+      "to": "Magic Island, Oʻahu",
+      "dates": "Apr – 17 Jun 2017",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -149.6,
+          -17.47
+        ],
+        [
+          -150.5,
+          -8.0
+        ],
+        [
+          -153.0,
+          3.0
+        ],
+        [
+          -156.0,
+          14.0
+        ],
+        [
+          -157.6,
+          20.0
+        ],
+        [
+          -157.85,
+          21.27
+        ]
+      ],
+      "source": "Hōkūleʻa (Wikipedia): the Malama Honua legs: \"June 2017 Hawai‘i: Homecoming\"; \"Homecoming, Magic Island, Oʻahu, 17 June 2017.\""
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": -157.85,
+      "lat": 21.28,
+      "date": "17 Jun 2017",
+      "label": "Magic Island: Mālama Honua comes home",
+      "source": "Wikipedia, Hōkūleʻa",
+      "cite": "hokulea",
+      "text": "Hōkūleʻa returned to port in Hawaiʻi after three years, 47,000 nautical miles and stops at 85 ports in 26 countries.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -79.7,
+      "lat": 9.1,
+      "date": "Jan 2017",
+      "label": "Panama: back in the Pacific",
+      "source": "Wikipedia, Hōkūleʻa",
+      "cite": "hokulea",
+      "text": "After a two-day transit of the Panama Canal the canoe was back in the Pacific, on the last of the voyage’s legs, the Pacific Return of January to June 2017.",
+      "confidence": "attested"
+    }
+  ]
+}
