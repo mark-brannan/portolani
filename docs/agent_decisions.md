@@ -804,3 +804,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t202627z
 - River, canal and lake travel (Mekong, Tonle Sap, Grand Canal) is drawn as land legs with a note, as hasekura-embassy does through the Philippine islands Undo: drop the land mode and the notes; route by sea where a coast allows ([#461](https://github.com/mark-brannan/portolani/pull/461))
+
+### 20261211t202641z
+- Golden Bay from the Ngati Tumatakokiri side is a second tasman event on the shore; the existing ship-side event is unchanged Undo: edit the existing Golden Bay event instead ([#461](https://github.com/mark-brannan/portolani/pull/461))
