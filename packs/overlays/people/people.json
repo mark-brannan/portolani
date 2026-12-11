@@ -1169,6 +1169,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:William_John_Wills.jpg",
       "sha1": "994e63ae1bf736c78398778b1e80b8306a6df908"
     },
+    "Amundsen_in_fur_skins.jpg": {
+      "src": "people/amundsen-in-fur-skins.jpg",
+      "width": 476,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Amundsen_in_fur_skins.jpg",
+      "sha1": "10e03dd35377a6ba184a62f2a4e365c1864f0051"
+    },
     "Olav_Bjaaland.jpeg": {
       "src": "people/olav-bjaaland.jpg",
       "width": 472,
@@ -1176,12 +1183,40 @@
       "page": "https://commons.wikimedia.org/wiki/File:Olav_Bjaaland.jpeg",
       "sha1": "d96ca059fb5ba4869813d63e31c16505771d682b"
     },
+    "Hanshelm.jpg": {
+      "src": "people/hanshelm.jpg",
+      "width": 104,
+      "height": 139,
+      "page": "https://commons.wikimedia.org/wiki/File:Hanshelm.jpg",
+      "sha1": "ba6c97f9eacf6aa09c623c4f98948f9a775046d3"
+    },
     "SverreHassel.jpg": {
       "src": "people/sverrehassel.jpg",
       "width": 368,
       "height": 480,
       "page": "https://commons.wikimedia.org/wiki/File:SverreHassel.jpg",
       "sha1": "7f6af5c4ce6b104c5798a230cdadf1542aed261e"
+    },
+    "Oscar_Wisting.jpg": {
+      "src": "people/oscar-wisting.jpg",
+      "width": 444,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Oscar_Wisting.jpg",
+      "sha1": "52422edd5b90882c8a4c5bd70b94d4c475243107"
+    },
+    "NainSingh.gif": {
+      "src": "people/nainsingh.jpg",
+      "width": 236,
+      "height": 306,
+      "page": "https://commons.wikimedia.org/wiki/File:NainSingh.gif",
+      "sha1": "db9fc079b6c0398f36de51303c0c2ab6239358f7"
+    },
+    "Pedro_Fernández_de_Quirós.JPG": {
+      "src": "people/pedro-fernandez-de-quiros.jpg",
+      "width": 589,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Pedro_Fern%C3%A1ndez_de_Quir%C3%B3s.JPG",
+      "sha1": "f1ef9b70dd8cc21be94f3dbe675d0cfcf353cc95"
     },
     "Abel_Tasman_Navigateur_en_Australie_(cropped).jpg": {
       "src": "people/abel-tasman-navigateur-en-australie-cropped.jpg",
@@ -1246,6 +1281,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:IWAKURA_Tomomi.jpg",
       "sha1": "efa86476f753e0480b933fa3bedaf2c39f243ef6"
     },
+    "Kume_Kunitake.jpg": {
+      "src": "people/kume-kunitake.jpg",
+      "width": 300,
+      "height": 353,
+      "page": "https://commons.wikimedia.org/wiki/File:Kume_Kunitake.jpg",
+      "sha1": "0cef8a535206514289beb02f9ec4d41d4278f137"
+    },
     "Tsuda_Umeko_Portrait_c1900.png": {
       "src": "people/tsuda-umeko-portrait-c1900.jpg",
       "width": 397,
@@ -1274,6 +1316,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Guy_(Pere)_Tachard_Portrait.png",
       "sha1": "f2c978bef369ee9dd6a33d1306c20102ec622387"
     },
+    "Diogo_Cão.jpg": {
+      "src": "people/diogo-cao.jpg",
+      "width": 150,
+      "height": 220,
+      "page": "https://commons.wikimedia.org/wiki/File:Diogo_C%C3%A3o.jpg",
+      "sha1": "ff39f6a6ebf1a93445156eba6af35af8b8a14525"
+    },
     "Pero_da_Covilhã_-_Padrão_dos_Descobrimentos.png": {
       "src": "people/pero-da-covilha-padrao-dos-descobrimentos.jpg",
       "width": 416,
@@ -1294,6 +1343,13 @@
       "height": 475,
       "page": "https://commons.wikimedia.org/wiki/File:Emanuele_Ne_Vunda_Sala_dei_Corazzieri_Palazzo_Ducale.jpg",
       "sha1": "5afb50679062045c405638d18d7c3fb17d909800"
+    },
+    "Mungo_Park_portrait.jpg": {
+      "src": "people/mungo-park-portrait.jpg",
+      "width": 631,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Mungo_Park_portrait.jpg",
+      "sha1": "df3101c422f719db791921ca1b3c4d67a9b36685"
     },
     "Hugh_Clapperton_-_gravé_par_Ambroise_Tardieu_-_btv1b105015438.jpg": {
       "src": "people/hugh-clapperton-grave-par-ambroise-tardieu-btv1b105015438.jpg",
@@ -1329,6 +1385,13 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:David_Livingstone_by_Thomas_Annan.jpg",
       "sha1": "d44e4b00666d30faefae38e8c57ce3c692ed40fc"
+    },
+    "Sidi_Mubarak_Bombay._Across_Africa_(1877).jpg": {
+      "src": "people/sidi-mubarak-bombay-across-africa-1877.jpg",
+      "width": 598,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Sidi_Mubarak_Bombay._Across_Africa_(1877).jpg",
+      "sha1": "597f1db82434a6ca56074581dbca8de113838eb9"
     },
     "Richard_Francis_Burton_by_Rischgitz,_1864.jpg": {
       "src": "people/richard-francis-burton-by-rischgitz-1864.jpg",
@@ -1575,6 +1638,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Pedro_%C3%81lvares_Cabral_-_steel_engraving_by_American_Bank_Note_Company.jpg",
       "sha1": "b439175e7b1d461306cf164e970374d487e3b931"
     },
+    "AlonsoDeOjeda.jpg": {
+      "src": "people/alonsodeojeda.jpg",
+      "width": 241,
+      "height": 354,
+      "page": "https://commons.wikimedia.org/wiki/File:AlonsoDeOjeda.jpg",
+      "sha1": "49756652ab166d26d7d0e7073c6d8d814b8aa597"
+    },
     "Americ,_Vespuce,_(BM_1879,1213.270).jpg": {
       "src": "people/americ-vespuce-bm-1879-1213-270.jpg",
       "width": 386,
@@ -1596,6 +1666,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Sebastiano_del_Piombo_Portrait_of_a_Humanist.jpg",
       "sha1": "c8fab6a7fe651ffb5c6e02fff692ed59cf1a317c"
     },
+    "Pedro_Paez_(1564-1622).jpg": {
+      "src": "people/pedro-paez-1564-1622.jpg",
+      "width": 442,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Pedro_Paez_(1564-1622).jpg",
+      "sha1": "96a883804000198539e5061f3a49af25581c3b91"
+    },
     "JamesBruce.jpg": {
       "src": "people/jamesbruce.jpg",
       "width": 585,
@@ -1609,6 +1686,13 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Bildnis_Johann_Ludwig_Burckhardt_HMB_1947-221.jpg",
       "sha1": "7bbb5648b8768230f56e2a0b533c8c969b628cdc"
+    },
+    "James_Augustus_Grant._Cropped_engraving_by_S._Hollyer._Wellcome_V0002369.jpg": {
+      "src": "people/james-augustus-grant-cropped-engraving-by-s-hollyer-wellcome-v0002369.jpg",
+      "width": 463,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:James_Augustus_Grant._Cropped_engraving_by_S._Hollyer._Wellcome_V0002369.jpg",
+      "sha1": "cafbeb57a53cd1d8045bb39911fa2af5de38cd3f"
     },
     "Samuel_White_Baker.jpg": {
       "src": "people/samuel-white-baker.jpg",
@@ -1631,12 +1715,33 @@
       "page": "https://commons.wikimedia.org/wiki/File:Portrait_de_Dorugu_%C3%A0_Berlin_en_1856.jpg",
       "sha1": "b452e128143c78f05b478c551e3cbc70a52cccbd"
     },
+    "Abbegga.png": {
+      "src": "people/abbegga.jpg",
+      "width": 342,
+      "height": 451,
+      "page": "https://commons.wikimedia.org/wiki/File:Abbegga.png",
+      "sha1": "6c0758f4ae241bf8cf4de04d64f775629aef9e3c"
+    },
+    "Jacob_Wainwright.jpg": {
+      "src": "people/jacob-wainwright.jpg",
+      "width": 320,
+      "height": 501,
+      "page": "https://commons.wikimedia.org/wiki/File:Jacob_Wainwright.jpg",
+      "sha1": "95d9c000b75b6979eab4043d39800cc060a37423"
+    },
     "Brooklyn_Museum_-_Tupac_Yupanqui,_Eleventh_Inca,_1_of_14_Portraits_of_Inca_Kings_-_overall.jpg": {
       "src": "people/brooklyn-museum-tupac-yupanqui-eleventh-inca-1-of-14-portraits-of-inca-kings-ove.jpg",
       "width": 583,
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Tupac_Yupanqui,_Eleventh_Inca,_1_of_14_Portraits_of_Inca_Kings_-_overall.jpg",
       "sha1": "a0f10b0cfdcc8d83b4c7576d0cbaa347c07ae25d"
+    },
+    "Alvaro_de_Mendaña_de_Neyra.png": {
+      "src": "people/alvaro-de-mendana-de-neyra.jpg",
+      "width": 300,
+      "height": 386,
+      "page": "https://commons.wikimedia.org/wiki/File:Alvaro_de_Menda%C3%B1a_de_Neyra.png",
+      "sha1": "654275b78e5e3142670ea165edb7a96d584205ba"
     },
     "Pedro_Sarmiento_de_Gamboa_(RPS_16-11-2014)_Alcalá_de_Henares.png": {
       "src": "people/pedro-sarmiento-de-gamboa-rps-16-11-2014-alcala-de-henares.jpg",
@@ -1694,12 +1799,26 @@
       "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Baudin_Andr%C3%A9-Joseph_M%C3%A9cou_after_Joseph_Jauffret.jpg",
       "sha1": "408d90c2b030bf5ed5699888cae79fd06a207383"
     },
+    "Juan_Rodríguez_Cabrillo.jpg": {
+      "src": "people/juan-rodriguez-cabrillo.jpg",
+      "width": 240,
+      "height": 320,
+      "page": "https://commons.wikimedia.org/wiki/File:Juan_Rodr%C3%ADguez_Cabrillo.jpg",
+      "sha1": "5c4f726d4082303ab984b96af60886203ad94730"
+    },
     "Étienne_Brûlé_-_The_Old_Mill_Inn,_Toronto.JPG": {
       "src": "people/etienne-brule-the-old-mill-inn-toronto.jpg",
       "width": 445,
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:%C3%89tienne_Br%C3%BBl%C3%A9_-_The_Old_Mill_Inn,_Toronto.JPG",
       "sha1": "9b3f9cc3138f218a110b5269d0c8c02f1dff8bf7"
+    },
+    "Pierre-Esprit_Radisson.jpg": {
+      "src": "people/pierre-esprit-radisson.jpg",
+      "width": 438,
+      "height": 480,
+      "page": "https://commons.wikimedia.org/wiki/File:Pierre-Esprit_Radisson.jpg",
+      "sha1": "add7478e481da73d7dc4b9f10c2e2cf445b8b4e3"
     },
     "Henry_Kelsey_sees_the_buffalo_on_the_western_plains.jpg": {
       "src": "people/henry-kelsey-sees-the-buffalo-on-the-western-plains.jpg",
@@ -1722,6 +1841,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:ZebulonPikeByPeale.jpg",
       "sha1": "e2fc980743d8a411dfaff2b207b1f009d77ca193"
     },
+    "1814ThompsonMap.jpg": {
+      "src": "people/1814thompsonmap.jpg",
+      "width": 640,
+      "height": 413,
+      "page": "https://commons.wikimedia.org/wiki/File:1814ThompsonMap.jpg",
+      "sha1": "e437c4c58168d5470f9d8c08d40e0625ace0619d"
+    },
+    "Simon_Fraser,_explorer.jpg": {
+      "src": "people/simon-fraser-explorer.jpg",
+      "width": 570,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Simon_Fraser,_explorer.jpg",
+      "sha1": "06cfc63e3b218a260879c533a17df9a23261dc47"
+    },
     "Jedediah_Smith.jpg": {
       "src": "people/jedediah-smith.jpg",
       "width": 436,
@@ -1735,6 +1868,13 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:James_Beckwourth.jpg",
       "sha1": "a0f4c7d42e9c883798fa1c3adf61f291c9f5d03d"
+    },
+    "2018_Santa_Marta_(Colombia)_-_Estatua_de_Rodrigo_de_Bastidas.jpg": {
+      "src": "people/2018-santa-marta-colombia-estatua-de-rodrigo-de-bastidas.jpg",
+      "width": 480,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:2018_Santa_Marta_(Colombia)_-_Estatua_de_Rodrigo_de_Bastidas.jpg",
+      "sha1": "7a233bc55a1817264a0be8eab4951c809c31ed8f"
     },
     "Gonzalo_Jimenez_de_Quesada.jpg": {
       "src": "people/gonzalo-jimenez-de-quesada.jpg",
@@ -1757,12 +1897,26 @@
       "page": "https://commons.wikimedia.org/wiki/File:Ines_de_Suarez_2.JPG",
       "sha1": "c38e4e7912dcee32c5dd699c5a73467786000aa3"
     },
+    "Lautaro_(de_Pedro_Subercaseaux).jpg": {
+      "src": "people/lautaro-de-pedro-subercaseaux.jpg",
+      "width": 400,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Lautaro_(de_Pedro_Subercaseaux).jpg",
+      "sha1": "91f5a6287c849f1315eba6abb9c4004d62b50d88"
+    },
     "Pedro_de_Ursua.jpg": {
       "src": "people/pedro-de-ursua.jpg",
       "width": 258,
       "height": 342,
       "page": "https://commons.wikimedia.org/wiki/File:Pedro_de_Ursua.jpg",
       "sha1": "e48430ed6fb732d131e9e93fd92a481f34ae1ca8"
+    },
+    "Retrato_Pedro_Teixeira.jpg": {
+      "src": "people/retrato-pedro-teixeira.jpg",
+      "width": 300,
+      "height": 360,
+      "page": "https://commons.wikimedia.org/wiki/File:Retrato_Pedro_Teixeira.jpg",
+      "sha1": "f3ed8088c91c1f787565980bf81afaee5e701257"
     },
     "Jemmy_Button.jpg": {
       "src": "people/jemmy-button.jpg",
@@ -1806,6 +1960,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Charles_Lewis_Meryon.jpg",
       "sha1": "ec0598c1af1217a593e3b7600e1538c270e92ff4"
     },
+    "Ida_Pfeiffer.jpg": {
+      "src": "people/ida-pfeiffer.jpg",
+      "width": 365,
+      "height": 450,
+      "page": "https://commons.wikimedia.org/wiki/File:Ida_Pfeiffer.jpg",
+      "sha1": "44a25e188e93a0604d43309e0c4ec2e1bfe5ddb3"
+    },
     "Alexandrine_Tinne_gefotografeerd_door_Robert_Jefferson_Bingham.jpg": {
       "src": "people/alexandrine-tinne-gefotografeerd-door-robert-jefferson-bingham.jpg",
       "width": 472,
@@ -1841,6 +2002,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Annielondonderry.jpg",
       "sha1": "fdf0947a251d0034279647eacf0eeb498008f2bb"
     },
+    "Gertrude_Bell_circa_1910.png": {
+      "src": "people/gertrude-bell-circa-1910.jpg",
+      "width": 477,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Gertrude_Bell_circa_1910.png",
+      "sha1": "3275a5906bcd886352883242ac0d890417e39d37"
+    },
     "Alexandra_David-Néel,_also_know_as_Louise_Eugenie_Alexandrine_Marie_David_19th_century_(cropped).gif": {
       "src": "people/alexandra-david-neel-also-know-as-louise-eugenie-alexandrine-marie-david-19th-ce.jpg",
       "width": 201,
@@ -1854,6 +2022,13 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Dame_Freya_Madeline_Stark_(1923).jpg",
       "sha1": "deadfd80b6d3c570c1963260dbc1bcbd88574ef8"
+    },
+    "Jeanne_Barret.jpg": {
+      "src": "people/jeanne-barret.jpg",
+      "width": 300,
+      "height": 491,
+      "page": "https://commons.wikimedia.org/wiki/File:Jeanne_Barret.jpg",
+      "sha1": "b9a1776dcada9b530b23251875a0fb44ae9eca98"
     },
     "Kishen_Singh.png": {
       "src": "people/kishen-singh.jpg",
@@ -1869,6 +2044,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Sarat_Chandra_Das,_C.I.E._photo_from_Journey_to_Lhasa_and_Central_Tibet_(page_10_crop).jpg",
       "sha1": "13a346d61738e2505c13395e7b7fb1724eacc636"
     },
+    "Kinthup.jpg": {
+      "src": "people/kinthup.jpg",
+      "width": 438,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Kinthup.jpg",
+      "sha1": "112201a707e67b80cd88cee30bea652cbdfe8e29"
+    },
     "Nikolay_Przhevalsky_photoportrait_and_signature.jpg": {
       "src": "people/nikolay-przhevalsky-photoportrait-and-signature.jpg",
       "width": 509,
@@ -1882,6 +2064,13 @@
       "height": 550,
       "page": "https://commons.wikimedia.org/wiki/File:Sven_Hedin_01.jpg",
       "sha1": "098b7a13776e635792f13081ad05ce9d029858a7"
+    },
+    "Aurel_Stein_1909.jpg": {
+      "src": "people/aurel-stein-1909.jpg",
+      "width": 491,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Aurel_Stein_1909.jpg",
+      "sha1": "d84fe34b586d200087d1f95e6728b5d6a76ea5f8"
     },
     "Wang_Yuanlu.jpg": {
       "src": "people/wang-yuanlu.jpg",
@@ -1918,12 +2107,26 @@
       "page": "https://commons.wikimedia.org/wiki/File:Ludwig_Leichhardt_by_Isobel_Fox_1846_SL_DG_P1-4.jpg",
       "sha1": "b5a4195373d0404a1a0f31deeca856e65807fc24"
     },
+    "Mitchell,_Sir_Thomas_Livingstone,_Explorer,_1792-1855,_NLA.jpg": {
+      "src": "people/mitchell-sir-thomas-livingstone-explorer-1792-1855-nla.jpg",
+      "width": 512,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Mitchell,_Sir_Thomas_Livingstone,_Explorer,_1792-1855,_NLA.jpg",
+      "sha1": "993673d5ecf18f1a7e3b4f94b7d49d704c2aede3"
+    },
     "William_Darton_Kekwick,_c1860.jpg": {
       "src": "people/william-darton-kekwick-c1860.jpg",
       "width": 438,
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:William_Darton_Kekwick,_c1860.jpg",
       "sha1": "c2c34325323a3b12c121938cb98ff075a54e2bf6"
+    },
+    "John_Franklin.jpg": {
+      "src": "people/john-franklin.jpg",
+      "width": 508,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:John_Franklin.jpg",
+      "sha1": "492be7ca840ff575771df0f3a14b92b02f7bbdd1"
     },
     "FrancisCrozier.jpg": {
       "src": "people/franciscrozier.jpg",
@@ -1974,6 +2177,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Fridtjof_Nansen_LOC_03377u-3.jpg",
       "sha1": "428fa3182529ca0f5e9fddea6c1e64425c01dd09"
     },
+    "SamuelJohannesenBalto_unknown_photo_autor.jpg": {
+      "src": "people/samueljohannesenbalto-unknown-photo-autor.jpg",
+      "width": 457,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:SamuelJohannesenBalto_unknown_photo_autor.jpg",
+      "sha1": "11bd4a1d188a83d7382d6b4d4a0aaf7e1f28b288"
+    },
     "No-nb_bldsa_1c042.jpg": {
       "src": "people/no-nb-bldsa-1c042.jpg",
       "width": 393,
@@ -1987,6 +2197,13 @@
       "height": 393,
       "page": "https://commons.wikimedia.org/wiki/File:Otto_Sverdrup_-_F._Nansen.jpg",
       "sha1": "41815511c68fbe84c7d13d2fb86a23aa4c33615c"
+    },
+    "Oluf_Christian_Dietrichson,_norwegian_polar_explorer.jpg": {
+      "src": "people/oluf-christian-dietrichson-norwegian-polar-explorer.jpg",
+      "width": 370,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Oluf_Christian_Dietrichson,_norwegian_polar_explorer.jpg",
+      "sha1": "c8a5f4e7d99fbd9905508d54c557474a6a89f149"
     },
     "Robert_Peary_by_Hampton,_1909.jpg": {
       "src": "people/robert-peary-by-hampton-1909.jpg",
@@ -2065,6 +2282,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Tom_Crean,_Scott%27s_Antarctic_Expedition,_c1911.jpg",
       "sha1": "75a2fd2677910666674fc33c184b59bfd3439feb"
     },
+    "Piloto_Pardo.jpeg": {
+      "src": "people/piloto-pardo.jpg",
+      "width": 537,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Piloto_Pardo.jpeg",
+      "sha1": "e6e2ceb3d212a8cb183057a68f15d6c43cfc3318"
+    },
     "JohnCabotPainting.jpg": {
       "src": "people/johncabotpainting.jpg",
       "width": 476,
@@ -2093,6 +2317,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:Last_Voyage_Of_Henry_Hudson.jpg",
       "sha1": "6f8c67f9526c312ddd44a5887cc39f32167e9626"
     },
+    "RU060_09.jpg": {
+      "src": "people/ru060-09.jpg",
+      "width": 189,
+      "height": 250,
+      "page": "https://commons.wikimedia.org/wiki/File:RU060_09.jpg",
+      "sha1": "303a6de3719756c19b47b59d896a09f9635fcc07"
+    },
+    "Vitus_Bering_Reconstruction_(cropped).jpg": {
+      "src": "people/vitus-bering-reconstruction-cropped.jpg",
+      "width": 533,
+      "height": 611,
+      "page": "https://commons.wikimedia.org/wiki/File:Vitus_Bering_Reconstruction_(cropped).jpg",
+      "sha1": "42780722563249c2c628a407f032b165d856743c"
+    },
     "Georg_Wilhelm_Steller_Sea_Otter_Illustration_1751.jpg": {
       "src": "people/georg-wilhelm-steller-sea-otter-illustration-1751.jpg",
       "width": 640,
@@ -2120,6 +2358,13 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:HoratioNelson1.jpg",
       "sha1": "9fa57c6578668e6e618534268aba52c44fa07f7e"
+    },
+    "Tim_Severin.jpg": {
+      "src": "people/tim-severin.jpg",
+      "width": 640,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Tim_Severin.jpg",
+      "sha1": "a55226f526da1ef8c4854f0da104b41be457917d"
     }
   }
 }

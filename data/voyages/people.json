@@ -3071,6 +3071,15 @@
   "roald-amundsen": {
     "name": "Roald Amundsen",
     "bio": "A Norwegian polar explorer who changed the plan of his Fram expedition for the North Pole to the South once Peary's claim was news, and reached the South Pole on 14 December 1911 with four men and dogs. He disappeared in 1928 flying north to search for the crew of Nobile's airship.",
+    "images": [
+      {
+        "file": "Amundsen_in_fur_skins.jpg",
+        "kind": "life",
+        "author": "Unknown photographer",
+        "date": "c. 1920",
+        "licence": "Public domain"
+      }
+    ],
     "sources": ["roald-amundsen", "amundsen-south-pole-expedition"],
     "view": {
       "lat": -85,
@@ -3101,6 +3110,14 @@
   "helmer-hanssen": {
     "name": "Helmer Hanssen",
     "bio": "A Norwegian sailor and dog driver, one of the five at the South Pole on 14 December 1911; he had sailed with Amundsen through the Northwest Passage.",
+    "images": [
+      {
+        "file": "Hanshelm.jpg",
+        "kind": "life",
+        "author": "Unknown photographer",
+        "licence": "Public domain"
+      }
+    ],
     "sources": ["helmer-hanssen", "amundsen-south-pole-expedition"],
     "view": {
       "lat": -85,
@@ -3131,6 +3148,14 @@
   "oscar-wisting": {
     "name": "Oscar Wisting",
     "bio": "A Norwegian naval gunner and dog driver, one of the five at the South Pole on 14 December 1911; he stayed with Amundsen on later polar voyages.",
+    "images": [
+      {
+        "file": "Oscar_Wisting.jpg",
+        "kind": "life",
+        "author": "Unknown photographer",
+        "licence": "Public domain"
+      }
+    ],
     "sources": ["oscar-wisting", "amundsen-south-pole-expedition"],
     "view": {
       "lat": -85,
@@ -3209,6 +3234,14 @@
       "the Pundit Number 9"
     ],
     "bio": "One of the first Indian explorers employed by the British to explore the Himalayas and Central Asia, from Milam in the Johar valley of Kumaon, a Bhotia village whose men traded into western Tibet. He learned survey instruments on the Schlagintweit brothers' expedition of 1856 and was trained at Dehradun by Thomas Montgomerie. He fixed the position and height of Lhasa in 1866, reached the Thok Jalung goldfield in 1867, and in 1874–75 went from Leh to Lhasa by a northern route and out by Tawang into Assam. His reports were first made under the code name Number 9; the Royal Geographical Society gave him its Patron's Medal in 1877.",
+    "images": [
+      {
+        "file": "NainSingh.gif",
+        "kind": "life",
+        "author": "Unknown photographer",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "nain-singh-rawat",
       "great-trigonometrical-survey"
@@ -3235,6 +3268,15 @@
   "quiros": {
     "name": "Pedro Fernández de Quirós",
     "bio": "A Portuguese navigator in Spanish service who sailed with Mendaña in 1595 and in 1605 led his own expedition from Callao in search of the southern continent. He reached the New Hebrides, took the largest island for Spain as \"Austrialia del Espíritu Santo\", and founded a short-lived settlement, La Nueva Jerusalén, in Big Bay. He turned back for New Spain, leaving Torres to find his own way.",
+    "images": [
+      {
+        "file": "Pedro_Fernández_de_Quirós.JPG",
+        "kind": "imaginary",
+        "author": "Unknown artist",
+        "licence": "CC BY-SA 3.0",
+        "note": "No portrait from his life is known; this one was made long after."
+      }
+    ],
     "sources": [
       "pedro-fernandez-de-quiros"
     ],
@@ -3870,6 +3912,14 @@
     "view": { "lat": 35.7, "lon": 139.7, "zoom": 5 },
     "name": "Kume Kunitake",
     "bio": "Secretary and official chronicler of the Iwakura Mission, who wrote its record.",
+    "images": [
+      {
+        "file": "Kume_Kunitake.jpg",
+        "kind": "life",
+        "author": "Unknown photographer",
+        "licence": "Public domain"
+      }
+    ],
     "sources": ["iwakura-mission"]
   },
   "tsuda-ume": {
@@ -3959,6 +4009,15 @@
       "Diogo Cam"
     ],
     "bio": "A Portuguese mariner who made two voyages down the west coast of Africa in the 1480s for John II, reaching the Congo River and the coasts of Angola and Namibia, and marking each landfall with a stone pillar, a padrão, carved with the royal arms. How and where he died is not settled: a legend on Martin Behaim's globe puts his death on the African coast in 1486, and a 1525 report of pilots and astronomers puts it near the Serra Parda.",
+    "images": [
+      {
+        "file": "Diogo_Cão.jpg",
+        "kind": "imaginary",
+        "author": "Portuguese National Mint",
+        "licence": "Public domain",
+        "note": "From a Portuguese escudo note; no likeness from his life is known."
+      }
+    ],
     "sources": [
       "diogo-cao"
     ]
@@ -4070,6 +4129,14 @@
     },
     "name": "Mungo Park",
     "bio": "A Scottish surgeon, the first European explorer of the interior of West Africa to reach the Niger and describe it. He went inland from the Gambia in 1795, reached the river at Ségou in 1796 and came home on a slave ship; his Travels of 1799 was a best-seller. He went back in 1805 with a government expedition, built a boat at Sansanding and set off down the Niger, and was never seen alive again.",
+    "images": [
+      {
+        "file": "Mungo_Park_portrait.jpg",
+        "kind": "life",
+        "author": "Unknown artist",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "mungo-park"
     ],
@@ -4241,6 +4308,15 @@
       "Mbarak Mombée"
     ],
     "bio": "A Yao man born about 1820 near the border of Tanzania and Mozambique, captured as a boy by Swahili slavers and sold at Kilwa, then taken by dhow to Gujarat, where he lived as a slave until his owner died and he returned to Africa. He guided Speke, Burton, Grant, Stanley and Cameron between 1856 and 1876, speaking Hindi with Speke, and was made chief of Stanley's caravan. He died about 1885, in Africa, and was never invited to England.",
+    "images": [
+      {
+        "file": "Sidi_Mubarak_Bombay._Across_Africa_(1877).jpg",
+        "kind": "life",
+        "author": "From Verney Lovett Cameron, Across Africa",
+        "date": "1877",
+        "licence": "CC BY-SA 4.0"
+      }
+    ],
     "sources": [
       "sidi-mubarak-bombay"
     ]
@@ -5423,6 +5499,15 @@
   "alonso-de-ojeda": {
     "name": "Alonso de Ojeda",
     "bio": "A Castilian soldier who had sailed with Columbus on the second voyage. In 1499 he led a licensed expedition to the coast of South America, with Juan de la Cosa as pilot and Amerigo Vespucci aboard, which reached the Guianas and followed the coast west to the Gulf of Venezuela. He later governed Coquivacoa and died poor in Santo Domingo.",
+    "images": [
+      {
+        "file": "AlonsoDeOjeda.jpg",
+        "kind": "imaginary",
+        "author": "Unknown artist",
+        "licence": "Public domain",
+        "note": "No portrait from his life is known; this one was made long after."
+      }
+    ],
     "sources": [
       "wp-ojeda"
     ],
@@ -5621,6 +5706,15 @@
     },
     "name": "Pedro Páez",
     "bio": "A Spanish Jesuit, born near Madrid in 1564, held captive in Arabia from 1590 to 1596 on his first try for Ethiopia. He reached it in 1603, became the friend of the emperor Susenyos, built churches round Lake Tana, wrote a History of Ethiopia valued for its accuracy, and was the first European to see the source of the Blue Nile, in 1618. He died on 20 May 1622.",
+    "images": [
+      {
+        "file": "Pedro_Paez_(1564-1622).jpg",
+        "kind": "posthumous",
+        "author": "Unknown artist",
+        "licence": "CC0",
+        "note": "No portrait from his life is known; this one was made long after."
+      }
+    ],
     "sources": [
       "pedro-paez"
     ],
@@ -5697,6 +5791,15 @@
     },
     "name": "James Augustus Grant",
     "bio": "A Scottish officer of the Indian army, 1827 to 1892, who went with Speke in 1860 to the source of the Nile, was laid up at Karagwe for five months, and wrote A Walk across Africa about the life of the people they passed. His botany of the journey was his main work.",
+    "images": [
+      {
+        "file": "James_Augustus_Grant._Cropped_engraving_by_S._Hollyer._Wellcome_V0002369.jpg",
+        "kind": "life",
+        "author": "Samuel Hollyer after Urquhart",
+        "date": "c. 1864",
+        "licence": "CC BY-SA 4.0"
+      }
+    ],
     "sources": [
       "james-augustus-grant"
     ]
@@ -5808,6 +5911,15 @@
       "Frederick Buxton Abbega"
     ],
     "bio": "A servant of Overweg whom Barth took on with Dorugu in 1852; he went with them to Europe in 1855, was baptised Frederick Buxton Abbega in 1857, went back to Africa that year with missionaries, and became chief of Lokoja.",
+    "images": [
+      {
+        "file": "Abbegga.png",
+        "kind": "life",
+        "author": "Canedi",
+        "date": "c. 1890",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "dorugu"
     ]
@@ -5893,6 +6005,15 @@
       "Yamuza"
     ],
     "bio": "A Yao boy, born about 1859 by one estimate, kidnapped by slavers, freed by a British ship and schooled in Bombay and at the Nassick asylum at Nashik. He joined Livingstone at about fourteen, and in 1873 helped Susi and Chuma carry his body from Ilala to the coast, reading the burial service, carving the grave tree and writing one of the few African eyewitness accounts. He took the coffin on to England and was the only African pallbearer at Westminster Abbey in April 1874. He died in April 1892.",
+    "images": [
+      {
+        "file": "Jacob_Wainwright.jpg",
+        "kind": "life",
+        "author": "Elliott & Fry",
+        "date": "late 19th century",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "jacob-wainwright"
     ]
@@ -6003,6 +6124,15 @@
       "Álvaro de Mendaña y Neyra"
     ],
     "bio": "A Spanish navigator, nephew of Lope García de Castro, governor of Peru, who led two voyages from Callao across the Pacific. On the first, in 1567–69, he reached the Solomon Islands; on the second, in 1595, to settle them, he found the Marquesas and died at the failed colony on Nendö in the Santa Cruz Islands.",
+    "images": [
+      {
+        "file": "Alvaro_de_Mendaña_de_Neyra.png",
+        "kind": "imaginary",
+        "author": "Unknown artist",
+        "licence": "Public domain",
+        "note": "No portrait from his life is known; this one was made long after."
+      }
+    ],
     "sources": [
       "alvaro-de-mendana"
     ],
@@ -6380,6 +6510,15 @@
       "João Rodrigues Cabrilho"
     ],
     "bio": "A mariner whose nationality is argued, Portuguese by the old chroniclers, Spanish by some documents found in 2015. An early settler of Nicaragua and Guatemala, he was sent by Viceroy Mendoza up the Pacific coast in 1542 and was the first European to explore what is now California. He died of an infected wound on Santa Catalina in January 1543.",
+    "images": [
+      {
+        "file": "Juan_Rodríguez_Cabrillo.jpg",
+        "kind": "imaginary",
+        "author": "Unknown painter",
+        "licence": "CC BY-SA 3.0",
+        "note": "No portrait from his life is known; this one was made long after."
+      }
+    ],
     "sources": [
       "wp-cabrillo"
     ],
@@ -6463,6 +6602,15 @@
     },
     "name": "Pierre-Esprit Radisson",
     "bio": "Taken by the Mohawk as a youth and adopted by them, he escaped to the Dutch and came back to New France. With his brother-in-law Des Groseilliers he traded west of Lake Superior in 1659–60, and when the governor fined them they went to the English, whose Hudson’s Bay Company they helped found in 1670. He changed sides between England and France more than once, and wrote his own story.",
+    "images": [
+      {
+        "file": "Pierre-Esprit_Radisson.jpg",
+        "kind": "imaginary",
+        "author": "Unknown artist",
+        "licence": "Public domain",
+        "note": "No portrait from his life is known; this one was made long after."
+      }
+    ],
     "sources": [
       "wp-radisson"
     ],
@@ -6668,6 +6816,16 @@
       "Koo-Koo-Sint"
     ],
     "bio": "A Grey Coat charity-school boy from Westminster who came to Hudson Bay at fourteen and became the great surveyor of the fur trade, called the Stargazer. For the North West Company he crossed the Rockies, built the first posts in the Columbia basin, and in 1811 was the first European to travel the whole Columbia. His great map covered the country from Lake Superior to the Pacific. He died poor and nearly forgotten.",
+    "images": [
+      {
+        "file": "1814ThompsonMap.jpg",
+        "kind": "map",
+        "author": "David Thompson",
+        "date": "1813–1814",
+        "licence": "Public domain",
+        "note": "His own map of the North-West Territory; no likeness of him is known for certain."
+      }
+    ],
     "sources": [
       "wp-david-thompson"
     ],
@@ -6719,6 +6877,15 @@
     },
     "name": "Simon Fraser",
     "bio": "Born in New York to a Loyalist family, he joined the North West Company and in 1805 was put in charge of its country west of the Rockies, where he built the first posts. In 1808 he went down the river now named for him to its mouth, thinking it the Columbia.",
+    "images": [
+      {
+        "file": "Simon_Fraser,_explorer.jpg",
+        "kind": "life",
+        "author": "Unknown painter",
+        "date": "before 1826",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "wp-simon-fraser"
     ],
@@ -6833,6 +7000,16 @@
     },
     "name": "Rodrigo de Bastidas",
     "bio": "A merchant and mariner of Triana, Seville, who sailed with Columbus in 1493 and then paid for his own voyage along the Spanish Main in 1500–02, the first European to claim Panama. In 1525 he founded Santa Marta. He forbade his men to rob the Indigenous people, though it is said he held slaves too. Stabbed by his own men for refusing to share the gold, he died of his wounds in Cuba.",
+    "images": [
+      {
+        "file": "2018_Santa_Marta_(Colombia)_-_Estatua_de_Rodrigo_de_Bastidas.jpg",
+        "kind": "modern",
+        "author": "Photograph by Felipe Restrepo Acosta",
+        "date": "2018",
+        "licence": "CC BY-SA 4.0",
+        "note": "His statue in Santa Marta, the town he founded; no likeness from his life is known."
+      }
+    ],
     "sources": [
       "wp-bastidas"
     ],
@@ -7026,6 +7203,16 @@
       "Leftraru"
     ],
     "bio": "A Mapuche lonko’s son taken by the Spanish as a boy, he served Valdivia as page and stableman and learned that the horses and their riders were mortal. He escaped, was made toqui, and led the Mapuche to victory at Tucapel in 1553 and through the war after it, with tactics the Mapuche long kept. He was killed at Mataquito in 1557. Chileans revere him.",
+    "images": [
+      {
+        "file": "Lautaro_(de_Pedro_Subercaseaux).jpg",
+        "kind": "imaginary",
+        "author": "Pedro Subercaseaux",
+        "date": "1946",
+        "licence": "Public domain",
+        "note": "A painting of 1946; no likeness from his life exists."
+      }
+    ],
     "sources": [
       "wp-lautaro"
     ],
@@ -7124,6 +7311,15 @@
     },
     "name": "Pedro Teixeira",
     "bio": "A Portuguese officer of Pará who drove the Dutch and English from the Amazon delta in the 1620s, then in 1637–39 led the first European journey up the whole Amazon to Quito and back. The border mark he set at Franciscana was Portugal’s claim to the upper Amazon for a century. The river peoples called him Curiua-Catu.",
+    "images": [
+      {
+        "file": "Retrato_Pedro_Teixeira.jpg",
+        "kind": "posthumous",
+        "author": "Unknown painter",
+        "licence": "CC BY-SA 3.0",
+        "note": "No portrait from his life is known; this one was made long after."
+      }
+    ],
     "sources": [
       "wp-teixeira"
     ],
@@ -7632,6 +7828,14 @@
   "ida-pfeiffer": {
     "name": "Ida Pfeiffer",
     "bio": "Born Ida Reyer in Vienna in 1797, she began to travel at 45, once her sons were grown: the Holy Land in 1842, Iceland in 1845, round the world in 1846–48 and again in 1851–55, by Borneo, Sumatra, California and Peru, collecting specimens for the Vienna museum. Caught up unknowingly in a plot against Queen Ranavalona I, she was expelled from Madagascar in July 1857. The Royal Geographical Society would not admit women; the geographical societies of Paris and Berlin did.",
+    "images": [
+      {
+        "file": "Ida_Pfeiffer.jpg",
+        "kind": "life",
+        "author": "Unknown artist",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "ida-pfeiffer"
     ],
@@ -7859,6 +8063,15 @@
   "gertrude-bell": {
     "name": "Gertrude Bell",
     "bio": "Born in County Durham in 1868, the first woman to take a first in Modern History at Oxford, she travelled, climbed and dug across the Middle East and became a British political officer in the First World War. At the Cairo Conference of 1921 and after, she argued for Iraq's borders, advised King Faisal, and set up the Baghdad Archaeological Museum.",
+    "images": [
+      {
+        "file": "Gertrude_Bell_circa_1910.png",
+        "kind": "life",
+        "author": "Unknown photographer",
+        "date": "c. 1910",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "gertrude-bell"
     ],
@@ -7963,6 +8176,16 @@
   "jeanne-baret": {
     "name": "Jeanne Baret",
     "bio": "A day labourer's daughter from Burgundy, born in 1740, housekeeper and partner to the botanist Philibert Commerson. She sailed on the Étoile in 1766 disguised as his valet, Jean Baret, and was an expert botanist in Bougainville's own account. Her sex was confirmed, by Bougainville's telling, at Tahiti in 1768. She stayed on Mauritius with Commerson, and reached France again about 1775: the first woman known to have gone round the world.",
+    "images": [
+      {
+        "file": "Jeanne_Barret.jpg",
+        "kind": "imaginary",
+        "author": "Unknown artist",
+        "date": "1816",
+        "licence": "Public domain",
+        "note": "Made after her death; no portrait from her life is known."
+      }
+    ],
     "sources": [
       "jeanne-baret"
     ],
@@ -8347,6 +8570,15 @@
       "K. P."
     ],
     "bio": "A Lepcha of Sikkim who went down the Tsangpo with the explorer G. M. N. and in 1880–84 as assistant to a Chinese lama, who sold him as a slave. He escaped, was sold again, and in the end threw the Survey's 500 marked logs into the river and followed it to within 35 miles of the plains of India. His account was doubted until Bailey and Morshead confirmed it in 1913. Laurence Waddell, who met him in 1892, described 'a look of dogged determination in his rugged, weather-beaten features'.",
+    "images": [
+      {
+        "file": "Kinthup.jpg",
+        "kind": "life",
+        "author": "Lieutenant G. Burrard",
+        "date": "1914",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "kinthup",
       "kinthup-1911"
@@ -8483,6 +8715,15 @@
       "Stein Márk Aurél"
     ],
     "bio": "A Hungarian-born British archaeologist and surveyor, Principal of the Oriental College at Lahore, who made four expeditions to Central Asia between 1900 and 1930. At the Mogao caves in 1907 he took away a great part of the Library Cave's manuscripts and paintings, now in London and India; he was knighted, and in China called a burglar. He travelled with a dog named Dash, seven of them in turn.",
+    "images": [
+      {
+        "file": "Aurel_Stein_1909.jpg",
+        "kind": "life",
+        "author": "The Grosvenor Studios",
+        "date": "1909",
+        "licence": "CC BY 4.0"
+      }
+    ],
     "sources": [
       "aurel-stein",
       "stein-1912"
@@ -8790,6 +9031,15 @@
   "thomas-mitchell": {
     "name": "Thomas Mitchell",
     "bio": "A Scottish soldier of the Peninsular War who was Surveyor General of New South Wales from 1828. He led four expeditions into the interior; on the third his men killed Aboriginal people at Mount Dispersion, and on the fourth, in 1845–46, with Yuranigh, he looked for a river to the Gulf of Carpentaria.",
+    "images": [
+      {
+        "file": "Mitchell,_Sir_Thomas_Livingstone,_Explorer,_1792-1855,_NLA.jpg",
+        "kind": "life",
+        "author": "Unsigned",
+        "date": "c. 1835",
+        "licence": "Public domain"
+      }
+    ],
     "sources": ["thomas-mitchell-explorer", "mitchell-journal-1848"],
     "view": {
       "lat": -25.0,
@@ -8902,6 +9152,14 @@
   "john-franklin": {
     "name": "John Franklin",
     "bio": "A British naval officer who had led two overland expeditions along the Canadian Arctic coast, in 1819 and 1825, and governed Van Diemen's Land from 1837 to 1843. At 59 he was Barrow's reluctant choice to command Erebus and Terror in 1845, to find the Northwest Passage.",
+    "images": [
+      {
+        "file": "John_Franklin.jpg",
+        "kind": "life",
+        "author": "Unknown artist",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "john-franklin",
       "franklin-lost-expedition"
@@ -9106,6 +9364,15 @@
   "samuel-balto": {
     "name": "Samuel Balto",
     "bio": "A Northern Sámi from Karasjok who had worked as a lumberjack, reindeer herder and fisherman, and skied across Greenland with Nansen in 1888; he wrote his own book of the journey. In 1898 he went to Alaska as a reindeer herder and later mined gold at Nome. The sled dog Balto of the 1925 serum run was named after him.",
+    "images": [
+      {
+        "file": "SamuelJohannesenBalto_unknown_photo_autor.jpg",
+        "kind": "life",
+        "author": "Unknown photographer",
+        "date": "c. 1888–1889",
+        "licence": "CC0"
+      }
+    ],
     "sources": [
       "samuel-balto",
       "fridtjof-nansen"
@@ -9165,6 +9432,15 @@
   "oluf-christian-dietrichson": {
     "name": "Oluf Christian Dietrichson",
     "bio": "A Norwegian army officer, one of the six who crossed Greenland with Nansen in 1888.",
+    "images": [
+      {
+        "file": "Oluf_Christian_Dietrichson,_norwegian_polar_explorer.jpg",
+        "kind": "life",
+        "author": "Unknown photographer",
+        "date": "1890",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "fridtjof-nansen"
     ],
@@ -9567,6 +9843,14 @@
   "luis-pardo": {
     "name": "Luis Pardo",
     "bio": "A Chilean Navy pilot, captain of the steam tug Yelcho at the Magallanes naval base, who took her through the winter ice to Elephant Island in August 1916 and brought off all 22 of Shackleton's men. He turned down a large British award as payment for a duty, and was Chile's consul at Liverpool from 1930 to 1934.",
+    "images": [
+      {
+        "file": "Piloto_Pardo.jpeg",
+        "kind": "life",
+        "author": "Unknown photographer",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "luis-pardo",
       "imperial-trans-antarctic-expedition"
@@ -9843,6 +10127,16 @@
       "Semyon Ivanovich Dezhnyov"
     ],
     "bio": "A Pomor Russian in Siberian service from 1630, who collected fur tribute in Yakutia, married a Yakut captive, and helped found the fort on the Kolyma. In 1648 he and Fedot Alekseyev sailed round the north-east tip of Asia, eighty years before Bering. He spent the next decade on the Anadyr, collecting tribute and walrus ivory, sold his ivory in Moscow in 1664, and died there in 1672 or 1673. Cape Dezhnev, the easternmost point of Eurasia, is named after him.",
+    "images": [
+      {
+        "file": "RU060_09.jpg",
+        "kind": "imaginary",
+        "author": "Russian postage stamp",
+        "date": "2009",
+        "licence": "Public domain",
+        "note": "From a Russian stamp; no likeness from his life is known."
+      }
+    ],
     "sources": [
       "semyon-dezhnev"
     ],
@@ -9921,6 +10215,16 @@
       "Ivan Ivanovich Bering"
     ],
     "bio": "A Danish-born officer of the Russian Navy who led the First Kamchatka Expedition of 1728–30, reaching 67°N without seeing America, and then the Great Northern Expedition. On its sea voyage of 1741 he reached Alaska, and he died on the way home on the island now named after him. The Bering Strait and Bering Sea also carry his name, though Dezhnev passed the strait first.",
+    "images": [
+      {
+        "file": "Vitus_Bering_Reconstruction_(cropped).jpg",
+        "kind": "modern",
+        "author": "Institute of Archaeology, Russian Academy of Sciences",
+        "date": "1991",
+        "licence": "CC BY-SA 4.0",
+        "note": "His face rebuilt from his skull after his grave on Bering Island was found in 1991."
+      }
+    ],
     "sources": [
       "vitus-bering",
       "great-northern-expedition",
@@ -10169,6 +10473,15 @@
   "tim-severin": {
     "name": "Tim Severin",
     "bio": "A British explorer, historian and writer, 1940–2020, born Giles Timothy Watkins at Jorhat in Assam, who retraced the journeys of legendary figures: Brendan's in a leather currach, then Sindbad's in a sewn dhow from Oman to China, Jason's and Ulysses's. He was awarded the Founder's Medal of the Royal Geographical Society.",
+    "images": [
+      {
+        "file": "Tim_Severin.jpg",
+        "kind": "life",
+        "author": "Aaron R. Linderman",
+        "date": "2007",
+        "licence": "GFDL"
+      }
+    ],
     "sources": [
       "tim-severin"
     ],
