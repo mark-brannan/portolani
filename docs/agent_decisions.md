@@ -795,3 +795,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t193537z
 - hokulea-crews group record stands in who for malama-honua and kealaikahiki-2022, whose people are living te-aurere is one record for the 1992, 1995 and 2012-13 voyages legs ending at an unnamed port are drawn to a likely harbour and graded conventional ([#460](https://github.com/mark-brannan/portolani/pull/460))
+
+### 20261211t202558z
+- Jeoly gets his own record jeoly-1691 (his 1691 passage with Dampier), not a place in dampier-1699's who: he died in 1691-92, years before the Roebuck sailed Undo: fold jeoly-1691's leg and events into dampier-1699 ([#461](https://github.com/mark-brannan/portolani/pull/461))
