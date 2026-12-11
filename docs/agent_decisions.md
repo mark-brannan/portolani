@@ -798,3 +798,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t202558z
 - Jeoly gets his own record jeoly-1691 (his 1691 passage with Dampier), not a place in dampier-1699's who: he died in 1691-92, years before the Roebuck sailed Undo: fold jeoly-1691's leg and events into dampier-1699 ([#461](https://github.com/mark-brannan/portolani/pull/461))
+
+### 20261211t202613z
+- manila-galleon is a sub-record after urdaneta-tornaviaje, sharing its Pacific legs by sameAs, with a group person manila-galleon-crews in who Undo: delete manila-galleon.json and manila-galleon-crews ([#461](https://github.com/mark-brannan/portolani/pull/461))
