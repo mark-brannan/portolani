@@ -2954,8 +2954,8 @@
   },
   "roald-amundsen": {
     "name": "Roald Amundsen",
-    "bio": "A Norwegian polar explorer who changed the plan of his Fram expedition for the North Pole to the South once Peary's claim was news, and reached the South Pole on 14 December 1911 with four men and dogs. He disappeared in 1928 flying north to search for the crew of Nobile's airship.",
-    "sources": ["roald-amundsen", "amundsen-south-pole-expedition"],
+    "bio": "A Norwegian polar explorer who led the first voyage through the Northwest Passage, in the little Gjøa in 1903–06, and learned from the Netsilik there to drive sled dogs and to dress in skins. He changed the plan of his Fram expedition for the North Pole to the South once Peary's claim was news, and reached the South Pole on 14 December 1911 with four men and dogs. He disappeared in 1928 flying north to search for the crew of Nobile's airship.",
+    "sources": ["roald-amundsen", "amundsen-south-pole-expedition", "gjoa"],
     "view": {
       "lat": -85,
       "lon": -164,
@@ -2974,8 +2974,8 @@
   },
   "helmer-hanssen": {
     "name": "Helmer Hanssen",
-    "bio": "A Norwegian sailor and dog driver, one of the five at the South Pole on 14 December 1911; he had sailed with Amundsen through the Northwest Passage.",
-    "sources": ["helmer-hanssen", "amundsen-south-pole-expedition"],
+    "bio": "A Norwegian sailor and dog driver, one of the five at the South Pole on 14 December 1911. He had sailed with Amundsen through the Northwest Passage as the Gjøa's second officer and ice pilot, and learned from the Inuit there how to drive sled dogs.",
+    "sources": ["helmer-hanssen", "amundsen-south-pole-expedition", "gjoa"],
     "view": {
       "lat": -85,
       "lon": -164,
@@ -8275,6 +8275,163 @@
       "lat": -58.0,
       "lon": -62.0,
       "zoom": 4
+    }
+  },
+  "netsilik-of-uqsuqtuuq": {
+    "name": "The Netsilik of Uqsuqtuuq",
+    "aka": [
+      "Netsilingmiut"
+    ],
+    "group": true,
+    "bio": "Inuit of King William Island and the coasts around it, who hunted caribou on the tundra in summer and fished and hunted seal on the sea ice in winter, lighting and heating their igloos with seal fat. Amundsen's men spent much of nearly two years with them at Uqsuqtuuq, 'lots of fat', from 1903 to 1905, and learned to drive sled dogs and to dress in skins rather than wool. The articles name none of them. The harbour is now Gjoa Haven, where many Netsilik live.",
+    "sources": [
+      "netsilik",
+      "gjoa-haven",
+      "roald-amundsen"
+    ],
+    "view": {
+      "lat": 68.6,
+      "lon": -95.9,
+      "zoom": 5
+    }
+  },
+  "godfred-hansen": {
+    "name": "Godfred Hansen",
+    "bio": "A Danish naval lieutenant, the Gjøa's first officer through the Northwest Passage in 1903–06.",
+    "sources": [
+      "gjoa"
+    ],
+    "view": {
+      "lat": 69.0,
+      "lon": -105.0,
+      "zoom": 3
+    }
+  },
+  "anton-lund": {
+    "name": "Anton Lund",
+    "bio": "An experienced sealing captain, one of the Gjøa's crew of six through the Northwest Passage in 1903–06.",
+    "sources": [
+      "gjoa"
+    ],
+    "view": {
+      "lat": 69.0,
+      "lon": -105.0,
+      "zoom": 3
+    }
+  },
+  "peder-ristvedt": {
+    "name": "Peder Ristvedt",
+    "bio": "The Gjøa's chief engineer through the Northwest Passage in 1903–06, keeping her small paraffin motor running.",
+    "sources": [
+      "gjoa"
+    ],
+    "view": {
+      "lat": 69.0,
+      "lon": -105.0,
+      "zoom": 3
+    }
+  },
+  "gustav-juel-wiik": {
+    "name": "Gustav Juel Wiik",
+    "bio": "A gunner in the Royal Norwegian Navy and the Gjøa's second engineer. He died of illness in the expedition's third Arctic winter, the one of the seven who did not come home to Norway.",
+    "sources": [
+      "gjoa"
+    ],
+    "view": {
+      "lat": 69.0,
+      "lon": -105.0,
+      "zoom": 3
+    },
+    "death": {
+      "lon": -138.6,
+      "lat": 69.65,
+      "date": "winter 1905–06",
+      "label": "Wiik dies in the third winter, near Herschel Island",
+      "confidence": "inferred",
+      "text": "The article gives the winter and the illness, not the day or the place; the skull stands where Gjøa lay iced in near Herschel Island that winter.",
+      "source": "Gjøa (Wikipedia)",
+      "cite": "gjoa"
+    }
+  },
+  "adolf-henrik-lindstrom": {
+    "name": "Adolf Henrik Lindstrøm",
+    "bio": "The Gjøa's cook through the Northwest Passage in 1903–06.",
+    "sources": [
+      "gjoa"
+    ],
+    "view": {
+      "lat": 69.0,
+      "lon": -105.0,
+      "zoom": 3
+    }
+  },
+  "adolf-erik-nordenskiold": {
+    "name": "Adolf Erik Nordenskiöld",
+    "bio": "A Finland-Swedish geologist and mineralogist, born in Helsinki in 1832, whose anti-tsarist views forced him out of Finland in 1857 to Sweden. After expeditions to Spitsbergen and Greenland, and twice by sea to the mouth of the Yenisei, he led the Vega through the Northeast Passage in 1878–79, the first ship to sail round Eurasia, and was made a baron on his return. He died in 1901.",
+    "sources": [
+      "adolf-erik-nordenskiold",
+      "vega-expedition"
+    ],
+    "view": {
+      "lat": 74.0,
+      "lon": 110.0,
+      "zoom": 3
+    }
+  },
+  "louis-palander": {
+    "name": "Louis Palander",
+    "bio": "A Swedish naval officer from Karlskrona who had sailed with Nordenskiöld to Spitsbergen in 1868 and 1872–73. He secured the whaler Vega, chose her officers and crew and captained her through the Northeast Passage, and brought home 76 photographic plates of the voyage and the people met on it. He was ennobled as Palander af Vega and rose to rear admiral in 1896.",
+    "sources": [
+      "louis-palander",
+      "vega-expedition"
+    ],
+    "view": {
+      "lat": 74.0,
+      "lon": 110.0,
+      "zoom": 3
+    }
+  },
+  "chukchi-of-pitlekaj": {
+    "name": "The Chukchi of Pitlekaj",
+    "group": true,
+    "bio": "Coastal Chukchi of the settlement of Pitlekaj, by Kolyuchinskaya Bay on the Chukchi Peninsula. On the Vega's first day in the ice about thirty of them came out to her in three skin boats, shouting, and began to come aboard; the Swedes fired rifles, presumably into the air, to restore order, then took up their offer of hospitality, and over the ten months the two kept birthdays and holidays together. The expedition studied their life, and one of the crew learned their language well enough to make a Swedish–Chukchi dictionary. The articles name none of them.",
+    "sources": [
+      "vega-expedition",
+      "giacomo-bove"
+    ],
+    "view": {
+      "lat": 67.07,
+      "lon": -173.4,
+      "zoom": 5
+    }
+  },
+  "giacomo-bove": {
+    "name": "Giacomo Bove",
+    "bio": "An Italian naval lieutenant who sailed in the Vega for Italy as sailing master, in charge of the chronometers and the star sights that fixed her position. He later explored Tierra del Fuego and the Congo River, and died in 1887.",
+    "sources": [
+      "giacomo-bove",
+      "vega-expedition"
+    ],
+    "view": {
+      "lat": 74.0,
+      "lon": 110.0,
+      "zoom": 3
+    }
+  },
+  "oscar-nordqvist": {
+    "name": "Oscar Frithiof Nordqvist",
+    "aka": [
+      "Oscar Nordquist"
+    ],
+    "bio": "A Finnish lieutenant, twenty when the Vega sailed, who went as the expedition's Russian interpreter and hydrographer. In 1887 he led the survey of the Gulf of Bothnia that began Finland's hydrographic work.",
+    "sources": [
+      "oscar-nordqvist",
+      "vega-expedition"
+    ],
+    "view": {
+      "lat": 74.0,
+      "lon": 110.0,
+      "zoom": 3
     }
   },
   "thorfinn-karlsefni": {
