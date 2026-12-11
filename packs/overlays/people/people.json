@@ -560,6 +560,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Relief_of_Hatshepsut%27s_expedition_to_the_Land_of_Punt_by_%CE%A3%CF%84%CE%B1%CF%8D%CF%81%CE%BF%CF%82.jpg",
       "sha1": "632ee3d7aa74bd728e7af4d9a88a7672761a2d3d"
     },
+    "Himilco_Periplus_Map.svg": {
+      "src": "people/himilco-periplus-map.jpg",
+      "width": 565,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Himilco_Periplus_Map.svg",
+      "sha1": "5b010ef30b76472ea446308df3688d66149b8ff7"
+    },
     "Pythéas.jpg": {
       "src": "people/pytheas.jpg",
       "width": 400,
@@ -1120,6 +1127,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Kalani%CA%BB%C5%8Dpu%CA%BBu_%CA%BBAhu_%CA%BBula_and_mahiole.jpg",
       "sha1": "edbc8650b195cbb96c527a6b468aeabc40efc73f"
     },
+    "Jikaku_Daishi_(Chorakuji_Ota).jpg": {
+      "src": "people/jikaku-daishi-chorakuji-ota.jpg",
+      "width": 218,
+      "height": 479,
+      "page": "https://commons.wikimedia.org/wiki/File:Jikaku_Daishi_(Chorakuji_Ota).jpg",
+      "sha1": "d48c5a9521dc1e459e88a2dcff13e2a464cea7dd"
+    },
     "Yamada-Nagamasa-Portrait-Shizuoka-Sengen-Shrine.png": {
       "src": "people/yamada-nagamasa-portrait-shizuoka-sengen-shrine.jpg",
       "width": 621,
@@ -1266,6 +1280,13 @@
       "height": 231,
       "page": "https://commons.wikimedia.org/wiki/File:Mau_Piailug.gif",
       "sha1": "7f26e691cddcb3735611bdeb2a86de35673f66e7"
+    },
+    "Portrait_of_Kōbō_Daishi.jpg": {
+      "src": "people/portrait-of-kobo-daishi.jpg",
+      "width": 325,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_K%C5%8Db%C5%8D_Daishi.jpg",
+      "sha1": "028ed4b665c443ebc1f5d2e23a13b45f56916a85"
     },
     "Mamiya_Rinzo.jpg": {
       "src": "people/mamiya-rinzo.jpg",
@@ -1946,6 +1967,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_portrait.jpg",
       "sha1": "b464ef1d7686ddfa5c6536f5edf1724e80bb3efa"
     },
+    "Vatican_Apostolic_Library_Christian_Topography_of_Cosmas_Indicopleustes_Miniature.jpg": {
+      "src": "people/vatican-apostolic-library-christian-topography-of-cosmas-indicopleustes-miniatur.jpg",
+      "width": 609,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Vatican_Apostolic_Library_Christian_Topography_of_Cosmas_Indicopleustes_Miniature.jpg",
+      "sha1": "96f6502fe0daa7e2454122d1c503ee63653890ff"
+    },
+    "Ibn_Majid_Gulf_of_Berbera.png": {
+      "src": "people/ibn-majid-gulf-of-berbera.jpg",
+      "width": 624,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Ibn_Majid_Gulf_of_Berbera.png",
+      "sha1": "f7ba27cb6f37099d7d67ebda409d97efa5bf59ff"
+    },
     "Lady_Hester_Stanhope_by_Beeche.jpg": {
       "src": "people/lady-hester-stanhope-by-beeche.jpg",
       "width": 449,
@@ -2029,6 +2064,27 @@
       "height": 491,
       "page": "https://commons.wikimedia.org/wiki/File:Jeanne_Barret.jpg",
       "sha1": "b9a1776dcada9b530b23251875a0fb44ae9eca98"
+    },
+    "Faxian_zhuan.JPG": {
+      "src": "people/faxian-zhuan.jpg",
+      "width": 396,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Faxian_zhuan.JPG",
+      "sha1": "0641b9d2f7e65fb3afcaca68fd85ed6e720994da"
+    },
+    "Xuanzang_w.jpg": {
+      "src": "people/xuanzang-w.jpg",
+      "width": 286,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Xuanzang_w.jpg",
+      "sha1": "c445d7f212abe7b34f75468bd17f154ba87e028a"
+    },
+    "Zhang_Qian.jpg": {
+      "src": "people/zhang-qian.jpg",
+      "width": 640,
+      "height": 399,
+      "page": "https://commons.wikimedia.org/wiki/File:Zhang_Qian.jpg",
+      "sha1": "3f88b2ae22fc64946780bde2e997198afc25971d"
     },
     "Kishen_Singh.png": {
       "src": "people/kishen-singh.jpg",
@@ -2358,6 +2414,13 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:HoratioNelson1.jpg",
       "sha1": "9fa57c6578668e6e618534268aba52c44fa07f7e"
+    },
+    "Saint_brendan_german_manuscript.jpg": {
+      "src": "people/saint-brendan-german-manuscript.jpg",
+      "width": 310,
+      "height": 443,
+      "page": "https://commons.wikimedia.org/wiki/File:Saint_brendan_german_manuscript.jpg",
+      "sha1": "d75dde696496457a81003829cd347cb44a271249"
     },
     "Tim_Severin.jpg": {
       "src": "people/tim-severin.jpg",
