@@ -1,0 +1,450 @@
+{
+  "id": "ricci-china",
+  "title": "Matteo Ricci from Macau to Beijing, 1582–1601",
+  "short": "Ricci",
+  "who": [
+    "matteo-ricci",
+    "xu-guangqi",
+    "li-zhizao"
+  ],
+  "when": "1582–1601",
+  "summary": "An Italian Jesuit, summoned from Goa to Macau in 1582 to learn Chinese and enter China. With Michele Ruggieri he settled at Zhaoqing in 1583, where he drew the first European-style world map in Chinese; expelled in 1589, he moved north to Shaoguan, then to Nanchang and Nanjing in 1595, and reached Beijing on 7 September 1598, only to be turned away by the war in Korea. In 1601 he was invited to the court of the Wanli Emperor, the first Westerner asked into the Forbidden City, and stayed until his death in 1610. He dressed as a Confucian scholar and argued that Christianity completed Chinese belief. His converts and collaborators included Xu Guangqi, with whom he translated the first part of Euclid, and Li Zhizao, who helped make his great map of 1602.",
+  "sources": [
+    "matteo-ricci",
+    "xu-guangqi",
+    "three-pillars",
+    "kunyu-wanguo-quantu"
+  ],
+  "legs": [
+    {
+      "from": "Goa",
+      "to": "Macau",
+      "dates": "Lent – Aug 1582",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          73.5,
+          15.4
+        ],
+        [
+          74.4,
+          12.5
+        ],
+        [
+          75.9,
+          9.95
+        ],
+        [
+          75.8,
+          9.0
+        ],
+        [
+          76.5,
+          7.6
+        ],
+        [
+          78.5,
+          6.6
+        ],
+        [
+          82.0,
+          5.2
+        ],
+        [
+          88.0,
+          4.5
+        ],
+        [
+          96.0,
+          6.4
+        ],
+        [
+          99.0,
+          5.0
+        ],
+        [
+          100.5,
+          3.4
+        ],
+        [
+          101.5,
+          2.5
+        ],
+        [
+          102.2,
+          2.15
+        ],
+        [
+          102.6,
+          1.6
+        ],
+        [
+          103.6,
+          1.15
+        ],
+        [
+          104.0,
+          1.2
+        ],
+        [
+          104.3,
+          1.27
+        ],
+        [
+          104.6,
+          1.3
+        ],
+        [
+          105.5,
+          2.0
+        ],
+        [
+          106.0,
+          5.0
+        ],
+        [
+          108.0,
+          8.5
+        ],
+        [
+          111.0,
+          12.0
+        ],
+        [
+          112.0,
+          18.0
+        ],
+        [
+          113.6,
+          22.1
+        ]
+      ],
+      "source": "Ricci (Wikipedia): at the end of Lent 1582 he was summoned to Macau, and arrived early in August; the way by Malacca is the usual one, not told",
+      "end": "1582-08"
+    },
+    {
+      "from": "Macau",
+      "to": "Zhaoqing",
+      "dates": "1582–83",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          113.54,
+          22.19
+        ],
+        [
+          113.4,
+          22.6
+        ],
+        [
+          113.26,
+          23.13
+        ],
+        [
+          112.9,
+          23.1
+        ],
+        [
+          112.47,
+          23.05
+        ]
+      ],
+      "source": "Ricci (Wikipedia): with Ruggieri to Canton and Zhaoqing, then the viceroy's seat, and settled at Zhaoqing in 1583 at the governor's invitation"
+    },
+    {
+      "from": "Zhaoqing",
+      "to": "Shaoguan",
+      "dates": "1588–89",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          112.47,
+          23.05
+        ],
+        [
+          113.26,
+          23.13
+        ],
+        [
+          113.3,
+          23.9
+        ],
+        [
+          113.6,
+          24.81
+        ]
+      ],
+      "source": "Ricci (Wikipedia): expelled by a new viceroy, he was allowed to move to Shaoguan (Shaozhou) in the north of the province; the article gives the expulsion as 1589 in one place and 1588 in another"
+    },
+    {
+      "from": "Shaoguan",
+      "to": "Nanchang",
+      "dates": "1595",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          113.6,
+          24.81
+        ],
+        [
+          114.3,
+          25.3
+        ],
+        [
+          114.93,
+          25.83
+        ],
+        [
+          115.0,
+          27.1
+        ],
+        [
+          115.86,
+          28.68
+        ]
+      ],
+      "source": "Ricci (Wikipedia): further travels saw him reach Nanjing and Nanchang in 1595; the road over the mountains is not told"
+    },
+    {
+      "from": "Nanchang",
+      "to": "Nanjing",
+      "dates": "1595–98",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          115.86,
+          28.68
+        ],
+        [
+          116.0,
+          29.7
+        ],
+        [
+          117.0,
+          30.5
+        ],
+        [
+          118.0,
+          31.3
+        ],
+        [
+          118.78,
+          32.06
+        ]
+      ],
+      "source": "Ricci (Wikipedia): Nanjing, the southern capital"
+    },
+    {
+      "from": "Nanjing",
+      "to": "Beijing",
+      "dates": "– 7 Sep 1598",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          118.78,
+          32.06
+        ],
+        [
+          119.42,
+          32.39
+        ],
+        [
+          119.0,
+          33.6
+        ],
+        [
+          117.2,
+          34.26
+        ],
+        [
+          116.6,
+          35.4
+        ],
+        [
+          115.7,
+          36.84
+        ],
+        [
+          116.3,
+          37.45
+        ],
+        [
+          117.2,
+          39.1
+        ],
+        [
+          116.65,
+          39.9
+        ],
+        [
+          116.39,
+          39.91
+        ]
+      ],
+      "source": "Ricci (Wikipedia): he moved to Tongzhou, the port of Beijing, in 1598, and first reached the capital on 7 September; the Grand Canal is the usual road",
+      "end": "1598-09-07"
+    },
+    {
+      "from": "Beijing",
+      "to": "Nanjing",
+      "dates": "Nov 1598",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          116.39,
+          39.91
+        ],
+        [
+          116.65,
+          39.9
+        ],
+        [
+          117.2,
+          39.1
+        ],
+        [
+          116.3,
+          37.45
+        ],
+        [
+          115.7,
+          36.84
+        ],
+        [
+          116.6,
+          35.4
+        ],
+        [
+          117.2,
+          34.26
+        ],
+        [
+          119.0,
+          33.6
+        ],
+        [
+          119.42,
+          32.39
+        ],
+        [
+          118.78,
+          32.06
+        ]
+      ],
+      "source": "Ricci (Wikipedia): the war against the Japanese in Korea kept him from the palace; after two months he left for Nanjing, and then Suzhou"
+    },
+    {
+      "from": "Nanjing",
+      "to": "Beijing",
+      "dates": "1600–01",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          118.78,
+          32.06
+        ],
+        [
+          119.42,
+          32.39
+        ],
+        [
+          119.0,
+          33.6
+        ],
+        [
+          117.2,
+          34.26
+        ],
+        [
+          116.6,
+          35.4
+        ],
+        [
+          115.7,
+          36.84
+        ],
+        [
+          116.3,
+          37.45
+        ],
+        [
+          117.2,
+          39.1
+        ],
+        [
+          116.65,
+          39.9
+        ],
+        [
+          116.39,
+          39.91
+        ]
+      ],
+      "source": "Ricci (Wikipedia): in 1601 he was invited to the court of the Wanli Emperor; where he set out from, and when, is not told",
+      "end": "1601"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 112.47,
+      "lat": 23.05,
+      "date": "1584",
+      "label": "The first world map in Chinese, Zhaoqing, 1584",
+      "text": "At Zhaoqing he drew the Da Ying Quan Tu, the first European-style world map in Chinese; no print survives. With Ruggieri he also compiled a Portuguese–Chinese dictionary, the first in any European language, lost in the Jesuit archives until 1934.",
+      "source": "Matteo Ricci (Wikipedia)",
+      "cite": "matteo-ricci",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 118.78,
+      "lat": 32.06,
+      "date": "March or April 1600",
+      "label": "Xu Guangqi meets Ricci, Nanjing, 1600",
+      "text": "Xu Guangqi, a scholar from Shanghai, met Ricci at Nanjing in the spring of 1600, and was baptized Paul in 1603. Together they put the first part of Euclid’s Elements into Chinese in 1607.",
+      "source": "Xu Guangqi (Wikipedia)",
+      "cite": "xu-guangqi",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 116.39,
+      "lat": 39.91,
+      "date": "1602",
+      "label": "The Kunyu Wanguo Quantu, Beijing, 1602",
+      "text": "Ricci, the mandarin Zhong Wentao and the translator Li Zhizao made the great world map of 1602, twelve feet wide on six panels, with China at the centre: the first map in Chinese to show the Americas. Copies soon reached Korea and Japan.",
+      "source": "Kunyu Wanguo Quantu (Wikipedia)",
+      "cite": "kunyu-wanguo-quantu",
+      "confidence": "attested",
+      "doubt": "The Three Pillars article has Li Zhizao first come to know Ricci in 1610, when Ricci nursed him through an illness at Beijing."
+    },
+    {
+      "kind": "event",
+      "lon": 116.39,
+      "lat": 39.91,
+      "date": "1610",
+      "label": "Li Zhizao baptized, Beijing, 1610",
+      "text": "Gravely ill in Beijing with no family near, Li Zhizao was nursed back to health by Ricci, was baptized Leon, and gave a hundred taels of gold to build a church. He later brought the Jesuits to Hangzhou.",
+      "source": "Three Pillars of Chinese Catholicism (Wikipedia)",
+      "cite": "three-pillars",
+      "confidence": "attested"
+    }
+  ]
+}
