@@ -813,3 +813,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t210509z
 - Vega drawn round Eurasia to Stockholm, Gjøa Kristiania to San Francisco; Netsilik and Chukchi as group people; McClure and Rae as tiles on the Gjøa record; five Vega people of the expedition's list; Suez Canal a land leg; index after Isabella Bird and Hedin; Oslofjord start at Drøbak ([#462](https://github.com/mark-brannan/portolani/pull/462))
+
+### 20261211t212910z
+- The Varangians to Constantinople drawn as Harald Hardrada's journey, the Guard told in his summary and tile, rather than a third arrow over the same rivers Undo: swap harald-hardrada for a Varangian Guard migration arrow ([#463](https://github.com/mark-brannan/portolani/pull/463))
