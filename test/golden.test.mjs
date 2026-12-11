@@ -44,6 +44,7 @@ const VIEWS = {
   'red-sea-z6-reefs': { lon: 38.5, lat: 20, zoom: 6 }, // the Red Sea's reefs, a row of crosses along each (scripts/reefs.mjs)
   'uyuni-z6-playas': { lon: -67.5, lat: -20.5, zoom: 6 }, // Salar de Uyuni and its neighbours, pale salt on the land (scripts/playas.mjs)
   'puget-z6.8-peaks': { lon: -122.4, lat: 47.8, zoom: 6.8 }, // Rainier, Baker and Olympus stood as landmark peaks, each a lone Catalan mountain (scripts/peaks.mjs)
+  'alps-z6.5-wash': { lon: 9.5, lat: 46.3, zoom: 6.5 }, // the four drawn mountain styles, a range each, under the ochre wash (scripts/relief.mjs)
 };
 // settings a golden draws with beyond the defaults; region-z5 is the README's picture, lettered PORTOLANI
 const OPTS = { 'region-z5': { autoTitle: false }, 'world-z2-voyage': { voyages: [{ id: 'magellan' }] },
@@ -56,7 +57,8 @@ const OPTS = { 'region-z5': { autoTitle: false }, 'world-z2-voyage': { voyages: 
   'ostia-z7-ruin': { sights: [{ name: 'Ostia', lon: 12.29, lat: 41.76, ruin: true }] },
   'sheet-z3-voyage': { overlays: [{ id: 'de-la-cosa', mode: 'sheet' }], voyages: [{ id: 'columbus', colour: VOYAGE_CONTRAST[0], width: 3.2 }] },
   'pieces-z3.2-wipe': { overlays: [{ id: 'de-la-cosa', mode: 'pieces', opacity: 0.8, clip: 0.5 }] },
-  'old-world-z2.6-1375': { regions: 'english', regionSet: 'catalan-1375' } };
+  'old-world-z2.6-1375': { regions: 'english', regionSet: 'catalan-1375' },
+  'alps-z6.5-wash': { relief: ['engraved', 'shadow', 'me1937', 'me1954'], reliefWash: true } };
 // and its full-size render is kept for the README, so `npm run golden` refreshes both together
 const README_IMAGE = join(ROOT, 'docs', 'readme.jpg');
 
@@ -218,6 +220,16 @@ test('hills and mountains: every drawn style draws, the styles mix per range, an
   assert.equal(sprites.relief.peaks.length, 0, 'no drawn style: no peak');
   assert.ok(sprites.relief.humps.length > 0 && sprites.mountains.length > 0, 'the sprites stand on the hills');
   assert.equal((await createScene(env, { view: alps, scale: 'off', relief: [], kinds: ['rose', 'cartouche'] })).scene.relief, null, 'nothing selected: nothing seeded');
+});
+
+// The ochre wash is a toggle over every drawn style: the hatched style washed is the Carta Marina's own ('marina'),
+// and each of the others takes it where it leaves the paper showing.
+test('hills and mountains: the ochre wash lays over every drawn style', async () => {
+  const alps = { lon: 9, lat: 46.5, zoom: 7 };
+  assert.ok(!differs(await renderView(alps, 'off', { relief: 'engraved', reliefWash: true }), await renderView(alps, 'off', { relief: 'marina' })), 'hatched and washed is the Carta Marina');
+  for (const relief of ['engraved', 'shadow', 'me1937', 'me1954']) {
+    assert.ok(differs(await renderView(alps, 'off', { relief, reliefWash: true }), await renderView(alps, 'off', { relief })), `relief ${relief}: the wash draws nothing`);
+  }
 });
 
 // Every projection places a scene with the hills on; relief once read a view's top row past the pole and never ended.
