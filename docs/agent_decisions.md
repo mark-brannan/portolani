@@ -789,3 +789,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t190335z
 - Mendes Pinto's whole-book doubt sits on the Red Sea leg and the Great Wall mark; specific disputes (Japan 1543, Kagoshima 1549) carry their own doubt Undo: move the doubt in mendes-pinto.json ([#458](https://github.com/mark-brannan/portolani/pull/458))
+
+### 20261211t190349z
+- Leg dates between two dated points are written as the bracketing span (after 1318, 1537-39, 1546-47) rather than a guessed year Undo: edit the leg dates ([#458](https://github.com/mark-brannan/portolani/pull/458))
