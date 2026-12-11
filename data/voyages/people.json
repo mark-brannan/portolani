@@ -1185,6 +1185,16 @@
   "himilco": {
     "name": "Himilco",
     "bio": "A Carthaginian navigator of the early fifth century BC, sent to explore the Atlantic coast of Europe while Hanno went south. His own account is lost; it survives in brief notices by Pliny and the poet Avienus. Of his family, one scholar makes him Hanno's brother.",
+    "images": [
+      {
+        "file": "Himilco_Periplus_Map.svg",
+        "kind": "map",
+        "author": "Emilio Gómez Fernández",
+        "date": "2024",
+        "licence": "CC BY 4.0",
+        "note": "No likeness exists. One modern reconstruction of the coast he is said to have followed, after the Ora Maritima of Avienus."
+      }
+    ],
     "sources": [
       "himilco"
     ],
@@ -2708,6 +2718,16 @@
     },
     "name": "Ennin",
     "bio": "A Japanese Tendai monk who sailed with the embassy of 838 to Tang China, spent nine and a half years there, lived through the Great Anti-Buddhist Persecution of 842 to 846, and returned in 847. His diary of the journey, translated by Edwin Reischauer, is one of the best eyewitness accounts of Tang China.",
+    "images": [
+      {
+        "file": "Jikaku_Daishi_(Chorakuji_Ota).jpg",
+        "kind": "posthumous",
+        "author": "Nanbokuchō-period artist",
+        "date": "1334–1392",
+        "licence": "Public domain",
+        "note": "Ennin as Jikaku Daishi, a portrait of the Nanbokuchō period, some 500 years after his death; not a likeness from life."
+      }
+    ],
     "sources": [
       "ennin",
       "ennins-diary"
@@ -3369,6 +3389,16 @@
       "Kōbō Daishi"
     ],
     "bio": "A Japanese monk who went to Chang'an with the embassy of 804, was initiated into Esoteric Buddhism there by Huiguo, and came home in 806 with a great many texts and paintings. He founded the Shingon school and died on Mount Kōya in 835.",
+    "images": [
+      {
+        "file": "Portrait_of_Kōbō_Daishi.jpg",
+        "kind": "posthumous",
+        "author": "Unknown",
+        "date": "14th century",
+        "licence": "Public domain",
+        "note": "A portrait of Kūkai (Kōbō Daishi) painted some 500 years after his death; not a likeness from life."
+      }
+    ],
     "sources": [
       "kukai"
     ],
@@ -6293,6 +6323,16 @@
     },
     "name": "Cosmas Indicopleustes",
     "bio": "An Alexandrian merchant of the sixth century, later a hermit, and a follower of the Church of the East, whose name means 'Indian voyager'. He made several voyages to Aksum and the Indian Ocean in Justinian's reign, and about 550 wrote the Christian Topography, with some of the earliest world maps and the argument that the earth is flat.",
+    "images": [
+      {
+        "file": "Vatican_Apostolic_Library_Christian_Topography_of_Cosmas_Indicopleustes_Miniature.jpg",
+        "kind": "source",
+        "author": "Unknown",
+        "date": "9th century",
+        "licence": "Public domain",
+        "note": "No likeness exists. A miniature from the oldest Vatican manuscript of his Christian Topography, three centuries after he wrote it."
+      }
+    ],
     "sources": [
       "wp-cosmas-indicopleustes"
     ]
@@ -6409,6 +6449,16 @@
       "the Lion of the Sea"
     ],
     "bio": "An Arab navigator and cartographer from Julfar, of a family of pilots, who could navigate a ship at seventeen. A mu'allim, a teacher of navigation, he wrote nearly forty works; his Kitāb al-Fawā'id set down the navigation of the whole Indian Ocean. The West long called him da Gama's pilot; that story is now refuted.",
+    "images": [
+      {
+        "file": "Ibn_Majid_Gulf_of_Berbera.png",
+        "kind": "source",
+        "author": "Ahmad ibn Majid",
+        "date": "between 1462 and 1498",
+        "licence": "Public domain",
+        "note": "No likeness exists. A page of his own Kitab al-Fawa’id, with his notes on the Gulf of Berbera."
+      }
+    ],
     "sources": [
       "wp-ahmad-ibn-majid"
     ],
@@ -6926,6 +6976,16 @@
       "Fa-hsien"
     ],
     "bio": "A Chinese Buddhist monk, ordained as a novice at three, who at about sixty walked from Chang'an to India to find the full monastic rules, and came home by sea through Sri Lanka and Java in 412. He spent his last years translating the texts he brought, with the Indian monk Buddhabhadra, and wrote the Record of the Buddhist Kingdoms.",
+    "images": [
+      {
+        "file": "Faxian_zhuan.JPG",
+        "kind": "source",
+        "author": "Unknown",
+        "date": "12th century",
+        "licence": "Public domain",
+        "note": "No likeness exists. The first page of a 12th-century woodblock print of his Travels (Record of the Buddhist Countries)."
+      }
+    ],
     "sources": [
       "wp-faxian",
       "legge-faxian"
@@ -6991,6 +7051,16 @@
       "Mokṣadeva"
     ],
     "bio": "A Chinese Buddhist monk, scholar and translator, born Chen Hui, ordained a novice at thirteen. Troubled by incomplete and conflicting translations, he went to India against the Tang ban in 629 and came back in 645 with hundreds of texts. He dictated his Records of the Western Regions, a main source for 7th-century India and Central Asia, and translated until his death; his journey inspired the novel Journey to the West.",
+    "images": [
+      {
+        "file": "Xuanzang_w.jpg",
+        "kind": "posthumous",
+        "author": "Unknown",
+        "date": "14th century",
+        "licence": "Public domain",
+        "note": "A Japanese hanging scroll of the Kamakura period, some 700 years after his death; not a likeness from life."
+      }
+    ],
     "sources": [
       "wp-xuanzang",
       "wp-records-western-regions"
@@ -7111,6 +7181,16 @@
     },
     "name": "Zhang Qian",
     "bio": "A Western Han officer and envoy of Emperor Wu, the first official Chinese diplomat to bring back word of Central Asia. Held by the Xiongnu for years on his first mission, he reached Fergana, the Yuezhi and Bactria and came home in 125 BC; his reports, kept in Sima Qian's Shiji, opened the way for the Silk Road. He led a mission to the Wusun in 119–115 BC.",
+    "images": [
+      {
+        "file": "Zhang_Qian.jpg",
+        "kind": "posthumous",
+        "author": "Unknown",
+        "date": "8th century",
+        "licence": "Public domain",
+        "note": "A Tang wall painting in Mogao Cave 323, Dunhuang, some 800 years after his death; not a likeness from life."
+      }
+    ],
     "sources": [
       "wp-zhang-qian"
     ],
@@ -8681,6 +8761,16 @@
       "Saint Brendan"
     ],
     "bio": "An early Irish monastic saint, c. 484 – c. 577, one of the Twelve Apostles of Ireland, born at Tralee among the Altraige. He founded monasteries at Ardfert, Annaghdown and Clonfert, and travelled to the Aran Islands, Iona, Wales and Brittany. He died about 577 at Annaghdown while visiting his sister Briga, having arranged for his body to be taken secretly to Clonfert in a luggage cart, and is buried there. He is the patron saint of sailors and travellers.",
+    "images": [
+      {
+        "file": "Saint_brendan_german_manuscript.jpg",
+        "kind": "scene",
+        "author": "Unknown medieval scribe",
+        "date": "c. 1460",
+        "licence": "Public domain",
+        "note": "No likeness exists. An illustration of his legendary voyage in a German manuscript of the Navigatio, Heidelberg, Cod. Pal. germ. 60."
+      }
+    ],
     "sources": [
       "brendan-the-navigator"
     ],
