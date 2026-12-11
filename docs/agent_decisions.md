@@ -807,3 +807,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t202641z
 - Golden Bay from the Ngati Tumatakokiri side is a second tasman event on the shore; the existing ship-side event is unchanged Undo: edit the existing Golden Bay event instead ([#461](https://github.com/mark-brannan/portolani/pull/461))
+
+### 20261211t203909z
+- Return legs that retrace an outbound course (Dampier along north New Guinea, the galleon through the Philippine islands) repeat its points reversed, since sameAs copies only in its own direction Undo: a reversed sameAs, which needs a schema change ([#461](https://github.com/mark-brannan/portolani/pull/461))
