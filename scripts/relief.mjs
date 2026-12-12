@@ -320,14 +320,15 @@ const asIs = ([lon, lat]) => [lon, lat];
 // After the Middle-earth map (mapeffects.co, "Tolkien mountains"): the shadow a flat ink fill that stops flat
 // at the base, only a narrow strip of the left flank left lit, and a halo of paper round every peak, so one
 // standing in front of another's shadow keeps its edge. The light stays on the left, as the other looks.
-function flatPeak(g, s, { ink, width, paper, halo, lit }) {
+// `wash`, the Carta Marina's ochre (WASH), colours the lit strip in place of the paper; the halo stays paper.
+function flatPeak(g, s, { ink, width, paper, halo, lit, wash }) {
   const path = (pts) => { g.beginPath(); pen(g, [pts], { close: true }); };
   path(s.outline); g.fillStyle = paper; g.strokeStyle = paper; g.lineWidth = halo * 2; g.stroke(); g.fill();
   path(s.outline); g.fillStyle = ink; g.fill();
   if (s.lit) { // the lit strip: the left flank and the same flank drawn in, wide at the base, none at the apex
     const base = s.lit[0][1];
     const inner = s.lit.map(([x, y]) => [x + s.w * lit * Math.min(1, Math.max(0, 1 - (base - y) / s.h)), y]).reverse();
-    path([...s.lit, ...inner.slice(1)]); g.fillStyle = paper; g.fill();
+    path([...s.lit, ...inner.slice(1)]); g.fillStyle = wash?.light ?? paper; g.fill();
   }
   g.beginPath(); pen(g, [s.flanks]); g.strokeStyle = ink; g.lineWidth = width; g.stroke();
 }
@@ -365,9 +366,11 @@ function spursOf({ x, y, w, h, jag }) {
 
 // A pen peak: paper under it (it hides what stands behind), the shadow flank hatched densely in
 // strokes running down the slope and darkest under the crest, the flanks inked, then its spurs: each a
-// wavy line with short strokes under its right side.
-function penPeak(g, s, { ink, width, paper, hatching, spur }) {
-  g.beginPath(); pen(g, [s.outline], { close: true }); g.fillStyle = paper; g.fill();
+// wavy line with short strokes under its right side. `wash` (WASH) lays the ochre in place of the paper,
+// its shadow flank the red-brown under the hatching, as the Carta Marina's.
+function penPeak(g, s, { ink, width, paper, hatching, spur, wash }) {
+  g.beginPath(); pen(g, [s.outline], { close: true }); g.fillStyle = wash?.light ?? paper; g.fill();
+  if (wash) { g.beginPath(); pen(g, [s.shadow], { close: true }); g.fillStyle = wash.shade; g.fill(); }
   g.fillStyle = ink;
   // solid from the apex down most of the flank, as the Misty Mountains' east wall prints, breaking into
   // strokes toward the base
@@ -410,9 +413,9 @@ function drawShapes(g, shapes, lookOf) {
   g.save();
   g.lineJoin = 'round'; g.lineCap = 'round';
   for (const s of shapes) {
-    const { ink, light, shade, hatching, width, flat, penned } = lookOf(s.style);
-    if (flat) { flatPeak(g, s, { ink, width, ...flat }); continue; }
-    if (penned) { penPeak(g, s, { ink, width, hatching, ...penned }); continue; }
+    const { ink, light, shade, hatching, width, flat, penned, wash } = lookOf(s.style);
+    if (flat) { flatPeak(g, s, { ink, width, wash, ...flat }); continue; }
+    if (penned) { penPeak(g, s, { ink, width, hatching, wash, ...penned }); continue; }
     if (light) { g.beginPath(); pen(g, [s.outline], { close: true }); g.fillStyle = light; g.fill(); }
     if (shade) { g.beginPath(); pen(g, [s.shadow], { close: true }); g.fillStyle = shade; g.fill(); }
     hatch(g, [[s.shadow]], asIs, { angle: s.slope + 0.35, gap: hatching.gap, color: ink, width: hatching.width, alpha: hatching.alpha, centralMeridian: s.outline[0][0] });
@@ -429,11 +432,14 @@ const byDepth = (relief) => [
   ...relief.humps.map((p) => ({ y: p.y, shape: () => ({ ...humpShape(p), style: p.style }) })),
 ].sort((a, b) => a.y - b.y).map((s) => s.shape());
 
-// The styles' pens: the palette is { ink, land } (the scene's ink and land tint).
+// The Carta Marina's wash: the lit side ochre-brown, the shadow side red-brown.
+const WASH = { light: '#d2965a', shade: 'rgba(150, 70, 32, 0.7)' };
+
+// The styles' pens: the palette is { ink, land, parchment } (the scene's ink, land tint and paper).
 const LOOKS = {
   // Carta Marina, 1539: craggy ranges and humped hills washed ochre-brown, the shadow side red-brown
-  // and hatched in ink
-  marina: ({ ink }) => ({ ink, light: '#d2965a', shade: 'rgba(150, 70, 32, 0.7)', hatching: { gap: 2.4, width: 0.7, alpha: 0.8 }, width: 1.1 }),
+  // and hatched in ink; the hatched style with the wash on
+  marina: ({ ink }) => ({ ink, ...WASH, hatching: { gap: 2.4, width: 0.7, alpha: 0.8 }, width: 1.1 }),
   // the same in ink alone, as the uncoloured prints were
   engraved: ({ ink, land }) => ({ ink, light: land, shade: null, hatching: { gap: 2.2, width: 0.7, alpha: 0.9 }, width: 1.1 }),
 
@@ -452,7 +458,13 @@ const SHARP = new Set(['me1937', 'me1954']);
 
 export const RELIEF_STYLES = ['off', ...Object.keys(LOOKS)];
 
-// Draw what reliefOf placed, each peak and hump in its own style, back to front; `data` is { proj, palette }.
+// A style with the ochre wash laid on (palette.wash): the hatched one is the Carta Marina's own, the
+// others keep their pen and take the ochre where they leave the paper showing.
+const washed = (style, palette) => (style === 'engraved' ? LOOKS.marina(palette) : { ...LOOKS[style](palette), wash: WASH });
+
+// Draw what reliefOf placed, each peak and hump in its own style, back to front; `data` is { proj, palette },
+// the palette's `wash` true for the ochre wash over every style.
 export function drawRelief(g, data, relief) {
-  drawShapes(g, byDepth(relief), (style) => LOOKS[style]?.(data.palette) ?? LOOKS.marina(data.palette));
+  const { palette } = data;
+  drawShapes(g, byDepth(relief), (style) => (!LOOKS[style] ? LOOKS.marina(palette) : palette.wash && style !== 'marina' ? washed(style, palette) : LOOKS[style](palette)));
 }

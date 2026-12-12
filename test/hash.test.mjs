@@ -241,7 +241,7 @@ scenario('regionset: the 1375 chip round-trips', 'map=4.00/40.000/16.000', async
 // ---------------------------------------------------------------- the drawer's layouts (#225)
 
 // Every control in the drawer, by its element's id. Each layout shows all of them, each one element.
-const CONTROLS = ['density', 'pick-monster', 'pick-ship', 'pick-rose', 'placement', 'townSize', 'pick-town', 'mountains', 'hills', 'pick-relief', 'trees',
+const CONTROLS = ['density', 'pick-monster', 'pick-ship', 'pick-rose', 'placement', 'townSize', 'pick-town', 'mountains', 'mountainWash', 'hills', 'pick-relief', 'trees',
   'pick-cartouche', 'titleMode', 'title', 'projection', 'names', 'rhumb', 'continentsZoom', 'regionSet', 'regions', 'regionsZoom', 'land', 'islands', 'seaTint',
   'rivers', 'lakes', 'reefs', 'playas', 'scale', 'scaleBorder', 'ink', 'parchment'];
 const TAB_NAMES = ['Sea', 'Land', 'Margins'];
@@ -286,13 +286,13 @@ const HILLS = ['v:mountains-a', 'v:mountains-b', 'v:mountains-c'];
 const AGUIAR_SCAN = ['venice', 'genoa', 'lisbon', 'lake', 'lake-moat', 'smina', 'jerusalem', 'ceuta', 'avignon'].map((t) => `s:town-aguiar-${t}`);
 const AGUIAR_DRAWN = ['walled', 'walled-2', 'walled-3', 'hall', 'hall-2', 'hall-3', 'towers', 'towers-2', 'towers-3', 'hill', 'hill-2', 'hill-3', 'church', 'church-2', 'church-3', 'gate', 'gate-2', 'gate-3', 'venice', 'moat'].map((t) => `v:town-aguiar-${t}`);
 // reefs and playas stay at their default, on, in every mood: none leaves them off (#337)
-const PLAIN = { land: null, islands: null, seas: null, rivers: null, lakes: null, reefs: null, playas: null, mountains: null, trees: null, ink: null, parchment: null };
+const PLAIN = { land: null, islands: null, seas: null, rivers: null, lakes: null, reefs: null, playas: null, mountains: null, mountainwash: null, trees: null, ink: null, parchment: null };
 const MOODS = [
   ['Pilot’s chart', { ...PLAIN, sprites: ['p:rose'], density: '0', placement: 'historic', land: 'off', rivers: 'off', lakes: 'off', mountains: 'off', trees: 'off' }],
   ['Tasteful', { ...PLAIN, sprites: ['s:rose-catalan', 's:rose-catalan-small', 'v:rose-catalan', 'v:rose-catalan-small', 'v:cartouche-frame', 'v:merman', 'v:hippocampus', 'v:galley', 'v:caravel', ...HILLS, ...AGUIAR_SCAN],
     density: '0.5', placement: 'historic', islands: '1', seas: '1', mountains: 'off' }],
   ['Woodcut', { ...PLAIN, sprites: ['p:rose', 's:cartouche-dewit', 's:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:pare-truie', 's:pare-boar', 's:pare-lion', 's:pare-calf', 's:pare-elephant', 's:pare-bear', 's:pare-seaman', 's:pare-bishop', 'd:debry-monster', 's:ship-a', 's:ship-b', 's:ship-w-key', 's:ship-w-buss', 'd:debry-ship-a', 'd:debry-ship-b', 'd:debry-canoe', 'p:tower', 'p:tower-dome', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
-    density: null, placement: 'historic', land: 'off', rivers: 'marina', mountains: 'ink', trees: 'ink', ink: '1d1913', parchment: 'efe9dc' }], // density 1 and lakes marina are the defaults
+    density: null, placement: 'historic', land: 'off', rivers: 'marina', mountainwash: '0', trees: 'ink', ink: '1d1913', parchment: 'efe9dc' }], // density 1, lakes marina and the hatched mountains are the defaults
   ['Illuminated', { ...PLAIN, sprites: ['s:rose-aguiar', 's:rose-catalan', 's:rose-catalan-small', 's:rose-prunes', 's:rose-aguiar-b', 'k:rose-kitab', 'v:rose-fleurs', 'v:rose-fleurs-small', 'v:cartouche-frame', 'v:sea-dragon', 'v:sea-lion', 'v:dolphin', 'v:merman', 'v:hippocampus', 'v:walrus', 'v:galleon', 'v:caravel-heraldic', 'v:carrack', 'v:galley', 'v:caravel', ...HILLS, ...AGUIAR_SCAN, ...AGUIAR_DRAWN],
     density: '1.5', placement: 'historic', land: 'gilt', islands: '1', seas: '1', rivers: 'aguiar', lakes: 'aguiar' }],
   ['All the things', { ...PLAIN, density: '2' }],
@@ -361,6 +361,22 @@ scenario('person: moving a settings control keeps person= in the hash', 'map=6.1
   assert.equal((await params(page)).get('person'), id);
   assert.equal(await page.locator(`#peopleList [data-person="${id}"]`).getAttribute('aria-pressed'), 'true');
 });
+
+// The ochre wash is its own toggle over every mountain style; Colour was a style of its own, the hatched one washed,
+// and the older `relief` named the drawn styles. Each older link opens the look it drew, and is written back in the new form.
+for (const [old, mountains, wash, written] of [
+  ['mountains=colour', 'ink', 'on', {}], ['relief=marina,engraved', 'ink', 'on', {}], ['relief=engraved', 'ink', 'off', { mountainwash: '0' }],
+  ['mountains=ink', 'ink', 'off', { mountainwash: '0' }], ['mountains=shadow', 'shadow', 'on', { mountains: 'shadow' }], ['mountains=me1937&mountainwash=0', 'me1937', 'off', { mountains: 'me1937', mountainwash: '0' }],
+]) {
+  scenario(`mountains: ${old} opens ${mountains} with the wash ${wash}`, `map=6.50/46.300/9.500&${old}`, async (page) => {
+    assert.equal(await value(page, 'mountains'), mountains);
+    assert.equal(await value(page, 'mountainWash'), wash);
+    await page.mouse.move(400, 400); await page.mouse.wheel(0, -120); // the page rewrites the hash
+    await page.waitForFunction(() => !/map=6\.50\//.test(location.hash) && !/relief=|mountains=(colour|ink)\b/.test(location.hash), null, { timeout: 60000 });
+    const q = await params(page);
+    assert.deepEqual({ mountains: q.get('mountains'), mountainwash: q.get('mountainwash') }, { mountains: null, mountainwash: null, ...written });
+  });
+}
 
 scenario('people and voyages: the medallion and the dividers open their own drawers, the person chosen in theirs; an older timeline= link opens the same and writes no key', 'map=6.14/40.474/7.400&person=ibn-battuta&timeline=a', async (page) => {
   const isOpen = (id) => page.evaluate((i) => document.getElementById(i).classList.contains('open'), id);
