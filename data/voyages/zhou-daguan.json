@@ -1,0 +1,98 @@
+{
+  "id": "zhou-daguan",
+  "title": "Zhou Daguan's embassy to Angkor, 1296–97",
+  "short": "Zhou Daguan",
+  "who": ["zhou-daguan"],
+  "when": "1296–1297",
+  "summary": "Zhou Daguan, from Yongjia (Wenzhou), went with an embassy that Temür Khan of the Yuan sent to Cambodia in 1296 with an imperial edict. He sailed from Mingzhou (Ningbo) on 20 February 1296 in a ship steered by compass, past the ports of Fuzhou, Guangzhou and Quanzhou, by Hainan and the Seven-Islands Sea to Champa, then past Zhenpu and through the Poulo Condor sea, up the Mekong and the Tonle Sap river to Kampong Chhnang, and by small boat across the great lake to Angkor Thom, which he reached in August. He stayed eleven months at the court of Indravarman III and left in July 1297. Within fifteen years he wrote The Customs of Cambodia, the only first-hand account of daily life in the Khmer Empire; what survives is perhaps a third of it. His way home is not drawn.",
+  "sources": ["wp-zhou-daguan", "wp-customs-of-cambodia"],
+  "legs": [
+    {
+      "from": "Mingzhou (Ningbo)",
+      "to": "Champa",
+      "dates": "20 Feb 1296 –",
+      "start": "1296-02-20",
+      "end": "1296",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Zhou Daguan (Wikipedia): 'On 20 February 1296, Zhou Daguan set sail from Mingzhou ... on a compass guided ship, passing the ports of Fuzhou, Guangzhou, Quanzhou (Zaiton), the Island of Hainan, the Seven-Islands Sea (Qizhou yang), the sea off Central Vietnam coast (Jiaozhi Sea), and stopped over in Zhancheng or Champa (today's Qui Nhon)'",
+      "note": "The page lists the ports in that order; the line keeps to the coast. The month he reached Champa is not given; the line between is drawn by hand.",
+      "points": [[122.0,29.9], [122.3,29.4], [122.0,28.5], [121.3,27.5], [120.4,26.4], [120.1,25.5], [119.2,24.6], [118.3,24.1], [117.3,23.2], [116,22.5], [114.5,22.0], [113.2,21.6], [112,21.2], [111.4,20.2], [111.2,19.6], [110.9,18.8], [110.3,17.8], [109.8,16.0], [109.5,14.5], [109.35,13.8]]
+    },
+    {
+      "from": "Champa",
+      "to": "the mouths of the Mekong",
+      "dates": "1296",
+      "start": "1296",
+      "end": "1296",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Zhou Daguan (Wikipedia): 'The ship resumed its trip past the province of Zhenpu (Bà Rịa in present-day southeastern Vietnam), through Poulo Condor Sea, then heading north on the Mekong River'",
+      "points": [[109.35,13.8], [109.45,12.5], [109.35,11.4], [108.6,10.6], [107.4,10.15], [106.9,9.5], [106.8,9.0]]
+    },
+    {
+      "from": "the mouths of the Mekong",
+      "to": "Kampong Chhnang",
+      "dates": "1296",
+      "start": "1296",
+      "end": "1296",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Zhou Daguan (Wikipedia): 'heading north on the Mekong River into Tonle Sap River reaching the town of Kampong Chhnang of Cambodia'",
+      "note": "By river: drawn as a land leg, since the map's coast check knows only the sea.",
+      "points": [[106.8,9.0], [106.5,9.6], [106.0,10.2], [105.4,10.8], [105.0,11.3], [104.92,11.6], [104.85,11.9], [104.67,12.25]]
+    },
+    {
+      "from": "Kampong Chhnang",
+      "to": "Angkor Thom",
+      "dates": "– Aug 1296",
+      "start": "1296",
+      "end": "1296-08",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Zhou Daguan (Wikipedia): 'from there he boarded a small boat, sailing for a dozen days, through Tonle Sap Lake arriving at Yaśodharapura (Angkor Thom), the capital of Cambodia in August'",
+      "note": "Across the lake by small boat: drawn as a land leg.",
+      "points": [[104.67,12.25], [104.3,12.6], [104.0,12.85], [103.85,13.1], [103.86,13.44]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 121.55,
+      "lat": 29.87,
+      "date": "20 Feb 1296",
+      "label": "Mingzhou: the embassy sails",
+      "source": "Zhou Daguan (Wikipedia)",
+      "cite": "wp-zhou-daguan",
+      "text": "Zhou sailed from Mingzhou, now Ningbo, with an embassy Temür Khan sent to deliver an imperial edict to Cambodia. The official Chinese records do not mention the mission.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": 109.22,
+      "lat": 13.77,
+      "date": "1296",
+      "label": "Champa: a stop at Qui Nhon",
+      "source": "Zhou Daguan (Wikipedia)",
+      "cite": "wp-zhou-daguan",
+      "text": "The ship stopped over at Zhancheng, Champa, at what is now Qui Nhon.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 103.86,
+      "lat": 13.44,
+      "date": "Aug 1296 – Jul 1297",
+      "label": "Angkor Thom: eleven months at the Khmer court",
+      "source": "Zhou Daguan (Wikipedia); The Customs of Cambodia (Wikipedia)",
+      "cite": "wp-zhou-daguan",
+      "text": "He lived in a house near the north gate and described the Bayon, the Baphuon and Angkor Wat, the five gates with Buddha heads above them, and the king's processions. In the markets there were no buildings; women did all the trading, selling their goods on mats spread on the ground. He saw the king pass standing on an elephant, the sacred sword in his hand.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

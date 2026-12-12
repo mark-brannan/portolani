@@ -1,0 +1,102 @@
+{
+  "id": "japanese-castaways",
+  "title": "Japanese ships adrift to America on the Kuroshio, 1600s–c. 1850",
+  "short": "Japanese castaways",
+  "kind": "migration",
+  "who": [
+    "japanese-castaway-sailors"
+  ],
+  "when": "1600s–c. 1850",
+  "summary": "Accepted as drifts, debated as contact before Columbus. From the early 17th century to the mid-19th, several dozen Japanese ships are known to have been carried from Asia to North America on the Kuroshio, landing anywhere from the Aleutians to Mexico; the 23 with a head-count on record carried 293 people, and most of the sailors made their way home on merchant ships. In the 1890s the lawyer James Wickersham argued from them that contact before Columbus was highly probable, since it was implausible that such drifts began only when Europeans arrived to write them down, but he admitted there is no definitive proof. The line is drawn doubted for that claim.",
+  "sources": [
+    "pre-columbian-contact-japan",
+    "otokichi"
+  ],
+  "legs": [
+    {
+      "from": "Japan",
+      "to": "the Olympic Peninsula",
+      "dates": "1600s–c. 1850",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "reach": [
+        0,
+        1
+      ],
+      "heads": "end",
+      "points": [
+        [
+          137,
+          34.4
+        ],
+        [
+          142,
+          36.5
+        ],
+        [
+          150,
+          40
+        ],
+        [
+          165,
+          44
+        ],
+        [
+          -175,
+          47
+        ],
+        [
+          -155,
+          48.5
+        ],
+        [
+          -135,
+          48.5
+        ],
+        [
+          -124.9,
+          48.17
+        ]
+      ],
+      "source": "Pre-Columbian transoceanic contact theories (Wikipedia): \"from the early 17th century to the mid-19th century several dozen Japanese ships are known to have been carried from Asia to North America along the powerful Kuroshio Currents\"; the line is drawn by hand",
+      "note": "Drawn by hand along the Kuroshio and across the North Pacific, to the Hōjunmaru's landfall",
+      "doubt": "Wickersham thought contact before Columbus highly probable, but admitted there is no definitive proof of it."
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": 136.87,
+      "lat": 34.78,
+      "date": "11 Oct 1832",
+      "label": "The Chita Peninsula: the Hōjunmaru",
+      "source": "Wikipedia, Otokichi",
+      "cite": "otokichi",
+      "confidence": "conventional",
+      "text": "The rice ship Hōjunmaru, 15 metres long with a crew of 14, left on 11 October 1832 for Edo, was caught in a storm and blown far out into the Pacific. Without mast or rudder it drifted for 14 months, the crew living on desalinated seawater and the rice they carried. The mark stands at Onoura on the Chita Peninsula, home of the youngest survivor, Otokichi; the article does not say where the ship sailed from."
+    },
+    {
+      "kind": "waypoint",
+      "lon": -124.73,
+      "lat": 48.17,
+      "date": "1834",
+      "label": "Cape Alava: three survivors",
+      "source": "Wikipedia, Otokichi",
+      "cite": "otokichi",
+      "confidence": "attested",
+      "text": "Several of the crew died of scurvy; three were alive when the ship came ashore at Cape Alava, the westernmost point of Washington's Olympic Peninsula: Iwakichi, 29, Kyukichi, 16, and Otokichi, 15. The Makah looked after them and briefly enslaved them, then handed them to John McLoughlin of the Hudson's Bay Company. Wickersham puts the wreck near Cape Flattery, a little to the north."
+    },
+    {
+      "kind": "waypoint",
+      "lon": -124.05,
+      "lat": 46.25,
+      "date": "c. 1850",
+      "label": "The Columbia: sailors who stayed",
+      "source": "Wikipedia, Pre-Columbian transoceanic contact theories",
+      "cite": "pre-columbian-contact-japan",
+      "confidence": "inferred",
+      "text": "Another Japanese ship went ashore about 1850 near the mouth of the Columbia River, Wickersham writes, and its sailors were absorbed into the local Native American people."
+    }
+  ]
+}

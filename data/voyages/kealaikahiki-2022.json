@@ -1,0 +1,335 @@
+{
+  "id": "kealaikahiki-2022",
+  "title": "Hōkūleʻa and Hikianalia on Kealaikahiki, the path to Tahiti, 2022",
+  "short": "Kealaikahiki 2022",
+  "who": [
+    "hokulea-crews"
+  ],
+  "when": "2022",
+  "summary": "Kealaikahiki, “the path to Tahiti”, is the ancient sea road between Hawaiʻi and Tahiti. The Polynesian Voyaging Society’s canoes Hōkūleʻa and Hikianalia left Sand Island, Oʻahu, on 11 April 2022, waited five days at Hilo for the weather, sailed on 18 April, made landfall at Rangiroa in the Tuamotus eighteen days later, and were welcomed at Papeete on 7 May. Lehua Kamalu, Hōkūleʻa’s first woman captain, became the first woman to captain and navigate the canoe on the road from Hawaiʻi to Tahiti. At Taputapuātea both canoes were consecrated for the Moananuiākea voyage round the Pacific; they left Papeete on 24 May and were home at Sand Island on 16 June. Not the Kealaikahiki project of 1977, a trial departure past Kealaikahiki Point that turned back after two days.",
+  "sources": [
+    "kealaikahiki-2022-voyage",
+    "kealaikahiki-2022-tahiti",
+    "kealaikahiki-2022-hpr",
+    "kealaikahiki-2022-rnz",
+    "lehua-kamalu-civil-beat",
+    "hokulea"
+  ],
+  "legs": [
+    {
+      "from": "Sand Island, Oʻahu",
+      "to": "Hilo",
+      "dates": "11 Apr 2022",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -157.88,
+          21.27
+        ],
+        [
+          -157.5,
+          21.15
+        ],
+        [
+          -157.2,
+          21.0
+        ],
+        [
+          -156.95,
+          20.65
+        ],
+        [
+          -156.5,
+          20.45
+        ],
+        [
+          -156.05,
+          20.4
+        ],
+        [
+          -155.75,
+          20.35
+        ],
+        [
+          -155.35,
+          20.2
+        ],
+        [
+          -155.0,
+          19.95
+        ],
+        [
+          -154.97,
+          19.76
+        ]
+      ],
+      "source": "Hōkūleʻa and Hikianalia Complete Kealaikahiki Voyage (Big Island Video News): \"The Hōkūleʻa and Hikianalia crews started the Kealaikahiki Voyage when they departed Sand Island, Oʻahu on April 11, 2022, for Hilo.\" The way between the islands is drawn by hand"
+    },
+    {
+      "from": "Hilo",
+      "to": "Rangiroa",
+      "dates": "18 Apr – 6 May 2022",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -154.97,
+          19.76
+        ],
+        [
+          -154.6,
+          19.75
+        ],
+        [
+          -154.3,
+          18.5
+        ],
+        [
+          -153.8,
+          15.0
+        ],
+        [
+          -152.0,
+          6.0
+        ],
+        [
+          -150.0,
+          -4.0
+        ],
+        [
+          -148.5,
+          -11.0
+        ],
+        [
+          -147.7,
+          -14.93
+        ]
+      ],
+      "source": "Hōkūleʻa and Hikianalia Complete Kealaikahiki Voyage (Big Island Video News): \"After a five-day stop to wait for favorable weather conditions, the canoes departed Hilo on April 18, and made landfall on the French Polynesian Tuamotu Island of Rangiroa 18 days later.\" The course is drawn by hand"
+    },
+    {
+      "from": "Rangiroa",
+      "to": "Papeete",
+      "dates": "May – 7 May 2022",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -147.7,
+          -14.93
+        ],
+        [
+          -148.4,
+          -15.6
+        ],
+        [
+          -149.2,
+          -16.8
+        ],
+        [
+          -149.58,
+          -17.47
+        ]
+      ],
+      "source": "Hōkūleʻa and Hikianalia Complete Kealaikahiki Voyage (Big Island Video News): \"On May 7, 2022, the canoes and crew received a warm welcome by Tahitian dignitaries and the community at an arrival ceremony and celebration in Papeete, Tahiti.\""
+    },
+    {
+      "from": "Papeete",
+      "to": "Taputapuātea, Raʻiātea",
+      "dates": "May 2022",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -149.58,
+          -17.47
+        ],
+        [
+          -150.3,
+          -17.1
+        ],
+        [
+          -150.95,
+          -16.8
+        ],
+        [
+          -151.2,
+          -16.85
+        ],
+        [
+          -151.33,
+          -16.9
+        ]
+      ],
+      "source": "Hōkūleʻa, Hikianalia Voyagers Arrive In Tahiti (Big Island Video News): \"Following the stop in Papeete, the canoes will sail to the ancient voyaging marae of Taputapuatea in Raiatea\"; Hōkūleʻa and Hikianalia Complete Kealaikahiki Voyage (Big Island Video News): \"the PVS crew participated in highly sacred ceremonies at the ancient voyaging marae of Taputapuātea\""
+    },
+    {
+      "from": "Raʻiātea",
+      "to": "Papeete",
+      "dates": "May 2022",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -151.33,
+          -16.9
+        ],
+        [
+          -150.6,
+          -17.2
+        ],
+        [
+          -150.0,
+          -17.35
+        ],
+        [
+          -149.58,
+          -17.47
+        ]
+      ],
+      "source": "Hōkūleʻa and Hikianalia Complete Kealaikahiki Voyage (Big Island Video News): \"The return leg of the Kealaikahiki Voyage began on May 24, when the canoes departed Papeete for Rangiroa\"; the way back from Raʻiātea is not described"
+    },
+    {
+      "from": "Papeete",
+      "to": "Rangiroa",
+      "dates": "24 May 2022",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -149.58,
+          -17.47
+        ],
+        [
+          -149.2,
+          -16.8
+        ],
+        [
+          -148.4,
+          -15.6
+        ],
+        [
+          -147.7,
+          -14.93
+        ]
+      ],
+      "source": "Hōkūleʻa and Hikianalia Complete Kealaikahiki Voyage (Big Island Video News): \"the canoes departed Papeete for Rangiroa where they stopped for three days before continuing the journey home to the Hawaiian Islands.\""
+    },
+    {
+      "from": "Rangiroa",
+      "to": "Keauhou",
+      "dates": "May – Jun 2022",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -147.7,
+          -14.93
+        ],
+        [
+          -149.5,
+          -8.0
+        ],
+        [
+          -152.0,
+          3.0
+        ],
+        [
+          -154.8,
+          13.0
+        ],
+        [
+          -155.9,
+          18.5
+        ],
+        [
+          -156.0,
+          19.56
+        ]
+      ],
+      "source": "Hōkūleʻa and Hikianalia Complete Kealaikahiki Voyage (Big Island Video News): \"After 17 days at sea, the crew spotted Hawaiʻi Island’s Mauna Loa. After an overnight stop at Keauhou to clear US Customs\". The course is drawn by hand"
+    },
+    {
+      "from": "Keauhou",
+      "to": "Sand Island, Oʻahu",
+      "dates": "15–16 Jun 2022",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -156.0,
+          19.56
+        ],
+        [
+          -156.1,
+          20.0
+        ],
+        [
+          -156.3,
+          20.45
+        ],
+        [
+          -156.75,
+          20.45
+        ],
+        [
+          -157.1,
+          20.62
+        ],
+        [
+          -157.5,
+          21.05
+        ],
+        [
+          -157.88,
+          21.27
+        ]
+      ],
+      "source": "Hōkūleʻa and Hikianalia Complete Kealaikahiki Voyage (Big Island Video News): \"the canoes departed on June 15, and arrived at their homebase at the Marine Education Training Center at Sand Island, Oʻahu on June 16, 2022 at 6:45 pm.\" The line between is drawn by hand"
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": -149.57,
+      "lat": -17.53,
+      "date": "7 May 2022",
+      "label": "Papeete: Hōkūleʻa’s first woman captain arrives",
+      "source": "Hōkūleʻa, Hikianalia Voyagers Arrive In Tahiti (Big Island Video News)",
+      "cite": "kealaikahiki-2022-tahiti",
+      "text": "The canoes sailed into Papeete in the afternoon and were moored at Hōkūleʻa beach, welcomed by French Polynesia’s president, Édouard Fritch, forty-six years after the canoe’s first voyage there. Lehua Kamalu had captained and navigated Hōkūleʻa on the way south, the first woman to do so on the ancient road from Hawaiʻi to Tahiti.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -151.37,
+      "lat": -16.84,
+      "date": "May 2022",
+      "label": "Taputapuātea: the canoes consecrated",
+      "source": "Hōkūleʻa and Hikianalia Complete Kealaikahiki Voyage (Big Island Video News)",
+      "cite": "kealaikahiki-2022-voyage",
+      "text": "In the most sacred ceremonies at the old voyaging marae, Hōkūleʻa and Hikianalia were consecrated as sacred vessels of heritage, to carry the mana of Polynesia round the Pacific on the Moananuiākea voyage the next spring.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -157.88,
+      "lat": 21.32,
+      "date": "16 Jun 2022",
+      "label": "Sand Island: home",
+      "source": "Hōkūleʻa and Hikianalia Complete Kealaikahiki Voyage (Big Island Video News)",
+      "cite": "kealaikahiki-2022-voyage",
+      "text": "The canoes came in to the Marine Education Training Center at 6:45 in the evening, two months after leaving. The Polynesian Voyaging Society said the voyage had been for training the next generation of voyagers.",
+      "confidence": "attested"
+    }
+  ]
+}

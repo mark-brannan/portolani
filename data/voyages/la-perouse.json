@@ -1,0 +1,783 @@
+{
+  "id": "la-perouse",
+  "title": "La Pérouse in the Boussole and the Astrolabe, 1785–88",
+  "short": "La Pérouse",
+  "who": [
+    "la-perouse"
+  ],
+  "when": "1785–1788",
+  "summary": "A French scientific voyage round the world, in two storeships rated frigates for it, under Lapérouse and Fleuriot de Langle. From Brest round Cape Horn to Chile, Easter Island and Maui; to Alaska, where 21 men were lost in Lituya Bay, and Monterey; across to Macau and Manila, north past Korea to the Strait of Tartary and the strait now named for him, and to Kamchatka, where Barthélemy de Lesseps left with the journals to cross Siberia. South to Samoa, where twelve were killed, and on to Botany Bay, days after the First Fleet. The ships left on 10 March 1788 and were not seen again by Europeans; their wrecks were found on the reefs of Vanikoro in 1826.",
+  "sources": [
+    "la-perouse"
+  ],
+  "legs": [
+    {
+      "from": "Brest",
+      "to": "Cape Horn",
+      "dates": "1 Aug 1785 – early 1786",
+      "start": "1785-08-01",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -4.78,
+          48.3
+        ],
+        [
+          -12,
+          40
+        ],
+        [
+          -20,
+          25
+        ],
+        [
+          -26,
+          10
+        ],
+        [
+          -31,
+          -5
+        ],
+        [
+          -38,
+          -20
+        ],
+        [
+          -48,
+          -35
+        ],
+        [
+          -58,
+          -45
+        ],
+        [
+          -64.5,
+          -53.5
+        ],
+        [
+          -66,
+          -56.8
+        ],
+        [
+          -68,
+          -57
+        ],
+        [
+          -72,
+          -56.3
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Cape Horn",
+      "to": "the coast of Chile",
+      "dates": "early 1786",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -72,
+          -56.3
+        ],
+        [
+          -76.5,
+          -52
+        ],
+        [
+          -76.5,
+          -45
+        ],
+        [
+          -75,
+          -40
+        ],
+        [
+          -73.4,
+          -36.7
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand",
+      "note": "The article names no port in Chile; the line ends on the coast at about 37° S"
+    },
+    {
+      "from": "the coast of Chile",
+      "to": "Easter Island",
+      "dates": "1786 – 9 Apr 1786",
+      "end": "1786-04-09",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -73.4,
+          -36.7
+        ],
+        [
+          -85,
+          -33.5
+        ],
+        [
+          -100,
+          -29.5
+        ],
+        [
+          -109.41,
+          -27.28
+        ],
+        [
+          -109.49,
+          -27.11
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Easter Island",
+      "to": "Maui",
+      "dates": "Apr – May 1786",
+      "start": "1786-04",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -109.49,
+          -27.11
+        ],
+        [
+          -120,
+          -15
+        ],
+        [
+          -135,
+          0
+        ],
+        [
+          -150,
+          14
+        ],
+        [
+          -155.86,
+          18.96
+        ],
+        [
+          -156.45,
+          20.5
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Maui",
+      "to": "Lituya Bay",
+      "dates": "May – late Jun 1786",
+      "end": "1786-06",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -156.45,
+          20.5
+        ],
+        [
+          -156.08,
+          20.56
+        ],
+        [
+          -150,
+          30
+        ],
+        [
+          -143,
+          45
+        ],
+        [
+          -141,
+          55
+        ],
+        [
+          -140,
+          59.3
+        ],
+        [
+          -139.53,
+          59.31
+        ],
+        [
+          -137.75,
+          58.55
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Lituya Bay",
+      "to": "Monterey",
+      "dates": "Jul – 14 Sep 1786",
+      "end": "1786-09-14",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -137.75,
+          58.55
+        ],
+        [
+          -135.5,
+          55
+        ],
+        [
+          -131.5,
+          51
+        ],
+        [
+          -126.5,
+          46
+        ],
+        [
+          -124.8,
+          40
+        ],
+        [
+          -123.2,
+          37.5
+        ],
+        [
+          -121.95,
+          36.67
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand",
+      "note": "South along the north-west coast, by the outer islands of what is now British Columbia"
+    },
+    {
+      "from": "Monterey",
+      "to": "Macau",
+      "dates": "Sep 1786 – early 1787",
+      "start": "1786-09",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -121.95,
+          36.67
+        ],
+        [
+          -130,
+          30
+        ],
+        [
+          -145,
+          20
+        ],
+        [
+          -155,
+          16.5
+        ],
+        [
+          -165,
+          17
+        ],
+        [
+          -180,
+          18
+        ],
+        [
+          160,
+          18
+        ],
+        [
+          140,
+          19
+        ],
+        [
+          125,
+          21
+        ],
+        [
+          113.6,
+          22.05
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Macau",
+      "to": "Manila",
+      "dates": "early 1787",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          113.6,
+          22.05
+        ],
+        [
+          117,
+          19
+        ],
+        [
+          119.8,
+          15.5
+        ],
+        [
+          119.84,
+          15.06
+        ],
+        [
+          119.91,
+          15.05
+        ],
+        [
+          119.95,
+          15.09
+        ],
+        [
+          119.97,
+          14.79
+        ],
+        [
+          120.43,
+          14.37
+        ],
+        [
+          120.65,
+          14.5
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Manila",
+      "to": "Quelpart (Jeju)",
+      "dates": "9 Apr 1787 – 1787",
+      "start": "1787-04-09",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          120.65,
+          14.5
+        ],
+        [
+          120.5,
+          14.37
+        ],
+        [
+          120.16,
+          14.63
+        ],
+        [
+          119.99,
+          14.89
+        ],
+        [
+          119.8,
+          17
+        ],
+        [
+          121.2,
+          21.5
+        ],
+        [
+          123.5,
+          26
+        ],
+        [
+          125,
+          30
+        ],
+        [
+          126.5,
+          32.9
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Quelpart (Jeju)",
+      "to": "the Strait of Tartary",
+      "dates": "1787",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          126.5,
+          32.9
+        ],
+        [
+          128.8,
+          34.6
+        ],
+        [
+          131,
+          37.5
+        ],
+        [
+          134,
+          41
+        ],
+        [
+          138,
+          45
+        ],
+        [
+          140.48,
+          49
+        ],
+        [
+          141.1,
+          51
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand",
+      "note": "Along the coasts of Korea and Tartary"
+    },
+    {
+      "from": "the Strait of Tartary",
+      "to": "Petropavlovsk",
+      "dates": "1787 – 7 Sep 1787",
+      "end": "1787-09-07",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          141.1,
+          51
+        ],
+        [
+          140.5,
+          48
+        ],
+        [
+          141.4,
+          46.2
+        ],
+        [
+          142,
+          45.7
+        ],
+        [
+          144,
+          45.6
+        ],
+        [
+          148,
+          46.3
+        ],
+        [
+          152.5,
+          48.5
+        ],
+        [
+          155.74,
+          50.8
+        ],
+        [
+          156.43,
+          51.53
+        ],
+        [
+          156.34,
+          52.03
+        ],
+        [
+          156.27,
+          52.4
+        ],
+        [
+          156.04,
+          52.75
+        ],
+        [
+          155.87,
+          53.75
+        ],
+        [
+          155.89,
+          53.57
+        ],
+        [
+          155.96,
+          53.32
+        ],
+        [
+          156.01,
+          52.91
+        ],
+        [
+          156.22,
+          52.5
+        ],
+        [
+          156.43,
+          51.57
+        ],
+        [
+          156.44,
+          51.33
+        ],
+        [
+          156.66,
+          50.93
+        ],
+        [
+          157.06,
+          50.98
+        ],
+        [
+          157.99,
+          51.54
+        ],
+        [
+          158.46,
+          52.1
+        ],
+        [
+          158.67,
+          52.85
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand",
+      "note": "Through La Pérouse Strait and by the Kuril Islands"
+    },
+    {
+      "from": "Petropavlovsk",
+      "to": "Tutuila, Samoa",
+      "dates": "Sep – 6 Dec 1787",
+      "end": "1787-12-06",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          158.67,
+          52.85
+        ],
+        [
+          162,
+          45
+        ],
+        [
+          170,
+          30
+        ],
+        [
+          178,
+          15
+        ],
+        [
+          -175,
+          0
+        ],
+        [
+          -171,
+          -11
+        ],
+        [
+          -170.7,
+          -14.2
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Tutuila, Samoa",
+      "to": "Botany Bay",
+      "dates": "Dec 1787 – 24 Jan 1788",
+      "end": "1788-01-24",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -170.7,
+          -14.2
+        ],
+        [
+          -173.5,
+          -17
+        ],
+        [
+          -175.2,
+          -20.9
+        ],
+        [
+          -175.44,
+          -21
+        ],
+        [
+          -178,
+          -24
+        ],
+        [
+          175,
+          -27
+        ],
+        [
+          168,
+          -28.9
+        ],
+        [
+          160,
+          -32
+        ],
+        [
+          153,
+          -34
+        ],
+        [
+          151.28,
+          -34.04
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand",
+      "note": "By Tonga and Norfolk Island"
+    },
+    {
+      "from": "Botany Bay",
+      "to": "Vanikoro",
+      "dates": "10 Mar 1788 – 1788",
+      "start": "1788-03-10",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          151.28,
+          -34.04
+        ],
+        [
+          156,
+          -30
+        ],
+        [
+          161.5,
+          -24
+        ],
+        [
+          165.5,
+          -17
+        ],
+        [
+          166.75,
+          -11.75
+        ]
+      ],
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse: the landfalls and dates; the line between them is drawn by hand",
+      "note": "Nobody knows the way they took; the line runs to Vanikoro, where the wrecks were found"
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": -109.43,
+      "lat": -27.15,
+      "date": "9 Apr 1786",
+      "label": "Easter Island",
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse",
+      "cite": "la-perouse",
+      "text": "The first island landfall of the voyage, after Brest, Cape Horn and the Spanish colony of Chile.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -156.42,
+      "lat": 20.6,
+      "date": "May 1786",
+      "label": "Maui: the first Europeans ashore",
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse",
+      "cite": "la-perouse",
+      "text": "Lapérouse and his crew were the first Europeans to set foot on Maui, which Cook had charted in 1778.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": -137.65,
+      "lat": 58.62,
+      "date": "13 Jul 1786",
+      "label": "Lituya Bay: 21 men lost",
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse",
+      "cite": "la-perouse",
+      "text": "A barge and two longboats, with 21 men, were lost in the heavy currents of the bay Lapérouse called Port des Français. The French had met the Tlingit there.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -121.9,
+      "lat": 36.6,
+      "date": "14 Sep 1786",
+      "label": "Monterey: the missions",
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse",
+      "cite": "la-perouse",
+      "text": "Lapérouse examined the Spanish settlements and missions and likened a mission to a slave plantation. He was the first visitor to California who was not Spanish since Drake in 1579.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 142,
+      "lat": 45.7,
+      "date": "1787",
+      "label": "La Pérouse Strait: the Ainu",
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse",
+      "cite": "la-perouse",
+      "text": "Ainu on Sakhalin drew him a map of Hokkaidō and the coast of Tartary. He failed to get north through the Strait of Tartary, turned, and went out east through the strait now named for him, meeting more Ainu in the Kurils.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "landfall",
+      "lon": 158.65,
+      "lat": 53,
+      "date": "7 Sep 1787",
+      "label": "Petropavlovsk: Lesseps goes overland",
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse",
+      "cite": "la-perouse",
+      "text": "Letters from Paris ordered Lapérouse to look at the new British settlement in New South Wales. Barthélemy de Lesseps, the expedition's interpreter, went ashore here with the logs, charts and letters and carried them across Siberia to France in a year; he was the only member of the expedition still alive in 1828.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -170.78,
+      "lat": -14.27,
+      "date": "Dec 1787",
+      "label": "Tutuila: twelve killed",
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse",
+      "cite": "la-perouse",
+      "text": "Just before the ships left, Samoans attacked a party of the French at what they called Massacre Bay, killing twelve, among them de Langle, captain of the Astrolabe, and the scientist Lamanon.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "landfall",
+      "lon": 151.22,
+      "lat": -33.98,
+      "date": "24 Jan – 10 Mar 1788",
+      "label": "Botany Bay: the First Fleet",
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse",
+      "cite": "la-perouse",
+      "text": "The French arrived as Arthur Phillip's First Fleet was leaving Botany Bay for Port Jackson, and spent six weeks there, their last recorded landfall. They sent journals and letters home in a British ship. Their chaplain, Louis Receveur, died there and was buried on shore.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 166.85,
+      "lat": -11.65,
+      "date": "1788",
+      "label": "Vanikoro: the wrecks",
+      "source": "Wikipedia, Jean-François de Galaup, comte de Lapérouse",
+      "cite": "la-perouse",
+      "text": "Both ships were wrecked on the reefs of Vanikoro, the Boussole first. Peter Dillon found cannonballs and anchors there in 1826, and the wreck examined in 1964 was identified as the Boussole in 2005. Islanders said some survivors built a boat from the Astrolabe and sailed west nine months later.",
+      "confidence": "inferred"
+    }
+  ]
+}

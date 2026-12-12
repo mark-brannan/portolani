@@ -1,0 +1,207 @@
+{
+  "id": "dorugu",
+  "title": "Dorugu, with Barth across the Sahara and on to London, 1851–1864",
+  "short": "Dorugu",
+  "who": [
+    "dorugu",
+    "abbega",
+    "heinrich-barth"
+  ],
+  "when": "1851–1864",
+  "summary": "Dorugu, a Hausa boy enslaved in a raid by Damagaram, was hired out at Kukawa in 1851 to Adolf Overweg, who freed him. When Overweg died in 1852 Barth took him and Abbega into his service, and they travelled with him through Bornu, round Lake Chad and to Timbuktu, then across the Sahara to Tripoli, by Malta to Marseille, and by train to London in September 1855, then to Hamburg and Berlin. He stayed eight years, working with James Frederick Schön on the first books printed in Hausa, among them his own life, dictated to Schön. He went home in 1864, and lived as an interpreter and teacher until he died at Nassarawa in 1912. The road with Barth to Timbuktu is on Barth's record; the crossing of the Sahara is drawn by the usual road.",
+  "sources": [
+    "dorugu",
+    "heinrich-barth"
+  ],
+  "legs": [
+    {
+      "from": "Kukawa",
+      "to": "Tripoli",
+      "dates": "1855",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Dorugu (Wikipedia): after Timbuktu they crossed the Sahara to Tripoli; the road is not given, and the line is the Bilma road by Murzuk",
+      "doubt": "The article says only that they crossed the Sahara; the start at Kukawa and the Bilma road are assumed.",
+      "points": [
+        [
+          13.57,
+          12.93
+        ],
+        [
+          13.3,
+          15.0
+        ],
+        [
+          12.92,
+          18.69
+        ],
+        [
+          13.5,
+          22.0
+        ],
+        [
+          13.9,
+          25.9
+        ],
+        [
+          14.0,
+          29.5
+        ],
+        [
+          13.19,
+          32.89
+        ]
+      ]
+    },
+    {
+      "from": "Tripoli",
+      "to": "Marseille",
+      "dates": "1855",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Dorugu (Wikipedia): across the Mediterranean from Tripoli to Marseille, stopping briefly at Malta; the track is the open sea road",
+      "points": [
+        [
+          13.19,
+          32.95
+        ],
+        [
+          13.6,
+          34.0
+        ],
+        [
+          14.3,
+          35.6
+        ],
+        [
+          14.6,
+          35.95
+        ],
+        [
+          13.5,
+          36.4
+        ],
+        [
+          12.0,
+          37.4
+        ],
+        [
+          11.0,
+          38.5
+        ],
+        [
+          9.5,
+          38.6
+        ],
+        [
+          8.0,
+          39.0
+        ],
+        [
+          7.0,
+          41.0
+        ],
+        [
+          6.0,
+          42.5
+        ],
+        [
+          5.3,
+          43.2
+        ]
+      ]
+    },
+    {
+      "from": "Marseille",
+      "to": "London",
+      "dates": "1855 – September 1855",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Dorugu (Wikipedia): by train to London by Paris, arriving in September 1855; the Channel crossing is not given",
+      "end": "1855-09",
+      "points": [
+        [
+          5.37,
+          43.3
+        ],
+        [
+          4.83,
+          45.76
+        ],
+        [
+          2.35,
+          48.86
+        ],
+        [
+          1.85,
+          50.95
+        ],
+        [
+          -0.12,
+          51.5
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 13.57,
+      "lat": 12.93,
+      "date": "1851",
+      "label": "Kukawa, hired out to Overweg",
+      "source": "Dorugu (Wikipedia)",
+      "cite": "dorugu",
+      "text": "About twelve, sold more than once, Dorugu was hired out by his master to Adolf Overweg to mind the camels. Overweg bought and freed him; when Overweg died in 1852, Barth took him and Abbega on, hoping to learn Hausa from them.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 13.19,
+      "lat": 32.89,
+      "date": "1855",
+      "label": "Tripoli, the sea for the first time",
+      "source": "Dorugu (Wikipedia)",
+      "cite": "dorugu",
+      "text": "Barth bought Ottoman clothes for Dorugu and Abbega in Tripoli. Dorugu remembered how the sea, the boats and the trains struck him.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 13.4,
+      "lat": 52.52,
+      "date": "1856",
+      "label": "Berlin, a portrait of A'bbega and Dyrregu",
+      "source": "Dorugu (Wikipedia)",
+      "cite": "dorugu",
+      "text": "From Hamburg in October 1855 Barth took them round Germany and to the King of Prussia. In Berlin he had them painted in what Europeans thought African dress; in London the Anti-Slavery Society accused him of treating them as slaves.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -0.12,
+      "lat": 51.5,
+      "date": "1856–1864",
+      "label": "London, the first book in Hausa",
+      "source": "Dorugu (Wikipedia)",
+      "cite": "dorugu",
+      "text": "Homesick in 1856, they stayed after meeting James Frederick Schön. Dorugu learned to read and write English, was baptised James Henry Dorugu in 1857, and dictated his life and 52 tales for Magana Hausa, the first printed text in Hausa; he was not paid.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 6.74,
+      "lat": 7.8,
+      "date": "1864",
+      "label": "Lokoja, home",
+      "source": "Dorugu (Wikipedia)",
+      "cite": "dorugu",
+      "text": "He joined Abbega, by then chief of Lokoja, and later worked as a Hausa interpreter for missionaries, explorers, among them Gerhard Rohlfs, and officials; how he travelled home is not given.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

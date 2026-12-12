@@ -1,0 +1,48 @@
+{
+  "id": "ahmad-ibn-majid",
+  "title": "Ahmad ibn Mājid and the story of da Gama's pilot, 1498",
+  "short": "Ibn Mājid",
+  "who": ["ahmad-ibn-majid"],
+  "when": "1498",
+  "summary": "Ahmad ibn Mājid, born about 1432 at Julfar in a family of pilots and navigating ships by seventeen, was the great Arab master of Indian Ocean navigation. His Kitāb al-Fawā'id set out the whole of the science as his generation knew it: steering by the stars and the lunar mansions, the monsoons and seasonal winds, open-sea and coastal sailing, and the ports from East Africa to Indonesia. For centuries the West held that he was the pilot who took Vasco da Gama from Malindi to India in 1498. That story is now refuted: he was in his seventies and thought himself too old to sail, his own rutters tell against it, and the pilot the ruler of Malindi gave da Gama was a Gujarati. The crossing is drawn here as the legend tells it, under doubt. His books were a valuable source for the Portuguese all the same.",
+  "sources": ["wp-ahmad-ibn-majid"],
+  "legs": [
+    {
+      "from": "Malindi",
+      "to": "Mount Eli",
+      "dates": "1498",
+      "start": "1498",
+      "end": "1498",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Ahmad ibn Majid (Wikipedia): a pilot 'provided to Da Gama by the Ruler of Malindi' guided 'Da Gama's ships to Mount Eli on the Indian coast after a 23-day voyage'",
+      "doubt": "That Ibn Mājid piloted this crossing is refuted: he was about 77 in 1498, his rutters and da Gama's own letters tell against it, and the pilot was a Gujarati. It is now held highly unlikely that the two ever met.",
+      "points": [[40.35,-3.2], [44,-1], [50,2], [58,5.5], [66,8.5], [72,11], [75.1,12.0]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 40.12,
+      "lat": -3.22,
+      "date": "1498",
+      "label": "Malindi: the pilot da Gama was given",
+      "source": "Ahmad ibn Majid (Wikipedia)",
+      "cite": "wp-ahmad-ibn-majid",
+      "text": "The ruler of Malindi gave da Gama a pilot, a Gujarati whom the Portuguese took for a Christian and who may have gone back to Portugal with them. The West long named Ibn Mājid instead.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 55.98,
+      "lat": 25.85,
+      "label": "Julfar: the Kitāb al-Fawā'id",
+      "source": "Ahmad ibn Majid (Wikipedia)",
+      "cite": "wp-ahmad-ibn-majid",
+      "text": "Of his nearly forty works in verse and prose, the Book of the Benefits of the Principles and Foundations of Seamanship is held his best: an encyclopedia of navigation drawn from his own sailing, his father's and generations of Indian Ocean sailors. Two of his books in manuscript are in the Bibliothèque nationale de France. The article does not say where or when he wrote it; it is marked at Julfar, his birthplace.",
+      "confidence": "speculative"
+    }
+  ],
+  "kind": "voyage"
+}

@@ -1,0 +1,288 @@
+{
+  "id": "mitchell-1845-46",
+  "title": "Mitchell and Yuranigh into tropical Australia, 1845–46",
+  "short": "Mitchell and Yuranigh",
+  "who": [
+    "thomas-mitchell",
+    "yuranigh",
+    "edmund-kennedy"
+  ],
+  "when": "1845–1847",
+  "summary": "Mitchell, Surveyor General of New South Wales, set out from Boree near Orange on 15 December 1845 with 32 people, looking for a river that ran north-west to the Gulf of Carpentaria. Kennedy was his second. Yuranigh, a Wiradjuri man, was his guide, with Piper, who left in January, and a boy from the lower Bogan, Dicky. They went up the Bogan, the Macquarie, the Narran and the Balonne to St George's Bridge, then the Maranoa. Leaving Kennedy with the main party, Mitchell and a few men rode north to the Belyando, which turned out to run east, then west to a great river he named the Victoria and believed ran to the Gulf, turning back at Yuranigh's Ponds. Kennedy showed in 1847 that it ran to Cooper's Creek: it is the Barcoo. The party was back near Sydney on 20 January 1847.",
+  "sources": [
+    "mitchell-journal-1848",
+    "thomas-mitchell-explorer",
+    "yuranigh",
+    "grave-of-yuranigh"
+  ],
+  "legs": [
+    {
+      "from": "Boree, near Orange",
+      "to": "St George's Bridge",
+      "dates": "15 Dec 1845 – 12 Apr 1846",
+      "start": "1845-12-15",
+      "end": "1846-04-12",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          148.75,
+          -33.15
+        ],
+        [
+          147.9,
+          -32.3
+        ],
+        [
+          147.6,
+          -31.3
+        ],
+        [
+          147.4,
+          -30.4
+        ],
+        [
+          147.6,
+          -29.6
+        ],
+        [
+          148.0,
+          -29.0
+        ],
+        [
+          148.58,
+          -28.04
+        ]
+      ],
+      "source": "Mitchell's journal: \"on the following Monday, 15th of December, 1845, I put it in motion towards the interior\"; \"12TH APRIL.--I accordingly put the party in motion at an early hour, and soon came upon the river\"",
+      "note": "by the Bogan, the Macquarie, the Narran and the Balonne; the camps between are not placed one by one"
+    },
+    {
+      "from": "St George's Bridge",
+      "to": "the Maranoa depot",
+      "dates": "Apr – 1 Jun 1846",
+      "start": "1846-04-21",
+      "end": "1846-06-01",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          148.58,
+          -28.04
+        ],
+        [
+          148.4,
+          -27.6
+        ],
+        [
+          148.6,
+          -26.9
+        ],
+        [
+          148.55,
+          -26.6
+        ],
+        [
+          148.2,
+          -26.5
+        ],
+        [
+          147.97,
+          -26.49
+        ]
+      ],
+      "source": "Mitchell's journal: \"pasturage around it, I named it Mount Abundance\"; \"1ST JUNE ... Soon after, Mr. Kennedy came in, measuring the line\"",
+      "note": "Mitchell ahead up the Balonne and the Cogoon to Mount Abundance, then across to the Maranoa, where Kennedy caught up"
+    },
+    {
+      "from": "the Maranoa",
+      "to": "the Belyando, and back",
+      "dates": "Jun – Aug 1846",
+      "start": "1846-06",
+      "end": "1846-08-24",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          147.97,
+          -26.49
+        ],
+        [
+          147.6,
+          -25.4
+        ],
+        [
+          147.3,
+          -24.4
+        ],
+        [
+          146.9,
+          -23.5
+        ],
+        [
+          146.75,
+          -22.5
+        ],
+        [
+          146.8,
+          -21.5
+        ],
+        [
+          146.9,
+          -22.5
+        ],
+        [
+          147.1,
+          -23.5
+        ]
+      ],
+      "source": "Mitchell's journal: \"In my ride I had traced it to 21 deg. 30' of latitude south\"; \"12TH AUGUST.--I reluctantly ordered my men ... to turn the horses' heads homewards\"",
+      "note": "north over the heads of the Warrego and the Nogoa, down the Belyando past the Tropic; placed by hand from the journal's latitudes"
+    },
+    {
+      "from": "the head of the Nogoa",
+      "to": "the Victoria (Barcoo), Yuranigh's Ponds",
+      "dates": "Sep 1846",
+      "start": "1846-09-10",
+      "end": "1846-09-25",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          147.1,
+          -23.5
+        ],
+        [
+          146.6,
+          -24.2
+        ],
+        [
+          146.0,
+          -24.5
+        ],
+        [
+          145.3,
+          -24.4
+        ],
+        [
+          144.5,
+          -24.32
+        ]
+      ],
+      "source": "Mitchell's journal: \"I called these, Yuranigh's ponds. Latitude, 24 deg. 19' 2\\\" S.\"",
+      "note": "west from the Nogoa to the river and down it; longitudes placed by hand"
+    },
+    {
+      "from": "Yuranigh's Ponds",
+      "to": "the Maranoa depot",
+      "dates": "26 Sep – 19 Oct 1846",
+      "start": "1846-09-26",
+      "end": "1846-10-19",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          144.5,
+          -24.32
+        ],
+        [
+          145.3,
+          -24.4
+        ],
+        [
+          146.0,
+          -24.6
+        ],
+        [
+          146.9,
+          -25.3
+        ],
+        [
+          147.6,
+          -26.0
+        ],
+        [
+          147.97,
+          -26.49
+        ]
+      ],
+      "source": "Mitchell's journal: \"19TH OCTOBER ... Mr. Kennedy ran down the cliffs to meet me, and was the first to give me the gratifying intelligence that the whole party were well\"",
+      "note": "back by the Nive and the Maranoa; placed by hand"
+    },
+    {
+      "from": "the Maranoa",
+      "to": "Sydney",
+      "dates": "Oct 1846 – 20 Jan 1847",
+      "start": "1846-10-20",
+      "end": "1847-01-20",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          147.97,
+          -26.49
+        ],
+        [
+          148.58,
+          -28.04
+        ],
+        [
+          148.0,
+          -29.0
+        ],
+        [
+          147.6,
+          -30.4
+        ],
+        [
+          148.4,
+          -31.8
+        ],
+        [
+          149.6,
+          -32.6
+        ],
+        [
+          150.3,
+          -33.4
+        ],
+        [
+          151.1,
+          -33.8
+        ]
+      ],
+      "source": "Mitchell's journal: \"The party which I had left in charge of Mr. Kennedy near Snodgrass Lagoon arrived in the neighbourhood of Sydney on the 20th of January\"",
+      "note": "by St George's Bridge; the road home is a broad brush"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 146.8,
+      "lat": -21.5,
+      "date": "11 Aug 1846",
+      "label": "The Belyando runs east",
+      "source": "Mitchell, Journal of an Expedition into the Interior of Tropical Australia (1848)",
+      "cite": "mitchell-journal-1848",
+      "confidence": "attested",
+      "text": "The river Mitchell had followed for three degrees of latitude turned to the north-east. It must join the Suttor, which Leichhardt had seen, a tributary of the Burdekin and the east coast, not the Gulf. He turned back."
+    },
+    {
+      "kind": "event",
+      "lon": 144.5,
+      "lat": -24.32,
+      "date": "25 Sep 1846",
+      "label": "Yuranigh's Ponds",
+      "source": "Mitchell, Journal of an Expedition into the Interior of Tropical Australia (1848)",
+      "cite": "mitchell-journal-1848",
+      "confidence": "attested",
+      "text": "Mitchell named the ponds for his guide, \"a most useful native who had come with us from Buree\". Yuranigh would not camp close to the water, where they might be speared. Mitchell named the river the Victoria, and turned home sure it ran to the Gulf."
+    }
+  ]
+}

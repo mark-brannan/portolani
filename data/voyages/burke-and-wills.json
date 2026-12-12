@@ -6,7 +6,10 @@
     "robert-o-hara-burke",
     "william-john-wills",
     "john-king-explorer",
-    "dost-mahomet"
+    "dost-mahomet",
+    "esau-khan",
+    "dick-barkinji",
+    "yandruwandha"
   ],
   "when": "1860–1861",
   "summary": "The Victorian Exploring Expedition left Melbourne on 20 August 1860 to cross the continent south to north. Burke, Wills, King and Gray went on from the depot at Cooper Creek on 16 December and reached the Flinders River swamps by February 1861, though whether they saw open sea is not documented. They came back starving, Gray dying on the way, to find the depot left only hours before. Burke and Wills died on Cooper Creek; King survived with the Yandruwandha, who had fed the party, and was found on 15 September 1861.",
@@ -15,7 +18,8 @@
     "robert-o-hara-burke",
     "william-john-wills",
     "john-king-explorer",
-    "yandruwandha"
+    "yandruwandha",
+    "dick-barkinji"
   ],
   "legs": [
     {
@@ -152,7 +156,17 @@
       "label": "Royal Park, Melbourne: departure",
       "source": "Wikipedia, Burke and Wills expedition",
       "cite": "burke-and-wills-expedition",
-      "text": "The expedition left Royal Park about 4 pm with camels bought in India, their handlers, and a great weight of stores. Several of the camel drivers, among them Dost Mahomet from Ghazni, were Muslims and Hindus from India, what is now Pakistan, and Afghanistan."
+      "text": "The expedition left Royal Park about 4 pm with camels bought in India and a great weight of stores. Four camel drivers from the Indian subcontinent went with it: Samla, a Hindu from India; Esau Khan, a Muslim from Kalat; Dost Mahomet, a Muslim from Ghazni; and Belooch Khan, a Parsi from Kanpur."
+    },
+    {
+      "kind": "event",
+      "lon": 142.42,
+      "lat": -32.39,
+      "date": "19 Oct 1860",
+      "label": "Menindee: Dick Barkinji guides the way north",
+      "source": "Wikipedia, Burke and Wills expedition",
+      "cite": "burke-and-wills-expedition",
+      "text": "The advance party left Menindee guided by a Paakantyi man, Dick Barkinji, by William Wright of Kinchega station and by another local Aboriginal man; Wright and Barkinji had travelled the same way, near to Cooper Creek, a few months before."
     },
     {
       "kind": "event",
@@ -175,6 +189,16 @@
       "confidence": "inferred",
       "doubt": "Wikipedia says there is no documentary proof that Burke and Wills reached or saw the Gulf shore; swamps and tide stopped them short of open sea",
       "text": "Camp 119 was on the Bynoe River, an arm of the Flinders delta. Burke and Wills pushed on through the swamps; whether they reached or saw the Gulf shore is not documented. Kukatj men gave directions near the Gulf."
+    },
+    {
+      "kind": "event",
+      "lon": 141.0,
+      "lat": -27.68,
+      "date": "Apr – Jun 1861",
+      "label": "Cooper Creek: the Yandruwandha feed the three",
+      "source": "Wikipedia, Burke and Wills expedition",
+      "cite": "burke-and-wills-expedition",
+      "text": "Yandruwandha people gave Burke, Wills and King fish, padlu beans, nardoo cakes and gunyahs to sleep in. Wills lived a week with one clan, sharing a gunyah with Poko Tinnamira and befriending Pitchery. Burke, shooting over their heads and knocking fish from their hands, drove others away."
     },
     {
       "kind": "event",

@@ -1,0 +1,128 @@
+{
+  "id": "aguirre-1560-61",
+  "title": "Ursúa and Aguirre down the Amazon for El Dorado, 1560–61",
+  "short": "Aguirre",
+  "who": [
+    "lope-de-aguirre",
+    "pedro-de-ursua"
+  ],
+  "when": "1560–1561",
+  "summary": "Pedro de Ursúa led 300 Spaniards and hundreds of Indigenous people down the Marañón and the Amazon in 1560 to look for El Dorado and Omagua; the viceroy chiefly wanted the idle veterans of Peru out of the way. On 1 January 1561 Lope de Aguirre and Fernando de Guzmán murdered Ursúa; Aguirre killed Guzmán in turn, declared war on King Philip II, and brought the boats to the Atlantic, probably by the Orinoco. He seized Isla Margarita and crossed to the mainland meaning to take Panama, but was cornered at Barquisimeto, where he killed his daughter Elvira before his own men shot him on 27 October 1561.",
+  "sources": [
+    "wp-aguirre",
+    "wp-ursua"
+  ],
+  "legs": [
+    {
+      "from": "the upper Marañón",
+      "to": "the middle Amazon",
+      "dates": "1560 – 1561",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Lope de Aguirre (Wikipedia): Ursúa’s 1560 expedition down the Marañón and the Amazon",
+      "note": "the article names no place on the river; the line runs from the upper Marañón to the mouth of the Rio Negro",
+      "points": [
+        [-76.4, -5.2],
+        [-75, -4.6],
+        [-73.5, -4.4],
+        [-71.5, -4.1],
+        [-69.5, -4],
+        [-67, -3.4],
+        [-64.5, -3.6],
+        [-62, -3.5],
+        [-60, -3.1]
+      ]
+    },
+    {
+      "from": "the middle Amazon",
+      "to": "the mouth of the Orinoco",
+      "dates": "1561",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "speculative",
+      "source": "Lope de Aguirre (Wikipedia): they reached the Atlantic, probably by the Orinoco",
+      "doubt": "Which way they reached the sea is not known: by the Orinoco is the article’s likelier guess, not a record.",
+      "points": [
+        [-60, -3.1],
+        [-62, -0.5],
+        [-65, 1],
+        [-66.8, 2.5],
+        [-67.3, 4],
+        [-66, 6.5],
+        [-63.5, 8],
+        [-61, 8.6]
+      ]
+    },
+    {
+      "from": "the mouth of the Orinoco",
+      "to": "Isla Margarita",
+      "dates": "1561",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Lope de Aguirre (Wikipedia): in 1561 he seized Isla Margarita",
+      "points": [
+        [-60.6, 9],
+        [-60.5, 10],
+        [-60.7, 11],
+        [-62.4, 11.2],
+        [-63.75, 11]
+      ]
+    },
+    {
+      "from": "Isla Margarita",
+      "to": "the mainland",
+      "dates": "1561",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Lope de Aguirre (Wikipedia): he crossed to the mainland meaning to take Panama",
+      "note": "the article names no landing; the line ends on the coast north of Barquisimeto",
+      "points": [
+        [-64, 10.85],
+        [-65.5, 10.6],
+        [-67, 10.75],
+        [-68, 10.6]
+      ]
+    },
+    {
+      "from": "the mainland",
+      "to": "Barquisimeto",
+      "dates": "1561 – 27 Oct 1561",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Lope de Aguirre (Wikipedia): surrounded at Barquisimeto",
+      "points": [
+        [-68, 10.5],
+        [-68.5, 10.3],
+        [-69, 10.15],
+        [-69.32, 10.07]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -66,
+      "lat": -3.5,
+      "date": "1 Jan 1561",
+      "label": "Ursúa murdered",
+      "confidence": "speculative",
+      "source": "Pedro de Ursúa (Wikipedia)",
+      "cite": "wp-ursua",
+      "text": "Ursúa would not let Aguirre bring his mistress; Aguirre and Fernando de Guzmán made it the pretext for a riot and killed him. Aguirre later killed Guzmán too. Where on the river it happened the articles do not say: the mark stands mid-river."
+    },
+    {
+      "kind": "event",
+      "lon": -69.32,
+      "lat": 10.07,
+      "date": "27 Oct 1561",
+      "label": "Barquisimeto: Elvira, and the end",
+      "source": "Lope de Aguirre (Wikipedia)",
+      "cite": "wp-aguirre",
+      "text": "Cornered, Aguirre killed his daughter Elvira so that she would not be \"bedded by uncouth people\". He was taken by the royalists and shot by one of his own men; his body was quartered and sent round the towns."
+    }
+  ]
+}

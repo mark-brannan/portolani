@@ -1,0 +1,1108 @@
+{
+  "id": "conti",
+  "title": "Niccolò de' Conti from Venice to the Indies and home, c. 1419–44",
+  "short": "Conti",
+  "who": [
+    "niccolo-de-conti"
+  ],
+  "when": "1419–1444",
+  "summary": "A Venetian merchant who left home about 1419, learned Arabic at Damascus and Persian in Persia, and for twenty-five years sailed in Muslim merchants' ships: to Cambay, inland to Vijayanagara, to Mylapore, to Sumatra, Tenasserim, Bengal, Burma, Java and Champa, and back by India and the Red Sea to Sinai and Cairo. His Indian wife and two of their four children died of an epidemic in Egypt. Back in Venice in 1444, he told it all to Poggio Bracciolini, whose record seems to have fed the Fra Mauro map. Possibly he reached southern China; that is not drawn. Where a port is not named, the line makes land at the usual one and says so.",
+  "sources": [
+    "niccolo-de-conti"
+  ],
+  "legs": [
+    {
+      "from": "Venice",
+      "to": "the Levant coast",
+      "dates": "c. 1419",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          12.45,
+          45.38
+        ],
+        [
+          12.9,
+          44.8
+        ],
+        [
+          13.5,
+          44.3
+        ],
+        [
+          14.4,
+          43.6
+        ],
+        [
+          14.9,
+          42.6
+        ],
+        [
+          16.7,
+          41.9
+        ],
+        [
+          17.4,
+          41.5
+        ],
+        [
+          18.3,
+          40.7
+        ],
+        [
+          19.0,
+          40.0
+        ],
+        [
+          19.2,
+          39.4
+        ],
+        [
+          19.2,
+          38.6
+        ],
+        [
+          19.8,
+          37.4
+        ],
+        [
+          20.6,
+          36.4
+        ],
+        [
+          22.4,
+          36.0
+        ],
+        [
+          23.2,
+          35.0
+        ],
+        [
+          24.0,
+          34.4
+        ],
+        [
+          26.0,
+          34.6
+        ],
+        [
+          27.5,
+          34.6
+        ],
+        [
+          29.5,
+          34.7
+        ],
+        [
+          34.0,
+          34.2
+        ],
+        [
+          35.4,
+          33.93
+        ]
+      ],
+      "source": "Conti (Wikipedia): he left Venice around 1419; the port he landed at is not told, and the line makes land at Beirut"
+    },
+    {
+      "from": "the Levant coast",
+      "to": "Damascus",
+      "dates": "c. 1419",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          35.5,
+          33.89
+        ],
+        [
+          35.9,
+          33.8
+        ],
+        [
+          36.29,
+          33.51
+        ]
+      ],
+      "source": "Conti (Wikipedia): he established himself in Damascus, where he studied Arabic"
+    },
+    {
+      "from": "Damascus",
+      "to": "Baghdad",
+      "dates": "c. 1420",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          36.29,
+          33.51
+        ],
+        [
+          38.8,
+          34.55
+        ],
+        [
+          40.9,
+          34.4
+        ],
+        [
+          43.0,
+          33.4
+        ],
+        [
+          44.36,
+          33.31
+        ]
+      ],
+      "source": "Conti (Wikipedia): he first crossed the desert to reach Baghdad"
+    },
+    {
+      "from": "Baghdad",
+      "to": "Basra",
+      "dates": "c. 1420",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          44.36,
+          33.31
+        ],
+        [
+          45.5,
+          32.5
+        ],
+        [
+          46.3,
+          31.5
+        ],
+        [
+          47.0,
+          31.0
+        ],
+        [
+          47.8,
+          30.5
+        ]
+      ],
+      "source": "Conti (Wikipedia): and from there sailed down the Tigris to Basra"
+    },
+    {
+      "from": "Basra",
+      "to": "Hormuz",
+      "dates": "c. 1420",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          48.9,
+          29.85
+        ],
+        [
+          49.5,
+          29.5
+        ],
+        [
+          51.0,
+          28.0
+        ],
+        [
+          54.0,
+          26.4
+        ],
+        [
+          55.8,
+          26.5
+        ],
+        [
+          56.4,
+          26.9
+        ]
+      ],
+      "source": "Conti (Wikipedia): through the Persian Gulf to Iran, where he learnt Persian; the port is not told, and the line ends at Hormuz"
+    },
+    {
+      "from": "Hormuz",
+      "to": "Cambay",
+      "dates": "c. 1420",
+      "mode": "sea",
+      "line": "great-circle",
+      "confidence": "inferred",
+      "points": [
+        [
+          56.4,
+          26.9
+        ],
+        [
+          57.5,
+          25.6
+        ],
+        [
+          62.0,
+          24.5
+        ],
+        [
+          68.0,
+          22.0
+        ],
+        [
+          69.5,
+          20.6
+        ],
+        [
+          71.0,
+          20.3
+        ],
+        [
+          72.0,
+          20.6
+        ],
+        [
+          72.2,
+          20.9
+        ],
+        [
+          72.35,
+          21.3
+        ],
+        [
+          72.45,
+          21.8
+        ]
+      ],
+      "source": "Conti (Wikipedia): he then crossed the Arabian Sea to Cambay, in Gujarat"
+    },
+    {
+      "from": "Cambay",
+      "to": "Vijayanagara",
+      "dates": "c. 1420",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          72.62,
+          22.3
+        ],
+        [
+          73.2,
+          21.2
+        ],
+        [
+          74.0,
+          19.5
+        ],
+        [
+          75.3,
+          17.7
+        ],
+        [
+          76.46,
+          15.33
+        ]
+      ],
+      "source": "Conti (Wikipedia): in India to 'Pacamuria', 'Helly' and Vijayanagara; the first two are not placed, and the road is not told"
+    },
+    {
+      "from": "Vijayanagara",
+      "to": "Mylapore",
+      "dates": "c. 1420–21",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          76.46,
+          15.33
+        ],
+        [
+          77.6,
+          14.7
+        ],
+        [
+          78.8,
+          13.6
+        ],
+        [
+          80.27,
+          13.03
+        ]
+      ],
+      "source": "Conti (Wikipedia): to 'Maliapur' on the east coast, probably Mylapore, and the tomb of St Thomas"
+    },
+    {
+      "from": "Mylapore",
+      "to": "Pedir (Sumatra)",
+      "dates": "c. 1421",
+      "mode": "sea",
+      "line": "great-circle",
+      "confidence": "inferred",
+      "points": [
+        [
+          80.35,
+          13.03
+        ],
+        [
+          84.0,
+          11.0
+        ],
+        [
+          90.0,
+          8.0
+        ],
+        [
+          94.5,
+          6.4
+        ],
+        [
+          96.0,
+          5.5
+        ]
+      ],
+      "source": "Conti (Wikipedia): around 1421 he crossed to 'Pedir' in northern Sumatra, where he spent a year"
+    },
+    {
+      "from": "Pedir (Sumatra)",
+      "to": "Tenasserim",
+      "dates": "c. 1422",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          96.0,
+          5.5
+        ],
+        [
+          97.0,
+          6.6
+        ],
+        [
+          97.6,
+          8.5
+        ],
+        [
+          97.8,
+          10.5
+        ],
+        [
+          98.0,
+          11.8
+        ],
+        [
+          98.2,
+          12.3
+        ]
+      ],
+      "source": "Conti (Wikipedia): sailing 16 days to Tenasserim on the Malay Peninsula"
+    },
+    {
+      "from": "Tenasserim",
+      "to": "the mouth of the Ganges",
+      "dates": "c. 1422–23",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          98.2,
+          12.3
+        ],
+        [
+          97.6,
+          13.5
+        ],
+        [
+          96.5,
+          15.2
+        ],
+        [
+          95.0,
+          15.3
+        ],
+        [
+          94.0,
+          15.7
+        ],
+        [
+          93.6,
+          17.0
+        ],
+        [
+          92.2,
+          20.3
+        ],
+        [
+          91.3,
+          21.4
+        ],
+        [
+          90.6,
+          21.8
+        ]
+      ],
+      "source": "Conti (Wikipedia): he then sailed to the mouth of the Ganges"
+    },
+    {
+      "from": "the mouth of the Ganges",
+      "to": "Arakan",
+      "dates": "c. 1423",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          90.7,
+          22.3
+        ],
+        [
+          90.6,
+          23.65
+        ],
+        [
+          91.2,
+          23.0
+        ],
+        [
+          91.83,
+          22.34
+        ],
+        [
+          92.3,
+          21.4
+        ],
+        [
+          93.19,
+          20.59
+        ]
+      ],
+      "source": "Conti (Wikipedia): visited Sonargaon and Chittagong, and then went overland to Arakan"
+    },
+    {
+      "from": "Arakan",
+      "to": "Pegu",
+      "dates": "c. 1423–24",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          93.19,
+          20.59
+        ],
+        [
+          94.3,
+          20.6
+        ],
+        [
+          95.98,
+          21.86
+        ],
+        [
+          95.9,
+          20.0
+        ],
+        [
+          96.48,
+          17.33
+        ]
+      ],
+      "source": "Conti (Wikipedia): after travelling through Burma; the towns are not named, and the line goes by Ava and Pegu"
+    },
+    {
+      "from": "Pegu",
+      "to": "Java",
+      "dates": "c. 1424",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          96.3,
+          16.4
+        ],
+        [
+          96.6,
+          14.5
+        ],
+        [
+          97.0,
+          11.0
+        ],
+        [
+          97.0,
+          7.5
+        ],
+        [
+          97.5,
+          5.7
+        ],
+        [
+          99.5,
+          4.0
+        ],
+        [
+          100.6,
+          2.75
+        ],
+        [
+          101.5,
+          2.3
+        ],
+        [
+          102.6,
+          1.6
+        ],
+        [
+          103.6,
+          1.15
+        ],
+        [
+          104.0,
+          1.2
+        ],
+        [
+          104.3,
+          1.27
+        ],
+        [
+          104.6,
+          1.3
+        ],
+        [
+          104.9,
+          1.0
+        ],
+        [
+          105.0,
+          0.0
+        ],
+        [
+          105.15,
+          -1.0
+        ],
+        [
+          106.0,
+          -1.4
+        ],
+        [
+          106.9,
+          -2.1
+        ],
+        [
+          108.0,
+          -4.0
+        ],
+        [
+          110.5,
+          -5.6
+        ],
+        [
+          112.1,
+          -6.7
+        ]
+      ],
+      "source": "Conti (Wikipedia): he left for Java, where he spent nine months; the port is not told"
+    },
+    {
+      "from": "Java",
+      "to": "Champa",
+      "dates": "c. 1425",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          112.1,
+          -6.7
+        ],
+        [
+          110.5,
+          -5.6
+        ],
+        [
+          108.4,
+          -3.6
+        ],
+        [
+          108.6,
+          0.5
+        ],
+        [
+          108.6,
+          3.0
+        ],
+        [
+          109.6,
+          6.0
+        ],
+        [
+          109.8,
+          10.5
+        ],
+        [
+          109.4,
+          13.8
+        ]
+      ],
+      "source": "Conti (Wikipedia): before going to Champa, in modern Vietnam"
+    },
+    {
+      "from": "Champa",
+      "to": "Quilon",
+      "dates": "1430s",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          109.4,
+          13.8
+        ],
+        [
+          109.6,
+          11.5
+        ],
+        [
+          107.5,
+          8.0
+        ],
+        [
+          105.5,
+          4.0
+        ],
+        [
+          105.1,
+          2.0
+        ],
+        [
+          104.9,
+          1.0
+        ],
+        [
+          104.6,
+          1.3
+        ],
+        [
+          104.3,
+          1.27
+        ],
+        [
+          104.0,
+          1.2
+        ],
+        [
+          103.6,
+          1.15
+        ],
+        [
+          102.6,
+          1.6
+        ],
+        [
+          101.5,
+          2.3
+        ],
+        [
+          100.6,
+          2.75
+        ],
+        [
+          99.5,
+          4.0
+        ],
+        [
+          97.5,
+          5.7
+        ],
+        [
+          95.2,
+          6.2
+        ],
+        [
+          92.0,
+          6.4
+        ],
+        [
+          86.0,
+          6.3
+        ],
+        [
+          82.0,
+          6.0
+        ],
+        [
+          79.5,
+          5.7
+        ],
+        [
+          77.5,
+          7.6
+        ],
+        [
+          77.0,
+          8.0
+        ],
+        [
+          76.5,
+          8.85
+        ]
+      ],
+      "source": "Conti (Wikipedia): in the 1430s he sailed back to India, to Quilon"
+    },
+    {
+      "from": "Quilon",
+      "to": "Cambay",
+      "dates": "1430s",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          76.5,
+          8.85
+        ],
+        [
+          76.25,
+          9.0
+        ],
+        [
+          76.0,
+          9.6
+        ],
+        [
+          76.1,
+          10.22
+        ],
+        [
+          75.9,
+          10.4
+        ],
+        [
+          75.6,
+          11.25
+        ],
+        [
+          74.8,
+          12.5
+        ],
+        [
+          74.3,
+          13.0
+        ],
+        [
+          74.0,
+          14.0
+        ],
+        [
+          73.3,
+          15.4
+        ],
+        [
+          72.6,
+          17.0
+        ],
+        [
+          72.5,
+          19.0
+        ],
+        [
+          72.2,
+          20.9
+        ],
+        [
+          72.35,
+          21.3
+        ],
+        [
+          72.45,
+          21.8
+        ]
+      ],
+      "source": "Conti (Wikipedia): Quilon, Kochi, Calicut, Cambay"
+    },
+    {
+      "from": "Cambay",
+      "to": "Jidda",
+      "dates": "1430s",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          72.45,
+          21.8
+        ],
+        [
+          72.35,
+          21.3
+        ],
+        [
+          72.2,
+          20.9
+        ],
+        [
+          71.5,
+          20.2
+        ],
+        [
+          68.0,
+          17.0
+        ],
+        [
+          60.0,
+          13.6
+        ],
+        [
+          54.0,
+          12.85
+        ],
+        [
+          50.0,
+          12.7
+        ],
+        [
+          46.0,
+          12.6
+        ],
+        [
+          45.03,
+          12.75
+        ],
+        [
+          44.5,
+          12.4
+        ],
+        [
+          44.6,
+          11.0
+        ],
+        [
+          45.0,
+          10.6
+        ],
+        [
+          44.2,
+          11.4
+        ],
+        [
+          43.7,
+          12.5
+        ],
+        [
+          43.3,
+          12.75
+        ],
+        [
+          43.15,
+          12.95
+        ],
+        [
+          42.9,
+          13.3
+        ],
+        [
+          42.4,
+          14.0
+        ],
+        [
+          41.8,
+          15.0
+        ],
+        [
+          40.4,
+          18.0
+        ],
+        [
+          39.6,
+          19.4
+        ],
+        [
+          39.0,
+          20.8
+        ],
+        [
+          39.1,
+          21.45
+        ]
+      ],
+      "source": "Conti (Wikipedia): then to the Middle East: Socotra, Aden, Berbera in Somalia, Jidda in the Hejaz"
+    },
+    {
+      "from": "Jidda",
+      "to": "Mount Sinai",
+      "dates": "c. 1436",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          39.17,
+          21.5
+        ],
+        [
+          38.0,
+          24.1
+        ],
+        [
+          36.6,
+          25.6
+        ],
+        [
+          35.4,
+          27.4
+        ],
+        [
+          34.9,
+          28.6
+        ],
+        [
+          33.98,
+          28.54
+        ]
+      ],
+      "source": "Conti (Wikipedia): from Jidda he travelled overland via Mount Sinai; the road up the Hejaz is not told"
+    },
+    {
+      "from": "Mount Sinai",
+      "to": "Cairo",
+      "dates": "1436",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          33.98,
+          28.54
+        ],
+        [
+          33.3,
+          29.3
+        ],
+        [
+          32.55,
+          29.97
+        ],
+        [
+          31.24,
+          30.04
+        ]
+      ],
+      "source": "Conti (Wikipedia): where Pedro Tafur met him in 1436, and in company with Pedro to Cairo"
+    },
+    {
+      "from": "Cairo",
+      "to": "Venice",
+      "dates": "by 1444",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          29.9,
+          31.4
+        ],
+        [
+          28.5,
+          33.5
+        ],
+        [
+          26.5,
+          34.5
+        ],
+        [
+          24.0,
+          34.2
+        ],
+        [
+          21.0,
+          35.0
+        ],
+        [
+          19.5,
+          37.5
+        ],
+        [
+          19.0,
+          39.0
+        ],
+        [
+          18.9,
+          40.3
+        ],
+        [
+          18.0,
+          41.5
+        ],
+        [
+          16.0,
+          42.7
+        ],
+        [
+          14.0,
+          44.0
+        ],
+        [
+          12.7,
+          45.0
+        ],
+        [
+          12.4,
+          45.35
+        ]
+      ],
+      "source": "Conti (Wikipedia): he went on to Italy with his surviving children and was back in Venice in 1444; the line goes by Alexandria, which the article does not name"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 80.27,
+      "lat": 13.03,
+      "date": "c. 1420",
+      "label": "'The Italian of the East'",
+      "text": "Travelling in south India he found that Telugu words end in vowels, as Italian ones do, and called it the 'Italian of the East'. In India he apparently married, and his family went with him on all his travels. Where in India he said it is not told; the mark stands at Maliapur.",
+      "source": "Niccolò de' Conti (Wikipedia)",
+      "cite": "niccolo-de-conti",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 96.0,
+      "lat": 5.38,
+      "date": "c. 1421",
+      "label": "A year at Pedir, Sumatra",
+      "text": "He spent a year at Pedir learning the gold and spice trade, in the years when Zheng He’s fleets were calling at Sumatra.",
+      "source": "Niccolò de' Conti (Wikipedia)",
+      "cite": "niccolo-de-conti",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 31.24,
+      "lat": 30.04,
+      "date": "after 1436",
+      "label": "A family lost, Egypt",
+      "text": "His wife, whom he had met in India, and two of their four children died in Egypt of an epidemic. He went home with the other two. Where in Egypt is not told; the mark stands at Cairo.",
+      "source": "Niccolò de' Conti (Wikipedia)",
+      "cite": "niccolo-de-conti",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 12.34,
+      "lat": 45.44,
+      "date": "1444",
+      "label": "Told to Poggio, 1444",
+      "text": "Back in Venice he told his travels to Poggio Bracciolini, who wrote them into his De varietate fortunae; Fra Mauro’s map of 1450 seems to draw on him, and he may be the man from Cathay who met Pope Eugenius.",
+      "source": "Niccolò de' Conti (Wikipedia)",
+      "cite": "niccolo-de-conti",
+      "confidence": "attested"
+    }
+  ]
+}

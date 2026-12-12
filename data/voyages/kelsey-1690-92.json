@@ -1,0 +1,110 @@
+{
+  "id": "kelsey-1690-92",
+  "title": "Kelsey to the northern Plains, 1690–92",
+  "short": "Kelsey",
+  "who": [
+    "henry-kelsey"
+  ],
+  "when": "1690–1692",
+  "summary": "Sent up the Nelson River from York Factory to bring the inland peoples to trade, Henry Kelsey left on 12 June 1690 with a Cree party and reached Deering’s Point, probably near The Pas, on 10 July. The next summer he went on up the Carrot River and on foot into the aspen parkland, where on 20 August 1691 he wrote of a great store of buffalo and silver-haired bears: the first European to see the northern Plains. He tried and failed to make peace between the Assiniboine and the Naywatame, wintered on the Plains, and came back to York Factory in the summer of 1692 with Assiniboine and Cree come to trade.",
+  "sources": [
+    "wp-kelsey"
+  ],
+  "legs": [
+    {
+      "from": "York Factory",
+      "to": "Deering's Point",
+      "dates": "12 Jun – 10 Jul 1690",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Henry Kelsey (Wikipedia): up the Nelson River by canoe, five lakes and 33 portages, to Deering’s Point, probably near The Pas",
+      "note": "drawn up the Nelson and over to the Saskatchewan at The Pas; the article gives the ends and the count of lakes and portages, not the way",
+      "points": [
+        [-92.4, 57],
+        [-94.3, 56.5],
+        [-96.1, 56.2],
+        [-97.8, 55],
+        [-99.6, 53.9],
+        [-101.25, 53.82]
+      ]
+    },
+    {
+      "from": "Deering's Point",
+      "to": "the Touchwood Hills",
+      "dates": "15 Jul – 20 Aug 1691",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Henry Kelsey (Wikipedia): up the Carrot River, then on foot to north-west of Yorkton, possibly near the Touchwood Hills",
+      "points": [
+        [-101.25, 53.82],
+        [-102.5, 53.25],
+        [-103.4, 52.4],
+        [-103.6, 51.6],
+        [-104.3, 51.4]
+      ]
+    },
+    {
+      "from": "the Touchwood Hills",
+      "to": "south-west of Saskatoon",
+      "dates": "Aug – autumn 1691",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Henry Kelsey (Wikipedia): possibly to a point south and west of Saskatoon",
+      "note": "the article puts the end only \"possibly\" south and west of Saskatoon",
+      "points": [
+        [-104.3, 51.4],
+        [-105.5, 51.5],
+        [-106.7, 51.75],
+        [-107.2, 51.85]
+      ]
+    },
+    {
+      "from": "south-west of Saskatoon",
+      "to": "York Factory",
+      "dates": "winter 1691 – summer 1692",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Henry Kelsey (Wikipedia): wintered with the Indians and returned to York Factory in the summer of 1692",
+      "note": "the way back is drawn by the way out",
+      "points": [
+        [-107.2, 51.85],
+        [-105.5, 52.6],
+        [-103.4, 53.2],
+        [-101.25, 53.82],
+        [-99.6, 53.9],
+        [-97.8, 55],
+        [-96.1, 56.2],
+        [-94.3, 56.5],
+        [-92.4, 57]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -104.3,
+      "lat": 51.4,
+      "date": "20 Aug 1691",
+      "label": "Buffalo and grizzly bears",
+      "confidence": "inferred",
+      "source": "Henry Kelsey (Wikipedia)",
+      "cite": "wp-kelsey",
+      "text": "Kelsey wrote of a \"great store of buffalo\" and \"silver-haired\" bears, the first a European saw of either on the northern Plains. His party, hungry all the way through the forest, feasted. Where he was that day is not certain: the mark stands at the Touchwood Hills."
+    },
+    {
+      "kind": "event",
+      "lon": -107.2,
+      "lat": 51.85,
+      "date": "autumn 1691",
+      "label": "The Naywatame",
+      "confidence": "inferred",
+      "source": "Henry Kelsey (Wikipedia)",
+      "cite": "wp-kelsey",
+      "text": "Kelsey could not make peace between the Assiniboine and the Naywatame, who would not cross Assiniboine country to trade. Who the Naywatame were is not known: Stoney, Hidatsa, Mandan, Gros Ventre and Blackfoot have all been proposed."
+    }
+  ]
+}

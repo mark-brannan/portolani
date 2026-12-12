@@ -1,0 +1,343 @@
+{
+  "id": "eyre-1840-41",
+  "title": "Eyre and Wylie, from Adelaide round the Great Australian Bight to Albany, 1840–41",
+  "short": "Eyre and Wylie",
+  "who": [
+    "edward-john-eyre",
+    "wylie",
+    "john-baxter"
+  ],
+  "when": "1840–1841",
+  "summary": "Eyre left Adelaide on 18 June 1840 to find a way into the interior, with Baxter his overseer and two Aboriginal boys, Neramberein and Cootachah. From Mount Hopeless on 2 September he saw only salt and level plain, and turned west by Port Lincoln to Fowler's Bay. Wylie, a Mineng Noongar youth from King George Sound, joined him there by sea. On 25 February 1841 Eyre, Baxter, Wylie and two Aboriginal youths taken on at Gundagai, Yarry and Joey, set out to walk round the Bight. On the night of 29 April the two shot Baxter and went off with most of the stores; Eyre and Wylie went on alone, Wylie finding food and water, were taken aboard the French whaler Mississippi at Rossiter Bay on 2 June, and walked into Albany on 7 July 1841.",
+  "sources": [
+    "eyre-journals-1845",
+    "edward-john-eyre",
+    "wylie-explorer",
+    "john-baxter-explorer"
+  ],
+  "legs": [
+    {
+      "from": "Adelaide",
+      "to": "Mount Hopeless",
+      "dates": "18 Jun – 2 Sep 1840",
+      "start": "1840-06-18",
+      "end": "1840-09-02",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          138.6,
+          -34.93
+        ],
+        [
+          138.25,
+          -33.2
+        ],
+        [
+          138.0,
+          -32.15
+        ],
+        [
+          138.4,
+          -31.0
+        ],
+        [
+          139.0,
+          -30.1
+        ],
+        [
+          139.57,
+          -29.67
+        ]
+      ],
+      "source": "Eyre's journal: \"June 18.--The party having left Adelaide late in the forenoon\"; \"September 2.--At thirty-five miles we reached the little elevation I had been steering for, and ascended Mount Hopeless\"",
+      "note": "drawn up the Flinders Ranges, the way the journal goes; the camps between are not placed one by one"
+    },
+    {
+      "from": "Mount Hopeless",
+      "to": "Port Lincoln",
+      "dates": "Sep – 4 Oct 1840",
+      "start": "1840-09-03",
+      "end": "1840-10-04",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          139.57,
+          -29.67
+        ],
+        [
+          138.9,
+          -30.6
+        ],
+        [
+          138.0,
+          -32.15
+        ],
+        [
+          137.4,
+          -32.6
+        ],
+        [
+          136.6,
+          -33.3
+        ],
+        [
+          135.86,
+          -34.72
+        ]
+      ],
+      "source": "Eyre's journal: \"October 4.--After breakfast, accompanied by Mr. Scott, I went to Port Lincoln to attend divine service\"",
+      "note": "back down the ranges and round the head of Spencer Gulf; the road is a broad brush"
+    },
+    {
+      "from": "Port Lincoln",
+      "to": "Fowler's Bay",
+      "dates": "24 Oct – 22 Nov 1840",
+      "start": "1840-10-24",
+      "end": "1840-11-22",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          135.86,
+          -34.72
+        ],
+        [
+          135.3,
+          -33.9
+        ],
+        [
+          134.6,
+          -33.2
+        ],
+        [
+          134.2,
+          -32.75
+        ],
+        [
+          133.6,
+          -32.3
+        ],
+        [
+          132.44,
+          -31.99
+        ]
+      ],
+      "source": "Eyre's journal: \"October 24.--Having struck the tent, and loaded the dray\"; \"we were enabled to reach Fowler's Bay on the 22nd November\"",
+      "note": "up the west coast of Eyre Peninsula by Streaky Bay, the cutter Waterwitch carrying the stores alongside"
+    },
+    {
+      "from": "Fowler's Bay",
+      "to": "the sand hills at Eucla",
+      "dates": "25 Feb – 11 Mar 1841",
+      "start": "1841-02-25",
+      "end": "1841-03-11",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          132.44,
+          -31.99
+        ],
+        [
+          131.8,
+          -31.6
+        ],
+        [
+          131.15,
+          -31.5
+        ],
+        [
+          130.0,
+          -31.6
+        ],
+        [
+          129.0,
+          -31.68
+        ],
+        [
+          128.88,
+          -31.7
+        ]
+      ],
+      "source": "Eyre's journal: \"February 25 ... wishing Mr. Scott a final adieu, set off upon our route\"; \"March 2.--A hot day ... we arrived at the first water, at the head of the Bight\"; Baxter (Wikipedia): \"The small party reached Eucla, at the head of the Bight, on 11 March 1841\"",
+      "note": "the attempt of 25 February; Eyre's earlier pushes toward the head of the Bight from Fowler's Bay are not drawn"
+    },
+    {
+      "from": "Eucla",
+      "to": "Baxter's death, below the cliffs",
+      "dates": "11 Mar – 29 Apr 1841",
+      "start": "1841-03-11",
+      "end": "1841-04-29",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          128.88,
+          -31.7
+        ],
+        [
+          128.0,
+          -32.0
+        ],
+        [
+          127.0,
+          -32.3
+        ],
+        [
+          126.2,
+          -32.35
+        ],
+        [
+          125.55,
+          -32.45
+        ]
+      ],
+      "source": "John Baxter (Wikipedia): \"near the coast south of present-day Caiguna in Nuytsland National Park\"",
+      "note": "along the top of the cliffs; the camps between Eucla and Caiguna are not placed"
+    },
+    {
+      "from": "Baxter's death",
+      "to": "Rossiter Bay",
+      "dates": "30 Apr – 2 Jun 1841",
+      "start": "1841-04-30",
+      "end": "1841-06-02",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          125.55,
+          -32.45
+        ],
+        [
+          124.6,
+          -32.9
+        ],
+        [
+          123.88,
+          -33.62
+        ],
+        [
+          123.0,
+          -33.85
+        ],
+        [
+          122.3,
+          -33.95
+        ]
+      ],
+      "source": "Eyre's journal: \"opposite to a fine large barque lying at anchor in a well sheltered bay, (which I subsequently named Rossiter Bay, after the captain of the whaler,) immediately east of Lucky Bay\"",
+      "note": "Eyre and Wylie alone; by Israelite Bay, placed from the coast"
+    },
+    {
+      "from": "Rossiter Bay",
+      "to": "Albany, King George Sound",
+      "dates": "15 Jun – 7 Jul 1841",
+      "start": "1841-06-15",
+      "end": "1841-07-07",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          122.3,
+          -33.95
+        ],
+        [
+          121.2,
+          -33.85
+        ],
+        [
+          120.0,
+          -33.95
+        ],
+        [
+          119.1,
+          -34.35
+        ],
+        [
+          118.3,
+          -34.8
+        ],
+        [
+          117.88,
+          -35.02
+        ]
+      ],
+      "source": "Eyre's journal: \"June 15.--Early this morning the boat came on shore for me\"; \"July 7 ... we ascended to the brow of the hill immediately overlooking the town of Albany\"",
+      "note": "behind the coast by the Mount Barren ranges, placed by hand"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 139.57,
+      "lat": -29.67,
+      "date": "2 Sep 1840",
+      "label": "Mount Hopeless",
+      "source": "Eyre, Journals of Expeditions of Discovery (1845)",
+      "cite": "eyre-journals-1845",
+      "confidence": "attested",
+      "text": "Eyre climbed the hill and named it for what he saw: \"cheerless and hopeless indeed was the prospect before us.\" The level plain and the salt lake ring turned him back from the north."
+    },
+    {
+      "kind": "event",
+      "lon": 132.44,
+      "lat": -31.99,
+      "date": "Nov 1840 – Feb 1841",
+      "label": "Fowler's Bay: the depot, and Wylie joins",
+      "source": "Eyre, Journals of Expeditions of Discovery (1845)",
+      "cite": "eyre-journals-1845",
+      "text": "Wylie came from Adelaide on the supply ship Hero. Eyre had brought him from King George Sound, but he had been too ill to start in June; Eyre writes he was \"almost wild with delight at meeting us\"."
+    },
+    {
+      "kind": "event",
+      "lon": 128.88,
+      "lat": -31.7,
+      "date": "11 Mar 1841",
+      "label": "Eucla: the sand hills",
+      "source": "Wylie (Wikipedia)",
+      "cite": "wylie-explorer",
+      "text": "The party reached the sand hills at Eucla, at the head of the Bight. Wylie and Joey went off from here for a while, and came back when they could find no food."
+    },
+    {
+      "kind": "event",
+      "lon": 125.55,
+      "lat": -32.45,
+      "date": "29 Apr 1841",
+      "label": "Baxter shot; Yarry and Joey go off",
+      "source": "John Baxter (Wikipedia)",
+      "cite": "john-baxter-explorer",
+      "confidence": "inferred",
+      "text": "Eyre was watching the horses when he heard a shot and met Wylie running toward him. He found Baxter dying. Yarry and Joey had taken guns and most of the stores. The rock was too hard to dig, and Eyre left Baxter wrapped in a blanket. Wylie stayed with Eyre."
+    },
+    {
+      "kind": "landfall",
+      "lon": 122.3,
+      "lat": -33.95,
+      "date": "2 Jun 1841",
+      "label": "Rossiter Bay: the whaler Mississippi",
+      "source": "Eyre, Journals of Expeditions of Discovery (1845)",
+      "cite": "eyre-journals-1845",
+      "confidence": "attested",
+      "text": "The French whaler Mississippi, under an Englishman, Captain Rossiter, lay at anchor east of Lucky Bay. Eyre stayed aboard until 14 June, Wylie going ashore to hunt for the ship, then the two went on to Albany with stores from the ship."
+    },
+    {
+      "kind": "event",
+      "lon": 117.88,
+      "lat": -35.02,
+      "date": "7 Jul 1841",
+      "label": "Albany: Wylie home",
+      "source": "Eyre, Journals of Expeditions of Discovery (1845)",
+      "cite": "eyre-journals-1845",
+      "text": "Eyre had long been given up for lost, and \"Wylie had been mourned for and lamented as dead by his friends and his tribe.\" Wylie stayed at Albany, where he was given a medal and, through Eyre, a government pension."
+    }
+  ]
+}

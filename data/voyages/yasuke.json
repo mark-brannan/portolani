@@ -1,0 +1,223 @@
+{
+  "id": "yasuke",
+  "title": "Yasuke, from the Indies to Nobunaga’s Kyoto, 1579–82",
+  "short": "Yasuke",
+  "who": [
+    "yasuke",
+    "alessandro-valignano"
+  ],
+  "when": "1579–1582",
+  "summary": "The first African in Japanese records. He came to Japan in 1579 in the service of the Jesuit Visitor Alessandro Valignano, from “the Indies”, a word that then took in Goa, Cochin and Portuguese Mozambique. In Kyoto in 1581 Oda Nobunaga took him into his service, named him Yasuke and gave him a stipend, a sword and a house, which historians read as the rank of samurai. He was with Nobunaga at the Honnō-ji in 1582, fought on at Nijō, was taken and handed back to the Jesuits, and is not heard of again. The way from the Indies is Valignano’s; no source says where Yasuke joined him.",
+  "sources": [
+    "yasuke",
+    "alessandro-valignano"
+  ],
+  "legs": [
+    {
+      "from": "Goa",
+      "to": "Macau",
+      "dates": "to Sep 1578",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          73.6,
+          15.45
+        ],
+        [
+          74.5,
+          11.0
+        ],
+        [
+          76.0,
+          7.5
+        ],
+        [
+          80.5,
+          5.3
+        ],
+        [
+          88.0,
+          5.5
+        ],
+        [
+          95.0,
+          6.3
+        ],
+        [
+          97.8,
+          5.2
+        ],
+        [
+          100.2,
+          3.2
+        ],
+        [
+          102.3,
+          1.9
+        ],
+        [
+          103.4,
+          1.1
+        ],
+        [
+          103.8,
+          1.21
+        ],
+        [
+          104.2,
+          1.27
+        ],
+        [
+          104.5,
+          1.5
+        ],
+        [
+          105.5,
+          3.0
+        ],
+        [
+          108.0,
+          8.5
+        ],
+        [
+          110.0,
+          12.5
+        ],
+        [
+          111.5,
+          17.0
+        ],
+        [
+          112.8,
+          20.5
+        ],
+        [
+          113.6,
+          22.05
+        ]
+      ],
+      "source": "Alessandro Valignano (Wikipedia): \"In spring of 1574, Valignano sailed for Goa\"; \"Valignano arrived in Portuguese Macau in September 1578\"; Yasuke (Wikipedia): he \"accompanied Alessandro Valignano from 'the Indies'\". Neither page gives the course; the line is the usual way by the Strait of Malacca",
+      "note": "Valignano’s passage. Whether Yasuke was with him from Goa, from Mozambique or only later is not known"
+    },
+    {
+      "from": "Macau",
+      "to": "western Kyushu",
+      "dates": "Jul 1579",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          113.6,
+          22.05
+        ],
+        [
+          115.5,
+          22.6
+        ],
+        [
+          117.8,
+          23.6
+        ],
+        [
+          119.6,
+          24.6
+        ],
+        [
+          121.2,
+          26.3
+        ],
+        [
+          123.0,
+          28.5
+        ],
+        [
+          126.0,
+          31.0
+        ],
+        [
+          128.5,
+          32.3
+        ],
+        [
+          129.6,
+          32.7
+        ]
+      ],
+      "source": "Alessandro Valignano (Wikipedia): \"Valignano left Macau for Japan in July 1579\"; Yasuke (Wikipedia): \"In 1579, Yasuke arrived in Japan in the service of the Italian Jesuit missionary Alessandro Valignano\". No port is named; the line ends off Nagasaki",
+      "note": "Valignano’s party spent its first two years in Japan mainly in Kyushu"
+    },
+    {
+      "from": "Kyushu",
+      "to": "Kyoto",
+      "dates": "1579 – Mar 1581",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          129.88,
+          32.75
+        ],
+        [
+          130.9,
+          33.9
+        ],
+        [
+          132.5,
+          34.2
+        ],
+        [
+          134.2,
+          34.6
+        ],
+        [
+          135.45,
+          34.7
+        ],
+        [
+          135.76,
+          35.01
+        ]
+      ],
+      "source": "Yasuke (Wikipedia): \"Valignano's party spent the first two years of their stay in Japan, mainly in Kyushu. Entering 1581, Valignano decided to visit the capital Kyoto as an envoy.\" The road is not given; the line is drawn by hand"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 135.77,
+      "lat": 35.02,
+      "date": "27 Mar 1581",
+      "label": "Kyoto: before Nobunaga",
+      "source": "Wikipedia, Yasuke",
+      "cite": "yasuke",
+      "text": "Valignano and Luís Fróis had their audience with Nobunaga, and Yasuke is said to have come as their attendant. Townsfolk fought to see him and broke down the door of the Jesuit house. Nobunaga, suspecting ink, had him strip to the waist and wash. The Shinchō Kōki has him twenty-six or twenty-seven, with strength “that of ten men”.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 138.57,
+      "lat": 35.66,
+      "date": "11 May 1582",
+      "label": "Kai: with Nobunaga after the Takeda",
+      "source": "Wikipedia, Yasuke",
+      "cite": "yasuke",
+      "text": "Matsudaira Ietada’s diary saw him with Nobunaga on his tour of the region after the fall of the Takeda clan of Kai: “His body was black like ink and he was 6 shaku 2 bu tall”, about 182 cm. The mark stands at Kōfu; the diary names the region, not the town.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 135.755,
+      "lat": 35.005,
+      "date": "21 Jun 1582",
+      "label": "Honnō-ji and Nijō: Nobunaga falls",
+      "source": "Wikipedia, Yasuke",
+      "cite": "yasuke",
+      "text": "Akechi Mitsuhide turned on Nobunaga at the Honnō-ji, where Yasuke was among some thirty followers; Nobunaga killed himself. Yasuke went on to fight beside Nobutada at Nijō, was taken, and sent to the Jesuits by Mitsuhide, who said that as he was not Japanese his life should be spared. Fróis wrote five months later that he lived. No later source names him.",
+      "confidence": "attested"
+    }
+  ]
+}

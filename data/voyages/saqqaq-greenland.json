@@ -1,0 +1,95 @@
+{
+  "id": "saqqaq-greenland",
+  "kind": "migration",
+  "title": "The Saqqaq into Greenland, c. 4000–2500 BC",
+  "short": "Saqqaq",
+  "who": ["saqqaq-people"],
+  "when": "c. 4000–2500 BC",
+  "summary": "The Saqqaq were the earliest known culture of southern Greenland. Their ancestors came into North America from north-east Siberia in a migration separate from the one that peopled the rest of the continent, and by about 2500 BC the Saqqaq culture was on the west coast of Greenland. They lived in small tents and hunted seals and seabirds, and kept the land for some seventeen centuries. They are not the forebears of today's Kalaallit, the Greenlanders. The way they took across the Canadian Arctic is not recorded, and nobody knows whether they crossed the last water in boats or over the ice.",
+  "sources": ["wp-saqqaq", "wp-paleo-eskimo", "wp-arctic-small-tool-tradition"],
+  "legs": [
+    {
+      "from": "north-east Siberia",
+      "to": "the High Arctic of Canada",
+      "dates": "c. 4000–2500 BC",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Arctic Small Tool tradition (Wikipedia): the first occupants of Arctic Canada and Greenland, from the Bering Strait east",
+      "note": "the way is drawn along the Arctic coast of Alaska and Canada, the usual route of the Arctic Small Tool peoples",
+      "doubt": "The dates differ between the sources: the Saqqaq article puts the entry from Siberia at about 4000 BC, the Paleo-Eskimo article some 5,500 years ago, and the Arctic Small Tool tradition around 2500 BC on the Bering Strait.",
+      "reach": [0, 0.65],
+      "heads": "none",
+      "points": [
+        [-171, 65.6],
+        [-166, 68],
+        [-157, 71],
+        [-145, 70.2],
+        [-130, 70.5],
+        [-118, 72.5],
+        [-108, 73.5],
+        [-96, 74.5],
+        [-86, 76],
+        [-80, 77.5],
+        [-75, 78.3]
+      ]
+    },
+    {
+      "from": "the High Arctic of Canada",
+      "to": "west Greenland",
+      "dates": "c. 2500 BC",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "speculative",
+      "source": "Saqqaq culture (Wikipedia): it is not known whether they crossed in boats or over ice",
+      "doubt": "How they crossed to Greenland, and by which way, is not known; the line is one guess, across Smith Sound and south down the west coast.",
+      "reach": [0.65, 1],
+      "heads": "end",
+      "points": [
+        [-75, 78.3],
+        [-72, 77.2],
+        [-67, 76.2],
+        [-60, 75.3],
+        [-57, 73.5],
+        [-55, 71.2],
+        [-54, 69.7],
+        [-53.5, 69.3]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": -171,
+      "lat": 65.6,
+      "date": "c. 4000 BC",
+      "label": "Siberia: where their closest kin still live",
+      "confidence": "inferred",
+      "source": "Saqqaq culture (Wikipedia)",
+      "cite": "wp-saqqaq",
+      "text": "A frozen Saqqaq man from Greenland, dubbed Inuk, was related to the indigenous peoples of north-east Siberia, and the Saqqaq's closest relatives today are the Chukchis and the Koryaks. Their ancestors entered North America from Siberia, in a migration all their own, about 4000 BC."
+    },
+    {
+      "kind": "waypoint",
+      "lon": -75,
+      "lat": 78.3,
+      "date": "c. 2400 BC",
+      "label": "The High Arctic: the Independence I people",
+      "confidence": "inferred",
+      "source": "Paleo-Eskimo (Wikipedia)",
+      "cite": "wp-paleo-eskimo",
+      "text": "The Saqqaq were one of the Paleo-Eskimo cultures. In the far north-east of Canada and in north Greenland lived another, the Independence I culture, from about 2400 BC; it lived beside the Saqqaq. The mark stands in the High Arctic, between the two."
+    },
+    {
+      "kind": "waypoint",
+      "lon": -53.5,
+      "lat": 69.3,
+      "date": "c. 2500 BC",
+      "label": "Disko Island: the Saqqaq in Greenland",
+      "confidence": "attested",
+      "source": "Saqqaq culture (Wikipedia)",
+      "cite": "wp-saqqaq",
+      "text": "The Saqqaq culture is the earliest known in southern Greenland, and ran from about 2500 BC to about 800 BC. Its people lived in small tents and hunted seals, seabirds and other sea animals, and made tools of slate, agate, quartzite and rock crystal. Inuk's remains came from Disko Island, at Qeqertarsuaq, and the DNA taken from them gave the first genome sequenced from an ancient human."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "przhevalsky",
+  "title": "Przhevalsky from Kulja across the Tian Shan to Lob-nor, 1876–77",
+  "short": "Przhevalsky 1876",
+  "who": ["nikolay-przhevalsky"],
+  "when": "1876–1877",
+  "summary": "The second of the Russian officer Nikolay Przhevalsky's four Central Asian journeys, made while Yakub Beg ruled Eastern Turkestan. From Kulja he crossed the Tian Shan by the Yulduz valley to Korla, where Yakub Beg's officials put a guard on him, then went down the Tarim to winter at Chargalyk, made a hard push into the Altyn Tagh in midwinter, and spent the spring among the reed lakes where the Tarim ends, Kara-buran and Kara-koshun, which he took for Lob-nor: the first European there, by Hedin's account. He came back by Korla and the Yulduz to Kulja in July 1877. Baron von Richthofen answered that a fresh lake a degree south of the Chinese maps' Lob-nor could not be the true one, and the argument ran on until Hedin. His first journey, 1870–73, by Mongolia to the Koko Nor, his third, 1879–80, which came within 260 km of Lhasa, and his fourth, 1883–85, are not drawn.",
+  "sources": ["nikolay-przhevalsky", "przhevalsky-1879"],
+  "legs": [
+    {
+      "from": "Kulja",
+      "to": "Korla",
+      "dates": "12 Aug – Oct 1876",
+      "start": "1876-08-12",
+      "end": "1876-10",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Przhevalsky 1879, ch. I: 'On the morning of the 12th of August we took our departure from Kulja'; 'Departure from Kulja — Valley of the Ili — Crossing the Tekes'; 'The Narat range — Yulduz and its fauna'; 'River Kaidu-gol — Arrival at Korla'",
+      "note": "Up the Ili and the Kunges, over the Narat into the Yulduz, and down the Kaidu by Karashahr; the stages are drawn by hand.",
+      "points": [[81.32, 43.92], [82.0, 43.6], [83.0, 43.4], [84.0, 43.3], [84.6, 43.0], [85.2, 42.8], [86.2, 42.4], [86.57, 42.06], [86.15, 41.73]]
+    },
+    {
+      "from": "Korla",
+      "to": "Chargalyk",
+      "dates": "4 Nov – Dec 1876",
+      "start": "1876-11-04",
+      "end": "1876-12",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Przhevalsky 1879: 'We left Korla for Lob-nor on the 4th of November'; 'it suited our escort's convenience to winter at Chargalyk'; Richthofen, in the same book: 'The Tarim discharges, according to the representation, in 39½° N. Lat. and 89° E. Long., into a lake named Kara-buran'",
+      "note": "Down the Tarim by the Airilgan ferry; the river's lower course is drawn by hand.",
+      "points": [[86.15, 41.73], [86.5, 41.3], [87.2, 40.8], [87.8, 40.3], [88.2, 39.8], [88.4, 39.4], [88.17, 39.02]]
+    },
+    {
+      "from": "Chargalyk",
+      "to": "the Altyn Tagh, and back",
+      "dates": "26 Dec 1876 – 5 Feb 1877",
+      "start": "1876-12-26",
+      "end": "1877-02-05",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Przhevalsky 1879: 'Start for Altyn-tagh — Description of these mountains'; 'Fauna of Altyn-tagh — Hardships — Return to Lob'; 'From the 26th December to the 5th February'",
+      "note": "Where he went in the range is not drawn from the text; the line goes up into the mountains south-east of Chargalyk and back.",
+      "points": [[88.17, 39.02], [88.6, 38.75], [89.2, 38.6], [88.6, 38.75], [88.17, 39.02]]
+    },
+    {
+      "from": "Chargalyk",
+      "to": "Kara-koshun (Lob-nor)",
+      "dates": "Feb – Apr 1877",
+      "start": "1877-02",
+      "end": "1877-04",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Przhevalsky 1879, ch. III: 'Lake Kara-buran — Chon-Kul, or the Great Lake — Disappearance of the Tarim'; 'Spring at Lake Lob'; 'By the 10th of April the spring flight of birds in these regions was at an end'",
+      "points": [[88.17, 39.02], [88.6, 39.35], [89.0, 39.5], [89.5, 39.7], [90.0, 39.8]]
+    },
+    {
+      "from": "Kara-koshun",
+      "to": "Kulja",
+      "dates": "Apr – Jul 1877",
+      "start": "1877-04",
+      "end": "1877-07",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Przhevalsky 1879: 'Returning to Korla on the 25th of April, we were lodged in our former quarters, again shut up and placed under surveillance'; 'Early in June we crossed the Narat range'; 'we hastened to Kulja, where we arrived in the beginning of July, tired and ragged'",
+      "points": [[90.0, 39.8], [89.0, 39.5], [88.4, 39.4], [88.2, 39.8], [87.8, 40.3], [87.2, 40.8], [86.5, 41.3], [86.15, 41.73], [86.57, 42.06], [86.2, 42.4], [85.2, 42.8], [84.6, 43.0], [84.0, 43.3], [83.0, 43.4], [82.0, 43.6], [81.32, 43.92]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 89.6,
+      "lat": 39.75,
+      "date": "Feb – Apr 1877",
+      "label": "Lob-nor: a fresh lake, a degree too far south",
+      "source": "Przhevalsky 1879, with Richthofen's remarks; My Life as an Explorer (Hedin, 1925)",
+      "cite": "przhevalsky-1879",
+      "text": "He found the Tarim ending in reed-choked lakes of fresh water, alive with birds and with people who lived by fishing. 'The first European to penetrate to its shores was the great Russian general, Przhevalsky, during his journey of 1876-77', wrote Hedin.",
+      "doubt": "Richthofen, in remarks printed in the same book, held that the true Lob-nor, the Tarim's last basin, must be salt, where Przhevalsky's was fresh and 'a full degree farther to the south than the Lop-nor of the Chinese maps', as Hedin put it; Richthofen took the lake to have moved, and Przhevalsky answered him there.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 86.15,
+      "lat": 41.73,
+      "date": "Oct 1876 and 25 Apr 1877",
+      "label": "Korla: under Yakub Beg's guard",
+      "source": "Przhevalsky 1879",
+      "cite": "przhevalsky-1879",
+      "text": "Both times the party was lodged outside the town with a guard set over it, 'on the plea of protecting us; but, in reality, to prevent any of the townspeople, who are extremely dissatisfied with Yakub Beg's rule, from communicating' with them.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

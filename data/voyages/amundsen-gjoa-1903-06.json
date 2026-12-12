@@ -1,0 +1,639 @@
+{
+  "id": "amundsen-gjoa-1903-06",
+  "title": "Amundsen and the Gjøa through the Northwest Passage, 1903–1906",
+  "short": "Amundsen's Gjøa, the Northwest Passage",
+  "who": [
+    "roald-amundsen",
+    "netsilik-of-uqsuqtuuq",
+    "godfred-hansen",
+    "helmer-hanssen",
+    "anton-lund",
+    "peder-ristvedt",
+    "gustav-juel-wiik",
+    "adolf-henrik-lindstrom"
+  ],
+  "when": "1903–1906",
+  "summary": "Amundsen took a 70-foot herring sloop and six men, few enough to live off the land and sea, into the waters that had swallowed Franklin's expedition. Gjøa left the Oslofjord on 16 June 1903, crossed Baffin Bay, and went south by Peel Sound, James Ross Strait and Rae Strait to a harbour on King William Island, where she was iced in by 3 October. They stayed nearly two years. The Netsilik of Uqsuqtuuq, 'lots of fat', taught them to drive sled dogs and to dress in skins instead of wool, which would not keep out the cold when wet; Amundsen took both to the South Pole in 1911, and the harbour is now Gjoa Haven. On 13 August 1905 Gjøa motored west through the treacherous straits south of Victoria Island and out of the archipelago, and was iced in again near Herschel Island. Amundsen skied 800 km to Eagle, Alaska, to telegraph the news, and skied back; Wiik died of illness that winter. Freed on 11 July 1906, Gjøa reached Nome on 31 August, the first ship through the Northwest Passage, and San Francisco on 19 October, where she stayed.",
+  "sources": [
+    "gjoa",
+    "roald-amundsen",
+    "northwest-passage",
+    "gjoa-haven",
+    "netsilik",
+    "john-rae",
+    "robert-mcclure",
+    "hms-investigator-1848"
+  ],
+  "legs": [
+    {
+      "from": "Kristiania (Oslo)",
+      "to": "Baffin Bay",
+      "dates": "16 Jun – Aug 1903",
+      "start": "1903-06-16",
+      "end": "1903-08",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          10.58,
+          59.67
+        ],
+        [
+          10.6,
+          59.55
+        ],
+        [
+          10.52,
+          59.35
+        ],
+        [
+          10.4,
+          59.15
+        ],
+        [
+          10.1,
+          58.75
+        ],
+        [
+          8.5,
+          57.95
+        ],
+        [
+          6,
+          57.9
+        ],
+        [
+          3,
+          58.6
+        ],
+        [
+          -1,
+          59.3
+        ],
+        [
+          -2,
+          59.45
+        ],
+        [
+          -5,
+          59.6
+        ],
+        [
+          -12,
+          59.8
+        ],
+        [
+          -22,
+          59.6
+        ],
+        [
+          -33,
+          59
+        ],
+        [
+          -42,
+          58.9
+        ],
+        [
+          -47,
+          59.5
+        ],
+        [
+          -53,
+          62
+        ],
+        [
+          -57,
+          65.5
+        ],
+        [
+          -59,
+          68.5
+        ],
+        [
+          -62,
+          71.5
+        ],
+        [
+          -67,
+          73.6
+        ],
+        [
+          -72,
+          74.2
+        ]
+      ],
+      "source": "Gjøa (Wikipedia): \"Gjøa left the Oslofjord on June 16, 1903, and made for the Labrador Sea west of Greenland. From there she crossed Baffin Bay\"; Northwest Passage (Wikipedia): \"Amundsen set out from Kristiania (Oslo) in June 1903\"",
+      "note": "the line starts at Drøbak, where the map's coast closes the inner fjord; the way across the North Sea and the Atlantic, round Cape Farewell and up the Davis Strait is drawn by hand; the articles name no port of call"
+    },
+    {
+      "from": "Baffin Bay",
+      "to": "the harbour on King William Island (Gjoa Haven)",
+      "dates": "Aug – 3 Oct 1903",
+      "start": "1903-08",
+      "end": "1903-10-03",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -72,
+          74.2
+        ],
+        [
+          -78,
+          74.2
+        ],
+        [
+          -84,
+          74.25
+        ],
+        [
+          -90,
+          74.3
+        ],
+        [
+          -94,
+          74.35
+        ],
+        [
+          -96.5,
+          74.2
+        ],
+        [
+          -96.6,
+          73.9
+        ],
+        [
+          -96.6,
+          73.5
+        ],
+        [
+          -96,
+          73.1
+        ],
+        [
+          -95.8,
+          72.7
+        ],
+        [
+          -95.9,
+          72.3
+        ],
+        [
+          -96.1,
+          71.9
+        ],
+        [
+          -96.3,
+          71.6
+        ],
+        [
+          -96.6,
+          71.3
+        ],
+        [
+          -96.8,
+          70.9
+        ],
+        [
+          -96.8,
+          70.4
+        ],
+        [
+          -96.6,
+          70.1
+        ],
+        [
+          -96.3,
+          69.85
+        ],
+        [
+          -96,
+          69.7
+        ],
+        [
+          -96.1,
+          69.5
+        ],
+        [
+          -96,
+          69.3
+        ],
+        [
+          -95.7,
+          69.1
+        ],
+        [
+          -95.5,
+          68.9
+        ],
+        [
+          -95.6,
+          68.7
+        ],
+        [
+          -95.85,
+          68.56
+        ]
+      ],
+      "source": "Roald Amundsen (Wikipedia): \"They travelled via Baffin Bay, the Parry Channel and then south through Peel Sound, James Ross Strait, Simpson Strait and Rae Strait\"; Gjøa (Wikipedia): \"By late September Gjøa was west of the Boothia Peninsula and began to encounter worsening weather and sea ice. Amundsen put her into a natural harbour on the south shore of King William Island; by October 3 she was iced in.\"",
+      "note": "every channel is drawn by hand; Simpson Strait, which the article lists here, lies west of the harbour and is drawn on the 1905 leg"
+    },
+    {
+      "from": "Gjoa Haven",
+      "to": "out of the archipelago, into the Beaufort Sea",
+      "dates": "13 – 17 Aug 1905",
+      "start": "1905-08-13",
+      "end": "1905-08-17",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -95.85,
+          68.56
+        ],
+        [
+          -96.3,
+          68.47
+        ],
+        [
+          -96.9,
+          68.5
+        ],
+        [
+          -97.3,
+          68.51
+        ],
+        [
+          -97.9,
+          68.55
+        ],
+        [
+          -98.6,
+          68.55
+        ],
+        [
+          -100,
+          68.5
+        ],
+        [
+          -101.5,
+          68.45
+        ],
+        [
+          -103,
+          68.6
+        ],
+        [
+          -104.5,
+          68.75
+        ],
+        [
+          -105.5,
+          68.9
+        ],
+        [
+          -106.5,
+          68.95
+        ],
+        [
+          -107.6,
+          68.78
+        ],
+        [
+          -108.5,
+          68.6
+        ],
+        [
+          -109.5,
+          68.5
+        ],
+        [
+          -111,
+          68.35
+        ],
+        [
+          -112.8,
+          68.3
+        ],
+        [
+          -113.9,
+          68.6
+        ],
+        [
+          -114.3,
+          68.85
+        ],
+        [
+          -115,
+          69.1
+        ],
+        [
+          -116.8,
+          69.35
+        ],
+        [
+          -118,
+          69.6
+        ],
+        [
+          -120,
+          70
+        ],
+        [
+          -122,
+          70.4
+        ],
+        [
+          -124,
+          70.7
+        ],
+        [
+          -127,
+          71
+        ]
+      ],
+      "source": "Gjøa (Wikipedia): \"Gjøa left Gjoa Haven on August 13, 1905, and motored through the treacherous straits south of Victoria Island, and from there west into the Beaufort Sea\"; Roald Amundsen (Wikipedia): \"Leaving Gjoa Haven, he sailed west and passed Cambridge Bay, which had been reached from the west by Richard Collinson in 1852. Continuing to the south of Victoria Island, the ship cleared the Canadian Arctic Archipelago on 17 August 1905.\"",
+      "note": "the articles name Cambridge Bay and nothing else on the way; the straits south of Victoria Island are drawn by hand"
+    },
+    {
+      "from": "the Beaufort Sea",
+      "to": "the ice near Herschel Island",
+      "dates": "Aug – Oct 1905",
+      "start": "1905-08-17",
+      "end": "1905-10",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -127,
+          71
+        ],
+        [
+          -130,
+          70.6
+        ],
+        [
+          -133,
+          70
+        ],
+        [
+          -136,
+          69.7
+        ],
+        [
+          -138.6,
+          69.65
+        ]
+      ],
+      "source": "Gjøa (Wikipedia): \"By October Gjøa was again iced-in, this time near Herschel Island in the Yukon\"; Northwest Passage (Wikipedia): \"After completing the Northwest Passage portion of this trip and having anchored near Herschel Island\"",
+      "note": "the articles give no closer place than near Herschel Island; the wintering is drawn just east of it by hand"
+    },
+    {
+      "from": "near Herschel Island",
+      "to": "Eagle, Alaska, on skis",
+      "dates": "Oct – 5 Dec 1905",
+      "start": "1905-10",
+      "end": "1905-12-05",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -138.6,
+          69.65
+        ],
+        [
+          -139.6,
+          68.6
+        ],
+        [
+          -140.4,
+          67.4
+        ],
+        [
+          -141,
+          66
+        ],
+        [
+          -141.2,
+          64.79
+        ]
+      ],
+      "source": "Gjøa (Wikipedia): \"Amundsen left his men on board and spent much of the winter skiing 500 miles (800 kilometres) south to Eagle, Alaska to telegraph news of the expedition's success. He returned in March\"; Roald Amundsen (Wikipedia): \"The nearest telegraph station was 500 mi (800 km) away in Eagle. Amundsen travelled there overland to wire a success message on 5 December\"",
+      "note": "the way over the mountains is drawn by hand; the way back to the ship, by March 1906, is the same ground and is not drawn again"
+    },
+    {
+      "from": "near Herschel Island",
+      "to": "Nome, by Point Barrow and the Bering Strait",
+      "dates": "11 Jul – 31 Aug 1906",
+      "start": "1906-07-11",
+      "end": "1906-08-31",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -138.6,
+          69.65
+        ],
+        [
+          -142,
+          70.1
+        ],
+        [
+          -146,
+          70.5
+        ],
+        [
+          -150,
+          71
+        ],
+        [
+          -154,
+          71.45
+        ],
+        [
+          -156.5,
+          71.6
+        ],
+        [
+          -159,
+          71.1
+        ],
+        [
+          -162.5,
+          70.4
+        ],
+        [
+          -165.5,
+          69.4
+        ],
+        [
+          -167.6,
+          68.4
+        ],
+        [
+          -168.3,
+          67.2
+        ],
+        [
+          -168.4,
+          66.2
+        ],
+        [
+          -168.2,
+          65.4
+        ],
+        [
+          -167,
+          64.75
+        ],
+        [
+          -165.4,
+          64.45
+        ]
+      ],
+      "source": "Gjøa (Wikipedia): \"He returned in March, but Gjøa remained icebound until July 11. Gjøa reached Nome in Alaska on August 31, 1906.\"",
+      "note": "the way round Point Barrow and through the Bering Strait is the only way by sea, but the article names neither; drawn by hand"
+    },
+    {
+      "from": "Nome",
+      "to": "San Francisco",
+      "dates": "Sep – 19 Oct 1906",
+      "start": "1906-09",
+      "end": "1906-10-19",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -165.4,
+          64.45
+        ],
+        [
+          -167,
+          62.5
+        ],
+        [
+          -170,
+          58
+        ],
+        [
+          -172,
+          53.5
+        ],
+        [
+          -171,
+          51.5
+        ],
+        [
+          -160,
+          49
+        ],
+        [
+          -145,
+          44
+        ],
+        [
+          -132,
+          39.5
+        ],
+        [
+          -124,
+          37.6
+        ],
+        [
+          -122.6,
+          37.8
+        ]
+      ],
+      "source": "Gjøa (Wikipedia): \"She sailed on to San Francisco, California, where the expedition was met with a hero's welcome on October 19.\" The course, through the Aleutians and down the Pacific, is not in the sources and is drawn by hand.",
+      "note": "the pass through the Aleutians and the course to the Golden Gate are drawn by hand"
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": -95.85,
+      "lat": 68.63,
+      "date": "3 Oct 1903 – 13 Aug 1905",
+      "label": "Two winters at Uqsuqtuuq, among the Netsilik",
+      "source": "Gjoa Haven (Wikipedia)",
+      "cite": "gjoa-haven",
+      "confidence": "attested",
+      "text": "Amundsen called it \"the finest little harbor in the world\". He and his men spent much of the two years with the Netsilik, learning to live off the land and travel in the Arctic, and made sledge journeys over the Boothia Peninsula to fix the north magnetic pole. In 2013 the harpoons, snow goggles and snow knives Amundsen bought there came home from Oslo to the Nattilik Heritage Centre in Gjoa Haven, the island's one settlement."
+    },
+    {
+      "kind": "event",
+      "lon": -94.9,
+      "lat": 68.85,
+      "date": "1854",
+      "label": "Rae Strait, the link John Rae found",
+      "source": "John Rae (explorer) (Wikipedia); Northwest Passage (Wikipedia)",
+      "cite": "john-rae",
+      "confidence": "inferred",
+      "text": "On 27 April 1854 Rae, of the Hudson's Bay Company, who travelled by dog sled with what he had learned from the Inuit, reached frozen salt water south of the strait now named for him; King William Land, it appeared, was an island. Amundsen's route went through the strait. It had young ice and was navigable, but some of the waterways on the way were only 3 ft deep, too shallow for trade.",
+      "doubt": "Ken McGoogan holds that Rae found the final link of the passage Amundsen sailed; William Barr disputes it, citing 240 km of coast still uncharted toward Bellot Strait."
+    },
+    {
+      "kind": "event",
+      "lon": -118,
+      "lat": 74.15,
+      "date": "1850–1854",
+      "label": "McClure's Investigator, abandoned at Mercy Bay",
+      "source": "HMS Investigator (1848) (Wikipedia); Robert McClure (Wikipedia); Northwest Passage (Wikipedia)",
+      "cite": "hms-investigator-1848",
+      "confidence": "attested",
+      "text": "Searching for Franklin, Robert McClure took HMS Investigator round South America and in through the Bering Strait in 1850. In 1851 he looked across the strait now named for him to Melville Island and was credited with finding the Northwest Passage. The ship was trapped at Mercy Bay on Banks Island for nearly three years and abandoned on 3 June 1853; a party from Belcher's Resolute found McClure's starving men, who crossed by sledge and came home to England in 1854, the first through the passage, by ship and over the ice. Her wreck was found in Mercy Bay in July 2010."
+    },
+    {
+      "kind": "event",
+      "lon": -127,
+      "lat": 71,
+      "date": "17 Aug 1905",
+      "label": "Out of the archipelago",
+      "source": "Roald Amundsen (Wikipedia)",
+      "cite": "roald-amundsen",
+      "confidence": "inferred",
+      "text": "Four days out of Gjoa Haven, past Cambridge Bay and south of Victoria Island, Gjøa cleared the Canadian Arctic Archipelago. The place is drawn on the line, not read from a source."
+    },
+    {
+      "kind": "event",
+      "lon": -141.2,
+      "lat": 64.79,
+      "date": "5 Dec 1905",
+      "label": "A telegram from Eagle",
+      "source": "Roald Amundsen (Wikipedia)",
+      "cite": "roald-amundsen",
+      "confidence": "attested",
+      "text": "Amundsen skied 800 km from the ship to the nearest telegraph and wired the news. He learned that Norway's union with Sweden was over, and wrote to the new king, Haakon VII, that the passage \"was a great achievement for Norway\". He skied back to the ship by March."
+    },
+    {
+      "kind": "landfall",
+      "lon": -165.4,
+      "lat": 64.5,
+      "date": "31 Aug 1906",
+      "label": "Nome: the first ship through the Northwest Passage",
+      "source": "Gjøa (Wikipedia)",
+      "cite": "gjoa",
+      "confidence": "attested",
+      "text": "Three years out of Norway, Gjøa reached Nome on Alaska's Pacific coast, the first vessel to transit the Northwest Passage entirely by ship."
+    },
+    {
+      "kind": "landfall",
+      "lon": -122.5,
+      "lat": 37.77,
+      "date": "19 Oct 1906",
+      "label": "San Francisco, where Gjøa stayed",
+      "source": "Gjøa (Wikipedia)",
+      "cite": "gjoa",
+      "confidence": "attested",
+      "text": "The expedition was met with a hero's welcome. The Norwegian community persuaded Amundsen to sell them the ship rather than sail her home round Cape Horn; she was hauled up the beach at Golden Gate Park and left there until 1972, when she went home to Oslo. The crew went back to Norway by commercial ship, arriving in November 1906."
+    }
+  ]
+}

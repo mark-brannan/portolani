@@ -1,0 +1,255 @@
+{
+  "id": "speke-grant",
+  "title": "Speke and Grant to the outflow of the Nile, with Sidi Mubarak Bombay, 1860–1863",
+  "short": "Speke and Grant",
+  "who": [
+    "john-hanning-speke",
+    "james-augustus-grant",
+    "sidi-mubarak-bombay"
+  ],
+  "when": "1860–1863",
+  "summary": "Speke and James Augustus Grant left Zanzibar in October 1860 to prove that Lake Victoria fed the Nile. Grant fell ill at Karagwe in December 1861 and was carried on to Buganda by Muteesa's men in April 1862; Bombay, who had guided Speke before, tried to cure his leg. Speke went on alone and on 28 July 1862 found the Nile leaving the lake at the Ripon Falls. Together again, they came down the river to Gondokoro, where they met Samuel and Florence Baker in early 1863, and were in England in June. The road to Karagwe, the way from Buganda to Gondokoro and the Nile home are drawn as the usual roads; Burton held that, never having followed the river from the lake to Gondokoro, Speke could not know they were one.",
+  "sources": [
+    "john-hanning-speke",
+    "james-augustus-grant",
+    "sidi-mubarak-bombay"
+  ],
+  "legs": [
+    {
+      "from": "the Zanzibar coast",
+      "to": "Karagwe",
+      "dates": "October 1860 – December 1861",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "James Augustus Grant (Wikipedia): the expedition left Zanzibar in October 1860, and Grant fell ill on reaching Karagwe in December 1861; the line runs from Bagamoyo by Kazeh, the 1857 road, not a recorded one",
+      "start": "1860-10",
+      "end": "1861-12",
+      "doubt": "Neither article gives the road inland; the line follows the 1857 road to Kazeh and then north to Karagwe.",
+      "points": [
+        [
+          38.9,
+          -6.44
+        ],
+        [
+          37.0,
+          -6.3
+        ],
+        [
+          35.0,
+          -5.9
+        ],
+        [
+          32.8,
+          -5.02
+        ],
+        [
+          32.0,
+          -3.5
+        ],
+        [
+          31.5,
+          -2.2
+        ],
+        [
+          31.1,
+          -1.6
+        ]
+      ]
+    },
+    {
+      "from": "Karagwe",
+      "to": "the court of Muteesa",
+      "dates": "April 1862",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "James Augustus Grant (Wikipedia): Muteesa sent forty men to carry Grant up to Buganda, on a wicker stretcher from 14 April 1862",
+      "start": "1862-04-14",
+      "points": [
+        [
+          31.1,
+          -1.6
+        ],
+        [
+          31.4,
+          -0.6
+        ],
+        [
+          31.8,
+          0.0
+        ],
+        [
+          32.58,
+          0.32
+        ]
+      ]
+    },
+    {
+      "from": "the court of Muteesa",
+      "to": "Ripon Falls",
+      "dates": "July 1862",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "John Hanning Speke (Wikipedia): Speke went on without Grant and found the Nile flowing out of the lake at the Ripon Falls",
+      "points": [
+        [
+          32.58,
+          0.32
+        ],
+        [
+          32.9,
+          0.45
+        ],
+        [
+          33.2,
+          0.42
+        ]
+      ]
+    },
+    {
+      "from": "Buganda",
+      "to": "Gondokoro",
+      "dates": "July 1862 – February 1863",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "John Hanning Speke (Wikipedia): down the Nile with Grant from June 1862, not mapping all of it, to Gondokoro; the line goes by Bunyoro, the usual road",
+      "doubt": "Speke's article gives Gondokoro in January 1863, Grant's in February.",
+      "points": [
+        [
+          32.58,
+          0.32
+        ],
+        [
+          32.2,
+          1.0
+        ],
+        [
+          31.72,
+          1.68
+        ],
+        [
+          32.25,
+          2.3
+        ],
+        [
+          32.3,
+          3.6
+        ],
+        [
+          31.65,
+          4.9
+        ]
+      ]
+    },
+    {
+      "from": "Gondokoro",
+      "to": "Cairo",
+      "dates": "1863",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "James Augustus Grant (Wikipedia): from Gondokoro home, in England by June 1863; the Nile road to Cairo is not given",
+      "points": [
+        [
+          31.65,
+          4.9
+        ],
+        [
+          31.56,
+          6.2
+        ],
+        [
+          30.9,
+          8.0
+        ],
+        [
+          30.5,
+          9.4
+        ],
+        [
+          31.65,
+          9.53
+        ],
+        [
+          32.3,
+          11.2
+        ],
+        [
+          32.66,
+          13.17
+        ],
+        [
+          32.53,
+          15.6
+        ],
+        [
+          33.98,
+          18.02
+        ],
+        [
+          33.5,
+          20.5
+        ],
+        [
+          32.9,
+          22.5
+        ],
+        [
+          32.9,
+          24.09
+        ],
+        [
+          32.64,
+          25.7
+        ],
+        [
+          31.2,
+          27.2
+        ],
+        [
+          31.24,
+          30.04
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 31.1,
+      "lat": -1.6,
+      "date": "December 1861 – April 1862",
+      "label": "Karagwe, Grant laid up",
+      "source": "James Augustus Grant (Wikipedia)",
+      "cite": "james-augustus-grant",
+      "text": "Grant's leg swelled and abscessed for five months. Bombay tried a poultice of cow-dung, salt and lake mud; the interpreter Baraka thought a serpent had spat on it; a Wanyambo man and his wife cut and dressed it. It may be the first description of a Buruli ulcer.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": 33.2,
+      "lat": 0.42,
+      "date": "28 July 1862",
+      "label": "Ripon Falls, the Nile leaving the lake",
+      "source": "John Hanning Speke (Wikipedia)",
+      "cite": "john-hanning-speke",
+      "text": "Speke saw the Nile flow out of Lake Victoria. Grant, too lame to march, had stayed behind; he wrote later that they were sure from what the local people told them.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 31.65,
+      "lat": 4.9,
+      "date": "early 1863",
+      "label": "Gondokoro, meeting the Bakers",
+      "source": "John Hanning Speke (Wikipedia)",
+      "cite": "john-hanning-speke",
+      "text": "Expecting John and Katherine Petherick, they met Samuel Baker and Florence instead, and told them of a lake they had heard of to the west.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

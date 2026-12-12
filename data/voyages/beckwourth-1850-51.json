@@ -1,0 +1,68 @@
+{
+  "id": "beckwourth-1850-51",
+  "title": "Beckwourth Pass and the Beckwourth Trail, 1850–51",
+  "short": "Beckwourth",
+  "who": [
+    "jim-beckwourth"
+  ],
+  "when": "1850–1851",
+  "summary": "Born into slavery in Virginia, freed by his father, a mountain man in Ashley’s company and for years a war leader among the Crow, James Beckwourth came to California in the Gold Rush. In 1850 he was credited with finding the lowest pass through the Sierra Nevada, and in 1851 he improved a Native American path over it into a wagon road: from the Truckee Meadows over the pass, along the ridge between the forks of the Feather River and down through the gold fields to Marysville. It spared the emigrants some 150 miles and Donner Pass.",
+  "sources": [
+    "wp-beckwourth"
+  ],
+  "legs": [
+    {
+      "from": "the Truckee Meadows",
+      "to": "Beckwourth Pass",
+      "dates": "1850",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "James Beckwourth (Wikipedia): the trail began near Pyramid Lake and the Truckee Meadows and climbed to the pass",
+      "points": [
+        [-119.8, 39.53],
+        [-119.95, 39.65],
+        [-120.03, 39.79]
+      ]
+    },
+    {
+      "from": "Beckwourth Pass",
+      "to": "Marysville",
+      "dates": "1851",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "James Beckwourth (Wikipedia): along the ridge between two forks of the Feather River, down through the gold fields to Marysville",
+      "points": [
+        [-120.03, 39.79],
+        [-120.37, 39.8],
+        [-120.75, 39.85],
+        [-121.1, 39.75],
+        [-121.35, 39.5],
+        [-121.59, 39.14]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -121.59,
+      "lat": 39.14,
+      "date": "1851",
+      "label": "Marysville: the road unpaid",
+      "source": "James Beckwourth (Wikipedia)",
+      "cite": "wp-beckwourth",
+      "text": "The gold towns were to pay for the trail. When he came to collect after leading a party over it, two great fires had burned Marysville and its leaders could not pay. In 1996 the city named its largest park for him."
+    },
+    {
+      "kind": "event",
+      "lon": -120.37,
+      "lat": 39.8,
+      "date": "winter 1854–55",
+      "label": "Sierra Valley: the life dictated",
+      "source": "James Beckwourth (Wikipedia)",
+      "cite": "wp-beckwourth",
+      "text": "At his ranch, trading post and hotel in the Sierra Valley he told his life to Thomas D. Bonner on winter nights. It was printed in 1856; Beckwourth never had his half of the money."
+    }
+  ]
+}
