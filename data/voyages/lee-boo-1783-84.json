@@ -1,0 +1,165 @@
+{
+  "id": "lee-boo-1783-84",
+  "title": "Prince Lee Boo from Palau to London, 1783–84",
+  "short": "Lee Boo",
+  "who": [
+    "lee-boo"
+  ],
+  "when": "1783–1784",
+  "summary": "The East India Company packet Antelope was wrecked on Oroolong in western Palau in August 1783. Her captain, Henry Wilson, and the survivors spent three months there, and when they were rescued Wilson agreed to take Lee Boo, the second son of the ruler of Koror, to London to learn about Europe. He landed at Portsmouth from the Morse on 14 July 1784, was taken into the Wilson family's home, and died of smallpox at Rotherhithe on 27 December. The route between Palau and Portsmouth is not in the source used here.",
+  "sources": [
+    "wp-prince-lee-boo"
+  ],
+  "legs": [
+    {
+      "from": "Koror, Palau",
+      "to": "Portsmouth",
+      "dates": "1783 – 14 Jul 1784",
+      "start": "1783",
+      "end": "1784-07-14",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "speculative",
+      "source": "Prince Lee Boo (Wikipedia): taken from Palau to London by Captain Wilson, landing at Portsmouth aboard the Morse; the route between is not given",
+      "doubt": "Wikipedia names the Morse and Portsmouth but not the route, nor where Lee Boo boarded her; this is a plausible Cape route, not a sourced one.",
+      "points": [
+        [
+          134.2,
+          7.35
+        ],
+        [
+          131.5,
+          4.5
+        ],
+        [
+          127.5,
+          3.2
+        ],
+        [
+          123.5,
+          3.2
+        ],
+        [
+          120.5,
+          3.0
+        ],
+        [
+          119.2,
+          1.0
+        ],
+        [
+          118.5,
+          -2.0
+        ],
+        [
+          117.0,
+          -5.0
+        ],
+        [
+          115.5,
+          -7.2
+        ],
+        [
+          115.7,
+          -8.7
+        ],
+        [
+          114,
+          -11
+        ],
+        [
+          100,
+          -15
+        ],
+        [
+          80,
+          -22
+        ],
+        [
+          50,
+          -33
+        ],
+        [
+          30,
+          -38
+        ],
+        [
+          18,
+          -37
+        ],
+        [
+          10,
+          -30
+        ],
+        [
+          0,
+          -18
+        ],
+        [
+          -12,
+          -3
+        ],
+        [
+          -21,
+          10
+        ],
+        [
+          -21.5,
+          18
+        ],
+        [
+          -21,
+          28
+        ],
+        [
+          -19,
+          36
+        ],
+        [
+          -12,
+          40
+        ],
+        [
+          -8,
+          47
+        ],
+        [
+          -3,
+          49.6
+        ],
+        [
+          -1.2,
+          50.2
+        ],
+        [
+          -0.98,
+          50.72
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 134.25,
+      "lat": 7.3,
+      "date": "Aug 1783",
+      "label": "The Antelope wrecked at Oroolong",
+      "source": "Prince Lee Boo (Wikipedia)",
+      "cite": "wp-prince-lee-boo",
+      "text": "The China packet Antelope was wrecked on the island of Oroolong in western Palau. Wilson and the survivors spent three months on Palau before they were rescued.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -1.09,
+      "lat": 50.8,
+      "date": "14 Jul 1784",
+      "label": "Portsmouth: Lee Boo lands in England",
+      "source": "Prince Lee Boo (Wikipedia)",
+      "cite": "wp-prince-lee-boo",
+      "text": "He reached Portsmouth aboard the Morse about a decade after the Tahitian Omai, and London society dubbed him \"the Black Prince\".",
+      "confidence": "attested"
+    }
+  ]
+}
