@@ -1,0 +1,958 @@
+{
+  "id": "flinders-investigator",
+  "title": "Flinders in the Investigator, round Australia with Bungaree, 1801–03",
+  "short": "Flinders",
+  "who": [
+    "matthew-flinders",
+    "bungaree",
+    "nanbaree"
+  ],
+  "when": "1801–1803",
+  "summary": "HMS Investigator sailed from England on 18 July 1801 to chart New Holland, with the botanist Robert Brown and the artists Ferdinand Bauer and William Westall; the way out is not drawn. Flinders charted the south coast from Cape Leeuwin, met Baudin at Encounter Bay and put in at Sydney. There Bungaree, an Awabakal man who had sailed with him in 1799, joined, and Nanbaree for a while; Bungaree went between the ship and the peoples of the coasts. North inside the Barrier Reef, through Torres Strait, round the Gulf of Carpentaria to Arnhem Land, where they met Pobasso's Makassan fleet; then, the ship rotten, by Timor and the west and south coasts back to Sydney on 9 June 1803. Bungaree was the first Australian-born person round the continent.",
+  "sources": [
+    "matthew-flinders",
+    "bungaree"
+  ],
+  "legs": [
+    {
+      "from": "Cape Leeuwin",
+      "to": "King George Sound",
+      "dates": "6 Dec 1801 – Dec 1801",
+      "start": "1801-12-06",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          114.95,
+          -34.5
+        ],
+        [
+          116,
+          -35.25
+        ],
+        [
+          118.01,
+          -35.1
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "King George Sound",
+      "to": "Port Lincoln",
+      "dates": "early 1802",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          118.01,
+          -35.1
+        ],
+        [
+          121,
+          -34.3
+        ],
+        [
+          124,
+          -34
+        ],
+        [
+          127,
+          -32.6
+        ],
+        [
+          130,
+          -31.9
+        ],
+        [
+          132.5,
+          -32.4
+        ],
+        [
+          134,
+          -33.1
+        ],
+        [
+          135.06,
+          -34.61
+        ],
+        [
+          135.24,
+          -34.69
+        ],
+        [
+          135.7,
+          -35.03
+        ],
+        [
+          136.07,
+          -35.08
+        ],
+        [
+          136.07,
+          -34.78
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand",
+      "note": "Along the south coast and the Great Australian Bight"
+    },
+    {
+      "from": "Port Lincoln",
+      "to": "Kangaroo Island",
+      "dates": "Feb – 21 Mar 1802",
+      "end": "1802-03-21",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          136.07,
+          -34.78
+        ],
+        [
+          136.6,
+          -35.3
+        ],
+        [
+          137.66,
+          -35.55
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Kangaroo Island",
+      "to": "Encounter Bay",
+      "dates": "Mar – 8 Apr 1802",
+      "end": "1802-04-08",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          137.66,
+          -35.55
+        ],
+        [
+          138.15,
+          -35.7
+        ],
+        [
+          138.7,
+          -35.75
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Encounter Bay",
+      "to": "Port Phillip",
+      "dates": "Apr 1802",
+      "start": "1802-04-08",
+      "end": "1802-04",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          138.7,
+          -35.75
+        ],
+        [
+          139.69,
+          -36.93
+        ],
+        [
+          139.65,
+          -37.21
+        ],
+        [
+          140.22,
+          -37.86
+        ],
+        [
+          141.5,
+          -38.5
+        ],
+        [
+          143.5,
+          -39
+        ],
+        [
+          144.6,
+          -38.35
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Port Phillip",
+      "to": "Sydney",
+      "dates": "May – 9 May 1802",
+      "end": "1802-05-09",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          144.6,
+          -38.35
+        ],
+        [
+          146.3,
+          -39.4
+        ],
+        [
+          148.5,
+          -38.2
+        ],
+        [
+          149.51,
+          -37.86
+        ],
+        [
+          150.08,
+          -37.53
+        ],
+        [
+          150.2,
+          -37
+        ],
+        [
+          151,
+          -35
+        ],
+        [
+          151.41,
+          -33.85
+        ],
+        [
+          151.39,
+          -33.85
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Sydney",
+      "to": "Port Curtis",
+      "dates": "22 Jul – Aug 1802",
+      "start": "1802-07-22",
+      "end": "1802-08",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          151.41,
+          -33.85
+        ],
+        [
+          152.72,
+          -32
+        ],
+        [
+          153.8,
+          -28.5
+        ],
+        [
+          153.6,
+          -26
+        ],
+        [
+          153.35,
+          -24.55
+        ],
+        [
+          152.5,
+          -24.1
+        ],
+        [
+          151.4,
+          -23.75
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand",
+      "note": "By Sandy Cape"
+    },
+    {
+      "from": "Port Curtis",
+      "to": "Murray Island",
+      "dates": "Aug – 29 Oct 1802",
+      "start": "1802-08",
+      "end": "1802-10-29",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          151.4,
+          -23.75
+        ],
+        [
+          150.8,
+          -22
+        ],
+        [
+          149.5,
+          -20.6
+        ],
+        [
+          150.2,
+          -19.5
+        ],
+        [
+          152,
+          -17
+        ],
+        [
+          150,
+          -13
+        ],
+        [
+          146,
+          -10.5
+        ],
+        [
+          144.1,
+          -9.85
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand",
+      "note": "Inside the Barrier Reef to the Whitsundays, then outside it"
+    },
+    {
+      "from": "Murray Island",
+      "to": "the Gulf of Carpentaria",
+      "dates": "29 Oct – 4 Nov 1802",
+      "start": "1802-10-29",
+      "end": "1802-11-04",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          144.1,
+          -9.85
+        ],
+        [
+          143,
+          -10
+        ],
+        [
+          142.2,
+          -10.5
+        ],
+        [
+          141.5,
+          -11
+        ],
+        [
+          141.2,
+          -12.5
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "the Gulf of Carpentaria",
+      "to": "Caledon Bay",
+      "dates": "Nov 1802 – Feb 1803",
+      "start": "1802-11-04",
+      "end": "1803-02",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          141.2,
+          -12.5
+        ],
+        [
+          141.3,
+          -15
+        ],
+        [
+          140.8,
+          -17.2
+        ],
+        [
+          139.44,
+          -17.18
+        ],
+        [
+          139.16,
+          -16.91
+        ],
+        [
+          137.55,
+          -16.09
+        ],
+        [
+          137.11,
+          -15.57
+        ],
+        [
+          136.6,
+          -15.2
+        ],
+        [
+          136.1,
+          -14
+        ],
+        [
+          136.3,
+          -13.3
+        ],
+        [
+          136.6,
+          -13.26
+        ],
+        [
+          136.8,
+          -12.85
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand",
+      "note": "Round the gulf by Blue Mud Bay"
+    },
+    {
+      "from": "Caledon Bay",
+      "to": "Cape Wilberforce",
+      "dates": "Feb – 17 Feb 1803",
+      "end": "1803-02-17",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          136.8,
+          -12.85
+        ],
+        [
+          137,
+          -12.2
+        ],
+        [
+          136.7,
+          -11.85
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Cape Wilberforce",
+      "to": "Timor",
+      "dates": "Feb – Apr 1803",
+      "start": "1803-02",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          136.7,
+          -11.85
+        ],
+        [
+          134,
+          -10.9
+        ],
+        [
+          130,
+          -10.6
+        ],
+        [
+          126,
+          -10.3
+        ],
+        [
+          123.99,
+          -10.38
+        ],
+        [
+          123.64,
+          -10.44
+        ],
+        [
+          123.55,
+          -10.15
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Timor",
+      "to": "Sydney",
+      "dates": "1803 – 9 Jun 1803",
+      "end": "1803-06-09",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          123.55,
+          -10.15
+        ],
+        [
+          123.48,
+          -9.88
+        ],
+        [
+          123.52,
+          -9.87
+        ],
+        [
+          123.43,
+          -9.85
+        ],
+        [
+          123.36,
+          -9.88
+        ],
+        [
+          123.48,
+          -10.02
+        ],
+        [
+          123.48,
+          -9.95
+        ],
+        [
+          123.52,
+          -9.93
+        ],
+        [
+          123.44,
+          -9.88
+        ],
+        [
+          123.3,
+          -9.89
+        ],
+        [
+          123.53,
+          -10.05
+        ],
+        [
+          123.4,
+          -9.89
+        ],
+        [
+          123.43,
+          -10
+        ],
+        [
+          123.5,
+          -9.98
+        ],
+        [
+          123.25,
+          -9.87
+        ],
+        [
+          123.45,
+          -10.07
+        ],
+        [
+          123.34,
+          -9.99
+        ],
+        [
+          123.4,
+          -10.02
+        ],
+        [
+          123.31,
+          -10.02
+        ],
+        [
+          123.39,
+          -10.08
+        ],
+        [
+          123.49,
+          -10.05
+        ],
+        [
+          123.42,
+          -9.94
+        ],
+        [
+          123.35,
+          -9.93
+        ],
+        [
+          123.42,
+          -10.05
+        ],
+        [
+          123.26,
+          -10.02
+        ],
+        [
+          123.31,
+          -10.13
+        ],
+        [
+          123.58,
+          -10.1
+        ],
+        [
+          123.54,
+          -10.31
+        ],
+        [
+          123.7,
+          -10.44
+        ],
+        [
+          124.31,
+          -10.25
+        ],
+        [
+          124.28,
+          -10.29
+        ],
+        [
+          124.21,
+          -10.26
+        ],
+        [
+          124.18,
+          -10.3
+        ],
+        [
+          124.18,
+          -10.39
+        ],
+        [
+          124.14,
+          -10.32
+        ],
+        [
+          124.16,
+          -10.45
+        ],
+        [
+          123.94,
+          -10.42
+        ],
+        [
+          123.96,
+          -10.48
+        ],
+        [
+          123.93,
+          -10.54
+        ],
+        [
+          123.9,
+          -10.43
+        ],
+        [
+          123.94,
+          -10.6
+        ],
+        [
+          123.86,
+          -10.5
+        ],
+        [
+          123.92,
+          -10.48
+        ],
+        [
+          123.91,
+          -10.59
+        ],
+        [
+          123.87,
+          -10.44
+        ],
+        [
+          123.97,
+          -10.39
+        ],
+        [
+          124.02,
+          -10.4
+        ],
+        [
+          124.01,
+          -10.46
+        ],
+        [
+          123.96,
+          -10.53
+        ],
+        [
+          123.89,
+          -10.55
+        ],
+        [
+          123.84,
+          -10.54
+        ],
+        [
+          123.85,
+          -10.61
+        ],
+        [
+          123.83,
+          -10.44
+        ],
+        [
+          123.93,
+          -10.68
+        ],
+        [
+          123.82,
+          -10.51
+        ],
+        [
+          123.84,
+          -10.65
+        ],
+        [
+          123.78,
+          -10.49
+        ],
+        [
+          123.82,
+          -10.7
+        ],
+        [
+          123.78,
+          -10.44
+        ],
+        [
+          123.89,
+          -10.68
+        ],
+        [
+          123.77,
+          -10.55
+        ],
+        [
+          123.77,
+          -10.59
+        ],
+        [
+          123.72,
+          -10.66
+        ],
+        [
+          123.73,
+          -10.51
+        ],
+        [
+          123.83,
+          -10.47
+        ],
+        [
+          123.9,
+          -10.64
+        ],
+        [
+          123.71,
+          -10.72
+        ],
+        [
+          123.42,
+          -10.4
+        ],
+        [
+          118,
+          -14
+        ],
+        [
+          113,
+          -20
+        ],
+        [
+          111.8,
+          -26
+        ],
+        [
+          113,
+          -32
+        ],
+        [
+          114.4,
+          -35.3
+        ],
+        [
+          118,
+          -36
+        ],
+        [
+          123.15,
+          -34.25
+        ],
+        [
+          126,
+          -35.2
+        ],
+        [
+          135,
+          -38
+        ],
+        [
+          142,
+          -40.4
+        ],
+        [
+          144.8,
+          -39.8
+        ],
+        [
+          146.5,
+          -39.4
+        ],
+        [
+          148.5,
+          -38.6
+        ],
+        [
+          150.4,
+          -37
+        ],
+        [
+          151.4,
+          -34.5
+        ],
+        [
+          151.41,
+          -33.85
+        ]
+      ],
+      "source": "Wikipedia, Matthew Flinders: the landfalls and dates; the line between them is drawn by hand",
+      "note": "Offshore, stopping only at the Recherche Archipelago; the way through Bass Strait is drawn as the usual one"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 135.95,
+      "lat": -34.9,
+      "date": "early 1802",
+      "label": "Memory Cove: eight men lost",
+      "source": "Wikipedia, Matthew Flinders",
+      "cite": "matthew-flinders",
+      "text": "Eight of the crew were drowned when the cutter capsized coming back from the mainland. Flinders named the cove in their memory, and the islands about it for their home villages in Lincolnshire.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "landfall",
+      "lon": 137.9,
+      "lat": -35.7,
+      "date": "21 Mar 1802",
+      "label": "Kangaroo Island",
+      "source": "Wikipedia, Matthew Flinders",
+      "cite": "matthew-flinders",
+      "text": "The kangaroos were so tame the men could walk up to them; they killed 31, and Flinders named the island for them.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 138.7,
+      "lat": -35.7,
+      "date": "8 Apr 1802",
+      "label": "Encounter Bay: Baudin",
+      "source": "Wikipedia, Matthew Flinders",
+      "cite": "matthew-flinders",
+      "text": "Flinders met Nicolas Baudin's Géographe, on the same work for France. The two exchanged what they had found, believing their countries were at war, and Flinders named the bay for the meeting.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": 151.22,
+      "lat": -33.86,
+      "date": "9 May – 22 Jul 1802",
+      "label": "Sydney: Bungaree joins",
+      "source": "Wikipedia, Matthew Flinders",
+      "cite": "matthew-flinders",
+      "text": "Bungaree, who had sailed with Flinders on his survey of 1799, joined the Investigator, as did Nanbaree. The Lady Nelson came as tender.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 153.25,
+      "lat": -24.7,
+      "date": "Jul – Aug 1802",
+      "label": "Sandy Cape: the Batjala",
+      "source": "Wikipedia, Matthew Flinders",
+      "cite": "matthew-flinders",
+      "text": "With Bungaree as go-between, the crew feasted on porpoise blubber with a group of Batjala people.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 149.4,
+      "lat": -20.6,
+      "date": "1802",
+      "label": "The Cumberland Islands: Nanbaree turns home",
+      "source": "Wikipedia, Bungaree",
+      "cite": "bungaree",
+      "text": "Nanbaree, homesick, went back to Sydney in the Lady Nelson, judged too unseaworthy to go on. Bungaree sailed on.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "landfall",
+      "lon": 144.05,
+      "lat": -9.93,
+      "date": "29 Oct 1802",
+      "label": "Murray Island",
+      "source": "Wikipedia, Matthew Flinders",
+      "cite": "matthew-flinders",
+      "text": "At Mer, in the east of Torres Strait, the crew traded iron for shell necklaces.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 135.95,
+      "lat": -13.35,
+      "date": "Jan 1803",
+      "label": "Blue Mud Bay and Caledon Bay",
+      "source": "Wikipedia, Matthew Flinders",
+      "cite": "matthew-flinders",
+      "text": "At Blue Mud Bay a sailor was speared four times and two Aboriginal men were shot dead. At Caledon Bay Flinders tied a boy of fourteen, Woga, to a tree for a day to make his people return an axe. Bungaree made peaceful meetings at Caledon Bay.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 136.6,
+      "lat": -11.9,
+      "date": "17 Feb 1803",
+      "label": "Cape Wilberforce: Pobasso's fleet",
+      "source": "Wikipedia, Matthew Flinders",
+      "cite": "matthew-flinders",
+      "text": "A Makassan trepang fleet under Pobasso, from whom Flinders learnt about the coast. Bungaree was aboard.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": 123.58,
+      "lat": -10.17,
+      "date": "1803",
+      "label": "Timor: a week ashore",
+      "source": "Wikipedia, Bungaree",
+      "cite": "bungaree",
+      "text": "Much of the crew had scurvy. At the Dutch colony on Timor Bungaree and the others recovered for a week.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 123.17,
+      "lat": -34.1,
+      "date": "1803",
+      "label": "Middle Island: the anchors",
+      "source": "Wikipedia, Matthew Flinders",
+      "cite": "matthew-flinders",
+      "text": "Flinders cast off two wrought-iron anchors here; divers found them in 1973.",
+      "confidence": "inferred"
+    }
+  ]
+}

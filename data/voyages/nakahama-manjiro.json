@@ -1,0 +1,507 @@
+{
+  "id": "nakahama-manjiro",
+  "title": "Nakahama Manjirō, castaway, whaler and gold miner, 1841–51",
+  "short": "Manjirō",
+  "who": [
+    "nakahama-manjiro"
+  ],
+  "when": "1841–1851",
+  "summary": "A fourteen-year-old fisherman of Naka-no-hama in Tosa, wrecked with four friends on Torishima in 1841 and taken off by the American whaler John Howland. Captain William Whitfield took him home to Fairhaven, Massachusetts, where he went to school, learned navigation and coopering, and shipped again as a whaler. In 1850 he went to the California gold fields, earned his passage, and with two of his old companions landed on Okinawa in 1851, though leaving Japan was then a crime punishable by death. Questioned and released, he became an interpreter in the opening of Japan and a hatamoto, taking the name Nakahama. The Franklin’s whaling cruise of 1847–49 is told, not drawn: the source gives its ports, not its course.",
+  "sources": [
+    "john-manjiro"
+  ],
+  "legs": [
+    {
+      "from": "Naka-no-hama, Tosa",
+      "to": "Torishima",
+      "dates": "1841",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          132.98,
+          32.7
+        ],
+        [
+          134.0,
+          32.4
+        ],
+        [
+          136.5,
+          31.6
+        ],
+        [
+          139.0,
+          30.8
+        ],
+        [
+          140.28,
+          30.43
+        ]
+      ],
+      "source": "Nakahama Manjirō (Wikipedia): \"In 1841, 14-year-old Nakahama Manjirō and four friends ... were fishing when their boat was wrecked on the island of Torishima.\" The drift is not described; the line is drawn by hand"
+    },
+    {
+      "from": "Torishima",
+      "to": "Honolulu",
+      "dates": "after 1841",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          140.28,
+          30.43
+        ],
+        [
+          150.0,
+          28.0
+        ],
+        [
+          165.0,
+          25.0
+        ],
+        [
+          180.0,
+          23.0
+        ],
+        [
+          -170.0,
+          22.0
+        ],
+        [
+          -160.0,
+          21.0
+        ],
+        [
+          -157.9,
+          21.24
+        ]
+      ],
+      "source": "Nakahama Manjirō (Wikipedia): \"The American whaleship John Howland, with Captain William H. Whitfield in command, rescued them. At the end of the voyage, four of them were left in Honolulu\". The whaler's course is not given"
+    },
+    {
+      "from": "Honolulu",
+      "to": "Fairhaven, Massachusetts",
+      "dates": "after 1841",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -157.9,
+          21.24
+        ],
+        [
+          -150.0,
+          10.0
+        ],
+        [
+          -130.0,
+          -15.0
+        ],
+        [
+          -105.0,
+          -40.0
+        ],
+        [
+          -85.0,
+          -53.0
+        ],
+        [
+          -70.0,
+          -57.3
+        ],
+        [
+          -62.0,
+          -55.5
+        ],
+        [
+          -56.0,
+          -53.5
+        ],
+        [
+          -52.0,
+          -47.0
+        ],
+        [
+          -45.0,
+          -33.0
+        ],
+        [
+          -33.0,
+          -12.0
+        ],
+        [
+          -35.0,
+          5.0
+        ],
+        [
+          -50.0,
+          22.0
+        ],
+        [
+          -63.0,
+          34.0
+        ],
+        [
+          -70.0,
+          40.4
+        ],
+        [
+          -71.0,
+          41.25
+        ],
+        [
+          -70.97,
+          41.45
+        ],
+        [
+          -70.88,
+          41.58
+        ]
+      ],
+      "source": "Nakahama Manjirō (Wikipedia): \"Captain Whitfield took him back to the United States and briefly entrusted him to his neighbor Ebenezer Akin, who enrolled Manjirō in the Oxford School in the town of Fairhaven, Massachusetts.\" The course is not given; the line is the whalers' usual way round Cape Horn"
+    },
+    {
+      "from": "New Bedford",
+      "to": "San Francisco",
+      "dates": "after Sep 1849 – May 1850",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -70.88,
+          41.58
+        ],
+        [
+          -70.97,
+          41.45
+        ],
+        [
+          -71.0,
+          41.25
+        ],
+        [
+          -70.0,
+          40.4
+        ],
+        [
+          -63.0,
+          34.0
+        ],
+        [
+          -50.0,
+          22.0
+        ],
+        [
+          -35.0,
+          5.0
+        ],
+        [
+          -33.0,
+          -12.0
+        ],
+        [
+          -45.0,
+          -33.0
+        ],
+        [
+          -52.0,
+          -47.0
+        ],
+        [
+          -56.0,
+          -53.5
+        ],
+        [
+          -62.0,
+          -55.5
+        ],
+        [
+          -70.0,
+          -57.3
+        ],
+        [
+          -80.0,
+          -52.0
+        ],
+        [
+          -80.0,
+          -35.0
+        ],
+        [
+          -90.0,
+          -10.0
+        ],
+        [
+          -110.0,
+          10.0
+        ],
+        [
+          -120.0,
+          25.0
+        ],
+        [
+          -123.5,
+          35.0
+        ],
+        [
+          -122.85,
+          37.65
+        ],
+        [
+          -122.55,
+          37.8
+        ]
+      ],
+      "source": "Nakahama Manjirō (Wikipedia): \"Manjirō promptly set out by sea for the California Gold Rush. Arriving in San Francisco in May 1850\". The way is not given; the line is drawn round Cape Horn"
+    },
+    {
+      "from": "San Francisco",
+      "to": "the gold fields",
+      "dates": "May 1850",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -122.4,
+          37.8
+        ],
+        [
+          -122.2,
+          38.06
+        ],
+        [
+          -121.7,
+          38.1
+        ],
+        [
+          -121.5,
+          38.58
+        ],
+        [
+          -120.9,
+          38.9
+        ]
+      ],
+      "source": "Nakahama Manjirō (Wikipedia): \"he took a steamboat up the Sacramento River, then went into the mountains.\" The diggings are not named; the line ends in the foothills east of Sacramento"
+    },
+    {
+      "from": "San Francisco",
+      "to": "Honolulu",
+      "dates": "1850",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -122.55,
+          37.8
+        ],
+        [
+          -130.0,
+          33.0
+        ],
+        [
+          -145.0,
+          25.0
+        ],
+        [
+          -154.0,
+          22.5
+        ],
+        [
+          -156.8,
+          21.5
+        ],
+        [
+          -157.45,
+          21.25
+        ],
+        [
+          -157.9,
+          21.24
+        ]
+      ],
+      "source": "Nakahama Manjirō (Wikipedia): \"Manjirō arrived in Honolulu and found two of his companions were willing to go with him.\" The passage is not described"
+    },
+    {
+      "from": "Honolulu",
+      "to": "Okinawa",
+      "dates": "17 Dec 1850 – 2 Feb 1851",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -157.9,
+          21.24
+        ],
+        [
+          -165.0,
+          21.5
+        ],
+        [
+          -175.0,
+          22.5
+        ],
+        [
+          175.0,
+          23.5
+        ],
+        [
+          160.0,
+          24.8
+        ],
+        [
+          145.0,
+          25.5
+        ],
+        [
+          133.0,
+          25.9
+        ],
+        [
+          128.4,
+          26.0
+        ],
+        [
+          127.75,
+          26.02
+        ]
+      ],
+      "source": "Nakahama Manjirō (Wikipedia): \"Manjirō purchased a whaleboat, the Adventure, which was loaded aboard the bark Sarah Boyd ... They sailed on December 17, 1850, and reached Okinawa on February 2, 1851.\" The course between is drawn by hand"
+    },
+    {
+      "from": "Okinawa",
+      "to": "Nagasaki",
+      "dates": "1851",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          127.75,
+          26.02
+        ],
+        [
+          127.4,
+          26.5
+        ],
+        [
+          127.7,
+          27.5
+        ],
+        [
+          128.4,
+          28.8
+        ],
+        [
+          129.0,
+          30.3
+        ],
+        [
+          129.4,
+          31.6
+        ],
+        [
+          129.75,
+          32.65
+        ]
+      ],
+      "source": "Nakahama Manjirō (Wikipedia): \"After months of questioning, they were released in Nagasaki\". The way there is not given"
+    },
+    {
+      "from": "Nagasaki",
+      "to": "Tosa",
+      "dates": "after 1851",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          129.87,
+          32.75
+        ],
+        [
+          130.7,
+          33.2
+        ],
+        [
+          131.6,
+          33.25
+        ],
+        [
+          132.4,
+          33.1
+        ],
+        [
+          132.98,
+          32.78
+        ]
+      ],
+      "source": "Nakahama Manjirō (Wikipedia): they \"eventually returned home to Tosa where Lord Yamauchi Toyoshige awarded them pensions.\" The road is not given"
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": 140.31,
+      "lat": 30.48,
+      "date": "1841",
+      "label": "Torishima: the John Howland takes them off",
+      "source": "Wikipedia, Nakahama Manjirō",
+      "cite": "john-manjiro",
+      "text": "The five fishermen, Manjirō and the brothers Goemon, Denzō, Toraemon and Jūsuke, were wrecked on the island and rescued by Captain William Whitfield’s whaler. At Honolulu the four were set ashore; Manjirō, nicknamed John Mung, wanted to stay with the ship.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -70.9,
+      "lat": 41.64,
+      "date": "after 1841",
+      "label": "Fairhaven: the Oxford School",
+      "source": "Wikipedia, Nakahama Manjirō",
+      "cite": "john-manjiro",
+      "text": "Whitfield’s neighbour Ebenezer Akin put him in the Oxford School, where he studied English and navigation for a year; he was apprenticed to a cooper and then shipped on the whaler Franklin under Captain Ira Davis.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -157.86,
+      "lat": 21.31,
+      "date": "Oct 1847",
+      "label": "Honolulu: the Franklin puts in",
+      "source": "Wikipedia, Nakahama Manjirō",
+      "cite": "john-manjiro",
+      "text": "After whaling in the South Seas the Franklin put into Honolulu, where Manjirō met his four friends again. None could go home: leaving Japan was then punishable by death.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 120.97,
+      "lat": 14.59,
+      "date": "1847–49",
+      "label": "Manila: Manjirō made boatsteerer",
+      "source": "Wikipedia, Nakahama Manjirō",
+      "cite": "john-manjiro",
+      "text": "Captain Davis fell mentally ill and was left at Manila; the crew elected a new captain and made Manjirō boatsteerer, the harpooner. The Franklin was back at New Bedford in September 1849, and he was paid off with $350.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": 127.68,
+      "lat": 26.08,
+      "date": "2 Feb 1851",
+      "label": "Okinawa: ashore, and in custody",
+      "source": "Wikipedia, Nakahama Manjirō",
+      "cite": "john-manjiro",
+      "text": "Manjirō, Denzō and Goemon came ashore from the Sarah Boyd in their whaleboat Adventure; Toraemon had stayed in Honolulu and Jūsuke had died. They were taken into custody, though treated with courtesy, and questioned for months.",
+      "confidence": "attested"
+    }
+  ]
+}

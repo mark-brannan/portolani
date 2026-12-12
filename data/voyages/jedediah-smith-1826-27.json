@@ -1,0 +1,148 @@
+{
+  "id": "jedediah-smith-1826-27",
+  "title": "Jedediah Smith to California and back over the Sierra, 1826–27",
+  "short": "Jedediah Smith",
+  "who": [
+    "jedediah-smith"
+  ],
+  "when": "1826–1827",
+  "summary": "Looking for the Buenaventura, a river to the Pacific that did not exist, Jedediah Smith left the Bear River on 7 August 1826 with fifteen men, went south to the Colorado and the Mojave villages, and was led by two refugees from the missions across the Mojave Desert: the first United States citizens to reach California overland. Held for a time by the governor at San Diego, he was ordered out by the way he came, went north up the Central Valley instead, and in May 1827 crossed the Sierra Nevada with two men and the Great Basin in summer heat. He reached the rendezvous at Bear Lake on 3 July 1827, given up for lost.",
+  "sources": [
+    "wp-jedediah-smith"
+  ],
+  "legs": [
+    {
+      "from": "the Bear River",
+      "to": "the Mojave villages",
+      "dates": "Aug – autumn 1826",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Jedediah Smith (Wikipedia): left the Bear River on 7 August 1826 and went south through Utah and Nevada to the Colorado; sheltered in a Mojave village near Needles",
+      "note": "the article names no places between the Bear River and the Colorado; the line runs down the Sevier and the Virgin",
+      "points": [
+        [-111.6, 42.65],
+        [-111.85, 41.75],
+        [-111.9, 40.6],
+        [-112.1, 39.5],
+        [-112.5, 38.5],
+        [-113.4, 37.4],
+        [-113.95, 36.6],
+        [-114.5, 35.9],
+        [-114.6, 34.85]
+      ]
+    },
+    {
+      "from": "the Mojave villages",
+      "to": "Mission San Gabriel",
+      "dates": "Nov – 27 Nov 1826",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Jedediah Smith (Wikipedia): across the Mojave Desert by the Mohave Trail to the San Bernardino Valley and San Gabriel, 27 November",
+      "points": [
+        [-114.6, 34.85],
+        [-115.6, 34.9],
+        [-116.6, 34.85],
+        [-117.3, 34.45],
+        [-117.3, 34.1],
+        [-118.11, 34.1]
+      ]
+    },
+    {
+      "from": "Mission San Gabriel",
+      "to": "the Kings River",
+      "dates": "Feb – 28 Feb 1827",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Jedediah Smith (Wikipedia): out by the way they came, then north into the Central Valley to the Kings River on 28 February",
+      "note": "the turn north is drawn by the Antelope Valley and Tehachapi; the article does not say where they turned",
+      "points": [
+        [-118.11, 34.1],
+        [-117.45, 34.3],
+        [-117.9, 34.6],
+        [-118.5, 35],
+        [-118.95, 35.4],
+        [-119.3, 36],
+        [-119.6, 36.45]
+      ]
+    },
+    {
+      "from": "the Kings River",
+      "to": "the Stanislaus River",
+      "dates": "Mar – May 1827",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Jedediah Smith (Wikipedia): north up the valley to the American River, turned back by snow, and back to the Stanislaus",
+      "points": [
+        [-119.6, 36.45],
+        [-120.2, 37.2],
+        [-120.9, 37.9],
+        [-121.1, 38.5],
+        [-120.9, 38.75],
+        [-121, 38.3],
+        [-120.6, 37.85]
+      ]
+    },
+    {
+      "from": "the Stanislaus River",
+      "to": "Walker Lake",
+      "dates": "May 1827",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Jedediah Smith (Wikipedia): over the Sierra Nevada near Ebbetts Pass, round the south end of Walker Lake",
+      "points": [
+        [-120.6, 37.85],
+        [-120.2, 38.3],
+        [-119.82, 38.54],
+        [-119.3, 38.5],
+        [-118.7, 38.55]
+      ]
+    },
+    {
+      "from": "Walker Lake",
+      "to": "Bear Lake",
+      "dates": "Jun – 3 Jul 1827",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Jedediah Smith (Wikipedia): east across central Nevada and the Great Basin, by the Great Salt Lake and the Jordan, to the rendezvous at Bear Lake on 3 July",
+      "points": [
+        [-118.7, 38.55],
+        [-117.3, 39],
+        [-115.8, 39.5],
+        [-114.2, 40],
+        [-112.9, 40.5],
+        [-112, 40.75],
+        [-111.6, 41.4],
+        [-111.33, 41.95]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -117.16,
+      "lat": 32.72,
+      "date": "Dec 1826",
+      "label": "San Diego: held as a spy",
+      "source": "Jedediah Smith (Wikipedia)",
+      "cite": "wp-jedediah-smith",
+      "text": "Summoned to San Diego, Smith was held by Governor Echeandía for about two weeks as a suspected spy. Freed on the word of a Boston captain, he was ordered to leave California by the way he had come."
+    },
+    {
+      "kind": "event",
+      "lon": -113.9,
+      "lat": 40.1,
+      "date": "Jun 1827",
+      "label": "The Great Basin: Evans collapses",
+      "confidence": "inferred",
+      "source": "Jedediah Smith (Wikipedia)",
+      "cite": "wp-jedediah-smith",
+      "text": "With the horses failing and eaten one by one, Robert Evans fell near the Nevada–Utah line after two days without water. People of the desert gave Smith food and told him where to find water, and he carried it back to Evans."
+    }
+  ]
+}

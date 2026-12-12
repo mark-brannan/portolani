@@ -1,0 +1,21 @@
+{
+  "id": "alexine-tinne",
+  "title": "Alexine Tinne on the White Nile and the Murzuk road, 1862–1869",
+  "short": "Alexine Tinne",
+  "who": ["alexine-tinne", "henriette-van-capellen"],
+  "when": "1862–1869",
+  "summary": "The richest woman in the Netherlands, her fortune made partly in slavery and sugar, went up the White Nile with her mother and aunt and photographed Gondokoro, the first known pictures of it. On the Bahr el Ghazal with Theodor von Heuglin her mother, two Dutch maids and a student died of fever. In 1869 she set out from Tripoli to cross the Sahara, the first European woman to try, and was killed on the road from Murzuk to Ghat.",
+  "sources": ["alexine-tinne"],
+  "legs": [
+    {"dates": "1862", "mode": "land", "line": "spline", "confidence": "inferred", "points": [[32.53, 15.6], [32.5, 13.5], [32.65, 11], [31.6, 9.5], [30.8, 7.5], [31.6, 6.2], [31.66, 4.9]], "source": "Wikipedia, Alexine Tinne: after a short stay at Khartoum the party went up the White Nile and were the first European women to reach Gondokoro", "note": "Up the White Nile; the years are from her photographs of Gondokoro (1862)", "from": "Khartoum", "to": "Gondokoro"},
+    {"dates": "1862 – 20 Nov 1862", "end": "1862-11-20", "mode": "land", "line": "spline", "confidence": "inferred", "points": [[31.66, 4.9], [31.6, 6.2], [30.8, 7.5], [31.6, 9.5], [32.65, 11], [32.5, 13.5], [32.53, 15.6]], "source": "Wikipedia, Alexine Tinne: she fell ill and they were forced to return, reaching Khartoum on 20 November", "from": "Gondokoro", "to": "Khartoum"},
+    {"dates": "5 Feb – 10 Mar 1863", "start": "1863-02-05", "end": "1863-03-10", "mode": "land", "line": "spline", "confidence": "inferred", "points": [[32.53, 15.6], [32.5, 13.5], [32.65, 11], [31.6, 9.5], [30.4, 9.3], [29.3, 8.7], [29, 8.4]], "source": "Wikipedia, Alexine Tinne: the Tinnes left Khartoum on 5 February; ascending the Bahr el Ghazal, the limit of navigation was reached on 10 March", "note": "The article gives the days, not the year; 1863 is the only year that fits its 1862–1864 trip", "from": "Khartoum", "to": "Mishra-er-Rek"},
+    {"dates": "1863", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[29, 8.4], [28.3, 7.9], [27.6, 7.2], [27, 6.8]], "source": "Wikipedia, Alexine Tinne: overland across the Bahr Jur and south-west by the Bahr Kosango to Jebel Kosango, on the borders of the Niam-Niam (Azande) country", "note": "Jebel Kosango is not placed in the source; the end is a guess on the way to the Azande borderlands", "from": "Mishra-er-Rek", "to": "Jebel Kosango"},
+    {"dates": "1863 – Mar 1864", "end": "1864-03", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[27, 6.8], [27.6, 7.2], [28.3, 7.9], [29, 8.4], [30.4, 9.3], [31.6, 9.5], [32.65, 11], [32.5, 13.5], [32.53, 15.6]], "source": "Wikipedia, Alexine Tinne: the rest of the party reached Khartoum at the end of March 1864", "note": "The way back is not given; drawn by the way they came", "from": "Jebel Kosango", "to": "Khartoum"},
+    {"dates": "Jan – 1869", "start": "1869-01", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[13.19, 32.89], [13, 31], [14.4, 29], [14, 27], [13.92, 25.92]], "source": "Wikipedia, Alexine Tinne: in January 1869 she started from Tripoli with a caravan; at Murzuq she met Gustav Nachtigal", "note": "The caravan road south through the Fezzan, a broad brush", "from": "Tripoli", "to": "Murzuk"},
+    {"dates": "1869 – 1 Aug 1869", "end": "1869-08-01", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[13.92, 25.92], [12.6, 25.5], [11.3, 25.2], [10.17, 24.96]], "source": "Wikipedia, Alexine Tinne: she set out south on her own and was murdered on the route from Murzuk to Ghat", "note": "She never reached Ghat; the leg is drawn whole and her death at its middle, as the source gives no place", "from": "Murzuk", "to": "Ghat"}
+  ],
+  "events": [
+    {"kind": "event", "lon": 31.66, "lat": 4.9, "date": "1862", "label": "Gondokoro, photographed", "source": "Wikipedia, Alexine Tinne", "cite": "alexine-tinne", "text": "Her views of Gondokoro (1862) are the first known; engravers copied them for books on the region in the 1860s and 1870s."}
+  ]
+}

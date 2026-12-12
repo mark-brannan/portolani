@@ -1,0 +1,181 @@
+{
+  "id": "cabot-1497",
+  "title": "John Cabot's voyage in the Matthew, 1497",
+  "short": "Cabot 1497",
+  "who": [
+    "john-cabot"
+  ],
+  "when": "1497",
+  "summary": "Giovanni Caboto, a Venetian citizen probably born in Genoa, sailed from Bristol under Henry VII's patent in the small Matthew, of 50 tons, with a crew of 18 to 20, on 2 May 1497. On 24 June he made land somewhere on the coast of North America, the first known European exploration of it since the Norse. He landed once, no farther than a crossbow shot, found the remains of a fire, a trail and nets but met nobody, and raised the Venetian and papal banners, claiming the land for the King of England. He then coasted for some weeks and was back in Bristol on 6 August. Where he landed is still argued; John Day's letter puts the coast he saw between the latitudes of Bordeaux and Dursey Head, which points to Cape Breton or Newfoundland.",
+  "sources": [
+    "john-cabot"
+  ],
+  "legs": [
+    {
+      "from": "Bristol",
+      "to": "The landfall",
+      "dates": "2 May – 24 Jun 1497",
+      "start": "1497-05-02",
+      "end": "1497-06-24",
+      "mode": "sea",
+      "line": "rhumb",
+      "confidence": "conventional",
+      "points": [
+        [
+          -3.3,
+          51.35
+        ],
+        [
+          -4.6,
+          51.25
+        ],
+        [
+          -5.8,
+          51.0
+        ],
+        [
+          -8.0,
+          51.3
+        ],
+        [
+          -10.6,
+          51.3
+        ],
+        [
+          -30.0,
+          49.0
+        ],
+        [
+          -50.0,
+          46.0
+        ],
+        [
+          -59.4,
+          45.85
+        ]
+      ],
+      "source": "John Cabot (Wikipedia), the 1565 Bristol chronicle: \"the which said ship departed from the port of Bristowe, the second day of May\"; \"Leaving Bristol, the expedition sailed past Ireland and across the Atlantic, making landfall somewhere on the coast of North America on 24 June 1497\"",
+      "note": "past the south of Ireland and across on one bearing to the landfall, drawn at Cape Breton; the course is not recorded",
+      "doubt": "Where Cabot landed is disputed: Cape Bonavista and St John's in Newfoundland, Cape Breton, Labrador and Maine have all been proposed; John Day's letter favours Newfoundland or Cape Breton."
+    },
+    {
+      "from": "The landfall",
+      "to": "The northern cape",
+      "dates": "Jun – Jul 1497",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -59.4,
+          45.85
+        ],
+        [
+          -57.5,
+          46.4
+        ],
+        [
+          -55.5,
+          46.6
+        ],
+        [
+          -53.6,
+          46.4
+        ],
+        [
+          -52.9,
+          46.5
+        ],
+        [
+          -52.5,
+          47.0
+        ],
+        [
+          -52.5,
+          47.6
+        ],
+        [
+          -52.6,
+          48.2
+        ],
+        [
+          -53.0,
+          49.2
+        ],
+        [
+          -54.2,
+          49.9
+        ],
+        [
+          -55.3,
+          50.4
+        ],
+        [
+          -55.0,
+          51.3
+        ],
+        [
+          -55.1,
+          51.75
+        ]
+      ],
+      "source": "John Cabot (Wikipedia): \"This is because Day's letter implies that the coastline explored in 1497 lay between the latitudes of Bordeaux, France and Dursey Head in southern Ireland. The initial landfall seems to have taken place close to the southern latitude, with the expedition returning home after reaching the northern one\"; \"After this landing, Cabot spent some weeks \"discovering the coast\"",
+      "note": "along the south and east coasts of Newfoundland to the latitude of Dursey Head, by the usual reading of Day's letter; drawn by hand"
+    },
+    {
+      "from": "The northern cape",
+      "to": "Bristol",
+      "dates": "Jul – 6 Aug 1497",
+      "end": "1497-08-06",
+      "mode": "sea",
+      "line": "rhumb",
+      "confidence": "conventional",
+      "points": [
+        [
+          -55.1,
+          51.75
+        ],
+        [
+          -30.0,
+          51.6
+        ],
+        [
+          -10.6,
+          51.3
+        ],
+        [
+          -8.0,
+          51.3
+        ],
+        [
+          -5.8,
+          51.0
+        ],
+        [
+          -4.6,
+          51.25
+        ],
+        [
+          -3.3,
+          51.35
+        ]
+      ],
+      "source": "John Cabot (Wikipedia), the 1565 Bristol chronicle: \"and came home again the 6th of August next following\"",
+      "note": "home along the latitude of Dursey Head; the Bristol end stands in the Bristol Channel"
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": -59.8,
+      "lat": 46.0,
+      "date": "24 Jun 1497",
+      "label": "The landfall, 24 June 1497",
+      "confidence": "speculative",
+      "text": "Cabot landed once and went no farther than a crossbow shot. His men found the remains of a fire, a trail, nets and a wooden tool, but met nobody. They took on water and raised the Venetian and papal banners, claiming the land for the King of England. For the 500th anniversary in 1997, Canada and the United Kingdom named Cape Bonavista the official landing place.",
+      "source": "John Cabot (Wikipedia)",
+      "cite": "john-cabot",
+      "doubt": "Nobody knows where he landed: Cape Bonavista, St John's, Cape Breton, Labrador and Maine have all been proposed, and the mark stands at Cape Breton."
+    }
+  ]
+}

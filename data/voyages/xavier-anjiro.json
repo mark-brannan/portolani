@@ -1,0 +1,832 @@
+{
+  "id": "xavier-anjiro",
+  "title": "Francis Xavier and Anjirō, Malacca to Japan and Shangchuan, 1547–52",
+  "short": "Xavier and Anjirō",
+  "who": [
+    "francis-xavier",
+    "anjiro"
+  ],
+  "when": "1547–1552",
+  "summary": "Anjirō, a samurai of Satsuma on the run after killing a man, sailed with a Portuguese captain to Malacca to confess to Francis Xavier, and met him there in December 1547. What he told of Japan decided Xavier to go. Baptized at Goa as Paulo de Santa Fé, Anjirō sailed with him in 1549 as interpreter and landed at Kagoshima on 15 August, the first Jesuit mission to Japan. His word for God, Dainichi, the name of a Buddha, misled both sides until Xavier dropped it for Deus in 1551. Xavier went on to Yamaguchi, to Kyoto, where he failed to see the emperor, and to Bungo, then back to Goa, and died in December 1552 on Shangchuan, waiting for a boat to the mainland of China. Anjirō, left with the Kagoshima congregation, was driven out and died a wakō pirate on a raid in China.",
+  "sources": [
+    "francis-xavier",
+    "anjiro"
+  ],
+  "legs": [
+    {
+      "from": "Kagoshima",
+      "to": "Malacca",
+      "dates": "1546–47",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          130.6,
+          31.55
+        ],
+        [
+          130.65,
+          31.35
+        ],
+        [
+          130.62,
+          31.1
+        ],
+        [
+          130.3,
+          30.9
+        ],
+        [
+          129.5,
+          30.6
+        ],
+        [
+          127.0,
+          29.0
+        ],
+        [
+          124.0,
+          26.5
+        ],
+        [
+          122.8,
+          26.2
+        ],
+        [
+          120.5,
+          25.5
+        ],
+        [
+          119.0,
+          23.5
+        ],
+        [
+          117.0,
+          22.0
+        ],
+        [
+          115.0,
+          21.6
+        ],
+        [
+          113.0,
+          20.8
+        ],
+        [
+          112.0,
+          18.0
+        ],
+        [
+          111.0,
+          12.0
+        ],
+        [
+          108.0,
+          8.5
+        ],
+        [
+          106.0,
+          5.0
+        ],
+        [
+          105.5,
+          2.0
+        ],
+        [
+          104.6,
+          1.3
+        ],
+        [
+          104.3,
+          1.27
+        ],
+        [
+          104.0,
+          1.2
+        ],
+        [
+          103.6,
+          1.15
+        ],
+        [
+          102.6,
+          1.6
+        ],
+        [
+          102.2,
+          2.15
+        ]
+      ],
+      "source": "Anjirō (Wikipedia): Captain Jorge Álvares took him from Kagoshima to Malacca to see Xavier, who had gone to the Moluccas; a ship home was driven onto the Chinese coast, and another captain took him back to Malacca. The line is only the one passage"
+    },
+    {
+      "from": "Malacca",
+      "to": "Goa",
+      "dates": "Jan 1548",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          102.2,
+          2.15
+        ],
+        [
+          101.5,
+          2.5
+        ],
+        [
+          100.5,
+          3.4
+        ],
+        [
+          99.0,
+          5.0
+        ],
+        [
+          96.0,
+          6.4
+        ],
+        [
+          88.0,
+          4.5
+        ],
+        [
+          82.0,
+          5.2
+        ],
+        [
+          78.5,
+          6.6
+        ],
+        [
+          76.5,
+          7.6
+        ],
+        [
+          75.8,
+          9.0
+        ],
+        [
+          75.9,
+          9.95
+        ],
+        [
+          74.4,
+          12.5
+        ],
+        [
+          73.5,
+          15.4
+        ]
+      ],
+      "source": "Xavier (Wikipedia): in January 1548 he returned to Goa; Anjirō (Wikipedia): Anjirō went with him and was baptized there"
+    },
+    {
+      "from": "Goa",
+      "to": "Malacca",
+      "dates": "15 Apr 1549",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          73.5,
+          15.4
+        ],
+        [
+          74.4,
+          12.5
+        ],
+        [
+          75.9,
+          9.95
+        ],
+        [
+          75.8,
+          9.0
+        ],
+        [
+          76.5,
+          7.6
+        ],
+        [
+          78.5,
+          6.6
+        ],
+        [
+          82.0,
+          5.2
+        ],
+        [
+          88.0,
+          4.5
+        ],
+        [
+          96.0,
+          6.4
+        ],
+        [
+          99.0,
+          5.0
+        ],
+        [
+          100.5,
+          3.4
+        ],
+        [
+          101.5,
+          2.5
+        ],
+        [
+          102.2,
+          2.15
+        ]
+      ],
+      "source": "Xavier (Wikipedia): he left Goa on 15 April 1549 with Anjirō, two other Japanese, Cosme de Torres and Juan Fernández, and stopped at Malacca",
+      "start": "1549-04-15",
+      "note": "The Anjirō article has the party leave Goa on 14 April."
+    },
+    {
+      "from": "Malacca",
+      "to": "Kagoshima",
+      "dates": "– 15 Aug 1549",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          102.2,
+          2.15
+        ],
+        [
+          102.6,
+          1.6
+        ],
+        [
+          103.6,
+          1.15
+        ],
+        [
+          104.0,
+          1.2
+        ],
+        [
+          104.3,
+          1.27
+        ],
+        [
+          104.6,
+          1.3
+        ],
+        [
+          105.5,
+          2.0
+        ],
+        [
+          106.0,
+          5.0
+        ],
+        [
+          108.0,
+          8.5
+        ],
+        [
+          111.0,
+          12.0
+        ],
+        [
+          112.0,
+          18.0
+        ],
+        [
+          113.0,
+          20.8
+        ],
+        [
+          115.0,
+          21.6
+        ],
+        [
+          117.0,
+          22.0
+        ],
+        [
+          119.0,
+          23.5
+        ],
+        [
+          120.5,
+          25.5
+        ],
+        [
+          122.8,
+          26.2
+        ],
+        [
+          124.0,
+          26.5
+        ],
+        [
+          127.0,
+          29.0
+        ],
+        [
+          129.5,
+          30.6
+        ],
+        [
+          130.3,
+          30.9
+        ],
+        [
+          130.62,
+          31.1
+        ],
+        [
+          130.65,
+          31.35
+        ],
+        [
+          130.6,
+          31.55
+        ]
+      ],
+      "source": "Anjirō (Wikipedia): in a Chinese pirate junk, the only ship bound for Kagoshima; Xavier (Wikipedia): Japan reached on 27 July, and ashore at Kagoshima on 15 August",
+      "end": "1549-08-15"
+    },
+    {
+      "from": "Kagoshima",
+      "to": "Yamaguchi",
+      "dates": "Oct 1550",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          130.55,
+          31.6
+        ],
+        [
+          130.4,
+          32.2
+        ],
+        [
+          130.7,
+          32.8
+        ],
+        [
+          130.6,
+          33.3
+        ],
+        [
+          130.95,
+          33.95
+        ],
+        [
+          131.47,
+          34.18
+        ]
+      ],
+      "source": "Xavier (Wikipedia): hosted by Anjirō's family until October 1550, then at Yamaguchi from October to December"
+    },
+    {
+      "from": "Yamaguchi",
+      "to": "Kyoto",
+      "dates": "Dec 1550",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          131.47,
+          34.18
+        ],
+        [
+          132.45,
+          34.4
+        ],
+        [
+          133.9,
+          34.65
+        ],
+        [
+          135.2,
+          34.7
+        ],
+        [
+          135.76,
+          35.01
+        ]
+      ],
+      "source": "Xavier (Wikipedia): shortly before Christmas he left for Kyoto, but failed to meet Emperor Go-Nara"
+    },
+    {
+      "from": "Kyoto",
+      "to": "Yamaguchi",
+      "dates": "Mar 1551",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          135.76,
+          35.01
+        ],
+        [
+          135.2,
+          34.7
+        ],
+        [
+          133.9,
+          34.65
+        ],
+        [
+          132.45,
+          34.4
+        ],
+        [
+          131.47,
+          34.18
+        ]
+      ],
+      "source": "Xavier (Wikipedia): he returned to Yamaguchi in March 1551, where the daimyo let him preach"
+    },
+    {
+      "from": "Yamaguchi",
+      "to": "Bungo",
+      "dates": "1551",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          131.47,
+          34.18
+        ],
+        [
+          130.95,
+          33.95
+        ],
+        [
+          131.2,
+          33.6
+        ],
+        [
+          131.61,
+          33.24
+        ]
+      ],
+      "source": "Xavier (Wikipedia): hearing that a Portuguese ship had come to Bungo and that its prince wished to see him, he set out south"
+    },
+    {
+      "from": "Bungo",
+      "to": "Malacca",
+      "dates": "late 1551",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          131.75,
+          33.3
+        ],
+        [
+          132.0,
+          33.0
+        ],
+        [
+          131.95,
+          32.4
+        ],
+        [
+          131.75,
+          31.6
+        ],
+        [
+          131.3,
+          30.9
+        ],
+        [
+          129.5,
+          30.6
+        ],
+        [
+          127.0,
+          29.0
+        ],
+        [
+          124.0,
+          26.5
+        ],
+        [
+          122.8,
+          26.2
+        ],
+        [
+          120.5,
+          25.5
+        ],
+        [
+          119.0,
+          23.5
+        ],
+        [
+          117.0,
+          22.0
+        ],
+        [
+          115.0,
+          21.6
+        ],
+        [
+          113.0,
+          20.8
+        ],
+        [
+          112.0,
+          18.0
+        ],
+        [
+          111.0,
+          12.0
+        ],
+        [
+          108.0,
+          8.5
+        ],
+        [
+          106.0,
+          5.0
+        ],
+        [
+          105.5,
+          2.0
+        ],
+        [
+          104.6,
+          1.3
+        ],
+        [
+          104.3,
+          1.27
+        ],
+        [
+          104.0,
+          1.2
+        ],
+        [
+          103.6,
+          1.15
+        ],
+        [
+          102.6,
+          1.6
+        ],
+        [
+          102.2,
+          2.15
+        ]
+      ],
+      "source": "Xavier (Wikipedia): a tempest forced him to stop on an island near Guangzhou; historians debate the way he left Japan, perhaps by Tanegashima and Minato"
+    },
+    {
+      "from": "Malacca",
+      "to": "Goa",
+      "dates": "early 1552",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          102.2,
+          2.15
+        ],
+        [
+          101.5,
+          2.5
+        ],
+        [
+          100.5,
+          3.4
+        ],
+        [
+          99.0,
+          5.0
+        ],
+        [
+          96.0,
+          6.4
+        ],
+        [
+          88.0,
+          4.5
+        ],
+        [
+          82.0,
+          5.2
+        ],
+        [
+          78.5,
+          6.6
+        ],
+        [
+          76.5,
+          7.6
+        ],
+        [
+          75.8,
+          9.0
+        ],
+        [
+          75.9,
+          9.95
+        ],
+        [
+          74.4,
+          12.5
+        ],
+        [
+          73.5,
+          15.4
+        ]
+      ],
+      "source": "Xavier (Wikipedia): he was back in Goa by early 1552"
+    },
+    {
+      "from": "Goa",
+      "to": "Malacca",
+      "dates": "17 Apr 1552",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          73.5,
+          15.4
+        ],
+        [
+          74.4,
+          12.5
+        ],
+        [
+          75.9,
+          9.95
+        ],
+        [
+          75.8,
+          9.0
+        ],
+        [
+          76.5,
+          7.6
+        ],
+        [
+          78.5,
+          6.6
+        ],
+        [
+          82.0,
+          5.2
+        ],
+        [
+          88.0,
+          4.5
+        ],
+        [
+          96.0,
+          6.4
+        ],
+        [
+          99.0,
+          5.0
+        ],
+        [
+          100.5,
+          3.4
+        ],
+        [
+          101.5,
+          2.5
+        ],
+        [
+          102.2,
+          2.15
+        ]
+      ],
+      "source": "Xavier (Wikipedia): on 17 April he sailed with Diogo Pereira on the Santa Cruz for China; at Malacca the captain stripped Pereira of his embassy",
+      "start": "1552-04-17"
+    },
+    {
+      "from": "Malacca",
+      "to": "Shangchuan",
+      "dates": "– late Aug 1552",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          102.2,
+          2.15
+        ],
+        [
+          102.6,
+          1.6
+        ],
+        [
+          103.6,
+          1.15
+        ],
+        [
+          104.0,
+          1.2
+        ],
+        [
+          104.3,
+          1.27
+        ],
+        [
+          104.6,
+          1.3
+        ],
+        [
+          105.5,
+          2.0
+        ],
+        [
+          106.0,
+          5.0
+        ],
+        [
+          108.0,
+          8.5
+        ],
+        [
+          111.0,
+          12.0
+        ],
+        [
+          112.0,
+          18.0
+        ],
+        [
+          112.6,
+          20.6
+        ],
+        [
+          112.75,
+          21.5
+        ]
+      ],
+      "source": "Xavier (Wikipedia): in late August 1552 the Santa Cruz reached Shangchuan, 14 km off the coast of China",
+      "end": "1552-08"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 102.25,
+      "lat": 2.19,
+      "date": "Dec 1547",
+      "label": "Anjirō finds Xavier, Malacca, 1547",
+      "text": "At Malacca in December 1547 Anjirō, who had some Portuguese by then, told Xavier of Japan, and Xavier resolved to go there himself.",
+      "source": "Anjirō (Wikipedia)",
+      "cite": "anjiro",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 130.55,
+      "lat": 31.6,
+      "date": "15 Aug 1549",
+      "label": "Ashore at Kagoshima, 1549",
+      "text": "Landed on 15 August 1549, they drew crowds as men from Tenjiku, India, the home of the Buddha. The daimyo Shimazu Takahisa received Xavier on 29 September, and the next year forbade his subjects to convert.",
+      "source": "Francis Xavier (Wikipedia); Anjirō (Wikipedia)",
+      "cite": "francis-xavier",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 131.47,
+      "lat": 34.18,
+      "date": "summer 1551",
+      "label": "Dainichi becomes Deus, Yamaguchi, 1551",
+      "text": "Anjirō had rendered God as Dainichi, the Japanese name of the Vairocana Buddha. Preaching at Yamaguchi in the summer of 1551, Xavier saw the mistake, took up the Latin Deus, and called Dainichi an invention of the devil; the Buddhist monks turned against him.",
+      "source": "Anjirō (Wikipedia)",
+      "cite": "anjiro",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 112.8,
+      "lat": 21.9,
+      "date": "late 1551",
+      "label": "An island near Guangzhou, 1551",
+      "text": "Driven by a storm to an island near Guangzhou on his way back from Japan, he met Diogo Pereira, who showed him a letter from Portuguese prisoners at Guangzhou asking for an embassy to the emperor.",
+      "source": "Francis Xavier (Wikipedia)",
+      "cite": "francis-xavier",
+      "confidence": "inferred"
+    }
+  ]
+}

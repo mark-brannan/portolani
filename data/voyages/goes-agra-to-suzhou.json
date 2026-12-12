@@ -1,0 +1,276 @@
+{
+  "id": "goes-agra-to-suzhou",
+  "title": "Bento de Góis from Agra to Suzhou in Gansu, 1602–07",
+  "short": "Góis",
+  "who": [
+    "bento-de-gois",
+    "isaac-the-armenian"
+  ],
+  "when": "1602–1607",
+  "summary": "A Portuguese Jesuit lay brother from the Azores, sent from the Mughal court to settle whether Marco Polo's Cathay, said to be full of Christians, was the China where Ricci was. Disguised as an Armenian merchant, Abdullah Isái, he left Lahore in February 1603 with the caravan for Yarkand, by Kabul, the Hindu Kush and the Pamirs, and waited a year at Yarkand for the jade caravan east. At Cialis he met Kashgarians just back from Beijing, who had lodged with Ricci and showed him a scrap of Portuguese: Cathay was China. He reached Suzhou, inside the Great Wall, at the end of 1605, and was held there until he died in April 1607, eleven days after Ricci's messenger reached him. His journal was destroyed; the record is a few letters and what Isaac the Armenian, his companion to the end, told Ricci.",
+  "sources": [
+    "bento-de-gois"
+  ],
+  "legs": [
+    {
+      "from": "Agra",
+      "to": "Lahore",
+      "dates": "late 1602 or early 1603",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          78.01,
+          27.18
+        ],
+        [
+          77.21,
+          28.66
+        ],
+        [
+          76.3,
+          29.9
+        ],
+        [
+          75.5,
+          30.9
+        ],
+        [
+          74.34,
+          31.55
+        ]
+      ],
+      "source": "Góis (Wikipedia): he left Agra for Lahore in late 1602 or early 1603",
+      "doubt": "Sources differ on whether he left Agra in late 1602 or early 1603."
+    },
+    {
+      "from": "Lahore",
+      "to": "Kabul",
+      "dates": "Feb 1603",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          74.34,
+          31.55
+        ],
+        [
+          73.1,
+          33.0
+        ],
+        [
+          72.3,
+          33.9
+        ],
+        [
+          71.57,
+          34.01
+        ],
+        [
+          71.1,
+          34.1
+        ],
+        [
+          70.45,
+          34.43
+        ],
+        [
+          69.17,
+          34.53
+        ]
+      ],
+      "source": "Góis (Wikipedia): in February 1603 he left Lahore with the annual caravan for Yarkand, by Peshawar to Kabul, where the caravan spent several months",
+      "start": "1603-02"
+    },
+    {
+      "from": "Kabul",
+      "to": "Yarkand",
+      "dates": "1603 – Nov 1603",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          69.17,
+          34.53
+        ],
+        [
+          69.1,
+          35.3
+        ],
+        [
+          69.3,
+          36.2
+        ],
+        [
+          69.53,
+          36.73
+        ],
+        [
+          70.6,
+          37.1
+        ],
+        [
+          71.6,
+          36.7
+        ],
+        [
+          72.8,
+          37.0
+        ],
+        [
+          74.5,
+          37.3
+        ],
+        [
+          75.23,
+          37.77
+        ],
+        [
+          76.3,
+          38.2
+        ],
+        [
+          77.24,
+          38.42
+        ]
+      ],
+      "source": "Góis (Wikipedia): north over the Hindu Kush to Taloqan, through the rebel Calcia country, and over the Pamirs to Yarkand in November 1603; most of his places there cannot be identified",
+      "end": "1603-11"
+    },
+    {
+      "from": "Yarkand",
+      "to": "Aksu",
+      "dates": "Nov 1604",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          77.24,
+          38.42
+        ],
+        [
+          77.9,
+          39.5
+        ],
+        [
+          79.0,
+          40.4
+        ],
+        [
+          80.26,
+          41.17
+        ]
+      ],
+      "source": "Góis (Wikipedia): the jade 'tribute' caravan left Yarkand in November 1604 and stopped at Aksu",
+      "start": "1604-11"
+    },
+    {
+      "from": "Aksu",
+      "to": "Cialis",
+      "dates": "1604–05",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          80.26,
+          41.17
+        ],
+        [
+          81.6,
+          41.5
+        ],
+        [
+          82.96,
+          41.72
+        ],
+        [
+          84.5,
+          41.8
+        ],
+        [
+          86.15,
+          41.76
+        ]
+      ],
+      "source": "Góis (Wikipedia): across the desert of 'Caracathai' to the walled city of Cialis, where the caravan waited three months",
+      "doubt": "Cialis has been taken for Korla and for Karashar, some 50 km to the northeast; the line ends at Korla."
+    },
+    {
+      "from": "Cialis",
+      "to": "Suzhou (Jiuquan)",
+      "dates": "1605",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          86.15,
+          41.76
+        ],
+        [
+          87.5,
+          42.5
+        ],
+        [
+          89.19,
+          42.95
+        ],
+        [
+          91.5,
+          42.9
+        ],
+        [
+          93.51,
+          42.83
+        ],
+        [
+          95.5,
+          41.3
+        ],
+        [
+          97.0,
+          40.4
+        ],
+        [
+          98.29,
+          39.77
+        ],
+        [
+          98.49,
+          39.73
+        ]
+      ],
+      "source": "Góis (Wikipedia): by Turpan and Hami to the border at Jiayuguan, and through the Great Wall to Suzhou, now Jiuquan, at the end of 1605",
+      "end": "1605-12"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 79.92,
+      "lat": 37.11,
+      "date": "1603–04",
+      "label": "Jade at Hotan, 1604",
+      "text": "At Kabul he had lent money to the sister of the ruler of Kashgaria, on her way home from Mecca. From Yarkand he went to Hotan, where her son ruled, and was repaid in jade.",
+      "source": "Bento de Góis (Wikipedia)",
+      "cite": "bento-de-gois",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 86.15,
+      "lat": 41.76,
+      "date": "1605",
+      "label": "Cathay is China, Cialis, 1605",
+      "text": "At Cialis his caravan met another coming home from Beijing, whose men had lodged where Ricci had been held. They showed him a scrap of paper written in Portuguese, and he was sure: Marco Polo's Cathay was China, and Cambalu was Beijing.",
+      "source": "Bento de Góis (Wikipedia)",
+      "cite": "bento-de-gois",
+      "confidence": "inferred"
+    }
+  ]
+}

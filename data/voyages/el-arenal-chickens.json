@@ -1,0 +1,71 @@
+{
+  "id": "el-arenal-chickens",
+  "title": "Polynesian chickens in Chile? El Arenal, 1304–1424",
+  "short": "El Arenal chickens",
+  "kind": "migration",
+  "who": [
+    "polynesian-voyagers-to-chile"
+  ],
+  "when": "1304–1424",
+  "summary": "Debated. In 2007 chicken bones from the El Arenal site on the Arauco Peninsula, in Mapuche country in south-central Chile, were radiocarbon-dated to between 1304 and 1424, before the Spanish came, and their DNA matched chickens of American Samoa and Tonga and not European ones: a sign that Polynesians brought chickens to South America. A 2008 study called the method flawed, and a 2014 one found the match most likely came from contamination with modern DNA. The original authors held in 2013 to a Polynesian origin, and a 2019 study found a genetic component shared by Easter Island chickens and those of South America's Pacific fringe. So the arrow is drawn doubted.",
+  "sources": [
+    "pre-columbian-contact"
+  ],
+  "legs": [
+    {
+      "from": "Tonga",
+      "to": "El Arenal, Arauco Peninsula",
+      "dates": "1304–1424",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "reach": [
+        0,
+        1
+      ],
+      "heads": "end",
+      "points": [
+        [
+          -175.2,
+          -21.2
+        ],
+        [
+          -160,
+          -26
+        ],
+        [
+          -140,
+          -31
+        ],
+        [
+          -115,
+          -35
+        ],
+        [
+          -95,
+          -37
+        ],
+        [
+          -73.6,
+          -37.3
+        ]
+      ],
+      "source": "Pre-Columbian transoceanic contact theories (Wikipedia): \"The bones found in Chile were radiocarbon-dated to between 1304 and 1424 CE\"; \"Chicken DNA sequences were matched to those of chickens in American Samoa and Tonga\"; the line is drawn by hand",
+      "note": "Starts at Tonga, one of the two places whose chickens the DNA matched; the way across is drawn by hand",
+      "doubt": "A 2014 study found the Polynesian match most likely came from contamination with modern DNA; the original authors held in 2013 that the chickens came by Polynesian contact."
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": -73.55,
+      "lat": -37.25,
+      "date": "1304–1424",
+      "label": "El Arenal: chickens before the Spanish",
+      "source": "Wikipedia, Pre-Columbian transoceanic contact theories",
+      "cite": "pre-columbian-contact",
+      "confidence": "inferred",
+      "text": "Bones of Araucana chickens from the El Arenal site, radiocarbon-dated to between 1304 and 1424. Their DNA was matched to chickens in American Samoa and Tonga and found unlike that of European chickens. The mark stands on the Arauco Peninsula by hand."
+    }
+  ]
+}

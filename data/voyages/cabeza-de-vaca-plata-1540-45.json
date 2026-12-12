@@ -1,0 +1,133 @@
+{
+  "id": "cabeza-de-vaca-plata-1540-45",
+  "title": "Cabeza de Vaca overland to Asunción, 1540–45",
+  "short": "Cabeza de Vaca (Plata)",
+  "who": [
+    "alvar-nunez-cabeza-de-vaca"
+  ],
+  "when": "1540–1545",
+  "summary": "Made adelantado of the Río de la Plata in 1540, Cabeza de Vaca landed at Santa Catarina Island on the coast of Brazil and marched overland, with Indigenous allies, 250 musketeers and 26 horses, on the trails Aleixo Garcia had found, to Asunción on the Paraguay. On the way he was the first European to record the Iguaçu Falls. He reached Asunción in March 1542 and set himself against the trade in Guaraní women. The settlers turned on him; Irala arrested him in 1544 and he was sent to Spain for trial in 1545.",
+  "sources": [
+    "cabeza-de-vaca",
+    "wp-iguazu"
+  ],
+  "legs": [
+    {
+      "from": "Spain",
+      "to": "Santa Catarina Island",
+      "dates": "1540 – 1541",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Álvar Núñez Cabeza de Vaca (Wikipedia): appointed in 1540; he disembarked from his fleet at Santa Catarina Island",
+      "note": "the article names neither the port nor the dates of the crossing; the line starts off the Gulf of Cádiz",
+      "points": [
+        [-6.6, 36.6],
+        [-12, 32],
+        [-17.5, 26],
+        [-20.5, 18],
+        [-22, 10],
+        [-28, 2],
+        [-32, -10],
+        [-40, -22],
+        [-46.5, -26.8],
+        [-48.3, -27.6]
+      ]
+    },
+    {
+      "from": "Santa Catarina Island",
+      "to": "Iguaçu Falls",
+      "dates": "1541",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Álvar Núñez Cabeza de Vaca (Wikipedia): overland on the native trails found by Aleixo Garcia; Iguazu Falls (Wikipedia): he recorded the falls in 1541",
+      "note": "the trails are drawn west across the plateau; the article does not trace them",
+      "points": [
+        [-48.55, -27.6],
+        [-49.5, -27],
+        [-51, -26.4],
+        [-52.6, -25.9],
+        [-54.44, -25.69]
+      ]
+    },
+    {
+      "from": "Iguaçu Falls",
+      "to": "Asunción",
+      "dates": "1541 – Mar 1542",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Álvar Núñez Cabeza de Vaca (Wikipedia): arrived in Asunción in March 1542",
+      "points": [
+        [-54.44, -25.69],
+        [-55.3, -25.5],
+        [-56.4, -25.4],
+        [-57.63, -25.28]
+      ]
+    },
+    {
+      "from": "Asunción",
+      "to": "the Río de la Plata",
+      "dates": "1544 – 1545",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Álvar Núñez Cabeza de Vaca (Wikipedia): arrested in 1544 and sent back to Spain for trial in 1545",
+      "note": "drawn down the Paraguay and the Paraná; the article names neither",
+      "points": [
+        [-57.63, -25.28],
+        [-58.2, -26.6],
+        [-58.65, -27.45],
+        [-59.5, -29.5],
+        [-60.7, -31.6],
+        [-60.2, -33.2],
+        [-58.6, -34],
+        [-57.8, -34.6]
+      ]
+    },
+    {
+      "from": "the Río de la Plata",
+      "to": "Spain",
+      "dates": "1545",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Álvar Núñez Cabeza de Vaca (Wikipedia): transported to Spain for trial in 1545",
+      "note": "the crossing is drawn by the usual way home; the article gives no course",
+      "points": [
+        [-57.3, -35],
+        [-55.5, -35.6],
+        [-50, -32],
+        [-38, -22],
+        [-30, -5],
+        [-28, 15],
+        [-30, 30],
+        [-20, 36],
+        [-6.6, 36.6]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -54.44,
+      "lat": -25.69,
+      "date": "1541",
+      "label": "The Iguaçu Falls",
+      "source": "Iguazu Falls (Wikipedia)",
+      "cite": "wp-iguazu",
+      "text": "The first European to record the falls. Their name is Guaraní or Tupi: big water."
+    },
+    {
+      "kind": "event",
+      "lon": -57.63,
+      "lat": -25.28,
+      "date": "5 Apr 1542",
+      "label": "Asunción: against the trade in women",
+      "source": "Álvar Núñez Cabeza de Vaca (Wikipedia)",
+      "cite": "cabeza-de-vaca",
+      "text": "He found Guaraní women bought, sold and used as currency, and forbade bartering them for metal goods; in 1544, before his arrest, he forbade taking them from their villages at all. The settlers who wanted Indigenous labour turned against him."
+    }
+  ]
+}
