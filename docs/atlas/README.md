@@ -311,6 +311,25 @@ Olaus's roses and lines were decoration. It is in the list because its ornaments
 chart's (the `scanned` pack), and a reader who zooms to the Baltic should meet them where he put
 them.
 
+#### Candidates outside the Latin portolan tradition
+
+Candidate charts from other traditions (#107), not yet in the sheets table or placed on the earth.
+Extents are in words, as the holder gives them; degrees come only from reading a scan.
+
+| chart | made | held, shelfmark | copy | extent | echo? |
+|---|---|---|---|---|---|
+| al-Idrisi, *Nuzhat al-mushtaq*, Pococke copy | text 1152; copy 1553 | Bodleian, MS. Pococke 375 | [Bodleian](https://digital.bodleian.ox.ac.uk/objects/ced0d8bd-1019-4af2-9086-e411115f1507/) | the known world, south at the top | no; seven latitude climates |
+| Piri Reis, world map | 1513 | Topkapı Palace Library, H 1824 | [Commons](https://commons.wikimedia.org/wiki/File:Piri_reis_world_map_01.jpg) | the Atlantic and its coasts | yes: compass roses and bearing lines |
+| Piri Reis, *Kitab-i Bahriye*, Walters copy | text 1520s; copy c. 1700 | Walters, W.658 | [Walters](https://thedigitalwalters.org/Data/WaltersManuscripts/html/W658/) | some 240 maps and charts | not read |
+| Kangnido | 1402; Ryukoku copy c. 1470s | Ryukoku University, Kyoto | [Commons](https://commons.wikimedia.org/wiki/Category:Kangnido) | the Old World, Korea to Africa | no; states and distances |
+| Selden map of China | 1620 to 1629 | Bodleian, MS. Selden supra 105 | [Bodleian](https://iiif.bodleian.ox.ac.uk/iiif/viewer/58b9518f-d5ea-4cb3-aa15-f42640c50ef3/) | East and Southeast Asia | yes: bearings radiating from Quanzhou |
+| Mao Kun map, in *Wubei zhi* | c. 1621; LOC copy 1644 | Library of Congress, g7821rm.gct00058 | [Commons](https://commons.wikimedia.org/wiki/File:Wu_bei_zhi_LOC_2004633695-4.jpg) | Nanjing to East Africa, one strip | no; a 24-point compass strip |
+
+Indian Ocean rahmani charts and Marshall Islands stick charts are not covered.
+
+The sheets table above is not changed. A chart that is not a sea chart (the Idrisi, the Kangnido)
+would sit in the world band only.
+
 ### The fallback grid
 
 Everywhere no curated sheet reaches, the atlas is a grid modelled on NOAA's reschemed electronic
