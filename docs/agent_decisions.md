@@ -822,3 +822,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261211t212937z
 - Amber knight's road ends on the Sambian coast (inferred, per the German article from Pliny's 600 miles); Harald's 1066 death has no place drawn, as #450 and #451; amber legs carry ISO start 54 and end 68 for the play calendar ([#463](https://github.com/mark-brannan/portolani/pull/463))
+
+### 20261212t232615z
+- A town's icon stands at least 0.75 of its ground tall, capped at 96 px Undo: change ICON_GROW and ICON_MAX in scripts/scene.mjs and run npm run golden ([#82](https://github.com/mark-brannan/portolani/pull/82))
