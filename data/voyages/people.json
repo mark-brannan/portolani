@@ -1182,6 +1182,44 @@
       "zoom": 5.71
     }
   },
+  "sahure": {
+    "name": "Sahure",
+    "bio": "The second pharaoh of Egypt's Fifth Dynasty, who reigned about 13 years in the early 25th century BC and built his pyramid at Abusir. His navy made the earliest documented expedition to Punt, in his last year, and the reliefs of his mortuary temple are the first definite pictures of seagoing ships in Egypt.",
+    "sources": [
+      "sahure"
+    ],
+    "view": {
+      "lat": 18,
+      "lon": 40,
+      "zoom": 4.5
+    }
+  },
+  "harkhuf": {
+    "name": "Harkhuf",
+    "aka": ["Herkhuf", "Horkhuf", "Hirkhuf"],
+    "bio": "A native of Elephantine who served the Sixth Dynasty kings Merenre I and Pepi II as governor of Upper Egypt and overseer of caravans, his business being trade with Nubia. Everything known of his life comes from the autobiography carved on his tomb at Qubbet el-Hawa, at Aswan, which tells his journeys to the land of Yam.",
+    "sources": [
+      "autobiography-of-harkhuf"
+    ],
+    "view": {
+      "lat": 20,
+      "lon": 32,
+      "zoom": 4.5
+    }
+  },
+  "uluburun-crew": {
+    "name": "The crew and merchants of the Uluburun ship",
+    "group": true,
+    "bio": "The unnamed crew of a Late Bronze Age merchant ship that sank off the south coast of Turkey. Among its finds were personal belongings of two elite individuals from the Aegean, perhaps passengers; nothing says who anyone aboard was.",
+    "sources": [
+      "uluburun-shipwreck"
+    ],
+    "view": {
+      "lat": 35,
+      "lon": 32,
+      "zoom": 5
+    }
+  },
   "himilco": {
     "name": "Himilco",
     "bio": "A Carthaginian navigator of the early fifth century BC, sent to explore the Atlantic coast of Europe while Hanno went south. His own account is lost; it survives in brief notices by Pliny and the poet Avienus. Of his family, one scholar makes him Hanno's brother.",

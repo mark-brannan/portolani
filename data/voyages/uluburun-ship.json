@@ -1,0 +1,24 @@
+{
+  "id": "uluburun-ship",
+  "title": "The Uluburun ship, c. 1320 BC",
+  "short": "Uluburun ship",
+  "who": ["uluburun-crew"],
+  "when": "c. 1320 BC",
+  "summary": "A Late Bronze Age merchant ship about 15 metres long, loaded with over 20 tons of copper and tin ingots, resin, glass, ebony and luxury goods, sank off Uluburun on the south coast of Turkey while sailing west from the Levant or Cyprus, probably for the Aegean. Its anchors and plain pottery point to the Mount Carmel coast, but where it started, where it called and where it was bound are all argued, and the sinking is dated to 1320 BC give or take fifteen years.",
+  "sources": ["uluburun-shipwreck"],
+  "legs": [
+    { "from": "Tell Abu Hawam (Haifa)", "to": "Minet el-Beida (Ugarit)", "dates": "c. 1320 BC", "mode": "sea", "line": "spline",
+      "confidence": "speculative", "source": "Uluburun shipwreck (Wikipedia): the home port is one of several on the Carmel coast, and Ugarit's port is an attractive possible stopover",
+      "doubt": "C. Pulak favours a start on the Carmel coast; the wreck article lists Cyprus, Ugarit and Egypt as other possible starts or stops, and the ship's route before the wreck is not known.",
+      "points": [[34.98,32.83], [34.6,33.5], [34.9,34.5], [35.3,35.2], [35.7,35.8]] },
+    { "from": "Minet el-Beida (Ugarit)", "to": "Uluburun", "dates": "c. 1320 BC", "mode": "sea", "line": "spline",
+      "confidence": "inferred", "source": "Uluburun shipwreck (Wikipedia): at its sinking the ship was sailing from the east toward the Aegean, along the coastal route past the cape",
+      "doubt": "Whether it called at a south Anatolian port such as Ura for tin is a possibility, not a record; the line is the coastal way, drawn offshore.",
+      "points": [[35.7,35.8], [35.3,36.0], [34.0,36.0], [32.5,36.0], [31.0,36.0], [29.9,36.0], [29.72,36.06]] }
+  ],
+  "events": [
+    { "kind": "event", "lon": 34.98, "lat": 32.83, "date": "c. 1320 BC", "label": "A cargo gathered, perhaps at Tell Abu Hawam", "source": "Uluburun shipwreck (Wikipedia)", "cite": "uluburun-shipwreck", "confidence": "speculative", "doubt": "The ship's home port is undetermined; the wreck article names Cyprus, Ugarit and Canaan as possible and says Pulak, from the anchors and pottery, favours one of the Carmel ports.", "text": "Most of the ship's 22 beachrock anchors came from the Carmel coast, as did its dishes and lamps, which is the main case for a home port there. Its Cypriot pottery is a mixed assemblage, which suggests the cargo was collected from one Levantine port rather than made together." },
+    { "kind": "event", "lon": 35.75, "lat": 35.8, "date": "c. 1320 BC", "label": "A possible stop at the port of Ugarit", "source": "Uluburun shipwreck (Wikipedia)", "cite": "uluburun-shipwreck", "confidence": "speculative", "doubt": "The article calls Minet el-Beida an attractive possibility for a stopover, nothing more.", "text": "Minet el-Beida was one of the main Levantine trading ports of the Late Bronze Age and well tied into long-distance trade. Coastal shipping from port to port was common, so the cargo may have been assembled in several stages." },
+    { "kind": "event", "lon": 29.68, "lat": 36.12, "date": "c. 1320 BC", "label": "The ship sinks off Uluburun", "source": "Uluburun shipwreck (Wikipedia)", "cite": "uluburun-shipwreck", "confidence": "attested", "text": "The wreck lay at over 40 metres, 50 metres off the eastern shore of Uluburun, about six miles south-east of Kaş. A sponge diver found it in 1982 and it was excavated from 1984 to 1994. Dendrochronology gave rings as late as 1305 BC and later about 1327 BC; radiocarbon dating gave 1320 BC give or take fifteen years. A gold scarab with Nefertiti's name means it cannot have sunk before her time." }
+  ]
+}

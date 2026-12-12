@@ -1,0 +1,21 @@
+{
+  "id": "sahure-punt",
+  "title": "Sahure's expedition to Punt, 25th century BC",
+  "short": "Sahure",
+  "who": ["sahure"],
+  "when": "c. 2450 BC",
+  "summary": "In the last year of his reign the Fifth Dynasty pharaoh Sahure sends the first documented Egyptian expedition to the fabled land of Punt, probably along the Somali coast. The Palermo Stone records what it brought home: myrrh, malachite, electrum and staves, perhaps of ebony. The reign is dated only to within a few decades of the 25th century BC, so the year is a rounded guess.",
+  "sources": ["sahure", "land-of-punt", "mersa-gawasis"],
+  "legs": [
+    { "from": "Mersa Gawasis (Saww)", "to": "Punt", "dates": "25th century BC", "mode": "sea", "line": "spline",
+      "confidence": "conventional", "source": "the sea way is not recorded; shown down the Red Sea and out through the strait of Bab-el-Mandeb to the Somali coast",
+      "doubt": "Sahure (Wikipedia) conjectures the departure from Mersa Gawasis and says only that Punt lay probably along the Somali coast; the sources do not name a port or a route, and where Punt lay is argued.",
+      "points": [[34.12,26.5], [34.5,26.2], [35.3,25.0], [36.2,23.5], [37.5,21.5], [38.2,19.5], [39.3,17.5], [40.4,16.0], [41.4,15.0], [42.2,14.2], [42.7,13.6], [43.0,13.2], [43.25,12.8], [43.7,12.4], [45.5,11.9], [48.0,11.4], [49.5,11.5]] }
+  ],
+  "events": [
+    { "kind": "event", "lon": 34.04, "lat": 26.56, "date": "25th century BC", "label": "Where the fleet may have sailed from", "source": "Sahure (Wikipedia)", "cite": "sahure", "confidence": "speculative", "doubt": "Wikipedia says the expedition is conjectured to have left from the harbour of Mersa Gawasis; no text names the port.", "text": "Mersa Gawasis, ancient Saww, was a small Red Sea harbour from which Egyptian ships later set out for Punt. Sahure's reign shows the first definite depictions of seagoing ships in Egypt, and his expeditions to Punt and Byblos point to a high-seas navy." },
+    { "kind": "landfall", "lon": 49.5, "lat": 11.5, "date": "25th century BC", "label": "Punt, probably on the Somali coast", "source": "Sahure (Wikipedia)", "cite": "sahure", "confidence": "speculative", "doubt": "The Sahure article gives probably along the Somali coast, after Verner; the Land of Punt article records other readings, and no inscription fixes the place.", "text": "Sahure sent the first documented expedition to the land of Punt, in the last year of his reign. The mark stands on the north-east tip of Somalia, one reading among several." },
+    { "kind": "event", "lon": 49.5, "lat": 11.5, "date": "25th century BC", "label": "Myrrh, malachite, electrum and staves", "source": "Sahure (Wikipedia)", "cite": "sahure", "confidence": "attested", "text": "The Palermo Stone says the expedition came back with 80,000 of an unspecified measure of myrrh, along with malachite, 6000 measures of electrum and 2600 or 23,020 staves, possibly of ebony. The sources disagree on the figure for the staves." },
+    { "kind": "event", "lon": 31.2, "lat": 29.89, "date": "25th century BC", "label": "The success carved at Abusir", "source": "Sahure (Wikipedia)", "cite": "sahure", "confidence": "attested", "text": "Sahure is shown celebrating the success of the venture in a relief in his mortuary temple at Abusir, where he tends a myrrh tree in the garden of his palace; it is the only relief in Egyptian art that shows a king gardening." }
+  ]
+}
