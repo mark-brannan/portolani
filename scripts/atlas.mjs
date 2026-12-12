@@ -97,8 +97,9 @@ const servedBands = (extent) => BANDS.filter((b) => { const w = (extent.east - e
 // A curated chart's own figures (docs/atlas/ornaments.md), as { kind, sprite, lon, lat }: `sprite` names the
 // pack sprite cropped from that figure, or null where none is cropped yet and the scene stands in one of the
 // sheet's `style`, the pack family its crops belong to. An
-// empty set is a chart that draws none; a sheet with no set has not been read, and keeps the seeded figures
-// (the four Mediterranean charts: centres.md read their circles, not their figures; #199).
+// empty set is a chart that draws none; a sheet with no set keeps the seeded figures. `bare` marks a chart read and
+// found to draw no rose, beast or ship at sea (the Carte Pisane, Vesconte, Dulcert): it keeps the seeded figures, lent
+// from later charts, and their tiles say so (scene.mjs), so the first page is never plainer for the reading (decisions.md, 2026-11-25).
 const figures = (sets) => Object.entries(sets).flatMap(([kind, list]) => list.map(([sprite, lon, lat]) => ({ kind, sprite, lon, lat })));
 const CARTA_MARINA = figures({
   rose: [[null, -10.5, 65.8], [null, -4.7, 60.7], [null, 7.8, 58.3], [null, 20.6, 62.4]],
@@ -124,10 +125,10 @@ const DE_LA_COSA = figures({
   ship: [[null, 2.8, -17.8]],
 });
 export const CURATED = [
-  { name: 'Mediterranean, west', source: 'Carte Pisane, western circle', extent: { west: -10, east: PISANE_SEAM, south: 30, north: 48 }, lon: 7.4, lat: 40.0, radius: 8.0 },
-  { name: 'Mediterranean, east', source: 'Carte Pisane, eastern circle', extent: { west: PISANE_SEAM, east: 42, south: 30, north: 48 }, lon: 27.4, lat: 36.8, radius: 7.5 },
-  { name: 'Levant and Black Sea', source: 'Vesconte, 1311', extent: { west: 20, east: 42, south: 30, north: 48 }, lon: 25.2, lat: 37.5, radius: 3 },
-  { name: 'Europe and the Mediterranean', source: 'Dulcert, 1339', extent: { west: -25, east: 42, south: 28, north: 60 }, lon: 14.5, lat: 40.0, radius: 17 },
+  { name: 'Mediterranean, west', source: 'Carte Pisane, western circle', extent: { west: -10, east: PISANE_SEAM, south: 30, north: 48 }, lon: 7.4, lat: 40.0, radius: 8.0, bare: true },
+  { name: 'Mediterranean, east', source: 'Carte Pisane, eastern circle', extent: { west: PISANE_SEAM, east: 42, south: 30, north: 48 }, lon: 27.4, lat: 36.8, radius: 7.5, bare: true },
+  { name: 'Levant and Black Sea', source: 'Vesconte, 1311', extent: { west: 20, east: 42, south: 30, north: 48 }, lon: 25.2, lat: 37.5, radius: 3, bare: true },
+  { name: 'Europe and the Mediterranean', source: 'Dulcert, 1339', extent: { west: -25, east: 42, south: 28, north: 60 }, lon: 14.5, lat: 40.0, radius: 17, bare: true },
   { name: 'The known world of 1375', source: 'Catalan Atlas', extent: { west: -25, east: 120, south: 10, north: 60 }, lon: -5.4, lat: 42.3, radius: 16, ornaments: CATALAN, style: 'catalan' },
   { name: 'Scandinavia and the Baltic', source: 'Carta Marina, 1539', extent: { west: -25, east: 45, south: 53, north: 72 }, lon: 19.7, lat: 61.7, radius: RULE, ornaments: CARTA_MARINA, style: 'carta-marina' },
   { name: 'The Atlantic and the Americas', source: 'Juan de la Cosa, 1500', extent: { west: -100, east: 20, south: -20, north: 65 }, lon: -45, lat: 23.4, radius: RULE, ornaments: DE_LA_COSA, style: 'de-la-cosa' },
@@ -273,6 +274,7 @@ function curatedFor(band, b, zoom, rule) {
     name: c.name, source: c.source, curated: true, band: band.band, bandName: band.name, extent: c.extent,
     circle: curatedCircle(c),
     ...(c.ornaments && { ornaments: c.ornaments, style: c.style }),
+    ...(c.bare && { bare: true }),
     shadow: shadowOf(c),
   }));
 }
