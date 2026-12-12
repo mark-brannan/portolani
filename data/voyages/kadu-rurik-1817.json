@@ -1,0 +1,255 @@
+{
+  "id": "kadu-rurik-1817",
+  "title": "Kadu in the Rurik: Bering Sea and Hawaiʻi, 1817",
+  "short": "Kadu",
+  "who": [
+    "kadu"
+  ],
+  "when": "1817",
+  "summary": "Otto von Kotzebue's Rurik, with the naturalist Adelbert von Chamisso, visited the Ratak chain of the Marshall Islands in early 1817, and a man named Kadu joined her on leaving. He sailed with her for the whole of the summer campaign: north to Unalaska and the Bering Strait, where on 12 July Kotzebue, ill, turned back from St Lawrence Island, then to Unalaska again on 22 July, Hawaiʻi, and the Marshalls, where Kadu was put ashore to tend the gardens the ship had planted. Kotzebue and Chamisso learned the language and geography of his islands from him. Where he was born is not settled in the sources used here.",
+  "sources": [
+    "wp-rurik-expedition"
+  ],
+  "legs": [
+    {
+      "from": "Ratak chain, Marshall Islands",
+      "to": "Unalaska",
+      "dates": "23 Feb 1817 – 1817",
+      "start": "1817-02-23",
+      "end": "1817",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Rurik expedition (Wikipedia): Kadu joined on leaving the Ratak chain, and the Rurik made Unalaska with great difficulty after a storm",
+      "doubt": "The date the ship made Unalaska is not given in the source used; the line between is drawn by hand.",
+      "points": [
+        [
+          171.5,
+          8.6
+        ],
+        [
+          175,
+          16
+        ],
+        [
+          180,
+          26
+        ],
+        [
+          -175,
+          37
+        ],
+        [
+          -170,
+          46
+        ],
+        [
+          -166,
+          51
+        ],
+        [
+          -165.3,
+          53.0
+        ],
+        [
+          -165.2,
+          54.3
+        ],
+        [
+          -165.9,
+          54.25
+        ],
+        [
+          -166.55,
+          53.97
+        ]
+      ]
+    },
+    {
+      "from": "Unalaska",
+      "to": "St Lawrence Island",
+      "dates": "1817 – 10 Jul 1817",
+      "start": "1817",
+      "end": "1817-07-10",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Rurik expedition (Wikipedia): the eastern tip of St Lawrence Island was reached on 10 July 1817",
+      "points": [
+        [
+          -166.55,
+          53.97
+        ],
+        [
+          -166.5,
+          56.5
+        ],
+        [
+          -167.5,
+          60
+        ],
+        [
+          -168,
+          62.5
+        ],
+        [
+          -167.6,
+          63.3
+        ]
+      ]
+    },
+    {
+      "from": "St Lawrence Island",
+      "to": "Unalaska",
+      "dates": "12 – 22 Jul 1817",
+      "start": "1817-07-12",
+      "end": "1817-07-22",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Rurik expedition (Wikipedia): on 12 July Kotzebue gave up the northern aim; the Rurik entered Unalaska again on 22 July",
+      "points": [
+        [
+          -167.6,
+          63.3
+        ],
+        [
+          -167.5,
+          60
+        ],
+        [
+          -166.5,
+          56.5
+        ],
+        [
+          -166.55,
+          53.97
+        ]
+      ]
+    },
+    {
+      "from": "Unalaska",
+      "to": "Hawaiʻi",
+      "dates": "1817",
+      "start": "1817",
+      "end": "1817",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Rurik expedition (Wikipedia): from Unalaska the Rurik sailed to Hawaiʻi, where the king was met again",
+      "doubt": "The month is not given in the source used.",
+      "points": [
+        [
+          -166.55,
+          53.97
+        ],
+        [
+          -165.9,
+          54.25
+        ],
+        [
+          -165.2,
+          54.3
+        ],
+        [
+          -165.3,
+          53.0
+        ],
+        [
+          -166,
+          51
+        ],
+        [
+          -165,
+          42
+        ],
+        [
+          -162,
+          30
+        ],
+        [
+          -162,
+          23
+        ],
+        [
+          -160,
+          19.2
+        ],
+        [
+          -156.2,
+          19.7
+        ]
+      ]
+    },
+    {
+      "from": "Hawaiʻi",
+      "to": "Ratak chain, Marshall Islands",
+      "dates": "late 1817 – 1818",
+      "start": "1817",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Rurik expedition (Wikipedia): from Hawaiʻi the ship went on to the Marshall Islands, where Kadu disembarked",
+      "doubt": "The date Kadu was put ashore is not given in the source used.",
+      "points": [
+        [
+          -156.2,
+          19.7
+        ],
+        [
+          -168,
+          16
+        ],
+        [
+          180,
+          12.5
+        ],
+        [
+          175,
+          10
+        ],
+        [
+          171.5,
+          8.6
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 171.5,
+      "lat": 8.6,
+      "date": "23 Feb 1817",
+      "label": "Ratak: Kadu joins the Rurik",
+      "source": "Rurik expedition (Wikipedia)",
+      "cite": "wp-rurik-expedition",
+      "text": "On leaving the Ratak chain a Rataker named Kadu came aboard; the naturalist and the captain used the chance to learn more of his language, culture and geography. The same page's list of persons aboard gives 23 February 1817.",
+      "confidence": "attested",
+      "doubt": "The page names the chain and calls him a Rataker; another account, not checked here, gives the Caroline Islands as his home, and the atoll is not named in the page."
+    },
+    {
+      "kind": "event",
+      "lon": -167.6,
+      "lat": 63.3,
+      "date": "12 Jul 1817",
+      "label": "St Lawrence Island: the Rurik turns back",
+      "source": "Rurik expedition (Wikipedia)",
+      "cite": "wp-rurik-expedition",
+      "text": "Kotzebue was bedridden with chest pains and the ship's doctor warned him that going north risked his life, so he abandoned the search for a Northwest Passage on 12 July.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": 171.5,
+      "lat": 8.6,
+      "date": "late 1817 or early 1818",
+      "label": "The Marshalls: Kadu put ashore",
+      "source": "Rurik expedition (Wikipedia)",
+      "cite": "wp-rurik-expedition",
+      "text": "Most of the men were away at war and the welcome was cool, so the Rurik stayed only briefly. Kadu disembarked and was to oversee the gardens and livestock the ship had planted.",
+      "confidence": "attested",
+      "doubt": "The page gives no date and does not say which island he went ashore on."
+    }
+  ]
+}

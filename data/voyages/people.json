@@ -10337,5 +10337,111 @@
       "source": "Harald Hardrada (Wikipedia)",
       "cite": "harald-hardrada"
     }
+  },
+  "lee-boo": {
+    "name": "Prince Lee Boo",
+    "aka": [
+      "Lebu"
+    ],
+    "bio": "The second son of Abba Thulle, the ruler of Koror in the Pelew Islands, now Palau. After the Antelope was wrecked there in 1783, Captain Henry Wilson took him to London to learn about Europe. He landed at Portsmouth in July 1784, was taken into the Wilson family's home, and died of smallpox at Rotherhithe that December at about twenty. His tomb at St Mary's, Rotherhithe, is listed Grade II.",
+    "sources": [
+      "wp-prince-lee-boo"
+    ],
+    "view": {
+      "lat": 20,
+      "lon": 134,
+      "zoom": 2.5
+    },
+    "death": {
+      "lon": -0.052,
+      "lat": 51.5,
+      "date": "27 Dec 1784",
+      "label": "Lee Boo dies of smallpox at Rotherhithe, 1784",
+      "text": "He died six months after arriving in London and was buried at St Mary's Church, Rotherhithe, under the words \"A prince of mine, Lee Boo, lies buried here\".",
+      "source": "Wikipedia, Prince Lee Boo",
+      "cite": "wp-prince-lee-boo",
+      "confidence": "attested"
+    }
+  },
+  "winee": {
+    "name": "Winee",
+    "aka": [
+      "Wynee",
+      "Winée"
+    ],
+    "bio": "A woman of the island of Hawaiʻi, then called Owhyhee by Europeans, hired in 1787 as maid to Frances Barkley aboard the Imperial Eagle. She was the first Native Hawaiian to sail abroad on a Western ship and to reach British Columbia, and she went on to China. She asked to go home, left the Barkleys at Macau, and sailed from Canton with Kaʻiana in Meares's Felice Adventurero. She died of illness on the way and was buried at sea on 5 February 1788, leaving her goods to her parents; Captain Meares wrote that she had virtues rare in her class and a good understanding.",
+    "sources": [
+      "wp-wynee",
+      "wp-charles-barkley"
+    ],
+    "view": {
+      "lat": 20,
+      "lon": 160,
+      "zoom": 2
+    },
+    "death": {
+      "lon": -179.0,
+      "lat": 22.0,
+      "date": "5 Feb 1788",
+      "label": "Winee dies at sea on the way home, 1788",
+      "text": "She died of illness on the voyage home from Canton and was buried at sea. The sources used give no place, so the mark stands at the middle of the leg she was sailing.",
+      "source": "Wikipedia, Wynee",
+      "cite": "wp-wynee",
+      "confidence": "inferred"
+    }
+  },
+  "moehanga": {
+    "name": "Moehanga",
+    "aka": [
+      "Te Mahanga",
+      "Mahanga",
+      "Moyhanger"
+    ],
+    "bio": "A Ngāpuhi man of the north of the North Island, also written Te Mahanga, Mahanga and Moyhanger, and the first Māori to set foot in Britain, in 1806. He sailed in a whaler that had been HMS Ferret with John Savage, whose account is the main source of his stay. In London he visited Earl Fitzwilliam and was the first person there with tā moko. Captain Skelton took him home. Later stories that he met George III and Queen Charlotte are not supported by the evidence.",
+    "sources": [
+      "wp-moehanga"
+    ],
+    "view": {
+      "lat": -36,
+      "lon": 174,
+      "zoom": 3
+    }
+  },
+  "ruatara": {
+    "name": "Ruatara",
+    "aka": [
+      "Duaterra"
+    ],
+    "bio": "A chief of the Ngāpuhi, whose pā was Rangihoua on the north shore of the Bay of Islands. He shipped on a whaler and a sealer, stranded in Sydney, reached London in 1809, and came home in 1812 having met Samuel Marsden and learned the British farming of the day. He brought wheat and a mill to his people, and on Christmas Day 1814 he and Hongi Hika welcomed Marsden and the first mission. He died on 3 March 1815 after a month's fever; Marsden mourned him at length.",
+    "sources": [
+      "wp-ruatara"
+    ],
+    "view": {
+      "lat": -35.5,
+      "lon": 172,
+      "zoom": 3
+    },
+    "death": {
+      "lon": 174.19,
+      "lat": -35.2,
+      "date": "3 Mar 1815",
+      "label": "Ruatara dies of fever, 1815",
+      "text": "He died after a month-long fever, a few weeks after the mission came. The source used gives no place; the mark stands at Rangihoua, his pā.",
+      "source": "Wikipedia, Ruatara (chief)",
+      "cite": "wp-ruatara",
+      "confidence": "inferred"
+    }
+  },
+  "kadu": {
+    "name": "Kadu",
+    "bio": "A man of the Marshall Islands, called a Rataker, who joined Kotzebue's Rurik on leaving the Ratak chain in February 1817 and sailed with her through the summer to Unalaska, the Bering Strait and Hawaiʻi. The naturalist Adelbert von Chamisso and the captain learned his language and the geography of his islands from him. He was put ashore in the Marshalls to look after the gardens and livestock the ship had planted. Where he was born is not settled here.",
+    "sources": [
+      "wp-rurik-expedition"
+    ],
+    "view": {
+      "lat": 20,
+      "lon": 175,
+      "zoom": 2
+    }
   }
 }
