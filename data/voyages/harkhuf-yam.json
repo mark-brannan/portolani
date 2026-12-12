@@ -1,0 +1,20 @@
+{
+  "id": "harkhuf-yam",
+  "title": "Harkhuf's caravans to Yam, c. 2250 BC",
+  "short": "Harkhuf",
+  "who": ["harkhuf"],
+  "when": "c. 2250 BC",
+  "summary": "Harkhuf, governor of Upper Egypt and overseer of caravans under the Sixth Dynasty kings Merenre I and Pepi II, led trading journeys up the Nile from Elephantine to a land called Yam. All we know of them comes from the autobiography carved on his tomb at Aswan, which tells three journeys and copies a letter from king Pepi II. Where Yam lay is argued, so the line is the usual one.",
+  "sources": ["autobiography-of-harkhuf", "elephantine"],
+  "legs": [
+    { "from": "Elephantine", "to": "Yam", "dates": "c. 2250 BC", "mode": "land", "line": "spline",
+      "confidence": "conventional", "source": "the road is not recorded in the sources; shown up the Nile valley to the plain south of Khartoum, one reading of Yam",
+      "doubt": "Yam is probably the fertile plain south of Khartoum where the Blue Nile joins the White, but Jean Yoyotte put it further north in the Libyan Desert; the line follows the river only as a convention.",
+      "points": [[32.89,24.09], [32.9,23.0], [31.35,21.8], [30.5,20.5], [30.5,19.2], [33.3,19.5], [33.98,17.7], [32.53,15.6]] }
+  ],
+  "events": [
+    { "kind": "event", "lon": 32.887, "lat": 24.087, "date": "c. 2250 BC", "label": "The caravans set out from Elephantine", "source": "Autobiography of Harkhuf (Wikipedia)", "cite": "autobiography-of-harkhuf", "confidence": "inferred", "text": "Harkhuf was a native of Elephantine, the island town at the First Cataract. The page does not say that each journey began there, so the mark is where his career was based. His first journey to Yam was made with his father, bearing gifts and products; his second was made alone." },
+    { "kind": "landfall", "lon": 32.53, "lat": 15.6, "date": "c. 2250 BC", "label": "Yam, whose ruler had gone to smite the Tjemeh", "source": "Autobiography of Harkhuf (Wikipedia)", "cite": "autobiography-of-harkhuf", "confidence": "speculative", "doubt": "Yam is probably the plain south of Khartoum, but Jean Yoyotte thought it lay further north in the Libyan Desert, and David O'Connor's study of the question puts it in Upper Nubia.", "text": "On his third journey Harkhuf found that the ruler of Yam had gone to Tjemeh-land to smite the Tjemeh, followed him there, and pleased him, and the ruler of Yam praised all the gods. Harkhuf then came down through the south of Irtjet and north of Setju, whose ruler, impressed by his goods and the troops of Yam with him, gave him an escort to Irtjet's mountain path. Neither of those lands can be placed on the map, so the way back is not drawn." },
+    { "kind": "event", "lon": 32.878, "lat": 24.1, "date": "c. 2250 BC", "label": "The letter from the king, carved at Qubbet el-Hawa", "source": "Autobiography of Harkhuf (Wikipedia)", "cite": "autobiography-of-harkhuf", "confidence": "attested", "text": "Harkhuf's tomb at Qubbet el-Hawa, on the west bank at Aswan, carries fifty-eight lines of his autobiography and the text of a letter from king Neferkare (Pepi II), who is eager to see the pygmy Harkhuf is bringing back and promises him honours for his success." }
+  ]
+}
