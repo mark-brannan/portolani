@@ -1220,6 +1220,32 @@
       "zoom": 5
     }
   },
+  "minoan-traders": {
+    "name": "The Minoan traders",
+    "group": true,
+    "bio": "The sailors and merchants of Bronze Age Crete, whose modern name, Minoan, comes from the mythical King Minos of Knossos; what they called themselves is unknown. They were traders, and their contacts reached Egypt, Cyprus, Canaan and the Levantine coast, and Anatolia. No ship or captain of theirs is known; what survives is pottery, frescoes and Egyptian paintings of men bringing gifts, the keftiu.",
+    "sources": [
+      "minoan-civilization"
+    ],
+    "view": {
+      "lat": 35,
+      "lon": 26,
+      "zoom": 4.5
+    }
+  },
+  "yamnaya-people": {
+    "name": "The Yamnaya",
+    "group": true,
+    "bio": "Herders of the Pontic–Caspian steppe, 3300–2600 BC, named for the pits of their burials. They rode horses to manage large herds and travelled on wheeled carts and wagons. Much of the ancestry of later steppe and European peoples runs back to them or to a close relation; whether they spread the Indo-European languages is the widely held view and is still questioned. No name of theirs survives.",
+    "sources": [
+      "yamnaya-culture"
+    ],
+    "view": {
+      "lat": 48,
+      "lon": 40,
+      "zoom": 3.5
+    }
+  },
   "himilco": {
     "name": "Himilco",
     "bio": "A Carthaginian navigator of the early fifth century BC, sent to explore the Atlantic coast of Europe while Hanno went south. His own account is lost; it survives in brief notices by Pliny and the poet Avienus. Of his family, one scholar makes him Hanno's brother.",
