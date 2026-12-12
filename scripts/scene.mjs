@@ -9,7 +9,7 @@
 // A view is a centre, zoom and projection, { lon, lat, zoom, projection }, on a W x H canvas; the
 // projection is one of PROJECTIONS, Mercator when left out.
 
-import { sheetsFor, sheetPlace, bandsAt, roseSheet, WINDOW_DEG, inShadow, territory, cutOut, overlapRule, OVERLAP_RULES, DEFAULT_OVERLAP, WORLD_BAND, TURN as ATLAS_TURN, BANDS as ATLAS_BANDS, ROSE as ATLAS_ROSE, ORIGINS as ATLAS_ORIGINS } from './atlas.mjs';
+import { sheetsFor, sheetPlace, bandsAt, roseSheet, WINDOW_DEG, inShadow, territory, cutOut, overlapRule, OVERLAP_RULES, DEFAULT_OVERLAP, WORLD_BAND, TURN as ATLAS_TURN, BANDS as ATLAS_BANDS, ROSE as ATLAS_ROSE, ORIGINS as ATLAS_ORIGINS, CURATED } from './atlas.mjs';
 import { fill, trace, limn, rhumb, place, letter, geojsonPolygons, geojsonRings } from 'coast-wright';
 import { provider } from 'coastlines/provider';
 import catalogue from 'coastlines/catalogue.json' with { type: 'json' };
@@ -82,7 +82,7 @@ const STYLE = {
   // How much of the map's growth within a band each kind of ornament takes (docs/atlas, "What size an
   // ornament is"): 1 is ink on the map and grows with it, 0 holds a fixed pixel size, 0.5 the square root.
   // A rhumb line's stroke is 0 and its reach 1; the lines are geography. Tuned by eye, a number per kind.
-  sizeFactor: { rose: 0.5, monster: 0, ship: 0, town: 0.5, names: 0, mountain: 1 },
+  sizeFactor: { rose: 0.5, monster: 0, ship: 0, town: 0.5, names: 0, mountain: 1, figure: 0.5 },
   font: 'IM Fell English',
   fonts: ['IM Fell English', 'Georgia', 'serif'], // the stack names are lettered in; the first is loaded
 };
@@ -715,8 +715,10 @@ const PLAIN_SPRITES = [
   { id: 'cartouche', kind: 'cartouche', style: 'plain' },
   ...TOWERS.map((t) => ({ id: t.id, kind: 'town', style: t.style ?? 'tower' })),
 ].map((s) => ({ ...s, key: `plain/${s.id}`, pack: 'plain', file: null }));
+// A land figure is drawn only where a chart's set lists it, so one cut but on no set is neither offered, chosen nor fetched: a chip that changes nothing is not shown.
+const LISTED_FIGURES = new Set(CURATED.flatMap((c) => (c.ornaments ?? []).filter((f) => f.kind === 'figure' && f.sprite).map((f) => f.sprite)));
 const spriteList = (manifests) => [
-  ...PACK_NAMES.flatMap((pack) => manifests[pack].sprites.map((s) => ({ ...s, key: `${pack}/${s.id}`, pack, colour: manifests[pack].colour ?? 'source' }))),
+  ...PACK_NAMES.flatMap((pack) => manifests[pack].sprites.filter((s) => s.kind !== 'figure' || LISTED_FIGURES.has(s.id)).map((s) => ({ ...s, key: `${pack}/${s.id}`, pack, colour: manifests[pack].colour ?? 'source' }))),
   ...PLAIN_SPRITES,
 ];
 
@@ -736,6 +738,7 @@ const DEFAULT_RULES = [
   (s) => s.kind === 'ship',
   (s) => s.kind === 'town',
   (s) => s.kind === 'mountain',
+  (s) => s.kind === 'figure', // a chart's own land figures, drawn only on that chart's sheet (Dulcert's)
 ];
 function defaultSprites(list) {
   const keys = list.filter((s) => DEFAULT_RULES.some((rule) => rule(s))).map((s) => s.key);
@@ -752,7 +755,7 @@ function selectSprites(manifests, keys) {
   return {
     roses: of('rose'),
     cartouche: chosen.find((s) => s.kind === 'cartouche' && s.pack !== 'plain') ?? (want.has('plain/cartouche') ? PLAIN.find((s) => s.kind === 'cartouche') : null),
-    monsters: of('monster'), ships: of('ship'), towns: of('town'), mountains: of('mountain'),
+    monsters: of('monster'), ships: of('ship'), towns: of('town'), mountains: of('mountain'), figures: of('figure'),
     tower: TOWERS.some((t) => want.has(`plain/${t.id}`)),
     towers: TOWERS.filter((t) => want.has(`plain/${t.id}`)).map((t) => t.id),
   };
@@ -1549,20 +1552,31 @@ const beastFrame = (sh) => makeProjection({ lon: sh.circle.lon, lat: sh.circle.l
 // the clearest water; ships in coastal water, heading along the coast. The sea they are placed against is the 50m land, whatever the view has loaded.
 const SHEET_BEAST_PROBE = 24; // px between the rings a site's clearance is read at
 function placeSheetBeasts(data, world, sprites, roseDraws, held) {
-  const monsters = [], ships = [];
+  const monsters = [], ships = [], figures = [];
   // each sheet is placed against its own roses alone: a neighbour in the view must not change what it holds
   for (const sh of world.sheets) {
     // its roses, placed in the sheet's frame, as discs in the beasts' frame; a size is screen px in either
     const rf = sheetFrame(sh), bf = beastFrame(sh);
     const avoid = roseDraws.filter((r) => r.sheetId === sh.id || r.pinned).map((r) => { const [x, y] = bf.project(...(r.pinned ? [r.lon, r.lat] : rf.invert(r.fx, r.fy))); return { x, y, r: r.size / 2 + (r.size > 200 ? 0 : 10) }; });
-    const mine = ownSet(world, sh) ? ownBeastsOf(sh, world, sprites, held[sh.id] ?? 0) : placeBeastsOf(sh, world, sprites, avoid, held[sh.id] ?? 0);
+    // a chart's own beasts and ships replace the seeded ones where its set lists any, or is empty (a chart that draws
+    // none): a set of land figures alone (Dulcert's) keeps the seeded sea, as a set with no rose keeps the network's roses
+    const atSea = ownSet(world, sh) && (!sh.ornaments.length || sh.ornaments.some((f) => f.kind === 'monster' || f.kind === 'ship'));
+    const mine = atSea ? ownBeastsOf(sh, world, sprites, held[sh.id] ?? 0) : placeBeastsOf(sh, world, sprites, avoid, held[sh.id] ?? 0);
     // the page's projection only says where a beast falls and whether it is seen
     const at = (b) => { const [x, y] = data.proj.project(b.lon, b.lat); return { ...b, x, y }; };
     for (const m of mine.monsters) if (shows(data.proj, m.lon, m.lat)) monsters.push(at(m));
     for (const m of mine.ships) if (shows(data.proj, m.lon, m.lat)) ships.push(at(m));
+    for (const m of ownSet(world, sh) ? ownLandFigures(sh, sprites.figures ?? []) : []) if (shows(data.proj, m.lon, m.lat)) figures.push(at(m));
   }
-  return { monsters, ships };
+  return { monsters, ships, figures };
 }
+// One sheet's own land figures (kings, banners, a city, a range: Dulcert's; ornaments.md), each where its chart draws it.
+// Only a figure cut from the chart is drawn: a land figure has no stand-in, and it is outside the sheet's allotment, which
+// paces the beasts at sea.
+const ownLandFigures = (sh, chosen) => ownFigures(sh, 'figure').flatMap((f) => {
+  const sprite = f.sprite && chosen.find((s) => s.id === f.sprite);
+  return sprite ? [{ sprite, lon: f.lon, lat: f.lat, size: sprite.sizePx, flip: false, sheet: sh.name, band: sh.inked, name: f.name }] : [];
+});
 // Historical accuracy (on unless `historical: false`): a curated sheet whose chart has been read draws that
 // chart's own figures (docs/atlas/ornaments.md) in place of the seeded ones, each where the chart puts it,
 // on the sheet's own ground: inside its extent, out of a smaller sheet's shadow. A sheet with an empty set
@@ -1764,6 +1778,9 @@ function buildScene(data, sprites, ctx, world = {}) {
   for (const m of sheetBeasts?.monsters ?? []) boxes.push(obb(m.x, m.y, 0, m.size * 0.45, m.size * (m.sprite.img.height / m.sprite.img.width) * 0.45));
   for (const sh of sheetBeasts?.ships ?? []) boxes.push(obb(sh.x, sh.y, 0, sh.size / 2, sh.size / 2));
   const worldNames = placeWorldNames(data, ctx, boxes, { continents: world.continents ?? false, regions: world.regions ?? 'off', regionNames: world.regionNames, regionStyle: world.regionStyle, continentsEnd: world.continentsEnd, regionsEnd: world.regionsEnd });
+  // a chart's own land figures: names and towns give way to them, and, past the beasts in `boxes`, so do the hills (occupied);
+  // a continent's or region's name, lettered across the land, does not
+  for (const f of sheetBeasts?.figures ?? []) boxes.push(obb(f.x, f.y, 0, f.size / 2, (f.size * (f.sprite.img.height / f.sprite.img.width)) / 2));
   const special = new Map((sprites.towns ?? []).flatMap((s) => (s.only ?? []).map((name) => [name, s])));
   const families = [...(sprites.towns ?? []).filter((s) => !s.only).reduce((m, s) => m.set(`${s.pack}/${s.style}`, [...(m.get(`${s.pack}/${s.style}`) ?? []), s]), new Map()).values()];
   if (sprites.tower ?? !families.length) families.push(null); // null: the towers drawn in code
@@ -1914,7 +1931,7 @@ function buildScene(data, sprites, ctx, world = {}) {
 
   // automatic, the typed title stands in where the view has no name in it
   const title = world.pinTitle?.toUpperCase() || (world.autoTitle && viewTitle(data, towns.filter((t) => names.some((n) => n.text === t.name)), world.regions === 'english' ? 1 : 0, lesser.filter((l) => l.poi), world.regionNames).toUpperCase()) || world.title || 'PORTOLANI';
-  return { field, boxes, occupied, centre, nodes, sheets: world.sheets, roseDraws, towns, lesser, names, peakNames, worldNames, monsters, ships, mountains, relief, cartouche: { ...cartouche, sprite: cartoucheSprite, title }, cartouchePos: cartoucheCorner };
+  return { field, boxes, occupied, centre, nodes, sheets: world.sheets, roseDraws, towns, lesser, names, peakNames, worldNames, monsters, ships, figures: sheetBeasts?.figures ?? [], mountains, relief, cartouche: { ...cartouche, sprite: cartoucheSprite, title }, cartouchePos: cartoucheCorner };
 }
 
 // ---------------------------------------------------------------- drawing
@@ -3162,22 +3179,23 @@ export function sightHits(spots, drawn, proj, rect) {
 // A drawn ship's or sea monster's tile: what it is and, where the pack records it, the work it was cut from and its scan.
 // Placeholder copy: every figure that could take a note has one (docs/decisions.md, 2026-10-29).
 const FIGURE_FROM = { 'carta-marina': 'Olaus Magnus, Carta Marina, 1539', catalan: 'the Catalan Atlas, 1375', 'de-la-cosa': 'Juan de la Cosa, 1500',
-  plancius: 'Petrus Plancius, Tabula geographica, 1609', pare: 'Ambroise Paré, Des monstres', debry: 'Theodor de Bry after John White, 1590' };
-export function figureTile(s) {
+  plancius: 'Petrus Plancius, Tabula geographica, 1609', dulcert: 'Angelino Dulcert\'s chart, Majorca, 1339', pare: 'Ambroise Paré, Des monstres', debry: 'Theodor de Bry after John White, 1590' };
+// A chart's own land figure takes the name its chart's set gives it (atlas.mjs), placeholder copy too.
+export function figureTile(s, name) {
   const from = s.id.startsWith('ship-w-') ? 'Master W with the Key, about 1475 to 1490' : FIGURE_FROM[s.style];
   const text = !from ? null : s.pack === 'vivid' ? `Redrawn after ${from}.` : `Cut from ${from}.`;
-  return { title: s.kind === 'ship' ? 'A ship' : 'A sea monster', text, ...(s.source?.page && { cited: { url: s.source.page, title: 'The scan' } }) };
+  return { title: name ?? (s.kind === 'ship' ? 'A ship' : s.kind === 'figure' ? 'A figure of the chart' : 'A sea monster'), text, ...(s.source?.page && { cited: { url: s.source.page, title: 'The scan' } }) };
 }
-// The ships and sea monsters a placed scene drew (anchorScene's), as pickMark marks in `proj`'s px: the sprite's box,
+// The chart's own land figures, ships and sea monsters a placed scene drew (anchorScene's), as pickMark marks in `proj`'s px: the sprite's box,
 // at the size it was placed, is the place to click. A figure the frame at `zoom` does not ink (bandInk) is no mark.
 export function figureHits(anchored, proj, rect, zoom) {
   const show = anchored?.show?.kinds, inkOf = bandInk(anchored?.bands, zoom, anchored?.turn);
-  return [['monster', anchored?.monsters, 0.5], ['ship', anchored?.ships, 0.6]].flatMap(([kind, list, up]) => (show?.has(kind) ? list ?? [] : []).flatMap(({ o, at }) => {
+  return [['figure', anchored?.figures, 0.5], ['monster', anchored?.monsters, 0.5], ['ship', anchored?.ships, 0.6]].flatMap(([kind, list, up]) => (show?.has(kind) ? list ?? [] : []).flatMap(({ o, at }) => {
     if (inkOf(o.band) <= 0 || (proj.visible && !proj.visible(...at))) return [];
     const [x, y] = proj.toPx(at), w = o.size, h = o.sprite.img ? (w * o.sprite.img.height) / o.sprite.img.width : w;
     const x0 = x - w / 2, x1 = x + w / 2, y0 = y - h * up, y1 = y + h * (1 - up);
     if (x1 < rect.x0 || x0 > rect.x1 || y1 < rect.y0 || y0 > rect.y1) return [];
-    return [{ x, y: (y0 + y1) / 2, h, hit: [[x0, y0], [x1, y0], [x1, y1], [x0, y1]], area: w * h, tile: figureTile(o.sprite) }];
+    return [{ x, y: (y0 + y1) / 2, h, hit: [[x0, y0], [x1, y0], [x1, y1], [x0, y1]], area: w * h, tile: figureTile(o.sprite, o.name) }];
   }));
 }
 
@@ -3381,7 +3399,8 @@ function drawScene(g, scene, data, bg, view) {
     g.restore();
   }
 
-  // 8. monsters, 9. ships
+  // 7.9 a chart's own land figures (Dulcert's kings, banners and city), 8. monsters, 9. ships
+  for (const f of show.kinds.has('figure') ? scene.figures ?? [] : []) if (spriteIn(f.sprite, f.x, f.y, f.size)) inked(f, () => drawSprite(g, f.sprite, f.x, f.y, f.size, { anchor: [0.5, 0.5] }));
   for (const m of show.kinds.has('monster') ? scene.monsters : []) if (spriteIn(m.sprite, m.x, m.y, m.size)) inked(m, () => drawSprite(g, m.sprite, m.x, m.y, m.size, { flip: m.flip, anchor: [0.5, 0.5] }));
   for (const s of show.kinds.has('ship') ? scene.ships : []) if (spriteIn(s.sprite, s.x, s.y, s.size)) inked(s, () => drawSprite(g, s.sprite, s.x, s.y, s.size, { flip: s.flip, rot: s.flip ? -s.tilt : s.tilt, anchor: [0.5, 0.6] }));
 
@@ -3520,7 +3539,7 @@ function anchorScene(scene, data) {
     bands: scene.bands, turn: scene.turn,
     roses: scene.roseDraws.map(ll), mountains: (scene.mountains ?? []).map(ll),
     towns: [...scene.towns.filter((t) => !t.city), ...(scene.lesser ?? [])].map(ll),
-    monsters: scene.monsters.map(ll), ships: scene.ships.map(ll),
+    monsters: scene.monsters.map(ll), ships: scene.ships.map(ll), figures: (scene.figures ?? []).map(ll),
     names: scene.names.filter((n) => !n.plate),
     late: lateOf(scene, data, ll),
   };
@@ -3644,6 +3663,10 @@ function drawAnchored(g, a, bg, view, layers) {
     const shown = a.names.filter(onMap), opts = letterOptions({ proj });
     letter(g, shown.filter((n) => !n.red), proj.toPx, { ...opts, color: STYLE.ink });
     letter(g, shown.filter((n) => n.red), proj.toPx, { ...opts, color: STYLE.windRed });
+  }
+  if (show.kinds.has('figure')) for (const { o: f, at: ll } of a.figures ?? []) {
+    const size = f.size * scaled('figure'), p = at(ll, size);
+    if (p) inked(f, () => drawSprite(g, f.sprite, p[0], p[1], size, { anchor: [0.5, 0.5] }));
   }
   if (show.kinds.has('monster')) for (const { o: m, at: ll } of a.monsters) {
     const size = m.size * scaled('monster'), p = at(ll, size);
@@ -3801,13 +3824,14 @@ export async function createScene(environment, opts = {}) {
     const orSkip = (s) => withImage(s).catch((e) => { if (!env.skipFailed) throw e; console.warn(`${s.pack}/${s.id}: skipped, ${e.message}`); return null; });
     const all = async (list) => (await Promise.all(list.map(orSkip))).filter(Boolean);
     const picture = scale in SCALE_PICTURES && manifests.vivid.sprites.find((s) => s.id === SCALE_PICTURES[scale]);
-    const [roses, monsters, ships, towns, mountains, cartouche, scaleSprite] = await Promise.all([
+    const [roses, monsters, ships, towns, mountains, cartouche, scaleSprite, figures] = await Promise.all([
       all(chosen.roses), all(chosen.monsters), all(chosen.ships), all(chosen.towns), all(show.kinds.has('mountain') ? chosen.mountains : []),
       chosen.cartouche && orSkip(chosen.cartouche), picture && orSkip({ ...picture, pack: 'vivid', colour: manifests.vivid.colour ?? 'source' }),
+      all(show.kinds.has('figure') ? chosen.figures ?? [] : []),
     ]);
     return {
       roses: roses.length ? roses : PLAIN.filter((s) => s.kind === 'rose'), cartouche: cartouche || PLAIN.find((s) => s.kind === 'cartouche'),
-      monsters, ships, towns, tower: chosen.tower, towers: chosen.towers, mountains, scaleSprite: scaleSprite || null,
+      monsters, ships, towns, tower: chosen.tower, towers: chosen.towers, mountains, figures, scaleSprite: scaleSprite || null,
     };
   });
   const [, coarse, chosen, regionNames] = await Promise.all([env.loadFont(STYLE.font), loadWorld(), sprites, regions === 'off' ? REGIONS : regionNamesOf(regionSet, env)]);
@@ -3931,7 +3955,7 @@ const parchments = new Map(); // by tone, each its paper (makePaper): the same s
 export const RENDERINGS = ['vivid', 'scanned', 'plain'];
 export const REGION_LANGS = ['off', 'latin', 'english'];
 export const REGION_STYLES = ['plain', 'combination']; // a period's region names in plain ink, or as the atlas letters them
-export const KINDS = ['rose', 'ship', 'monster', 'cartouche', 'mountain'];
+export const KINDS = ['rose', 'ship', 'monster', 'cartouche', 'mountain', 'figure']; // figure: a chart's own land figures, drawn on its sheet alone
 export const DEFAULT_KINDS = KINDS;
 export const PROJECTION_NAMES = Object.keys(PROJECTIONS);
 export const viewProjection = (view) => makeProjection(clampView(view));
