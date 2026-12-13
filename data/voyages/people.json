@@ -10458,5 +10458,8 @@
       "lon": 175,
       "zoom": 2
     }
-  }
+  },
+  "solutrean-travellers": {"view": {"lat": 45, "lon": -30, "zoom": 2}, "name": "The Solutrean travellers of the hypothesis", "group": true, "bio": "The people of the Solutrean culture of France and Iberia, about 21,000 to 17,000 years ago, whom Dennis Stanford and Bruce Bradley proposed crossed the Atlantic along the Ice Age pack ice and founded the Clovis tool tradition. Almost no archaeologist, geneticist or linguist accepts it; the Solutreans stand here for the hypothesis, not for a crossing anyone has shown.", "sources": ["solutrean-hypothesis"]},
+  "khashkhash-ibn-saeed": {"view": {"lat": 37, "lon": -8, "zoom": 4}, "name": "Khashkhash ibn Saeed ibn Aswad", "aka": ["Khashkhash", "Khoshkhash"], "bio": "An Andalusian seaman said by al-Masudi, in The Meadows of Gold (947), to have sailed out into the Atlantic with a company of young men from Córdoba and come back after a long time with rich booty. Later writers have him of Delba (Palos de la Frontera) or Pechina, sailing in 889 to an unknown land, Arḍ Majhūlah. Nothing else is known of him.", "sources": ["khashkhash-ibn-saeed"]},
+  "henry-sinclair-earl-of-orkney": {"view": {"lat": 59, "lon": -3, "zoom": 4}, "name": "Henry Sinclair, Earl of Orkney", "aka": ["Henry St. Clair"], "bio": "A Scottish nobleman (c. 1345 – c. 1400, or a little after) invested with the earldom of Orkney by the king of Norway in 1379, and Lord High Admiral of Scotland. A modern legend has him cross the Atlantic to North America about 1398; the evidence for it is the Zeno letters of 1558, which most historians take for a hoax.", "sources": ["henry-i-sinclair"]}
 }
