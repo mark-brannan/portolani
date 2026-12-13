@@ -1182,6 +1182,85 @@
       "zoom": 5.71
     }
   },
+  "sahure": {
+    "name": "Sahure",
+    "bio": "The second pharaoh of Egypt's Fifth Dynasty, who reigned about 13 years in the early 25th century BC and built his pyramid at Abusir. His navy made the earliest documented expedition to Punt, in his last year, and the reliefs of his mortuary temple are the first definite pictures of seagoing ships in Egypt.",
+    "sources": [
+      "sahure"
+    ],
+    "view": {
+      "lat": 18,
+      "lon": 40,
+      "zoom": 4.5
+    }
+  },
+  "harkhuf": {
+    "name": "Harkhuf",
+    "aka": ["Herkhuf", "Horkhuf", "Hirkhuf"],
+    "bio": "A native of Elephantine who served the Sixth Dynasty kings Merenre I and Pepi II as governor of Upper Egypt and overseer of caravans, his business being trade with Nubia. Everything known of his life comes from the autobiography carved on his tomb at Qubbet el-Hawa, at Aswan, which tells his journeys to the land of Yam.",
+    "sources": [
+      "autobiography-of-harkhuf"
+    ],
+    "view": {
+      "lat": 20,
+      "lon": 32,
+      "zoom": 4.5
+    }
+  },
+  "uluburun-crew": {
+    "name": "The crew and merchants of the Uluburun ship",
+    "group": true,
+    "bio": "The unnamed crew of a Late Bronze Age merchant ship that sank off the south coast of Turkey. Among its finds were personal belongings of two elite individuals from the Aegean, perhaps passengers; nothing says who anyone aboard was.",
+    "sources": [
+      "uluburun-shipwreck"
+    ],
+    "view": {
+      "lat": 35,
+      "lon": 32,
+      "zoom": 5
+    }
+  },
+  "minoan-traders": {
+    "name": "The Minoan traders",
+    "group": true,
+    "bio": "The sailors and merchants of Bronze Age Crete, whose modern name, Minoan, comes from the mythical King Minos of Knossos; what they called themselves is unknown. They were traders, and their contacts reached Egypt, Cyprus, Canaan and the Levantine coast, and Anatolia. No ship or captain of theirs is known; what survives is pottery, frescoes and Egyptian paintings of men bringing gifts, the keftiu.",
+    "sources": [
+      "minoan-civilization"
+    ],
+    "view": {
+      "lat": 35,
+      "lon": 26,
+      "zoom": 4.5
+    }
+  },
+  "yamnaya-people": {
+    "name": "The Yamnaya",
+    "group": true,
+    "bio": "Herders of the Pontic–Caspian steppe, 3300–2600 BC, named for the pits of their burials. They rode horses to manage large herds and travelled on wheeled carts and wagons. Much of the ancestry of later steppe and European peoples runs back to them or to a close relation; whether they spread the Indo-European languages is the widely held view and is still questioned. No name of theirs survives.",
+    "sources": [
+      "yamnaya-culture"
+    ],
+    "view": {
+      "lat": 48,
+      "lon": 40,
+      "zoom": 3.5
+    }
+  },
+  "bell-beaker-people": {
+    "name": "The Bell Beaker people",
+    "aka": ["Beaker folk"],
+    "group": true,
+    "bio": "The people of the Bell Beaker culture, c. 2800–1800 BC, named for their inverted-bell drinking cup and known for copper daggers, archery, single graves and long-distance exchange, from Iberia and Britain to Hungary and Poland. Whether they were one people on the move or many peoples taking up one fashion has long been argued; ancient DNA suggests the early spread was mostly of the culture and the later one, above all into Britain, of people. No name of theirs survives.",
+    "sources": ["bell-beaker-culture"],
+    "view": { "lat": 47, "lon": 2, "zoom": 3.5 }
+  },
+  "atlantic-bronze-age-seafarers": {
+    "name": "The Atlantic Bronze Age seafarers",
+    "group": true,
+    "bio": "The coastal communities of Portugal, Galicia, Atlantic France, Cornwall, Ireland and Scotland, c. 1300–700 BC, linked by regular sea trade in bronze and the tin and copper it was made from. They built cliff castles and roundhouses and buried hoards of axes and swords in rivers, lakes and bogs. No name of theirs survives.",
+    "sources": ["atlantic-bronze-age", "tin-trade-antiquity"],
+    "view": { "lat": 47, "lon": -6, "zoom": 3.5 }
+  },
   "himilco": {
     "name": "Himilco",
     "bio": "A Carthaginian navigator of the early fifth century BC, sent to explore the Atlantic coast of Europe while Hanno went south. His own account is lost; it survives in brief notices by Pliny and the poet Avienus. Of his family, one scholar makes him Hanno's brother.",
@@ -2954,8 +3033,8 @@
   },
   "roald-amundsen": {
     "name": "Roald Amundsen",
-    "bio": "A Norwegian polar explorer who changed the plan of his Fram expedition for the North Pole to the South once Peary's claim was news, and reached the South Pole on 14 December 1911 with four men and dogs. He disappeared in 1928 flying north to search for the crew of Nobile's airship.",
-    "sources": ["roald-amundsen", "amundsen-south-pole-expedition"],
+    "bio": "A Norwegian polar explorer who led the first voyage through the Northwest Passage, in the little Gjøa in 1903–06, and learned from the Netsilik there to drive sled dogs and to dress in skins. He changed the plan of his Fram expedition for the North Pole to the South once Peary's claim was news, and reached the South Pole on 14 December 1911 with four men and dogs. He disappeared in 1928 flying north to search for the crew of Nobile's airship.",
+    "sources": ["roald-amundsen", "amundsen-south-pole-expedition", "gjoa"],
     "view": {
       "lat": -85,
       "lon": -164,
@@ -2974,8 +3053,8 @@
   },
   "helmer-hanssen": {
     "name": "Helmer Hanssen",
-    "bio": "A Norwegian sailor and dog driver, one of the five at the South Pole on 14 December 1911; he had sailed with Amundsen through the Northwest Passage.",
-    "sources": ["helmer-hanssen", "amundsen-south-pole-expedition"],
+    "bio": "A Norwegian sailor and dog driver, one of the five at the South Pole on 14 December 1911. He had sailed with Amundsen through the Northwest Passage as the Gjøa's second officer and ice pilot, and learned from the Inuit there how to drive sled dogs.",
+    "sources": ["helmer-hanssen", "amundsen-south-pole-expedition", "gjoa"],
     "view": {
       "lat": -85,
       "lon": -164,
@@ -8277,6 +8356,163 @@
       "zoom": 4
     }
   },
+  "netsilik-of-uqsuqtuuq": {
+    "name": "The Netsilik of Uqsuqtuuq",
+    "aka": [
+      "Netsilingmiut"
+    ],
+    "group": true,
+    "bio": "Inuit of King William Island and the coasts around it, who hunted caribou on the tundra in summer and fished and hunted seal on the sea ice in winter, lighting and heating their igloos with seal fat. Amundsen's men spent much of nearly two years with them at Uqsuqtuuq, 'lots of fat', from 1903 to 1905, and learned to drive sled dogs and to dress in skins rather than wool. The articles name none of them. The harbour is now Gjoa Haven, where many Netsilik live.",
+    "sources": [
+      "netsilik",
+      "gjoa-haven",
+      "roald-amundsen"
+    ],
+    "view": {
+      "lat": 68.6,
+      "lon": -95.9,
+      "zoom": 5
+    }
+  },
+  "godfred-hansen": {
+    "name": "Godfred Hansen",
+    "bio": "A Danish naval lieutenant, the Gjøa's first officer through the Northwest Passage in 1903–06.",
+    "sources": [
+      "gjoa"
+    ],
+    "view": {
+      "lat": 69.0,
+      "lon": -105.0,
+      "zoom": 3
+    }
+  },
+  "anton-lund": {
+    "name": "Anton Lund",
+    "bio": "An experienced sealing captain, one of the Gjøa's crew of six through the Northwest Passage in 1903–06.",
+    "sources": [
+      "gjoa"
+    ],
+    "view": {
+      "lat": 69.0,
+      "lon": -105.0,
+      "zoom": 3
+    }
+  },
+  "peder-ristvedt": {
+    "name": "Peder Ristvedt",
+    "bio": "The Gjøa's chief engineer through the Northwest Passage in 1903–06, keeping her small paraffin motor running.",
+    "sources": [
+      "gjoa"
+    ],
+    "view": {
+      "lat": 69.0,
+      "lon": -105.0,
+      "zoom": 3
+    }
+  },
+  "gustav-juel-wiik": {
+    "name": "Gustav Juel Wiik",
+    "bio": "A gunner in the Royal Norwegian Navy and the Gjøa's second engineer. He died of illness in the expedition's third Arctic winter, the one of the seven who did not come home to Norway.",
+    "sources": [
+      "gjoa"
+    ],
+    "view": {
+      "lat": 69.0,
+      "lon": -105.0,
+      "zoom": 3
+    },
+    "death": {
+      "lon": -138.6,
+      "lat": 69.65,
+      "date": "winter 1905–06",
+      "label": "Wiik dies in the third winter, near Herschel Island",
+      "confidence": "inferred",
+      "text": "The article gives the winter and the illness, not the day or the place; the skull stands where Gjøa lay iced in near Herschel Island that winter.",
+      "source": "Gjøa (Wikipedia)",
+      "cite": "gjoa"
+    }
+  },
+  "adolf-henrik-lindstrom": {
+    "name": "Adolf Henrik Lindstrøm",
+    "bio": "The Gjøa's cook through the Northwest Passage in 1903–06.",
+    "sources": [
+      "gjoa"
+    ],
+    "view": {
+      "lat": 69.0,
+      "lon": -105.0,
+      "zoom": 3
+    }
+  },
+  "adolf-erik-nordenskiold": {
+    "name": "Adolf Erik Nordenskiöld",
+    "bio": "A Finland-Swedish geologist and mineralogist, born in Helsinki in 1832, whose anti-tsarist views forced him out of Finland in 1857 to Sweden. After expeditions to Spitsbergen and Greenland, and twice by sea to the mouth of the Yenisei, he led the Vega through the Northeast Passage in 1878–79, the first ship to sail round Eurasia, and was made a baron on his return. He died in 1901.",
+    "sources": [
+      "adolf-erik-nordenskiold",
+      "vega-expedition"
+    ],
+    "view": {
+      "lat": 74.0,
+      "lon": 110.0,
+      "zoom": 3
+    }
+  },
+  "louis-palander": {
+    "name": "Louis Palander",
+    "bio": "A Swedish naval officer from Karlskrona who had sailed with Nordenskiöld to Spitsbergen in 1868 and 1872–73. He secured the whaler Vega, chose her officers and crew and captained her through the Northeast Passage, and brought home 76 photographic plates of the voyage and the people met on it. He was ennobled as Palander af Vega and rose to rear admiral in 1896.",
+    "sources": [
+      "louis-palander",
+      "vega-expedition"
+    ],
+    "view": {
+      "lat": 74.0,
+      "lon": 110.0,
+      "zoom": 3
+    }
+  },
+  "chukchi-of-pitlekaj": {
+    "name": "The Chukchi of Pitlekaj",
+    "group": true,
+    "bio": "Coastal Chukchi of the settlement of Pitlekaj, by Kolyuchinskaya Bay on the Chukchi Peninsula. On the Vega's first day in the ice about thirty of them came out to her in three skin boats, shouting, and began to come aboard; the Swedes fired rifles, presumably into the air, to restore order, then took up their offer of hospitality, and over the ten months the two kept birthdays and holidays together. The expedition studied their life, and one of the crew learned their language well enough to make a Swedish–Chukchi dictionary. The articles name none of them.",
+    "sources": [
+      "vega-expedition",
+      "giacomo-bove"
+    ],
+    "view": {
+      "lat": 67.07,
+      "lon": -173.4,
+      "zoom": 5
+    }
+  },
+  "giacomo-bove": {
+    "name": "Giacomo Bove",
+    "bio": "An Italian naval lieutenant who sailed in the Vega for Italy as sailing master, in charge of the chronometers and the star sights that fixed her position. He later explored Tierra del Fuego and the Congo River, and died in 1887.",
+    "sources": [
+      "giacomo-bove",
+      "vega-expedition"
+    ],
+    "view": {
+      "lat": 74.0,
+      "lon": 110.0,
+      "zoom": 3
+    }
+  },
+  "oscar-nordqvist": {
+    "name": "Oscar Frithiof Nordqvist",
+    "aka": [
+      "Oscar Nordquist"
+    ],
+    "bio": "A Finnish lieutenant, twenty when the Vega sailed, who went as the expedition's Russian interpreter and hydrographer. In 1887 he led the survey of the Gulf of Bothnia that began Finland's hydrographic work.",
+    "sources": [
+      "oscar-nordqvist",
+      "vega-expedition"
+    ],
+    "view": {
+      "lat": 74.0,
+      "lon": 110.0,
+      "zoom": 3
+    }
+  },
   "thorfinn-karlsefni": {
     "name": "Thorfinn Karlsefni",
     "aka": [
@@ -9151,6 +9387,1076 @@
       "lat": 38.0,
       "lon": 30.0,
       "zoom": 3
+    }
+  },
+  "odoric-of-pordenone": {
+    "view": {
+      "lat": 30.0,
+      "lon": 80.0,
+      "zoom": 2
+    },
+    "name": "Odoric of Pordenone",
+    "aka": [
+      "Odorico da Pordenone",
+      "Odoric of Friuli"
+    ],
+    "bio": "A Franciscan friar from Friuli who travelled for more than ten years through Persia, India, the islands and China, three of them at Khanbaliq, and dictated his Relatio at Padua in 1330. He died at Udine the next year and was beatified in 1755.",
+    "sources": [
+      "odoric-of-pordenone"
+    ],
+    "born": {
+      "lon": 12.66,
+      "lat": 45.96,
+      "date": "c. 1280",
+      "place": "Villanova, Pordenone, Friuli",
+      "label": "Odoric born near Pordenone, c. 1280",
+      "text": "Born at Villanova, now part of Pordenone. A forensic study of his body in 2002 put his age at death at about fifty, so about 1280.",
+      "source": "Odoric of Pordenone (Wikipedia)",
+      "cite": "odoric-of-pordenone",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 13.24,
+      "lat": 46.06,
+      "date": "14 January 1331",
+      "label": "Odoric died at Udine, 1331",
+      "text": "Taken ill at Pisa on his way to the Pope at Avignon, he went home to Friuli and died on 14 January 1331. The source names Friuli, not the town; it puts his funeral and his tomb at Udine, and the skull stands there.",
+      "source": "Odoric of Pordenone (Wikipedia)",
+      "cite": "odoric-of-pordenone",
+      "confidence": "inferred"
+    }
+  },
+  "james-of-ireland": {
+    "view": {
+      "lat": 30.0,
+      "lon": 80.0,
+      "zoom": 2
+    },
+    "name": "James of Ireland",
+    "bio": "A friar who was Odoric's companion for at least part of his journey. He was at Odoric's funeral, and the city of Udine paid him two marks, 'for the love of God and Odoric'.",
+    "sources": [
+      "odoric-of-pordenone"
+    ]
+  },
+  "niccolo-de-conti": {
+    "view": {
+      "lat": 18.0,
+      "lon": 80.0,
+      "zoom": 3
+    },
+    "name": "Niccolò de' Conti",
+    "bio": "A Venetian merchant from Chioggia who spent twenty-five years in the Islamic world, India and Southeast Asia, travelling in Muslim merchants' ships with his Indian wife and children. Poggio Bracciolini's record of his account, made in 1444, is one of the best descriptions of the East by a fifteenth-century traveller.",
+    "sources": [
+      "niccolo-de-conti"
+    ],
+    "born": {
+      "lon": 12.28,
+      "lat": 45.22,
+      "date": "c. 1395",
+      "place": "Chioggia",
+      "label": "Conti born at Chioggia, c. 1395",
+      "source": "Niccolò de' Conti (Wikipedia)",
+      "cite": "niccolo-de-conti",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "1469",
+      "label": "Conti died, 1469",
+      "text": "He died in 1469, a respected merchant of Venice; the place is not given in the source read.",
+      "source": "Niccolò de' Conti (Wikipedia)",
+      "cite": "niccolo-de-conti",
+      "confidence": "attested"
+    }
+  },
+  "fernao-mendes-pinto": {
+    "view": {
+      "lat": 20.0,
+      "lon": 95.0,
+      "zoom": 2
+    },
+    "name": "Fernão Mendes Pinto",
+    "bio": "A Portuguese adventurer of a poor family who went to India in 1537 and spent twenty-one years in the East as a soldier, trader, captive, envoy and, for a while, a Jesuit. His Peregrinação, published in 1614, is a byword for tall tales; much of it can be checked, much cannot.",
+    "sources": [
+      "fernao-mendes-pinto"
+    ],
+    "born": {
+      "lon": -8.68,
+      "lat": 40.17,
+      "date": "c. 1509",
+      "place": "Montemor-o-Velho",
+      "label": "Mendes Pinto born at Montemor-o-Velho, c. 1509",
+      "source": "Fernão Mendes Pinto (Wikipedia)",
+      "cite": "fernao-mendes-pinto",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": -9.17,
+      "lat": 38.66,
+      "date": "8 July 1583",
+      "place": "Pragal, Almada",
+      "label": "Mendes Pinto died at Pragal, 1583",
+      "text": "He died on 8 July 1583 on his farm at Pragal, bought in 1562.",
+      "source": "Fernão Mendes Pinto (Wikipedia)",
+      "cite": "fernao-mendes-pinto",
+      "confidence": "attested"
+    }
+  },
+  "francis-xavier": {
+    "view": {
+      "lat": 20.0,
+      "lon": 110.0,
+      "zoom": 2
+    },
+    "name": "Francis Xavier",
+    "aka": [
+      "Francisco de Jasso y Azpilicueta",
+      "Saint Francis Xavier"
+    ],
+    "bio": "A Navarrese priest, one of the first seven Jesuits, who sailed for India in 1541 as the Pope's nuncio and the Portuguese king's missionary, and worked in Goa, the Pearl Fishery Coast, Malacca and the Moluccas. He led the first Christian mission to Japan in 1549 and died off the coast of China in 1552. He also proposed the Goa Inquisition to the king.",
+    "sources": [
+      "francis-xavier"
+    ],
+    "born": {
+      "lon": -1.2,
+      "lat": 42.59,
+      "date": "7 April 1506",
+      "place": "Castle of Xavier, Navarre",
+      "label": "Xavier born in the Castle of Xavier, 1506",
+      "source": "Francis Xavier (Wikipedia)",
+      "cite": "francis-xavier",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 112.78,
+      "lat": 21.68,
+      "date": "early December 1552",
+      "place": "Shangchuan Island",
+      "label": "Xavier died on Shangchuan, 1552",
+      "text": "Waiting in a hut for a man who had agreed to smuggle him to the mainland, he fell ill and died with only António, a Chinese companion, beside him. His body went to Malacca and in 1554 to Goa.",
+      "source": "Francis Xavier (Wikipedia)",
+      "cite": "francis-xavier",
+      "confidence": "attested",
+      "doubt": "His feast is kept on 3 December, but it is not clear that this is the day he died."
+    }
+  },
+  "anjiro": {
+    "view": {
+      "lat": 25.0,
+      "lon": 115.0,
+      "zoom": 3
+    },
+    "name": "Anjirō",
+    "aka": [
+      "Yajirō",
+      "Paulo de Santa Fé"
+    ],
+    "bio": "A samurai of Satsuma who fled Japan after killing a man and sought out Francis Xavier at Malacca. Baptized at Goa as Paulo de Santa Fé, the first recorded Japanese Christian, he went home with Xavier in 1549 as interpreter. Left to lead the Kagoshima Christians, he was driven out by persecution, took to piracy, and died a wakō on a raid in China.",
+    "sources": [
+      "anjiro"
+    ],
+    "death": {
+      "date": "after 1551",
+      "label": "Anjirō died on a raid in China",
+      "text": "He died a wakō pirate on a raid in China; the source gives no year or place.",
+      "source": "Anjirō (Wikipedia)",
+      "cite": "anjiro",
+      "confidence": "attested"
+    }
+  },
+  "anthony-jenkinson": {
+    "view": {
+      "lat": 48.0,
+      "lon": 50.0,
+      "zoom": 3
+    },
+    "name": "Anthony Jenkinson",
+    "bio": "An English merchant and traveller for the Muscovy Company and the Crown, one of the first Englishmen in Russia and Central Asia. He went to Bukhara in 1558–59, to Shah Tahmasp at Qazvin in 1562, was the first English ambassador to Russia, and met Ivan the Terrible several times. His map of Russia and Tartary went into Ortelius's atlas.",
+    "sources": [
+      "anthony-jenkinson",
+      "jenkinson-early-voyages"
+    ],
+    "born": {
+      "lon": -0.92,
+      "lat": 52.48,
+      "date": "1529",
+      "place": "Market Harborough, Leicestershire",
+      "label": "Jenkinson born at Market Harborough, 1529",
+      "source": "Anthony Jenkinson (Wikipedia)",
+      "cite": "anthony-jenkinson",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "1610 or 1611",
+      "label": "Jenkinson died, 1610/11",
+      "text": "He died in 1610 or 1611 and was buried on 16 February 1611 at Holy Trinity Church, Teigh, in Rutland.",
+      "source": "Anthony Jenkinson (Wikipedia)",
+      "cite": "anthony-jenkinson",
+      "confidence": "attested"
+    }
+  },
+  "matteo-ricci": {
+    "view": {
+      "lat": 30.0,
+      "lon": 115.0,
+      "zoom": 3
+    },
+    "name": "Matteo Ricci",
+    "aka": [
+      "Lì Mǎdòu",
+      "利玛窦"
+    ],
+    "bio": "An Italian Jesuit trained in mathematics under Clavius who went to Goa in 1578, reached Macau in 1582, settled in China the next year and reached the Ming court at Beijing in 1601. He mastered classical Chinese, made the 1602 world map Kunyu Wanguo Quantu, and with Xu Guangqi put Euclid into Chinese. He also owned African slaves and served the Portuguese as a slave catcher.",
+    "sources": [
+      "matteo-ricci"
+    ],
+    "born": {
+      "lon": 13.45,
+      "lat": 43.3,
+      "date": "6 October 1552",
+      "place": "Macerata, Papal States",
+      "label": "Ricci born at Macerata, 1552",
+      "source": "Matteo Ricci (Wikipedia)",
+      "cite": "matteo-ricci",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 116.39,
+      "lat": 39.91,
+      "date": "11 May 1610",
+      "place": "Beijing",
+      "label": "Ricci died at Beijing, 1610",
+      "text": "He died in Beijing aged 57. Foreigners who died in China were to be buried at Macau, but the Wanli Emperor granted a burial plot in Beijing, now the Zhalan Cemetery.",
+      "source": "Matteo Ricci (Wikipedia)",
+      "cite": "matteo-ricci",
+      "confidence": "attested"
+    }
+  },
+  "xu-guangqi": {
+    "view": {
+      "lat": 34.0,
+      "lon": 118.0,
+      "zoom": 4
+    },
+    "name": "Xu Guangqi",
+    "aka": [
+      "Paul Siu",
+      "Hsü Kuang-ch’i"
+    ],
+    "bio": "A Ming agronomist, astronomer, mathematician and minister from Shanghai, baptized Paul in 1603, one of the Three Pillars of Chinese Catholicism. With Ricci he translated the first part of Euclid’s Elements into Chinese, wrote the Complete Treatise on Agriculture, and from 1629 led the calendar reform with the Jesuits.",
+    "sources": [
+      "xu-guangqi",
+      "three-pillars"
+    ],
+    "born": {
+      "lon": 121.49,
+      "lat": 31.23,
+      "date": "24 April 1562",
+      "place": "Shanghai",
+      "label": "Xu Guangqi born at Shanghai, 1562",
+      "source": "Xu Guangqi (Wikipedia)",
+      "cite": "xu-guangqi",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "8 November 1633",
+      "label": "Xu Guangqi died, 1633",
+      "text": "Adam Schall von Bell stayed with him in his last illness and took his body home to Shanghai, where his tomb is in Guangqi Park. The place he died is not given in the source read.",
+      "source": "Xu Guangqi (Wikipedia)",
+      "cite": "xu-guangqi",
+      "confidence": "attested"
+    }
+  },
+  "li-zhizao": {
+    "view": {
+      "lat": 34.0,
+      "lon": 118.0,
+      "zoom": 4
+    },
+    "name": "Li Zhizao",
+    "aka": [
+      "Li Chih-tsao"
+    ],
+    "bio": "A Ming official of Hangzhou, one of the Three Pillars of Chinese Catholicism, baptized Leon at Beijing in 1610. He helped make Ricci’s world map of 1602, translated Western science and mathematics into Chinese, brought the Jesuits to Hangzhou, and in 1625 first published the text of the Nestorian Stele.",
+    "sources": [
+      "three-pillars",
+      "kunyu-wanguo-quantu"
+    ],
+    "death": {
+      "date": "1 November 1630",
+      "label": "Li Zhizao died, 1630",
+      "text": "He died on 1 November 1630; the place is not given in the source read.",
+      "source": "Three Pillars of Chinese Catholicism (Wikipedia)",
+      "cite": "three-pillars",
+      "confidence": "attested"
+    }
+  },
+  "yermak-timofeyevich": {
+    "view": {
+      "lat": 58.0,
+      "lon": 63.0,
+      "zoom": 4
+    },
+    "name": "Yermak Timofeyevich",
+    "aka": [
+      "Yermak"
+    ],
+    "bio": "A Don Cossack ataman, once a porter in the Stroganovs' river fleet and then a river pirate, whose taking of Qashliq in 1582 began the Russian conquest of Siberia. Little of his life is sure; he is a hero of Russian folklore.",
+    "sources": [
+      "yermak-timofeyevich"
+    ],
+    "born": {
+      "date": "c. 1532",
+      "place": "by the Chusovaya River",
+      "label": "Yermak born by the Chusovaya, c. 1532",
+      "text": "The only account of his upbringing is the Cherepanov Chronicle, compiled by a Tobolsk coachman in 1760, long after his death.",
+      "source": "Yermak Timofeyevich (Wikipedia)",
+      "cite": "yermak-timofeyevich",
+      "confidence": "inferred"
+    },
+    "death": {
+      "lon": 69.05,
+      "lat": 57.95,
+      "date": "5 or 6 August 1585",
+      "place": "the Irtysh, above Qashliq",
+      "label": "Yermak drowned in the Irtysh",
+      "text": "Kuchum's men forded the river at midnight in the storm and killed all but three. Wounded, his boats washed away, Yermak tried to swim the river and sank in the armour the Tsar had given him. The island is not named in the source read, and the skull stands a little way up the Irtysh from Qashliq.",
+      "source": "Yermak Timofeyevich (Wikipedia)",
+      "cite": "yermak-timofeyevich",
+      "confidence": "speculative",
+      "doubt": "The same article tells the ambush on the night of 4–5 August 1584."
+    }
+  },
+  "bento-de-gois": {
+    "view": {
+      "lat": 37.0,
+      "lon": 82.0,
+      "zoom": 3
+    },
+    "name": "Bento de Góis",
+    "aka": [
+      "Benedict Goës",
+      "Abdullah Isái"
+    ],
+    "bio": "A soldier from the Azores who joined the Jesuits at Goa as a lay brother, served at Akbar's court, and in 1603–05 became the first European known to go overland from India to China. His journey proved that Cathay and China were one country.",
+    "sources": [
+      "bento-de-gois"
+    ],
+    "born": {
+      "lon": -25.43,
+      "lat": 37.72,
+      "date": "1562",
+      "place": "Vila Franca do Campo, São Miguel, Azores",
+      "label": "Góis born at Vila Franca do Campo, 1562",
+      "source": "Bento de Góis (Wikipedia)",
+      "cite": "bento-de-gois",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 98.49,
+      "lat": 39.73,
+      "date": "11 April 1607",
+      "place": "Suzhou (Jiuquan), Gansu",
+      "label": "Góis died at Suzhou, 1607",
+      "text": "Held at the border town for more than a year and spending all he had, he was found sick almost to death by Giovanni Fernandes, the brother Ricci sent, and died eleven days later. Ricci thought he may have been poisoned. His fellow travellers shared out his goods and destroyed his journal.",
+      "source": "Bento de Góis (Wikipedia)",
+      "cite": "bento-de-gois",
+      "confidence": "attested"
+    }
+  },
+  "isaac-the-armenian": {
+    "view": {
+      "lat": 37.0,
+      "lon": 82.0,
+      "zoom": 3
+    },
+    "name": "Isaac the Armenian",
+    "bio": "An Armenian living at Lahore whom Bento de Góis hired in place of the servants given him at Agra. He went with Góis to the end at Suzhou, recovered his papers, told the story to Ricci at Beijing, and went home to India by Macau and the Strait of Singapore.",
+    "sources": [
+      "bento-de-gois"
+    ]
+  },
+  "antonio-de-andrade": {
+    "view": {
+      "lat": 29.0,
+      "lon": 78.0,
+      "zoom": 4
+    },
+    "name": "António de Andrade",
+    "aka": [
+      "António d'Andrade",
+      "Andrada"
+    ],
+    "bio": "A Portuguese Jesuit in India from 1600, head of the mission at Agra, who crossed the Himalaya into Tibet in 1624 and founded the first Catholic mission there at Tsaparang. He was later Father-Superior at Goa and a deputy of the Goa Inquisition, and was murdered there in 1634.",
+    "sources": [
+      "antonio-de-andrade"
+    ],
+    "born": {
+      "lon": -7.91,
+      "lat": 39.92,
+      "date": "1580",
+      "place": "Oleiros, Portugal",
+      "label": "Andrade born at Oleiros, 1580",
+      "source": "António de Andrade (Wikipedia)",
+      "cite": "antonio-de-andrade",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 73.91,
+      "lat": 15.5,
+      "date": "19 March 1634",
+      "place": "Goa",
+      "label": "Andrade murdered at Goa, 1634",
+      "text": "Poisoned on 4 March 1634, he died in agony on the 19th. The Inquisition found that disgruntled Jesuits of the college had murdered him; the matter was hushed up, and later Jesuit accounts made him a martyr.",
+      "source": "António de Andrade (Wikipedia)",
+      "cite": "antonio-de-andrade",
+      "confidence": "inferred"
+    }
+  },
+  "manuel-marques": {
+    "view": {
+      "lat": 29.0,
+      "lon": 78.0,
+      "zoom": 4
+    },
+    "name": "Manuel Marques",
+    "bio": "A Jesuit brother who went with António de Andrade from Delhi with the Badrinath pilgrims and over the Mana Pass into Tibet in 1624.",
+    "sources": [
+      "antonio-de-andrade"
+    ]
+  },
+  "yasuke": {
+    "view": {
+      "lat": 35.0,
+      "lon": 136.0,
+      "zoom": 4
+    },
+    "name": "Yasuke",
+    "bio": "An African man who came to Japan in 1579 in the service of the Jesuit Alessandro Valignano and in 1581 entered the service of Oda Nobunaga, who gave him a stipend, a sword and a house, which historians read as the rank of samurai. He fought at the Honnō-ji in 1582, was spared and handed back to the Jesuits, and is not heard of afterwards. His birth name and birthplace are unknown.",
+    "sources": [
+      "yasuke"
+    ],
+    "born": {
+      "date": "c. 1555",
+      "label": "Yasuke born, c. 1555",
+      "text": "The Shinchō Kōki took him to be twenty-six or twenty-seven in 1581. A 1627 account calls him a servant from Mozambique.",
+      "source": "Wikipedia, Yasuke",
+      "cite": "yasuke",
+      "confidence": "inferred",
+      "doubt": "Thomas Lockley has proposed that he was of the Dinka people of what is now South Sudan."
+    },
+    "death": {
+      "date": "after 1582",
+      "label": "Yasuke’s end unknown",
+      "text": "Fróis wrote five months after the Honnō-ji that he was alive; no later source names him. He may have died at the Battle of Okitanawate.",
+      "source": "Wikipedia, Yasuke",
+      "cite": "yasuke",
+      "confidence": "attested"
+    }
+  },
+  "alessandro-valignano": {
+    "view": {
+      "lat": 25.0,
+      "lon": 115.0,
+      "zoom": 3
+    },
+    "name": "Alessandro Valignano",
+    "bio": "An Italian Jesuit of Chieti, made Visitor of the Jesuit missions in the Indies in 1573, who oversaw them from Macau and made three long visits to Japan, in 1579–83, 1590–92 and 1598–1603. He set the missionaries to learn Japanese, founded seminaries for Japanese priests, began the Tenshō embassy to Europe, and founded St Paul’s College at Macau.",
+    "sources": [
+      "alessandro-valignano"
+    ],
+    "born": {
+      "lon": 14.17,
+      "lat": 42.35,
+      "date": "Feb 1539",
+      "place": "Chieti, Kingdom of Naples",
+      "label": "Valignano born at Chieti, 1539",
+      "source": "Wikipedia, Alessandro Valignano",
+      "cite": "alessandro-valignano",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 113.54,
+      "lat": 22.2,
+      "date": "20 Jan 1606",
+      "label": "Valignano dies at Macau, 1606",
+      "text": "He died at Macau and was buried at St Paul’s College.",
+      "source": "Wikipedia, Alessandro Valignano",
+      "cite": "alessandro-valignano",
+      "confidence": "attested"
+    }
+  },
+  "daikokuya-kodayu": {
+    "view": {
+      "lat": 52.0,
+      "lon": 150.0,
+      "zoom": 2
+    },
+    "name": "Daikokuya Kōdayū",
+    "bio": "A ship’s captain of Shiroko in Ise, castaway on Amchitka in 1783, who crossed Siberia to St Petersburg, was received by Catherine the Great, and came home in 1792 with Adam Laxman’s embassy, nearly ten years after he sailed. He lived out his life in Edo, where his account of Russia went into Katsuragawa Hoshū’s Hokusa Bunryaku and fed the Dutch learning of the day.",
+    "sources": [
+      "daikokuya-kodayu",
+      "daikokuya-kodayu-ja"
+    ],
+    "born": {
+      "lon": 136.6,
+      "lat": 34.86,
+      "date": "1751",
+      "place": "Wakamatsu, Ise Province (now Suzuka, Mie)",
+      "label": "Kōdayū born at Wakamatsu, Ise, 1751",
+      "source": "Wikipedia, Daikokuya Kōdayū",
+      "cite": "daikokuya-kodayu",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": 139.74,
+      "lat": 35.69,
+      "date": "28 May 1828",
+      "label": "Kōdayū dies at Edo, 1828",
+      "text": "He was given a house at the shogunate’s herb garden in Banchō, Edo, and lived there the rest of his life. The articles give the date, not the place of his death; the mark stands at Banchō.",
+      "source": "Japanese Wikipedia, 大黒屋光太夫",
+      "cite": "daikokuya-kodayu-ja",
+      "confidence": "inferred"
+    }
+  },
+  "nakahama-manjiro": {
+    "view": {
+      "lat": 30.0,
+      "lon": -170.0,
+      "zoom": 2
+    },
+    "name": "Nakahama Manjirō",
+    "aka": [
+      "John Manjirō",
+      "John Mung"
+    ],
+    "bio": "A Tosa fisherman wrecked on Torishima in 1841 and rescued by an American whaler, who went to school in Fairhaven, Massachusetts, sailed as a whaler, dug gold in California and came home in 1851. Made a hatamoto, he interpreted and translated in the opening of Japan, sailed on the Kanrin Maru to the United States in 1860, translated Bowditch’s American Practical Navigator, and taught at the Tokyo Imperial University.",
+    "sources": [
+      "john-manjiro"
+    ],
+    "born": {
+      "lon": 132.96,
+      "lat": 32.78,
+      "date": "27 Jan 1827",
+      "place": "Naka-no-hama, Tosa Province (now Tosashimizu, Kōchi)",
+      "label": "Manjirō born at Naka-no-hama, 1827",
+      "source": "Wikipedia, Nakahama Manjirō",
+      "cite": "john-manjiro",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "12 Nov 1898",
+      "label": "Manjirō died, 1898",
+      "text": "The article gives no place. His grave was in the Zōshigaya Cemetery in Tokyo until American air raids destroyed it in the Second World War.",
+      "source": "Wikipedia, Nakahama Manjirō",
+      "cite": "john-manjiro",
+      "confidence": "attested"
+    }
+  },
+  "enrique-of-malacca": {
+    "view": {
+      "lat": 6.0,
+      "lon": 112.0,
+      "zoom": 3
+    },
+    "name": "Enrique of Malacca",
+    "aka": [
+      "Henrique de Malaca"
+    ],
+    "bio": "A Malay man enslaved by Magellan, probably at the taking of Malacca in 1511, who went with him to Europe and on the voyage of 1519 as his interpreter. Left behind at Cebu on 1 May 1521 and never named in a document again, he may have been the first person to go round the world.",
+    "sources": [
+      "enrique-of-malacca"
+    ],
+    "born": {
+      "date": "c. 1493",
+      "label": "Enrique born, c. 1493",
+      "text": "Magellan’s will of 1519 makes him about twenty-six and a native of Malacca, where he was captured; Pigafetta calls him a native of Sumatra.",
+      "source": "Wikipedia, Enrique of Malacca",
+      "cite": "enrique-of-malacca",
+      "confidence": "inferred",
+      "doubt": "The Filipino historian Carlos Quirino held that he was a Visayan from Cebu."
+    }
+  },
+  "hekenukumai-busby": {
+    "view": {
+      "lat": -35.0,
+      "lon": 174.0,
+      "zoom": 3
+    },
+    "name": "Hekenukumai Busby",
+    "aka": [
+      "Sir Hector Busby",
+      "Hec Busby",
+      "Heke-nuku-mai-nga-iwi Puhipi"
+    ],
+    "bio": "A Māori navigator and waka builder of Te Rarawa and Ngāti Kahu, a leading figure in the revival of Polynesian wayfinding. He built 26 traditional waka, among them Te Aurere, the first waka hourua of modern times in Aotearoa, which has sailed over 30,000 nautical miles in the Pacific, and Ngahiraka-Mai-Tawhiti, with which it reached Rapa Nui in 2012.",
+    "sources": [
+      "hector-busby",
+      "te-aurere-rarotonga-1992"
+    ],
+    "born": {
+      "date": "1 Aug 1932",
+      "label": "Hekenukumai Busby born, 1932",
+      "source": "Wikipedia, Hector Busby",
+      "cite": "hector-busby",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "11 May 2019",
+      "label": "Hekenukumai Busby died, 2019",
+      "source": "Wikipedia, Hector Busby",
+      "cite": "hector-busby",
+      "confidence": "attested"
+    }
+  },
+  "hokulea-crews": {
+    "view": {
+      "lat": 0.0,
+      "lon": -150.0,
+      "zoom": 2
+    },
+    "name": "The crews of Hōkūleʻa and Hikianalia",
+    "group": true,
+    "bio": "The crews who sail the Polynesian Voyaging Society’s canoes Hōkūleʻa and Hikianalia, a different crew on each leg of a long voyage. Their captains and navigators, most of them living, are named in each voyage’s text.",
+    "sources": [
+      "hokulea",
+      "kealaikahiki-2022-voyage"
+    ]
+  },
+  "andres-de-urdaneta": {
+    "view": {
+      "lat": 25,
+      "lon": -175,
+      "zoom": 2
+    },
+    "name": "Andrés de Urdaneta",
+    "bio": "A Basque navigator who at seventeen sailed as Elcano's page on the Loaísa expedition to the Spice Islands and stayed there more than eight years. He settled in New Spain, became an Augustinian friar, and in 1564–65 went with Legazpi to the Philippines as adviser. He found and plotted the way back east across the Pacific, the route the Manila galleons used for 250 years, and founded the first churches in Cebu.",
+    "sources": [
+      "wp-andres-de-urdaneta"
+    ],
+    "born": {
+      "lon": -2.18,
+      "lat": 43.05,
+      "date": "1508",
+      "place": "near Ordizia (Villafranca), Gipuzkoa",
+      "label": "Urdaneta born near Ordizia, 1508",
+      "source": "Andrés de Urdaneta (Wikipedia)",
+      "cite": "wp-andres-de-urdaneta",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": -99.13,
+      "lat": 19.43,
+      "date": "3 Jun 1568",
+      "place": "the friary, Mexico City",
+      "label": "Urdaneta died at Mexico City, 1568",
+      "text": "His superior refused his request to go back to the Philippines because of his age, and he died at the friary in Mexico City.",
+      "source": "Andrés de Urdaneta (Wikipedia)",
+      "cite": "wp-andres-de-urdaneta",
+      "confidence": "attested"
+    }
+  },
+  "felipe-de-salcedo": {
+    "view": {
+      "lat": 25,
+      "lon": -175,
+      "zoom": 2
+    },
+    "name": "Felipe de Salcedo",
+    "bio": "A grandson of Miguel López de Legazpi, who sailed with his brother Juan de Salcedo on their grandfather's expedition to the Philippines in 1564. At seventeen he commanded the San Pedro, the largest ship, on the first crossing back to Mexico in 1565, with Urdaneta as chief adviser.",
+    "sources": [
+      "wp-andres-de-urdaneta",
+      "wp-miguel-lopez-de-legazpi"
+    ]
+  },
+  "manila-galleon-crews": {
+    "view": {
+      "lat": 18,
+      "lon": -170,
+      "zoom": 2
+    },
+    "name": "The crews of the Manila galleons",
+    "group": true,
+    "bio": "The vast majority of the men who sailed the galleons between Manila and Acapulco were Filipinos, many of them farmers, street children or vagrants press-ganged into service. The officers and skilled hands were usually Spaniards, many of them Basques. Filipinos who jumped ship or stayed made up most of the free Asian settlers in Mexico.",
+    "sources": [
+      "wp-manila-galleon"
+    ]
+  },
+  "jacob-le-maire": {
+    "view": {
+      "lat": -30,
+      "lon": -120,
+      "zoom": 2
+    },
+    "name": "Jacob Le Maire",
+    "bio": "The eldest son of Isaac Le Maire, a founder of the Dutch East India Company who broke with it. Jacob led the trading side of his father's expedition of 1615–16, found the strait named for him and rounded Cape Horn with Willem Schouten, and crossed the Pacific to the Moluccas, where the company seized his ship.",
+    "sources": [
+      "wp-jacob-le-maire",
+      "wp-isaac-le-maire"
+    ],
+    "born": {
+      "date": "c. 1585",
+      "place": "Antwerp or Amsterdam",
+      "text": "Born in either Antwerp or Amsterdam, one of 22 children of Isaac Le Maire and Maria Walraven; thought to be the eldest son.",
+      "source": "Jacob Le Maire (Wikipedia)",
+      "cite": "wp-jacob-le-maire"
+    },
+    "death": {
+      "lon": 46.5,
+      "lat": -27.5,
+      "date": "22 Dec 1616",
+      "place": "at sea near Madagascar",
+      "label": "Le Maire died at sea on the way home, 1616",
+      "text": "Sent home from Batavia aboard the Amsterdam with Joris van Spilbergen's fleet, he died on the way, near Madagascar; Spilbergen was at his deathbed and took his report. The pages give no closer place; the mark stands at sea off the south of the island.",
+      "source": "Jacob Le Maire (Wikipedia); Isaac Le Maire (Wikipedia)",
+      "cite": "wp-jacob-le-maire",
+      "confidence": "inferred"
+    }
+  },
+  "willem-schouten": {
+    "view": {
+      "lat": -30,
+      "lon": -120,
+      "zoom": 2
+    },
+    "name": "Willem Schouten",
+    "aka": [
+      "Willem Cornelisz Schouten"
+    ],
+    "bio": "A ship master of Hoorn who had sailed for the Dutch East India Company, and took an equal share with Isaac Le Maire in the expedition of 1615–16. As master of the Eendracht he was the first to sail the Cape Horn route into the Pacific. The journal of the voyage was published under his name in 1618, and Tasman later used his charts of the north coast of New Guinea.",
+    "sources": [
+      "wp-willem-schouten"
+    ],
+    "born": {
+      "lon": 5.06,
+      "lat": 52.64,
+      "date": "c. 1567",
+      "place": "Hoorn, Holland",
+      "label": "Schouten born at Hoorn, c. 1567",
+      "source": "Willem Schouten (Wikipedia)",
+      "cite": "wp-willem-schouten",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "1625",
+      "text": "He sailed again for the company and died off the coast of Madagascar on one of those voyages.",
+      "source": "Willem Schouten (Wikipedia)",
+      "cite": "wp-willem-schouten"
+    }
+  },
+  "william-dampier": {
+    "view": {
+      "lat": -15,
+      "lon": 120,
+      "zoom": 2.5
+    },
+    "name": "William Dampier",
+    "bio": "An English buccaneer, navigator and naturalist, the first person to sail round the world three times and the first Englishman to explore parts of Australia. His A New Voyage Round the World (1697) won him command of the Roebuck. He gave English many first words, avocado, barbecue and chopsticks among them, wrote with contempt of the Aboriginal people he met, and sold Jeoly, a tattooed man he had brought from the East Indies, to be exhibited in London.",
+    "sources": [
+      "wp-william-dampier"
+    ],
+    "born": {
+      "lon": -2.65,
+      "lat": 50.91,
+      "date": "1651",
+      "place": "Hymerford House, East Coker, Somerset",
+      "label": "Dampier born at East Coker, 1651",
+      "text": "He was baptised on 5 September 1651; the day of his birth is not recorded.",
+      "source": "William Dampier (Wikipedia)",
+      "cite": "wp-william-dampier",
+      "confidence": "attested"
+    },
+    "death": {
+      "lon": -0.09,
+      "lat": 51.516,
+      "date": "Mar 1715",
+      "place": "the parish of St Stephen Coleman Street, London",
+      "label": "Dampier died in London, 1715",
+      "text": "He died in the parish of St Stephen Coleman Street; the date, the circumstances and his grave are unknown. His will was proven on 23 March 1715, and he is assumed to have died earlier that month, almost £2,000 in debt.",
+      "source": "William Dampier (Wikipedia)",
+      "cite": "wp-william-dampier",
+      "confidence": "inferred"
+    }
+  },
+  "jeoly": {
+    "view": {
+      "lat": 5,
+      "lon": 115,
+      "zoom": 2.5
+    },
+    "name": "Jeoly",
+    "bio": "A tattooed man from the island of Miangas who, with his mother, was captured by slave traders and taken to Mindanao, bought there for sixty dollars, and passed to William Dampier. Dampier brought him to England in 1691 and, penniless, sold him; he was exhibited in London as a \"prince\" and died of smallpox three months later. False stories were written about him afterwards, among them the title \"Prince Giolo\".",
+    "sources": [
+      "wp-william-dampier",
+      "russell-dampier-1889"
+    ],
+    "born": {
+      "lon": 126.58,
+      "lat": 5.56,
+      "place": "Miangas",
+      "label": "Jeoly's island, Miangas",
+      "text": "He was originally from Miangas; the pages read give no date.",
+      "source": "William Dampier (Wikipedia)",
+      "cite": "wp-william-dampier",
+      "confidence": "inferred"
+    },
+    "death": {
+      "text": "He died of smallpox three months after Dampier sold him to the Blue Boar Inn on Fleet Street, where he was exhibited; the pages read give no date or place.",
+      "source": "William Dampier (Wikipedia)",
+      "cite": "wp-william-dampier"
+    }
+  },
+  "hyecho": {
+    "view": {
+      "lat": 30,
+      "lon": 80,
+      "zoom": 2.5
+    },
+    "name": "Hyecho",
+    "aka": [
+      "Hyech'o",
+      "Prajñāvikrama"
+    ],
+    "bio": "A Buddhist monk of Silla who studied esoteric Buddhism in Tang China under Śubhakarasiṃha and Vajrabodhi, who called him one of six living people well trained in the five sections of the canon. About 723 he went to India by sea and came back overland through Central Asia. His Memoir of a Pilgrimage to the Five Kingdoms of India, the first known travel book in Chinese by a Korean, was lost until a fragment turned up at Dunhuang in 1908.",
+    "sources": [
+      "wp-hyecho",
+      "wp-wang-ocheonchukguk-jeon"
+    ],
+    "born": {
+      "date": "704",
+      "text": "Born some time between 700 and 704 in Silla; the pages read give no place.",
+      "source": "Hyech'o (Wikipedia)",
+      "cite": "wp-hyecho"
+    },
+    "death": {
+      "date": "787",
+      "text": "The pages read give the year only.",
+      "source": "Hyech'o (Wikipedia)",
+      "cite": "wp-hyecho"
+    }
+  },
+  "zhou-daguan": {
+    "view": {
+      "lat": 18,
+      "lon": 110,
+      "zoom": 3
+    },
+    "name": "Zhou Daguan",
+    "aka": [
+      "Chou Ta-kuan",
+      "Zhou Jianguan",
+      "Zhou Dake"
+    ],
+    "bio": "A Yuan diplomat from Yongjia (Wenzhou) who went with the embassy to Cambodia of 1296 and stayed eleven months at Angkor. His The Customs of Cambodia, written within fifteen years of his return, is the only surviving first-hand account of daily life in the Khmer Empire. In later life he called himself the Thatched Courtyard Recluse; he may have lived until the 1350s.",
+    "sources": [
+      "wp-zhou-daguan",
+      "wp-customs-of-cambodia"
+    ],
+    "born": {
+      "lon": 120.65,
+      "lat": 28,
+      "date": "c. 1270",
+      "place": "Yongjia (Wenzhou), Zhejiang",
+      "label": "Zhou Daguan, of Yongjia, c. 1270",
+      "text": "He was a native of Yongjia, a name often used in his time for Wenzhou.",
+      "source": "Zhou Daguan (Wikipedia)",
+      "cite": "wp-zhou-daguan",
+      "confidence": "inferred"
+    }
+  },
+  "choe-bu": {
+    "view": {
+      "lat": 35,
+      "lon": 122,
+      "zoom": 3
+    },
+    "name": "Choe Bu",
+    "bio": "A Joseon scholar-official of the Tamjin Choe clan who helped compile the Dongguk Tonggam, a history of Korea, in 1485. Shipwrecked in China in 1488, he wrote the Geumnam pyohaerok, a diary of his journey home through Ming China. He was banished in the First Literati Purge of 1498 and executed in the Second in 1504; in 1506 the court cleared his name and gave him posthumous honours.",
+    "sources": [
+      "wp-choe-bu"
+    ],
+    "born": {
+      "lon": 126.71,
+      "lat": 35.03,
+      "date": "1454",
+      "place": "Naju, Jeolla",
+      "label": "Choe Bu born at Naju, 1454",
+      "source": "Choe Bu (Wikipedia)",
+      "cite": "wp-choe-bu",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "1504",
+      "text": "Executed in the Second Literati Purge under Yeonsangun; the page gives no place.",
+      "source": "Choe Bu (Wikipedia)",
+      "cite": "wp-choe-bu"
+    }
+  },
+  "amber-knight": {
+    "view": {
+      "lat": 51,
+      "lon": 18,
+      "zoom": 4
+    },
+    "name": "Nero's amber knight",
+    "bio": "A Roman of the equestrian order, never named, sent by Julianus, who managed the gladiatorial shows for the emperor Nero, to fetch amber from the coast of Germany. He travelled its coast and markets and brought back enough to deck out the games, the largest piece thirteen pounds. Pliny the Elder, who tells the story, says he was still living.",
+    "sources": [
+      "pliny-nh-37-11"
+    ]
+  },
+  "rus-merchants": {
+    "view": {
+      "lat": 54,
+      "lon": 36,
+      "zoom": 3
+    },
+    "name": "The Rus merchants",
+    "group": true,
+    "bio": "Traders and raiders, most of them from coastal eastern Sweden by the scholarly consensus, who settled in north-western Russia in the early 9th century and worked the rivers south: furs, honey and slaves down the Volga to the Volga Bulghars, the Khazars and the caliphate, and fur, honey and wax down the Dnieper to Byzantium, for Arab silver and Byzantine wine, cloth and glass. Arab writers describe them, ibn Khordadbeh, ibn Rustah and Ibn Fadlan among them; whether the Rus were Norse or Slav has long been argued between Normanists and anti-Normanists. Some went on into the emperor's Varangian Guard.",
+    "sources": [
+      "volga-trade-route",
+      "varangians-to-greeks",
+      "varangian-guard"
+    ]
+  },
+  "harald-hardrada": {
+    "view": {
+      "lat": 52,
+      "lon": 24,
+      "zoom": 3
+    },
+    "name": "Harald Hardrada",
+    "aka": [
+      "Harald Sigurdsson",
+      "Harald III of Norway"
+    ],
+    "bio": "A Norwegian prince who spent fifteen years in exile after his half-brother Olaf's defeat at Stiklestad in 1030: a captain for Yaroslav the Wise in Kievan Rus', then a commander of the Varangian Guard at Constantinople, fighting at sea, in Asia Minor, Sicily, southern Italy and Bulgaria. He came home rich in 1045–46, was king of Norway from 1046, and claimed the Danish and then the English throne. Adam of Bremen called him the 'Thunderbolt of the North'.",
+    "sources": [
+      "harald-hardrada",
+      "varangian-guard"
+    ],
+    "born": {
+      "lon": 10.25,
+      "lat": 60.17,
+      "date": "1015 or 1016",
+      "place": "Ringerike, Norway",
+      "label": "Harald born in Ringerike, 1015",
+      "text": "Born to Åsta Gudbrandsdatter and her second husband Sigurd Syr, a petty king of Ringerike, in 1015 or possibly 1016.",
+      "source": "Harald Hardrada (Wikipedia)",
+      "cite": "harald-hardrada",
+      "confidence": "attested"
+    },
+    "death": {
+      "date": "25 September 1066",
+      "label": "Harald killed at Stamford Bridge, 1066",
+      "text": "Killed invading England, in a surprise attack by Harold Godwinson at the Battle of Stamford Bridge; historians often take his death as the end of the Viking Age.",
+      "source": "Harald Hardrada (Wikipedia)",
+      "cite": "harald-hardrada"
+    }
+  },
+  "lee-boo": {
+    "name": "Prince Lee Boo",
+    "aka": [
+      "Lebu"
+    ],
+    "bio": "The second son of Abba Thulle, the ruler of Koror in the Pelew Islands, now Palau. After the Antelope was wrecked there in 1783, Captain Henry Wilson took him to London to learn about Europe. He landed at Portsmouth in July 1784, was taken into the Wilson family's home, and died of smallpox at Rotherhithe that December at about twenty. His tomb at St Mary's, Rotherhithe, is listed Grade II.",
+    "sources": [
+      "wp-prince-lee-boo"
+    ],
+    "view": {
+      "lat": 20,
+      "lon": 134,
+      "zoom": 2.5
+    },
+    "death": {
+      "lon": -0.052,
+      "lat": 51.5,
+      "date": "27 Dec 1784",
+      "label": "Lee Boo dies of smallpox at Rotherhithe, 1784",
+      "text": "He died six months after arriving in London and was buried at St Mary's Church, Rotherhithe, under the words \"A prince of mine, Lee Boo, lies buried here\".",
+      "source": "Wikipedia, Prince Lee Boo",
+      "cite": "wp-prince-lee-boo",
+      "confidence": "attested"
+    }
+  },
+  "winee": {
+    "name": "Winee",
+    "aka": [
+      "Wynee",
+      "Winée"
+    ],
+    "bio": "A woman of the island of Hawaiʻi, then called Owhyhee by Europeans, hired in 1787 as maid to Frances Barkley aboard the Imperial Eagle. She was the first Native Hawaiian to sail abroad on a Western ship and to reach British Columbia, and she went on to China. She asked to go home, left the Barkleys at Macau, and sailed from Canton with Kaʻiana in Meares's Felice Adventurero. She died of illness on the way and was buried at sea on 5 February 1788, leaving her goods to her parents; Captain Meares wrote that she had virtues rare in her class and a good understanding.",
+    "sources": [
+      "wp-wynee",
+      "wp-charles-barkley"
+    ],
+    "view": {
+      "lat": 20,
+      "lon": 160,
+      "zoom": 2
+    },
+    "death": {
+      "lon": -179.0,
+      "lat": 22.0,
+      "date": "5 Feb 1788",
+      "label": "Winee dies at sea on the way home, 1788",
+      "text": "She died of illness on the voyage home from Canton and was buried at sea. The sources used give no place, so the mark stands at the middle of the leg she was sailing.",
+      "source": "Wikipedia, Wynee",
+      "cite": "wp-wynee",
+      "confidence": "inferred"
+    }
+  },
+  "moehanga": {
+    "name": "Moehanga",
+    "aka": [
+      "Te Mahanga",
+      "Mahanga",
+      "Moyhanger"
+    ],
+    "bio": "A Ngāpuhi man of the north of the North Island, also written Te Mahanga, Mahanga and Moyhanger, and the first Māori to set foot in Britain, in 1806. He sailed in a whaler that had been HMS Ferret with John Savage, whose account is the main source of his stay. In London he visited Earl Fitzwilliam and was the first person there with tā moko. Captain Skelton took him home. Later stories that he met George III and Queen Charlotte are not supported by the evidence.",
+    "sources": [
+      "wp-moehanga"
+    ],
+    "view": {
+      "lat": -36,
+      "lon": 174,
+      "zoom": 3
+    }
+  },
+  "ruatara": {
+    "name": "Ruatara",
+    "aka": [
+      "Duaterra"
+    ],
+    "bio": "A chief of the Ngāpuhi, whose pā was Rangihoua on the north shore of the Bay of Islands. He shipped on a whaler and a sealer, stranded in Sydney, reached London in 1809, and came home in 1812 having met Samuel Marsden and learned the British farming of the day. He brought wheat and a mill to his people, and on Christmas Day 1814 he and Hongi Hika welcomed Marsden and the first mission. He died on 3 March 1815 after a month's fever; Marsden mourned him at length.",
+    "sources": [
+      "wp-ruatara"
+    ],
+    "view": {
+      "lat": -35.5,
+      "lon": 172,
+      "zoom": 3
+    },
+    "death": {
+      "lon": 174.19,
+      "lat": -35.2,
+      "date": "3 Mar 1815",
+      "label": "Ruatara dies of fever, 1815",
+      "text": "He died after a month-long fever, a few weeks after the mission came. The source used gives no place; the mark stands at Rangihoua, his pā.",
+      "source": "Wikipedia, Ruatara (chief)",
+      "cite": "wp-ruatara",
+      "confidence": "inferred"
+    }
+  },
+  "kadu": {
+    "name": "Kadu",
+    "bio": "A man of the Marshall Islands, called a Rataker, who joined Kotzebue's Rurik on leaving the Ratak chain in February 1817 and sailed with her through the summer to Unalaska, the Bering Strait and Hawaiʻi. The naturalist Adelbert von Chamisso and the captain learned his language and the geography of his islands from him. He was put ashore in the Marshalls to look after the gardens and livestock the ship had planted. Where he was born is not settled here.",
+    "sources": [
+      "wp-rurik-expedition"
+    ],
+    "view": {
+      "lat": 20,
+      "lon": 175,
+      "zoom": 2
     }
   }
 }

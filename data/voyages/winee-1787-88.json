@@ -1,0 +1,198 @@
+{
+  "id": "winee-1787-88",
+  "title": "Winee in the Imperial Eagle and to Canton, 1787–88",
+  "short": "Winee",
+  "who": [
+    "winee"
+  ],
+  "when": "1787–1788",
+  "summary": "Charles William Barkley's Imperial Eagle left England by Cape Horn in November 1786 and called at the Hawaiian Islands, where a maidservant named Winee came aboard as maid to Frances Barkley. She was the first Native Hawaiian to reach British Columbia. The ship reached Nootka Sound in June 1787 and Macau in December. Winee asked to go home and left the ship, and she sailed from Canton in John Meares's Felice Adventurero with Kaʻiana. She died of illness on the way and was buried at sea on 5 February 1788. Where each stretch of her road ran between the ports is drawn by hand.",
+  "sources": [
+    "wp-wynee",
+    "wp-charles-barkley"
+  ],
+  "legs": [
+    {
+      "from": "Hawaiʻi",
+      "to": "Nootka Sound",
+      "dates": "early 1787 – Jun 1787",
+      "start": "1787",
+      "end": "1787-06",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Charles William Barkley (Wikipedia): the Imperial Eagle called at the Hawaiian Islands, took Wynee aboard, and reached Nootka Sound in June 1787",
+      "doubt": "The date Winee came aboard and the island's port are not given in the sources used; the Hawaiʻi end of the line is the west coast of the island of Hawaiʻi, where Wikipedia says she came from.",
+      "points": [
+        [
+          -156.2,
+          19.7
+        ],
+        [
+          -152,
+          28
+        ],
+        [
+          -146,
+          38
+        ],
+        [
+          -139,
+          46
+        ],
+        [
+          -131,
+          48.4
+        ],
+        [
+          -128.4,
+          48.9
+        ],
+        [
+          -126.62,
+          49.6
+        ]
+      ]
+    },
+    {
+      "from": "Nootka Sound",
+      "to": "Macau",
+      "dates": "Jun – Dec 1787",
+      "start": "1787-06",
+      "end": "1787-12",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Charles William Barkley (Wikipedia): Barkley traded south to Juan de Fuca Strait, then, after six of his men were killed in July, sailed for Canton and arrived at Macau in December 1787",
+      "doubt": "The Pacific crossing is drawn by hand; only the ports and the months are in the source.",
+      "points": [
+        [
+          -126.62,
+          49.6
+        ],
+        [
+          -127.7,
+          48.9
+        ],
+        [
+          -126,
+          48.0
+        ],
+        [
+          -130,
+          42
+        ],
+        [
+          -135,
+          40
+        ],
+        [
+          -160,
+          30
+        ],
+        [
+          -180,
+          25
+        ],
+        [
+          160,
+          22
+        ],
+        [
+          140,
+          22
+        ],
+        [
+          127,
+          21
+        ],
+        [
+          120,
+          20.5
+        ],
+        [
+          116,
+          21.4
+        ],
+        [
+          113.58,
+          22.1
+        ]
+      ]
+    },
+    {
+      "from": "Canton",
+      "to": "Hawaiʻi",
+      "dates": "early 1788",
+      "start": "1788",
+      "end": "1788-02-05",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "speculative",
+      "source": "Wynee (Wikipedia): at Canton she arranged to return to Hawaiʻi aboard Meares's Felice Adventurero with Kaʻiana; she died on the voyage home on 5 Feb 1788",
+      "doubt": "The source gives her death at sea and the ship, not the route or the sailing date, and she never landed; the line is drawn to Hawaiʻi as her ship's destination, and the death mark stands at the middle of the leg.",
+      "points": [
+        [
+          113.58,
+          22.1
+        ],
+        [
+          118,
+          20.5
+        ],
+        [
+          124,
+          20.5
+        ],
+        [
+          135,
+          21
+        ],
+        [
+          155,
+          22
+        ],
+        [
+          175,
+          22
+        ],
+        [
+          -170,
+          22
+        ],
+        [
+          -160,
+          21
+        ],
+        [
+          -156.2,
+          19.7
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -126.62,
+      "lat": 49.6,
+      "date": "Jun 1787",
+      "label": "Nootka Sound: the first Hawaiian in British Columbia",
+      "source": "Wynee (Wikipedia)",
+      "cite": "wp-wynee",
+      "text": "Winee, maid to Frances Barkley, was the first Native Hawaiian to reach British Columbia. The Imperial Eagle, at 400 tons the largest ship to enter Friendly Cove, stayed about a month.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 113.58,
+      "lat": 22.1,
+      "date": "Dec 1787",
+      "label": "Macau: the Barkleys leave her",
+      "source": "Wynee (Wikipedia)",
+      "cite": "wp-wynee",
+      "text": "The Barkleys meant to take her on to Europe, but Winee asked to go home and was left at the Portuguese colony of Macau. At Canton she arranged her passage on Meares's ship with Kaʻiana.",
+      "confidence": "attested"
+    }
+  ]
+}

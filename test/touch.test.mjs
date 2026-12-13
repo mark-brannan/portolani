@@ -636,7 +636,9 @@ test('people and voyages: two vertical drawers no wider than the charts, earlies
     await page.click(head('The Bronze Age'));
     assert.equal(await page.getAttribute(head('The Bronze Age'), 'aria-expanded'), 'true');
     const bronze = await visibleRows();
-    assert.deepEqual(bronze.slice(0, 4), ['austronesian-voyagers', 'gulf-traders', 'marianas-micronesia-settlers', 'lapita-people'], `the Bronze Age out of the user's order: ${bronze}`);
+    // the four the user ordered keep their order; others, such as the Egyptians, fall among them by their dates
+    const ordered = ['austronesian-voyagers', 'gulf-traders', 'marianas-micronesia-settlers', 'lapita-people'];
+    assert.deepEqual(bronze.filter((id) => ordered.includes(id)), ordered, `the Bronze Age out of the user's order: ${bronze}`);
     assert.equal(await page.$eval('#peopleList li.era[data-era="The Bronze Age"]', (e) => [...e.querySelectorAll('.deep .tick')].filter((t) => t.getBoundingClientRect().width > 0).length), bronze.length, 'a Bronze Age row is not a tick on its bar');
     // one era open at a time: each opened in turn, every person shown once, earliest first, the mansa before Musa right before him
     const shownPeople = [];
