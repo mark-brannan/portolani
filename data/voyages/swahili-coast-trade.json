@@ -1,0 +1,297 @@
+{
+  "id": "swahili-coast-trade",
+  "kind": "migration",
+  "title": "The Swahili coast trade, c. 750–1505",
+  "short": "Swahili coast trade",
+  "who": [
+    "swahili-merchants",
+    "ali-ibn-al-hassan-shirazi"
+  ],
+  "when": "c. 750–1505",
+  "summary": "The towns of the East African coast, from Mogadishu to Sofala, grew rich as middlemen between the African interior and the Indian Ocean. Their people descended from Bantu-speaking farmers and fishers who settled the coast in the first millennium; their trade grew fast between the mid-8th and the 11th century. Gold, ivory, timber and skins went out, and cloth, beads, spices and Chinese porcelain came in, on the monsoon winds that carried ships to India in the summer and back to Africa in the winter. Mogadishu held the gold trade first; in the late 12th century Kilwa took Sofala, the outlet for the gold of the Zimbabwe plateau, and by the 15th claimed overlordship from Malindi to Sofala. The Kilwa Chronicle says the coast's rulers came from Shiraz in Persia; many scholars doubted it, and ancient DNA from the coast's elite burials has since found Persian-related ancestry mixing in from about AD 1000. The roads are drawn both ways, as the usual lines, not dated tracks; the Shirazi arrival is drawn as a guess. In 1505 the Portuguese took Kilwa and built a fort at Sofala, and under them Kilwa's trade all but stopped.",
+  "sources": [
+    "wp-swahili-coast",
+    "wp-swahili-people",
+    "wp-kilwa-sultanate",
+    "wp-kilwa-kisiwani",
+    "wp-sofala",
+    "wp-great-zimbabwe",
+    "wp-mogadishu",
+    "brielle-2023-swahili-dna"
+  ],
+  "legs": [
+    {
+      "from": "Mogadishu",
+      "to": "Kilwa",
+      "dates": "c. 957–1505",
+      "start": "0957~",
+      "end": "1505",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Kilwa Sultanate (Wikipedia): at its zenith in the 15th century Kilwa 'owned or claimed overlordship over the mainland cities of Malindi, Lamu, Inhambane, and Sofala and the island-states of Mombasa, Pemba, Zanzibar, Mafia, Comoro, and Mozambique'; the line down the coast past them is the usual picture",
+      "note": "Drawn offshore, east of Pemba, Zanzibar and Mafia.",
+      "reach": [
+        0,
+        0.5
+      ],
+      "heads": "both",
+      "points": [
+        [45.6, 1.9],
+        [44.3, 0.7],
+        [43.0, -0.5],
+        [41.8, -1.7],
+        [41.1, -2.5],
+        [40.5, -3.2],
+        [40.0, -4.1],
+        [40.05, -5.0],
+        [39.95, -5.8],
+        [39.75, -6.6],
+        [39.95, -7.4],
+        [40.0, -8.2],
+        [39.75, -8.8]
+      ]
+    },
+    {
+      "from": "Kilwa",
+      "to": "Sofala",
+      "dates": "1180s–1505",
+      "start": "1180~",
+      "end": "1505",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Sofala (Wikipedia): 'Sometime in the 10th century, Sofala emerged as a small trading post'; 'In the 1180s, Sultan Suleiman Hassan of Kilwa ... seized control of Sofala'; the line down the coast is the usual picture",
+      "reach": [
+        0.5,
+        0.75
+      ],
+      "heads": "both",
+      "points": [
+        [39.75, -8.8],
+        [40.0, -9.6],
+        [40.7, -10.8],
+        [41.0, -12.5],
+        [41.0, -14.3],
+        [40.75, -15.3],
+        [39.4, -16.9],
+        [37.6, -18.3],
+        [36.3, -19.1],
+        [35.3, -19.8],
+        [34.95, -20.3]
+      ]
+    },
+    {
+      "from": "Sofala",
+      "to": "Great Zimbabwe",
+      "dates": "c. 1300 – early 15th century",
+      "start": "1300~",
+      "end": "1450~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Sofala (Wikipedia): 'The Buzi River connected Sofala to the internal market town of Manica, and from there to the gold fields of Great Zimbabwe'; Great Zimbabwe (Wikipedia): 'Through Swahili city-states such as Sofala, they exported gold and ivory into the Indian Ocean trade'",
+      "note": "Drawn up the Buzi by Manica; Great Zimbabwe's traders also used the Save and Runde rivers.",
+      "reach": [
+        0.75,
+        1
+      ],
+      "heads": "both",
+      "points": [
+        [34.75, -20.15],
+        [34.2, -19.9],
+        [33.5, -19.5],
+        [32.87, -18.97],
+        [31.8, -19.6],
+        [30.93, -20.27]
+      ]
+    },
+    {
+      "from": "Mogadishu",
+      "to": "Aden",
+      "dates": "14th – early 16th century",
+      "start": "1300~",
+      "end": "1518",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Mogadishu (Wikipedia), quoting Duarte Barbosa, c. 1517–1518: 'Ships come there from the kingdom of Cambay (India) and from Aden with stuffs of all kinds, and with spices'; the line round Cape Guardafui is the usual picture",
+      "reach": [
+        0,
+        0.3
+      ],
+      "heads": "both",
+      "points": [
+        [45.6, 1.9],
+        [47.6, 4.4],
+        [50.0, 7.8],
+        [51.5, 10.6],
+        [51.8, 11.95],
+        [50.0, 12.3],
+        [47.5, 12.2],
+        [45.1, 12.7]
+      ]
+    },
+    {
+      "from": "Mogadishu",
+      "to": "Cambay",
+      "dates": "14th – early 16th century",
+      "start": "1300~",
+      "end": "1518",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Mogadishu (Wikipedia), quoting Duarte Barbosa: ships from Cambay and Aden 'carry away from there much gold, ivory, beeswax'; Kilwa Sultanate (Wikipedia): 'Kilwan ships made use of the seasonal monsoon winds to sail across to India in the summer and back to Africa in the winter'",
+      "note": "The crossing on the monsoon is drawn by hand; Indian ships made the same run to the coast.",
+      "reach": [
+        0,
+        0.6
+      ],
+      "heads": "both",
+      "points": [
+        [45.6, 1.9],
+        [50.0, 5.8],
+        [57.0, 11.0],
+        [64.0, 16.0],
+        [69.5, 19.8],
+        [71.9, 20.7],
+        [72.35, 21.4],
+        [72.55, 22.1]
+      ]
+    },
+    {
+      "from": "Hormuz",
+      "to": "Mogadishu",
+      "dates": "10th – 11th century",
+      "start": "0950~",
+      "end": "1050~",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "speculative",
+      "source": "Kilwa Sultanate (Wikipedia): in the legend Ali ibn al-Hassan, 'Setting sail out of Hormuz, ... first made their way to Mogadishu'; Brielle et al. 2023: 'Peoples of African and Asian origins began to mix by about AD 1000'",
+      "note": "The legend goes on down the coast to Kilwa, drawn with the coast road. The ancient DNA shows Persian men's ancestry on the coast, not their route; the line is a guess.",
+      "doubt": "Some scholars reject a Persian origin for the coast's rulers, finding Persian customs and speech rare and no record of Shia Islam there, though the 2023 ancient-DNA study found mainly Persian-related Asian ancestry before about 1500.",
+      "reach": [
+        0,
+        0.4
+      ],
+      "heads": "end",
+      "points": [
+        [56.5, 27.0],
+        [56.9, 26.4],
+        [57.5, 25.2],
+        [58.8, 23.6],
+        [60.0, 21.5],
+        [58.5, 17.5],
+        [56.0, 14.0],
+        [54.8, 11.0],
+        [52.5, 7.5],
+        [49.0, 4.0],
+        [46.8, 2.6],
+        [45.6, 1.9]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": 39.28,
+      "lat": -5.82,
+      "date": "6th century",
+      "label": "Fukuchani, an early farming and fishing village on Zanzibar",
+      "source": "Swahili people (Wikipedia)",
+      "cite": "wp-swahili-people",
+      "text": "Digs at Fukuchani, on the northwest coast of Zanzibar, show a settled farming and fishing community by the 6th century at the latest, with timber buildings, shell beads and iron slag. Less than one in a hundred of its potsherds was imported, mostly from the Persian Gulf and of the 5th to 8th centuries.",
+      "confidence": "speculative"
+    },
+    {
+      "kind": "waypoint",
+      "lon": 45.34,
+      "lat": 2.04,
+      "date": "9th – early 16th century",
+      "label": "Mogadishu, the first gold port",
+      "source": "Mogadishu (Wikipedia)",
+      "cite": "wp-mogadishu",
+      "text": "The Sultanate of Mogadishu, of the 9th to the 13th century, long controlled the Indian Ocean gold trade; the city was at its richest in the 14th and 15th, and Ibn Battuta found it famous for its fine cloth. About 1517 Duarte Barbosa wrote that ships came from Cambay and Aden with cloth and spices and carried away 'much gold, ivory, beeswax, and other things'.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "waypoint",
+      "lon": 39.52,
+      "lat": -8.96,
+      "date": "c. 957",
+      "label": "Kilwa: the island bought for cloth",
+      "source": "Kilwa Sultanate (Wikipedia)",
+      "cite": "wp-kilwa-sultanate",
+      "text": "The Kilwa Chronicle tells that Ali ibn al-Hassan, a son of the ruler of Shiraz by an Abyssinian slave, was driven out of Mogadishu by its Somali elite and bought the island of Kilwa from its Bantu king for as much coloured cloth as would go round it. The king list João de Barros recorded puts him at 957.",
+      "confidence": "conventional",
+      "doubt": "Some scholars reject a Persian origin for the coast's rulers and read the Shirazi story as one the coast's African elites told of themselves."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 34.75,
+      "lat": -20.15,
+      "date": "1180s",
+      "label": "Sofala, taken by Kilwa for its gold",
+      "source": "Sofala (Wikipedia)",
+      "cite": "wp-sofala",
+      "text": "Mogadishu's merchants had kept Sofala a secret from their Kilwan rivals, who rarely sailed beyond Cape Delgado; in the 1180s Sultan Suleiman Hassan of Kilwa seized it. Sofala stayed a town of its own, paying tribute to the inland kingdom for leave to trade, and its gold paid for Kilwa's rise along the coast.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": 30.93,
+      "lat": -20.27,
+      "date": "c. 1300 – early 15th century",
+      "label": "Great Zimbabwe, the gold of the plateau",
+      "source": "Great Zimbabwe (Wikipedia)",
+      "cite": "wp-great-zimbabwe",
+      "text": "Great Zimbabwe replaced Mapungubwe as the region's trading centre around 1300, and much of its wealth came from holding the routes from the goldfields of the Zimbabwean plateau to the coast. From the early 15th century falling demand for gold hurt it.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": 39.53,
+      "lat": -8.94,
+      "date": "14th century",
+      "label": "Husuni Kubwa, the sultan's palace and emporium",
+      "source": "Kilwa Kisiwani (Wikipedia)",
+      "cite": "wp-kilwa-kisiwani",
+      "text": "Sultan al-Hasan ibn Sulaiman of the Mahdali dynasty built the palace of Husuni Kubwa outside the town and enlarged the Great Mosque. Most of the glazed ware dug up at the palace was Chinese celadon, with a Yuan flask of about 1300; the palace was lived in only briefly and left unfinished.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": 39.75,
+      "lat": -3.94,
+      "date": "AD 1250–1800",
+      "label": "Mtwapa and the ancient DNA of the coast",
+      "source": "Brielle et al., Nature 2023",
+      "cite": "brielle-2023-swahili-dna",
+      "text": "Ancient DNA from 80 people, from six coastal towns of AD 1250–1800 and one later inland town, 48 of them at Mtwapa, where most were elites buried near mosques. In many from the coast more than half the DNA came from African ancestors, mainly women, and a large part from Asian ones, with components tied to Persia and India, 80–90% of it from Persian men. The mixing began by about AD 1000; after about 1500 the Asian ancestry became increasingly Arabian.",
+      "confidence": "speculative"
+    },
+    {
+      "kind": "waypoint",
+      "lon": 136.6,
+      "lat": -11.2,
+      "date": "undated",
+      "label": "Kilwa coins in the Wessel Islands",
+      "source": "Kilwa Sultanate (Wikipedia)",
+      "cite": "wp-kilwa-sultanate",
+      "text": "Coins of the Kilwa Sultanate have been found as far away as the Wessel Islands off northern Australia, then the country of the Yolngu. The find is the only evidence; the source does not say how they came there.",
+      "confidence": "speculative"
+    },
+    {
+      "kind": "event",
+      "lon": 39.52,
+      "lat": -8.96,
+      "date": "1505",
+      "label": "The Portuguese take Kilwa",
+      "source": "Kilwa Sultanate (Wikipedia)",
+      "cite": "wp-kilwa-sultanate",
+      "text": "Francisco de Almeida landed some 500 soldiers, drove out Emir Ibrahim, set up a vassal sultan and built a fort. Portuguese law then forbade all but Portuguese ships to carry trade to the principal coastal towns, putting many Kilwan merchants out of business.",
+      "confidence": "attested"
+    }
+  ]
+}

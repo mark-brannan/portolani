@@ -12,6 +12,7 @@
   ],
   "legs": [
     {
+      "id": "plymouth-cabo-virgenes",
       "from": "Plymouth",
       "to": "Cabo Vírgenes",
       "dates": "22 Aug – 17 Dec 1766",
@@ -83,6 +84,7 @@
       "source": "Wikipedia, Samuel Wallis: the landfalls and dates; the line between them is drawn by hand"
     },
     {
+      "id": "magellan-strait",
       "from": "Cabo Vírgenes",
       "to": "Pacific, past Cabo Pilar",
       "dates": "17 Dec 1766 – Apr 1767",

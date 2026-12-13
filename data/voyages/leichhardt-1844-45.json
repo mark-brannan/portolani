@@ -1,0 +1,271 @@
+{
+  "id": "leichhardt-1844-45",
+  "title": "Leichhardt from the Darling Downs to Port Essington, 1844–45",
+  "short": "Leichhardt 1844",
+  "who": [
+    "ludwig-leichhardt",
+    "harry-brown-explorer",
+    "charley-fisher",
+    "john-gilbert-naturalist"
+  ],
+  "when": "1844–1845",
+  "summary": "A privately funded party left Jimbour, the last station on the Darling Downs, on 1 October 1844 for Port Essington on the north coast. Two Aboriginal men guided and hunted for it: Harry Brown, an Awabakal man from Newcastle, and Charley Fisher, a Wiradjuri man from Bathurst. They went north by the Dawson, the Mackenzie and the Isaac to the Burdekin, over to the Lynd and down the Mitchell, where Gilbert was killed in a night attack on 28 June 1845, then round the Gulf of Carpentaria and across Arnhem Land by the Roper and the Alligator rivers. Long given up for dead, they reached Port Essington on 17 December 1845, nearly 4,800 km from the start.",
+  "sources": [
+    "leichhardt-journal-1847",
+    "ludwig-leichhardt",
+    "harry-brown-explorer",
+    "john-gilbert-naturalist"
+  ],
+  "legs": [
+    {
+      "from": "Jimbour",
+      "to": "the Mackenzie",
+      "dates": "1 Oct 1844 – Jan 1845",
+      "start": "1844-10-01",
+      "end": "1845-01-18",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          151.22,
+          -26.97
+        ],
+        [
+          150.6,
+          -26.2
+        ],
+        [
+          150.0,
+          -25.6
+        ],
+        [
+          149.4,
+          -24.6
+        ],
+        [
+          148.9,
+          -23.6
+        ],
+        [
+          148.6,
+          -23.17
+        ]
+      ],
+      "source": "Leichhardt's journal: \"Oct. 1.-- ... we left Jimba, and launched, buoyant with hope, into the wilderness of Australia\"; \"Jan. 18 ... The hill is in latitude 23 degrees 10 minutes, and bears the name of Mount Stewart\"",
+      "note": "the latitudes are the journal's; the longitudes are placed on the Dawson and the Mackenzie by hand"
+    },
+    {
+      "from": "the Mackenzie",
+      "to": "the Burdekin",
+      "dates": "Jan – Apr 1845",
+      "start": "1845-01-18",
+      "end": "1845-04-23",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          148.6,
+          -23.17
+        ],
+        [
+          148.4,
+          -22.3
+        ],
+        [
+          147.6,
+          -21.6
+        ],
+        [
+          146.9,
+          -20.8
+        ],
+        [
+          146.1,
+          -19.6
+        ],
+        [
+          145.5,
+          -19.08
+        ]
+      ],
+      "source": "Leichhardt's journal: \"Feb. 15 ... its latitude, was by calculation, about 22 degrees 20\"; \"March 27.--We travelled to lat. 20 degrees 47 minutes 34 seconds\"; \"April 23.--We travelled about north-west to latitude 19 degrees 4 minutes 41 seconds\"",
+      "note": "by the Isaac and the Suttor to the Burdekin; longitudes placed by hand"
+    },
+    {
+      "from": "the Burdekin",
+      "to": "the Mitchell, where Gilbert died",
+      "dates": "May – 28 Jun 1845",
+      "start": "1845-05",
+      "end": "1845-06-28",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          145.5,
+          -19.08
+        ],
+        [
+          144.9,
+          -18.5
+        ],
+        [
+          144.35,
+          -17.97
+        ],
+        [
+          143.6,
+          -17.0
+        ],
+        [
+          142.7,
+          -16.37
+        ],
+        [
+          141.75,
+          -16.05
+        ]
+      ],
+      "source": "Leichhardt's journal: \"Near the place of our first encampment on the Lynd, in lat. 17 degrees 58 minutes\"; \"June 19.--We travelled about eight miles N. 50 degrees W. lat. 16 degrees 22 minutes 16 seconds\"",
+      "note": "down the Lynd and the Mitchell; longitudes placed by hand"
+    },
+    {
+      "from": "the Mitchell",
+      "to": "the Roper",
+      "dates": "Jul – Oct 1845",
+      "start": "1845-07-01",
+      "end": "1845-10",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          141.75,
+          -16.05
+        ],
+        [
+          141.4,
+          -16.9
+        ],
+        [
+          140.6,
+          -17.6
+        ],
+        [
+          139.8,
+          -17.85
+        ],
+        [
+          138.7,
+          -17.4
+        ],
+        [
+          137.6,
+          -16.9
+        ],
+        [
+          136.6,
+          -16.1
+        ],
+        [
+          135.6,
+          -15.4
+        ],
+        [
+          134.6,
+          -14.75
+        ]
+      ],
+      "source": "Leichhardt's journal: \"July 1.--We left the camp where Mr. Gilbert was killed\"; \"August 6 ... up to latitude 17 degrees 57 minutes\"; \"Sept. 27 ... in lat. 15 degrees 47 minutes 23 seconds\"; \"It was the river Mr. Roper had seen two days before, and I named it after him\"",
+      "note": "round the bottom of the Gulf a little inland, across the rivers; placed by hand"
+    },
+    {
+      "from": "the Roper",
+      "to": "Port Essington",
+      "dates": "Oct – 17 Dec 1845",
+      "start": "1845-10",
+      "end": "1845-12-17",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          134.6,
+          -14.75
+        ],
+        [
+          133.9,
+          -14.65
+        ],
+        [
+          133.4,
+          -14.27
+        ],
+        [
+          132.9,
+          -13.83
+        ],
+        [
+          132.5,
+          -13.0
+        ],
+        [
+          132.8,
+          -12.44
+        ],
+        [
+          132.9,
+          -11.9
+        ],
+        [
+          132.5,
+          -11.5
+        ],
+        [
+          132.15,
+          -11.37
+        ]
+      ],
+      "source": "Leichhardt's journal: \"Nov. 1.--We reached lat. 14 degrees 16 minutes 17 seconds\"; \"Nov. 25 ... to lat. 13 degrees 0 minutes 56 seconds\"; \"Dec. 17.--We started, with a willing guide, for the goal of our journey\"",
+      "note": "up the Roper, over the table land to the South and East Alligator rivers and up the Cobourg Peninsula; placed by hand"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 141.75,
+      "lat": -16.05,
+      "date": "28 Jun 1845",
+      "label": "Night attack: Gilbert killed",
+      "source": "Leichhardt, Journal of an Overland Expedition in Australia (1847)",
+      "cite": "leichhardt-journal-1847",
+      "confidence": "inferred",
+      "doubt": "Whether a spear killed Gilbert is disputed: Leichhardt found only a small wound by the neck, and Wikipedia says he may have been shot by one of his own party in the dark",
+      "text": "Spears fell on the tents after dark. Charley and Brown fired into the attackers, Roper and Calvert were badly wounded, and Gilbert \"instantly dropped down dead\". The attackers were most likely Kokopera. Gilbert's diary and Phillips's suggest the guides had troubled the people there the day before, and the party had walked through grounds cleared for ceremony."
+    },
+    {
+      "kind": "event",
+      "lon": 134.6,
+      "lat": -14.75,
+      "date": "Oct 1845",
+      "label": "The Roper River",
+      "source": "Leichhardt, Journal of an Overland Expedition in Australia (1847)",
+      "cite": "leichhardt-journal-1847",
+      "confidence": "attested",
+      "text": "Leichhardt named it for John Roper, one of the party, who had seen it two days before. The tide rose three feet here, and the cuts on the trees had been made with an iron tomahawk."
+    },
+    {
+      "kind": "landfall",
+      "lon": 132.15,
+      "lat": -11.37,
+      "date": "17 Dec 1845",
+      "label": "Victoria, Port Essington",
+      "source": "Leichhardt, Journal of an Overland Expedition in Australia (1847)",
+      "cite": "leichhardt-journal-1847",
+      "confidence": "attested",
+      "text": "They walked into the garrison settlement, \"the white houses, and a row of snug thatched cottages\", long given up for dead. They went home to Sydney by sea, arriving on 25 March 1846."
+    }
+  ]
+}

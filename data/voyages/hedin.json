@@ -1,0 +1,88 @@
+{
+  "id": "hedin",
+  "title": "Sven Hedin across the Taklamakan and to Loulan, with Ördek, 1895–1901",
+  "short": "Hedin 1895",
+  "who": ["sven-hedin", "ordek", "islam-bai"],
+  "when": "1895–1901",
+  "summary": "Two desert crossings from the Swedish geographer Sven Hedin's first two Central Asian expeditions. In April 1895 he set out from Merket on the Yarkand River to cross the Taklamakan east to the Khotan River with Islam Bai, his caravan leader, three hired men and eight camels, carrying too little water; the camels died, the party broke up, and Hedin crawled to water in the Khotan River's bed. In March 1900, on the second expedition, he crossed the Lop desert south from Altmish-bulak with Ördek, a Lop man, among his party. They found a few wooden houses; Ördek, sent back at night for a forgotten spade, lost his way in a storm and came on a larger ruined town with carved boards half-buried in the sand. Hedin came back in March 1901 and dug there: it was Loulan, abandoned in the fourth century, and its wooden and paper documents gave its name. His later expeditions, to Tibet and the Transhimalaya and the Sino-Swedish expedition of 1927–35, are not drawn.",
+  "sources": ["sven-hedin", "hedin-1925"],
+  "legs": [
+    {
+      "from": "Merket",
+      "to": "the Khotan River",
+      "dates": "10 Apr – 5 May 1895",
+      "start": "1895-04-10",
+      "end": "1895-05-05",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Hedin 1925: 'On April 10, in the morning, our eight stately camels and their leaders marched out of Merket'; 'The distance from Merket to Khotan-daria was 175 miles'; 'When the new day dawned, on the fifth of May'; Sven Hedin (Wikipedia): 'then left on 10 April with three local escorts from the village of Merket to cross the Taklamakan Desert via Tusluk to the Khotan River'",
+      "note": "Hedin's line ran 'roughly, from west to east'; it is drawn by hand from Merket to the Khotan River below Mazar Tagh.",
+      "points": [[77.6, 38.9], [78.4, 38.95], [79.2, 38.9], [80.0, 38.85], [80.7, 38.8]]
+    },
+    {
+      "from": "Tura-sallgan-ui",
+      "to": "Altmish-bulak",
+      "dates": "5 – c. 26 Mar 1900",
+      "start": "1900-03-05",
+      "end": "1900-03~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Hedin 1925: 'On March 5, we were again ready to leave our headquarters'; 'Ordek and Khodai Kullu, the two Lop men'; 'We crossed the thick ice of the Konche-daria'; 'At Ying-pen, an old station on the former Chinese road'; 'On March 15, we left the river-bed, to go to the spring of Yardang-bulak'; 'it was not far to Altmish-bulak'",
+      "note": "His headquarters on the Tarim, Ying-pen, Yardang-bulak and Altmish-bulak are placed by hand; the line follows the Konche-daria and the dry Kuruk-daria east under the Kuruk-tagh.",
+      "points": [[87.3, 40.55], [87.8, 41.0], [88.6, 41.05], [89.2, 40.9], [89.8, 40.85], [90.5, 40.75]]
+    },
+    {
+      "from": "Altmish-bulak",
+      "to": "Kara-koshun",
+      "dates": "27 Mar – 2 Apr 1900",
+      "start": "1900-03-27",
+      "end": "1900-04-02",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Hedin 1925: 'We set out for the south on March 27, with all the goatskins filled with ice'; 'Chernoff and Ordek went ahead'; 'they had found the remains of a few wooden houses'; 'on April 2, we reached the Kara-koshun (Lop-nor)'",
+      "points": [[90.5, 40.75], [90.2, 40.6], [89.95, 40.5], [89.9, 40.25], [89.95, 40.0]]
+    },
+    {
+      "from": "Altmish-bulak",
+      "to": "Loulan",
+      "dates": "Feb – 3 Mar 1901",
+      "start": "1901-02~",
+      "end": "1901-03-03",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Hedin 1925: 'and finally southwestward to the ancient city and by way of the Lop-nor to Charkhlik'; 'On March 3, we camped at the base of a clay tower, twenty-nine feet high'; 'Shagdur succeeded in finding the place which Ordek had discovered the year before, when he went back for the shovel'",
+      "note": "The winter's loop from Charkhlik east under the Altyn Tagh and north through the Gobi to Altmish-bulak is not drawn.",
+      "points": [[90.5, 40.75], [90.2, 40.65], [89.92, 40.52]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 80.7,
+      "lat": 38.8,
+      "date": "5 May 1895",
+      "label": "The Khotan River: water at the last",
+      "source": "Hedin 1925; Sven Hedin (Wikipedia)",
+      "cite": "hedin-1925",
+      "text": "With the water gone, the camels and men failing, Hedin went on with Kasim alone and on the night of 5 May found a pool in the dry bed of the Khotan River; he carried water back in his boots. Islam Bai, given up for dead, was found by passing merchants and came in with the diaries, maps and silver; the instruments were lost.",
+      "doubt": "Hedin wrote that two of his men died of thirst; the Wikipedia article calls his account dramatized and probably inaccurate, and says Bruno Baumann, retracing the route in 2000, found that at least one of them had survived.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 89.92,
+      "lat": 40.52,
+      "date": "Mar 1900 and 3 Mar 1901",
+      "label": "Loulan, found by Ördek going back for a spade",
+      "source": "Hedin 1925",
+      "cite": "hedin-1925",
+      "text": "'Ordek promptly confessed that he had forgotten it at the ruins.' Sent back at midnight, he lost the trail in a storm, 'happened upon a clay tower, near which he discovered the ruins of a number of houses, where beautifully-carved wooden boards were half-buried in the sand', and brought two back with the spade. 'How fortunate that he had forgotten the spade!' Hedin wrote. In 1901 he came back and dug there: nineteen houses, a Buddhist temple, and the Kharosthi and Chinese documents that named the town.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "muziris-rome",
+  "kind": "voyage",
+  "title": "The Muziris–Rome pepper trade, Alexandria to Malabar and back, c. AD 1–200",
+  "short": "Muziris–Rome trade",
+  "who": ["muziris-traders"],
+  "when": "c. AD 1–200",
+  "summary": "Once Rome held Egypt, its merchants sailed for India from the Red Sea every summer, and by Strabo's day as many as 120 ships a year left Myos Hormos alone. The way is drawn as Pliny the Elder sets it out, about AD 77: up the Nile from Alexandria to Coptos in twelve days, twelve days by camel across the desert to Berenice, marching mostly by night, thirty days down the Red Sea to Ocelis, and forty days across the open ocean on the wind called Hippalus to Muziris on the Malabar coast, the Chera port the Tamil poems call Muciri. Pepper came down to it from the hills; the ships brought gold. They sailed home in December or early January and could go and come back in a year. A 2nd-century papyrus records one cargo brought back from Muziris on the Hermapollon. Pliny wrote that India drained the empire of 550 million sesterces a year.",
+  "sources": ["pliny-nh-6-26", "wp-muziris", "wp-indo-roman-trade", "wp-berenice-troglodytica"],
+  "legs": [
+    {
+      "from": "Alexandria",
+      "to": "Coptos",
+      "dates": "summer, each year",
+      "start": "0001~",
+      "end": "0200~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Pliny, Natural History 6.26: 'The distance thence to Coptos, up the Nile, is three hundred and eight miles; the voyage is performed, when the Etesian winds are blowing, in twelve days.'",
+      "note": "Up the Nile by boat, drawn along the river.",
+      "points": [[29.92, 31.2], [30.45, 30.9], [31.23, 30.05], [31.1, 29.1], [30.85, 28.1], [31.18, 27.18], [31.7, 26.56], [32.25, 26.07], [32.72, 26.16], [32.81, 26.0]]
+    },
+    {
+      "from": "Coptos",
+      "to": "Berenice",
+      "dates": "summer, each year",
+      "start": "0001~",
+      "end": "0200~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Pliny, Natural History 6.26: 'From Coptos the journey is made with the aid of camels, stations being arranged at intervals for the supply of fresh water'; Berenice is 'distant from Coptos two hundred and fifty-seven miles'",
+      "note": "The watering stations Pliny lists are not drawn as stops.",
+      "points": [[32.81, 26.0], [33.3, 25.6], [33.9, 25.0], [34.5, 24.5], [35.1, 24.1], [35.47, 23.91]]
+    },
+    {
+      "id": "berenice-ocelis",
+      "from": "Berenice",
+      "to": "Ocelis",
+      "dates": "midsummer, about thirty days",
+      "start": "0001~",
+      "end": "0200~",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pliny, Natural History 6.26: 'Passengers generally set sail at midsummer, before the rising of the Dog-star, or else immediately after, and in about thirty days arrive at Ocelis in Arabia'",
+      "note": "Ocelis lay at the mouth of the Red Sea; the line ends in the strait.",
+      "points": [[35.65, 23.85], [36.4, 22.9], [37.4, 22.0], [38.0, 21.0], [38.8, 19.6], [39.6, 18.4], [40.2, 17.2], [40.6, 16.4], [41.4, 15.2], [42.2, 14.4], [42.6, 13.6], [43.0, 13.0], [43.35, 12.65]]
+    },
+    {
+      "id": "ocelis-muziris",
+      "from": "Ocelis",
+      "to": "Muziris",
+      "dates": "forty days, on the Hippalus",
+      "start": "0001~",
+      "end": "0200~",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pliny, Natural History 6.26: 'To those who are bound for India, Ocelis is the best place for embareation. If the wind, called Hippalus, happens to be blowing, it is possible to arrive in forty days at the nearest mart of India, Muziris by name.'",
+      "note": "Open ocean with no fix on the way: the line is a broad brush to the Malabar coast.",
+      "points": [[43.35, 12.65], [43.8, 12.4], [45.5, 12.3], [48.0, 12.6], [52.0, 13.0], [54.0, 13.3], [56.5, 13.0], [62.0, 11.5], [69.0, 10.8], [74.0, 10.4], [76.0, 10.2]]
+    },
+    {
+      "from": "Muziris",
+      "to": "Berenice",
+      "dates": "December – January",
+      "start": "0001~",
+      "end": "0200~",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pliny, Natural History 6.26: 'Travellers set sail from India on their return to Europe, at the beginning of the Egyptian month Tybis, which is our December, or at all events before the sixth day of the Egyptian month Mechir, the same as our ides of January'; 'upon entering the Red Sea, catch the south-west or south'",
+      "note": "Pliny does not name the Red Sea port of return; the line comes home to Berenice, the port he names for the voyage out.",
+      "points": [[76.0, 10.2], [72.0, 10.9], [64.0, 11.9], [56.0, 12.9], [49.0, 12.9], [45.5, 12.1], [43.8, 12.3], [43.35, 12.65], [43.0, 13.1], [42.5, 13.9], [41.8, 14.9], [41.0, 15.9], [40.0, 17.2], [39.2, 18.5], [38.4, 19.8], [37.6, 21.2], [36.8, 22.4], [35.85, 23.65]]
+    },
+    {
+      "from": "Berenice",
+      "to": "Coptos",
+      "dates": "early in the year",
+      "start": "0001~",
+      "end": "0200~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Berenice Troglodytica (Wikipedia): 'The other terminus of that road is Coptos (now Qift), an Egyptian city on the Nile'; 'The road across the desert from Coptos was 258 Roman miles long, or 11 days' journey.'",
+      "points": [[35.47, 23.91], [35.1, 24.1], [34.5, 24.5], [33.9, 25.0], [33.3, 25.6], [32.81, 26.0]]
+    },
+    {
+      "from": "Coptos",
+      "to": "Alexandria",
+      "dates": "early in the year",
+      "start": "0001~",
+      "end": "0200~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Muziris (Wikipedia), the Muziris papyrus: 'This Greek papyrus of the 2nd century AD documents a contract involving an Alexandrian merchant importer and a financier concerning ship cargoes, especially of pepper and spices, from Muziris.'",
+      "note": "Down the Nile; the papyrus is the evidence that the cargo's end was Alexandria.",
+      "points": [[32.81, 26.0], [32.72, 26.16], [32.25, 26.07], [31.7, 26.56], [31.18, 27.18], [30.85, 28.1], [31.1, 29.1], [31.23, 30.05], [30.45, 30.9], [29.92, 31.2]]
+    },
+    {
+      "from": "Alexandria",
+      "to": "Rome",
+      "dates": "spring and summer",
+      "start": "0001~",
+      "end": "0200~",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Muziris (Wikipedia): 'Many Roman subjects must have spent months in this region awaiting favourable conditions for return sailings to Rome'",
+      "note": "No source read here names the Italian port or the course; the line runs south of Crete and west of Sicily to Ostia, Rome's port.",
+      "points": [[29.88, 31.3], [27.5, 32.3], [24.5, 34.2], [21.0, 35.6], [17.0, 36.4], [13.5, 36.6], [12.0, 37.6], [11.9, 39.2], [12.1, 40.8], [12.22, 41.7]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": 76.2,
+      "lat": 10.22,
+      "date": "1st–2nd century AD",
+      "label": "Muziris, the Chera pepper port",
+      "source": "Muziris (Wikipedia)",
+      "cite": "wp-muziris",
+      "text": "A Tamil poem of the Akananuru tells of 'the beautiful vessels, the masterpieces of the Yavanas', coming up the Periyar 'arriving with gold and departing with pepper'. The shallows kept the big ships out, so their cargoes went up to the town in smaller boats. Pliny called it 'the first emporium of India'.",
+      "confidence": "attested",
+      "doubt": "Where Muziris stood is disputed: long placed round Kodungallur, it has been put at Pattanam since the excavations of 2007, and some historians contest that."
+    },
+    {
+      "kind": "event",
+      "lon": 35.47,
+      "lat": 23.91,
+      "date": "1st century BC – 2nd century AD",
+      "label": "Berenice: pepper in the temple courtyard",
+      "source": "Berenice Troglodytica (Wikipedia)",
+      "cite": "wp-berenice-troglodytica",
+      "text": "From the 1st century BC to the 2nd century AD Berenice was one of the main ports of the trade with India. Excavators found 7.55 kg of black peppercorns from southern India in a pot in a temple courtyard, the largest find of pepper in the classical Mediterranean world, with Indian pottery and sailcloth.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 29.92,
+      "lat": 31.2,
+      "date": "2nd century AD",
+      "label": "Alexandria: the Hermapollon's cargo",
+      "source": "Muziris (Wikipedia)",
+      "cite": "wp-muziris",
+      "text": "A 2nd-century Greek papyrus records a loan between an Alexandrian importer and a financier on a cargo of pepper and spices worth about 9 million sesterces, brought back from Muziris on the Roman merchant ship Hermapollon.",
+      "confidence": "attested"
+    }
+  ]
+}
