@@ -9,7 +9,7 @@
   "sources": ["solutrean-hypothesis", "pre-columbian-contact-solutrean"],
   "legs": [
     {
-      "from": "Solutré and the Bay of Biscay",
+      "from": "the Bay of Biscay (the line begins at the coast; Solutré is marked apart)",
       "to": "the Delmarva coast, Virginia",
       "dates": "c. 21,000–13,000 years ago",
       "mode": "sea",
@@ -17,7 +17,7 @@
       "confidence": "speculative",
       "reach": [0, 1],
       "heads": "end",
-      "points": [[-3.0, 45.6], [-12, 48], [-25, 52], [-40, 54], [-55, 50], [-65, 44], [-72, 39.5], [-75.5, 37.3]],
+      "points": [[-1.2, 45.6], [-12, 48], [-25, 52], [-40, 54], [-55, 50], [-65, 44], [-72, 39.5], [-75.5, 37.3]],
       "source": "Solutrean hypothesis (Wikipedia): \"Europeans traveling along pack ice in the Atlantic Ocean\"; the line between is drawn by hand",
       "note": "The hypothesis names the ice, not a course; the line stands for it.",
       "doubt": "Meltzer: \"[f]ew if any archaeologists—or, for that matter, geneticists, linguists, or physical anthropologists—take seriously the idea of a Solutrean colonization of America\"; genetic evidence points to Asian, not European, origins (Wikipedia)."
