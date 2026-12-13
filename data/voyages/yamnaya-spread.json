@@ -1,0 +1,126 @@
+{
+  "id": "yamnaya-spread",
+  "kind": "migration",
+  "title": "The Yamnaya spread, c. 3400–2600 BC",
+  "short": "Yamnaya spread",
+  "who": ["yamnaya-people"],
+  "when": "c. 3400–2600 BC",
+  "summary": "The Yamnaya, or Pit Grave culture, were herders of the Pontic–Caspian steppe between the Southern Bug, the Dniester and the Ural, dated 3300–2600 BC. By David Anthony's account the Yamnaya horizon spread quickly across the steppe between about 3400 and 3200 BC from the Don–Volga area, and a wave moved up the Danube valley between 3100 and 2600 BC. Genetic studies tie Corded Ware, Bell Beaker, Sintashta and Andronovo peoples to Yamnaya or closely related ancestry, and the Afanasievo culture of the Altai may be a Yamnaya offshoot, though it may equally share an earlier source. Where the culture began, how far its people (rather than its ways) moved, and how much of the Indo-European languages they carried are all argued.",
+  "sources": ["yamnaya-culture"],
+  "legs": [
+    {
+      "from": "the Don–Volga steppe",
+      "to": "the lower Dnieper and Dniester steppe",
+      "dates": "c. 3400–3200 BC",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Yamnaya culture (Wikipedia): Anthony suggests the culture arose in the Don–Volga area about 3400 BC and the early Yamnaya horizon spread quickly across the Pontic–Caspian steppes between about 3400 and 3200 BC",
+      "reach": [0, 0.4],
+      "heads": "end",
+      "doubt": "The origin is debated: the article lists proposals pointing to Khvalynsk and to Sredny Stog, Dolukhanov's view that it grew from several local cultures, and Parpola's from Trypillia. Anthony's Don–Volga is one reading.",
+      "points": [[44.0, 50.5], [40.0, 49.5], [36.0, 49.0], [32.0, 47.8], [29.0, 46.8]]
+    },
+    {
+      "from": "the lower Dniester steppe",
+      "to": "the Danube valley in Hungary",
+      "dates": "c. 3100–2600 BC",
+      "start": "-3099~",
+      "end": "-2599~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Yamnaya culture (Wikipedia), map caption: 3100–2600 BC Yamnaya expansion into the Danube Valley (Anthony 2007, Nordqvist and Heyd 2020, Mallory 1999); major sites include Kétegyháza and Sárrétudvari in Hungary",
+      "reach": [0.4, 0.75],
+      "heads": "end",
+      "doubt": "How far this was people and how far a horizon is argued. The article reports that Western Steppe Herder ancestry is lowest near the Danube in Hungary and highest in northern Europe, which Klejn reads as against a westward migration.",
+      "points": [[29.0, 46.8], [26.0, 45.8], [23.5, 45.5], [21.5, 46.5]]
+    },
+    {
+      "from": "the Don–Volga steppe",
+      "to": "the Altai (Afanasievo)",
+      "dates": "undated in the article",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "speculative",
+      "source": "Yamnaya culture (Wikipedia): the Afanasievo culture of southern Siberia, genetically indistinguishable from Yamnaya, may have come from a Yamnaya migration to the Altai or from an earlier shared source",
+      "reach": [0, 0.6],
+      "heads": "end",
+      "doubt": "The article offers this as one of two readings: a Yamnaya migration east, or both cultures developing from an earlier shared source. It gives no date and no route.",
+      "points": [[44.0, 50.5], [52.0, 51.0], [60.0, 52.0], [70.0, 52.0], [80.0, 51.0], [86.0, 50.5]]
+    },
+    {
+      "from": "the Ukrainian steppe",
+      "to": "the eastern Baltic",
+      "dates": "undated in the article",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "speculative",
+      "source": "Yamnaya culture (Wikipedia): in the Baltic the Neolithic transition coincided with the arrival en masse of individuals with Yamnaya-like ancestry (Jones et al. 2017)",
+      "reach": [0.3, 0.9],
+      "heads": "end",
+      "doubt": "The article ties Corded Ware to Yamnaya through shared ancestry but adds that the Yamnaya paternal haplogroup is absent from Corded Ware males, which makes direct descent unlikely, at least along the paternal line. The way north and the date are not given.",
+      "points": [[36.0, 49.0], [33.5, 52.0], [30.0, 55.0], [26.5, 57.0]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": 44.0,
+      "lat": 50.5,
+      "date": "c. 3400 BC",
+      "label": "The Don–Volga steppe, where the Yamnaya horizon may have begun",
+      "source": "Yamnaya culture (Wikipedia)",
+      "cite": "yamnaya-culture",
+      "confidence": "inferred",
+      "doubt": "Anthony's view; the origin continues to be debated, with Khvalynsk, Sredny Stog and Trypillia each proposed.",
+      "text": "Anthony suggested the culture originated in the Don–Volga area about 3400 BC, after the Khvalynsk culture on the middle Volga and the Repin culture on the Don. It takes its name from its burials, ямная, 'of pits'."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 29.0,
+      "lat": 46.8,
+      "date": "c. 3300–3200 BC",
+      "label": "Across the Pontic–Caspian steppe",
+      "source": "Yamnaya culture (Wikipedia)",
+      "cite": "yamnaya-culture",
+      "confidence": "inferred",
+      "text": "By the map's dating, Yamnaya expanded across the Pontic–Caspian steppe about 3300–3200 BC. The people were nomads or semi-nomads who rode horses to manage large herds and used wheeled carts and wagons for long journeys."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 21.5,
+      "lat": 46.5,
+      "date": "3100–2600 BC",
+      "label": "The Danube valley",
+      "source": "Yamnaya culture (Wikipedia)",
+      "cite": "yamnaya-culture",
+      "confidence": "inferred",
+      "text": "Yamnaya expanded into the Danube valley between 3100 and 2600 BC; its graves are known at Kétegyháza and Sárrétudvari in Hungary, and at Jabuka and Perlez in Serbia."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 86.0,
+      "lat": 50.5,
+      "date": "undated in the article",
+      "label": "The Altai, where the Afanasievo culture arose",
+      "source": "Yamnaya culture (Wikipedia)",
+      "cite": "yamnaya-culture",
+      "confidence": "speculative",
+      "doubt": "A Yamnaya migration east is one of two readings; the other is a shared earlier source for both cultures.",
+      "text": "The Afanasievo culture of southern Siberia has material culture very like Yamnaya's, and its people are genetically indistinguishable from Yamnaya."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 26.5,
+      "lat": 57.0,
+      "date": "undated in the article",
+      "label": "The eastern Baltic, an arrival en masse",
+      "source": "Yamnaya culture (Wikipedia)",
+      "cite": "yamnaya-culture",
+      "confidence": "speculative",
+      "doubt": "The Corded Ware people who carried Yamnaya-like ancestry north are not thought to descend directly from Yamnaya along the paternal line.",
+      "text": "In the Baltic, the passage from hunting and gathering to farming coincided with the arrival en masse of people with Yamnaya-like ancestry, unlike western and southern Europe, where farmers from Anatolia brought the change and steppe ancestry comes only from the late Neolithic."
+    }
+  ]
+}
