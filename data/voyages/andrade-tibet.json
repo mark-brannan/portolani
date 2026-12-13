@@ -1,0 +1,134 @@
+{
+  "id": "andrade-tibet",
+  "title": "António de Andrade from Agra over the Mana Pass to Tsaparang, 1624",
+  "short": "Andrade",
+  "who": [
+    "antonio-de-andrade",
+    "manuel-marques"
+  ],
+  "when": "1624",
+  "summary": "A Portuguese Jesuit, head of the mission at Agra at Jahangir's court, who in 1624 went with Brother Manuel Marques from Agra to Delhi, joined Hindu pilgrims bound for Badrinath, and crossed the Mana Pass into Tibet: the first Europeans known to cross the Himalaya. The king of Guge received them at Tsaparang, and Andrade went back within a month for leave and men. He returned in 1625, built a church and made converts; his accounts of Tibet, printed at Lisbon in 1626, were soon in every major European language. After Ladakh took Guge the mission was over by 1640. Only the 1624 crossing is drawn.",
+  "sources": [
+    "antonio-de-andrade"
+  ],
+  "legs": [
+    {
+      "from": "Agra",
+      "to": "Delhi",
+      "dates": "1624",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          78.01,
+          27.18
+        ],
+        [
+          77.7,
+          27.9
+        ],
+        [
+          77.4,
+          28.3
+        ],
+        [
+          77.21,
+          28.66
+        ]
+      ],
+      "source": "Andrade (Wikipedia): in 1624 he left Agra for Delhi",
+      "start": "1624"
+    },
+    {
+      "from": "Delhi",
+      "to": "Badrinath",
+      "dates": "1624",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          77.21,
+          28.66
+        ],
+        [
+          77.7,
+          29.4
+        ],
+        [
+          78.16,
+          29.95
+        ],
+        [
+          78.78,
+          30.22
+        ],
+        [
+          79.3,
+          30.4
+        ],
+        [
+          79.56,
+          30.56
+        ],
+        [
+          79.49,
+          30.74
+        ]
+      ],
+      "source": "Andrade (Wikipedia): at Delhi he and Manuel Marques joined Hindu pilgrims bound for the temple of Badrinath; the pilgrim road is not told"
+    },
+    {
+      "from": "Badrinath",
+      "to": "Tsaparang",
+      "dates": "1624",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          79.49,
+          30.74
+        ],
+        [
+          79.42,
+          31.07
+        ],
+        [
+          79.6,
+          31.3
+        ],
+        [
+          79.8,
+          31.48
+        ]
+      ],
+      "source": "Andrade (Wikipedia): overcoming great hardship they crossed the Mana Pass into Tibet, and were received by the king of Guge at his capital, Tsaparang"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 79.42,
+      "lat": 31.07,
+      "date": "1624",
+      "label": "Over the Mana Pass, 1624",
+      "text": "With the pilgrims behind them, Andrade and Marques crossed the Mana Pass into Tibet, the first Europeans known to have done so.",
+      "source": "António de Andrade (Wikipedia)",
+      "cite": "antonio-de-andrade",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 79.8,
+      "lat": 31.48,
+      "date": "1624–25",
+      "label": "A church at Tsaparang, 1625",
+      "text": "Kindly received by the king of Guge, Andrade left within a month to get leave, money and men from Goa, and came back in 1625. With the king’s support the Jesuits built a church and made many converts, the first Catholic mission in Tibet; after Ladakh conquered Guge it was persecuted, and by 1640 it was over.",
+      "source": "António de Andrade (Wikipedia)",
+      "cite": "antonio-de-andrade",
+      "confidence": "attested"
+    }
+  ]
+}
