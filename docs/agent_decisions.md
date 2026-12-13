@@ -828,3 +828,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261213t003747z
 - Every leg of bell-beaker-spread and atlantic-bronze-age-tin is speculative, by the card's rule for arrows on genetic or archaeological evidence alone Undo: set confidence to conventional on the legs ([#468](https://github.com/mark-brannan/portolani/pull/468))
+
+### 20261213t003758z
+- #383's Northern Europe box ticked with portolani#468's link at opening Undo: edit the issue body back to unticked ([#468](https://github.com/mark-brannan/portolani/pull/468))
