@@ -1,0 +1,18 @@
+{
+  "id": "david-neel",
+  "title": "Alexandra David-Néel and Aphur Yongden to Lhasa, 1923–1924",
+  "short": "David-Néel",
+  "who": ["alexandra-david-neel", "aphur-yongden"],
+  "when": "1923–1924",
+  "summary": "Tibet was closed to foreigners. A French Buddhist scholar in her fifties, after years in Sikkim and three at Kumbum, set out from Yunnan on foot with her adopted son Aphur Yongden, a young lama she had met in Sikkim, she disguised as a beggar and he as a monk, by the Kha Karpo range, the Salween and the Po country. They reached Lhasa in time for the Monlam festival of 1924 and stayed two months; she was found out, but they had gone before the governor acted. Her book, My Journey to Lhasa (1927), was met with disbelief.",
+  "sources": ["david-neel", "david-neel-journey-to-lhasa"],
+  "legs": [
+    {"dates": "autumn 1923", "mode": "land", "line": "spline", "confidence": "inferred", "points": [[98.75, 28.35], [98.68, 28.45], [98.6, 28.6], [98.35, 28.75], [98, 29], [97.4, 29.3]], "source": "David-Néel, My Journey to Lhasa, ch. 1: they left the Mekong by a gorge at the foot of the Kha Karpo track, crossed the Dokar Pass, and went on through the Kha Karpo forests down to the Salween", "note": "The places are hers; the road between is a broad brush", "from": "the Mekong, below Kha Karpo", "to": "the Salween"},
+    {"dates": "1923 – Jan 1924", "mode": "land", "line": "spline", "confidence": "inferred", "points": [[97.4, 29.3], [96.9, 29.6], [96.2, 29.75], [95.77, 29.86]], "source": "David-Néel, My Journey to Lhasa: by Sung Zong, at the junction of two large rivers in the Po country, to Showa, the humble capital of Pomed, on the day of the Po New Year, in January", "note": "Sung Zong 'has not yet been charted on the maps', she wrote; its mark here is a guess", "from": "the Salween", "to": "Showa, Pomed"},
+    {"dates": "Jan – early 1924", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[95.77, 29.86], [95, 29.95], [94.36, 29.65], [93.25, 29.9], [92.2, 29.8], [91.13, 29.65]], "source": "David-Néel, My Journey to Lhasa: down the Po valley and on by the Kongbu track; Wikipedia: they reached Lhasa in 1924 with the crowds of pilgrims for the Monlam Prayer Festival", "note": "Through Kongbu, the usual road; the book's later chapters were not read for this record", "from": "Showa, Pomed", "to": "Lhasa"},
+    {"dates": "1924 – May 1924", "end": "1924-05", "mode": "land", "line": "spline", "confidence": "conventional", "points": [[91.13, 29.65], [90.7, 29.3], [90.2, 28.95], [89.6, 28.92]], "source": "Wikipedia, Alexandra David-Néel: she and Yongden left Lhasa for Gyantse; in May 1924 David Macdonald put them up for a fortnight", "note": "By the usual road over the Kamba La", "from": "Lhasa", "to": "Gyantse"}
+  ],
+  "events": [
+    {"kind": "event", "lon": 91.13, "lat": 29.65, "date": "1924", "label": "Lhasa: two months, unknown", "source": "Wikipedia, Alexandra David-Néel", "cite": "david-neel", "text": "They saw the city and the great monasteries round it, Drepung, Sera, Ganden and Samye. Her habit of washing at the river every morning gave her away, and she was denounced to Tsarong Shape, the governor, but by the time he acted they had gone.", "doubt": "Jeanne Denys (1972) claimed she never entered Lhasa and that the photograph of her before the Potala is a montage; Jean Marquès-Rivière (1975) went further, saying she never went to Tibet at all."}
+  ]
+}

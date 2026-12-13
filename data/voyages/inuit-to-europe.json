@@ -1,0 +1,146 @@
+{
+  "id": "inuit-to-europe",
+  "title": "Inuit to Europe, 1420–1684",
+  "short": "Inuit to Europe",
+  "kind": "migration",
+  "who": [
+    "inuit-in-europe"
+  ],
+  "when": "1420–1684",
+  "summary": "Debated before 1492, on record after it. In 1420 the Danish geographer Claudius Clavus Swart wrote that he had seen \"pygmies\" from Greenland caught by Norsemen in a small skin boat, which hung with a longer one in Nidaros Cathedral at Trondheim; his description fits the Inuit and their kayak and umiak. In 1477, Ferdinand Columbus wrote, his father saw at Galway two dead bodies washed ashore in their boat, of exotic appearance; some suggest they were Inuit who had drifted off course. After 1492 Inuit are known to have come to Europe under their own power or as captives: from 1682 the people of Orkney saw \"Finn-men\" in skin boats, Inuit from the Davis Strait, and their kayaks are kept at Edinburgh and Aberdeen. Greenland Inuit stories first collected in the 19th century tell of journeys by boat to Akilineq, a rich country across the ocean.",
+  "sources": [
+    "pre-columbian-contact-inuit",
+    "pre-columbian-contact-norse",
+    "finn-men"
+  ],
+  "legs": [
+    {
+      "from": "Greenland",
+      "to": "Galway",
+      "dates": "1477",
+      "start": "1477",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "reach": [
+        0,
+        1
+      ],
+      "heads": "end",
+      "points": [
+        [
+          -50,
+          62
+        ],
+        [
+          -42,
+          59
+        ],
+        [
+          -30,
+          56.5
+        ],
+        [
+          -18,
+          54.5
+        ],
+        [
+          -9.3,
+          53.2
+        ]
+      ],
+      "source": "Pre-Columbian transoceanic contact theories (Wikipedia): \"in 1477 his father saw in Galway, Ireland, two dead bodies which had washed ashore in their boat\"; the line is drawn by hand",
+      "note": "Nobody knows where the boat came from; the line starts on Greenland's west coast by hand",
+      "doubt": "Only a suggestion: the bodies and their boat were of exotic appearance, and have been taken for Inuit who drifted off course."
+    },
+    {
+      "from": "the Davis Strait",
+      "to": "Orkney",
+      "dates": "1682–1684",
+      "start": "1682",
+      "end": "1684",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "reach": [
+        0,
+        1
+      ],
+      "heads": "end",
+      "points": [
+        [
+          -56,
+          66
+        ],
+        [
+          -50,
+          61
+        ],
+        [
+          -40,
+          59.5
+        ],
+        [
+          -25,
+          59.5
+        ],
+        [
+          -10,
+          59.5
+        ],
+        [
+          -2.8,
+          59.15
+        ]
+      ],
+      "source": "Finn-men (Wikipedia): \"these \"Finn-men\" were in fact Inuit from the Davis Strait region\"; \"The first recorded sighting was in Orkney, in 1682\"; the line is drawn by hand",
+      "note": "Drawn by hand",
+      "doubt": "How they came is argued: James Wallace's son thought storms drove them to Scotland, and the likeliest reading is that they had escaped from European ships that took them as curiosities."
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 10.4,
+      "lat": 63.43,
+      "date": "1420",
+      "label": "Trondheim: two skin boats in the cathedral",
+      "source": "Wikipedia, Pre-Columbian transoceanic contact theories",
+      "cite": "pre-columbian-contact-norse",
+      "confidence": "inferred",
+      "text": "Claudius Clavus Swart wrote in 1420 that he had seen \"pygmies\" from Greenland caught by Norsemen in a small skin boat, and that the boat hung in Nidaros Cathedral with another, longer one also taken from them. His description fits the Inuit and their kayak and umiak."
+    },
+    {
+      "kind": "waypoint",
+      "lon": -9.05,
+      "lat": 53.27,
+      "date": "1477",
+      "label": "Galway: two dead in a strange boat",
+      "source": "Wikipedia, Pre-Columbian transoceanic contact theories",
+      "cite": "pre-columbian-contact-inuit",
+      "confidence": "inferred",
+      "text": "Ferdinand Columbus's life of his father says that in 1477 Christopher Columbus saw at Galway two dead bodies washed ashore in their boat, the bodies and the boat of exotic appearance."
+    },
+    {
+      "kind": "waypoint",
+      "lon": -2.77,
+      "lat": 59.15,
+      "date": "1682",
+      "label": "Eday: the first Finn-man",
+      "source": "Wikipedia, Finn-men",
+      "cite": "finn-men",
+      "confidence": "attested",
+      "text": "James Wallace, writing about 1688, tells of a Finn-man in his little boat off the south end of Eday, who fled swiftly when the islanders put out a boat to catch him. In 1684 one seen off Westray was blamed for the fish leaving."
+    },
+    {
+      "kind": "event",
+      "lon": -3.19,
+      "lat": 55.95,
+      "label": "Edinburgh: a Finn-man's kayak",
+      "source": "Wikipedia, Finn-men",
+      "cite": "finn-men",
+      "confidence": "inferred",
+      "text": "A boat captured in Orkney was sent to the Physicians' Hall in Edinburgh. Kayaks of the Finn-men are kept in Edinburgh and Aberdeen."
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "id": "ethiopian-embassies",
+  "title": "Ethiopian embassies to Europe and India, 1402–1514",
+  "short": "Ethiopian embassies",
+  "who": [
+    "mateus",
+    "pietro-rombulo"
+  ],
+  "when": "1402–1514",
+  "summary": "Ethiopia's emperors sent their own envoys north long before Europeans reached their court. Dawit I's embassy was in Venice by 23 June 1402, asking for craftsmen, and five left with the envoy that August. Zara Yaqob sent delegates to the Council of Florence in 1441, and in 1450 a mission under the Sicilian Pietro Rombulo to Pope Nicholas V and to Alfonso V of Aragon, who wrote back on 18 September 1450 that he would send craftsmen and recalled thirteen sent at Yeshaq's request in 1427 who had died on the road. Queen Eleni, as regent, sent Mateus to the Portuguese in India: robbed at Zeila and held in Bijapur, he reached Goa in December 1512 and Lisbon in February 1514, with her letter and a piece of the True Cross. The 1402 road is drawn the way of an itinerary of Dawit's time, run backwards; the 1441 and 1450 missions are marked where they arrived, not drawn.",
+  "sources": [
+    "dawit-i",
+    "zara-yaqob",
+    "mateus-ambassador"
+  ],
+  "legs": [
+    {
+      "from": "the court in Shewa",
+      "to": "Cairo",
+      "dates": "1402",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Dawit I (Wikipedia): the embassy had reached Venice by 23 June 1402; the road out is the one in an itinerary from Venice by Rhodes, Cyprus, Jerusalem, Cairo and Axum to Shewa that Crawford dates to Dawit's reign, run backwards and drawn by the Nile",
+      "doubt": "The article gives only the envoy's arrival in Venice; the road is an itinerary of a European's journey of Dawit's time, not the envoy's own.",
+      "points": [
+        [
+          39.5,
+          9.6
+        ],
+        [
+          38.72,
+          14.13
+        ],
+        [
+          36.4,
+          15.4
+        ],
+        [
+          33.9,
+          18.0
+        ],
+        [
+          32.9,
+          24.1
+        ],
+        [
+          31.24,
+          30.04
+        ]
+      ]
+    },
+    {
+      "from": "Alexandria",
+      "to": "Venice",
+      "dates": "1402",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Dawit I (Wikipedia): in Venice by 23 June 1402; the sea road from Alexandria up the Adriatic is the usual one, not recorded",
+      "points": [
+        [
+          29.9,
+          31.4
+        ],
+        [
+          28.5,
+          33.5
+        ],
+        [
+          26.5,
+          34.5
+        ],
+        [
+          24.0,
+          34.2
+        ],
+        [
+          21.0,
+          35.0
+        ],
+        [
+          19.5,
+          37.5
+        ],
+        [
+          19.0,
+          39.0
+        ],
+        [
+          18.9,
+          40.3
+        ],
+        [
+          18.0,
+          41.5
+        ],
+        [
+          16.0,
+          42.7
+        ],
+        [
+          14.0,
+          44.0
+        ],
+        [
+          12.7,
+          45.0
+        ],
+        [
+          12.4,
+          45.35
+        ]
+      ]
+    },
+    {
+      "from": "the court in Ethiopia",
+      "to": "Zeila",
+      "dates": "1512",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Mateus (ambassador) (Wikipedia): sent by regent queen Eleni to Manuel I and robbed at Zeila; the road to the coast is not given and is drawn straight",
+      "points": [
+        [
+          39.5,
+          9.6
+        ],
+        [
+          41.5,
+          10.4
+        ],
+        [
+          43.47,
+          11.35
+        ]
+      ]
+    },
+    {
+      "from": "Zeila",
+      "to": "Dabul",
+      "dates": "1512",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Mateus (ambassador) (Wikipedia): robbed at Zeila, held in Bijapur, then at Dabul; how he crossed to India is not said, and the line is the open sea road",
+      "doubt": "The article names Zeila, Bijapur and Dabul and nothing of the crossing; Bijapur lies inland, so the road may have run by land from another port.",
+      "points": [
+        [
+          43.5,
+          11.5
+        ],
+        [
+          45.5,
+          12.2
+        ],
+        [
+          48.0,
+          12.8
+        ],
+        [
+          52.0,
+          13.4
+        ],
+        [
+          60.0,
+          15.0
+        ],
+        [
+          68.0,
+          16.8
+        ],
+        [
+          72.9,
+          17.6
+        ]
+      ]
+    },
+    {
+      "from": "Dabul",
+      "to": "Goa",
+      "dates": "December 1512",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Mateus (ambassador) (Wikipedia): from Dabul to Goa, received there in December 1512 by Afonso de Albuquerque",
+      "points": [
+        [
+          72.9,
+          17.6
+        ],
+        [
+          73.1,
+          16.6
+        ],
+        [
+          73.6,
+          15.5
+        ]
+      ]
+    },
+    {
+      "from": "Goa",
+      "to": "Cannanore",
+      "dates": "1513",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Mateus (ambassador) (Wikipedia): Albuquerque sent him to Cannanore, and from there to Portugal",
+      "points": [
+        [
+          73.6,
+          15.4
+        ],
+        [
+          74.0,
+          14.0
+        ],
+        [
+          74.6,
+          12.6
+        ],
+        [
+          75.2,
+          11.9
+        ]
+      ]
+    },
+    {
+      "from": "Cannanore",
+      "to": "Lisbon",
+      "dates": "1513–February 1514",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Mateus (ambassador) (Wikipedia): from Cannanore to Portugal, in Lisbon in February 1514; the track is the usual Cape road home, as da Gama's return is drawn",
+      "points": [
+        [
+          75.2,
+          11.9
+        ],
+        [
+          74.4,
+          12.9
+        ],
+        [
+          73.6,
+          13.8
+        ],
+        [
+          68,
+          11
+        ],
+        [
+          60,
+          7
+        ],
+        [
+          52,
+          3.5
+        ],
+        [
+          46.5,
+          2.0
+        ],
+        [
+          45.7,
+          1.9
+        ],
+        [
+          45,
+          1.1
+        ],
+        [
+          44.1,
+          0.3
+        ],
+        [
+          43.2,
+          -1
+        ],
+        [
+          42,
+          -2.3
+        ],
+        [
+          40.8,
+          -3.2
+        ],
+        [
+          40.35,
+          -3.2
+        ],
+        [
+          40.3,
+          -4.3
+        ],
+        [
+          40.5,
+          -5.2
+        ],
+        [
+          40.5,
+          -7.9
+        ],
+        [
+          40.9,
+          -8.8
+        ],
+        [
+          41.5,
+          -10.2
+        ],
+        [
+          41.8,
+          -11
+        ],
+        [
+          41.7,
+          -13
+        ],
+        [
+          41,
+          -15
+        ],
+        [
+          40.6,
+          -17
+        ],
+        [
+          38.3,
+          -20.5
+        ],
+        [
+          37,
+          -24
+        ],
+        [
+          35.5,
+          -27
+        ],
+        [
+          33.5,
+          -30.5
+        ],
+        [
+          30,
+          -34.2
+        ],
+        [
+          25,
+          -36
+        ],
+        [
+          20,
+          -35.9
+        ],
+        [
+          17.6,
+          -34.5
+        ],
+        [
+          11,
+          -29
+        ],
+        [
+          3,
+          -21
+        ],
+        [
+          -4,
+          -12
+        ],
+        [
+          -10,
+          -3
+        ],
+        [
+          -16,
+          5
+        ],
+        [
+          -21,
+          10
+        ],
+        [
+          -22.5,
+          13.5
+        ],
+        [
+          -23.6,
+          14.65
+        ],
+        [
+          -25.5,
+          14.1
+        ],
+        [
+          -27.5,
+          16.5
+        ],
+        [
+          -28.5,
+          21
+        ],
+        [
+          -30,
+          30
+        ],
+        [
+          -28.5,
+          36
+        ],
+        [
+          -27.2,
+          38.3
+        ],
+        [
+          -18,
+          38.4
+        ],
+        [
+          -9.55,
+          38.62
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": 12.34,
+      "lat": 45.43,
+      "date": "by 23 June 1402",
+      "label": "Venice, Dawit's envoy asks for craftsmen",
+      "source": "Dawit I (Wikipedia)",
+      "cite": "dawit-i",
+      "text": "Dawit's embassy reached Venice by 23 June 1402 asking for craftsmen. Five left with the envoy that August; whether they arrived is not known, though a Venetian silver-gilt chalice may be the one Álvares later saw in Ethiopia.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 11.25,
+      "lat": 43.77,
+      "date": "1441",
+      "label": "Florence, the council that called their king Prester John",
+      "source": "Zara Yaqob (Wikipedia)",
+      "cite": "zara-yaqob",
+      "text": "Zara Yaqob's delegates at the Council of Florence tried to explain that Prester John was nowhere among their emperor's names; the prelates went on calling him so.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 14.25,
+      "lat": 40.85,
+      "date": "18 September 1450",
+      "label": "Alfonso V's answer to Zara Yaqob",
+      "source": "Zara Yaqob (Wikipedia)",
+      "cite": "zara-yaqob",
+      "text": "Pietro Rombulo, a Sicilian in Zara Yaqob's service, went first to Pope Nicholas V and then to Alfonso V of Aragon, who promised craftsmen in a letter of 18 September 1450. The mark stands at Naples; the article names the king, not the place.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "landfall",
+      "lon": 73.83,
+      "lat": 15.5,
+      "date": "December 1512",
+      "label": "Goa, an envoy of \"Prester John\"",
+      "source": "Mateus (ambassador) (Wikipedia)",
+      "cite": "mateus-ambassador",
+      "text": "Albuquerque received Mateus with great honour as the long-sought envoy of Prester John; some of his rivals tried to prove him an impostor or a Muslim spy.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -9.14,
+      "lat": 38.71,
+      "date": "February 1514",
+      "label": "Lisbon, Queen Eleni's letter",
+      "source": "Mateus (ambassador) (Wikipedia)",
+      "cite": "mateus-ambassador",
+      "text": "Mateus reached Lisbon with Queen Eleni's letter to Manuel I and a piece of the True Cross, which the king and his court much admired.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

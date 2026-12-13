@@ -1,83 +1,111 @@
 {
   "id": "nain-singh",
-  "title": "Nain Singh, the Pundit, from Dehradun to Lhasa, 1865–66",
-  "short": "Nain Singh",
-  "who": [
-    "nain-singh-rawat"
-  ],
+  "title": "Nain Singh, the Pundit, from Dehradun to Lhasa and home, 1865–66",
+  "short": "Nain Singh 1865",
+  "who": ["nain-singh-rawat"],
   "when": "1865–1866",
-  "summary": "A schoolmaster of the Johar valley in Kumaon, trained by the Survey of India as one of the Indian explorers the British called Pundits, who went into Tibet, closed to Europeans, in disguise. He measured distance by pacing, a rosary of 100 beads to count each hundred double paces, hid his notes in a prayer wheel, and so fixed the position and height of Lhasa and followed a long stretch of the Tsangpo (Brahmaputra). He walked, by the Survey's figures, 1,580 miles in some 3,160,000 counted paces. Only the way in, by Nepal, is drawn; the way home is not.",
-  "sources": [
-    "nain-singh-rawat",
-    "great-trigonometrical-survey"
-  ],
+  "summary": "A schoolmaster of the Johar valley in Kumaon, trained by the Survey of India at Dehradun as one of the Indian explorers the British called Pundits, sent into Tibet when it was closed to Europeans. He counted his paces on a rosary of 100 beads, a bead to each hundred paces, and kept his notes in a prayer wheel. With his cousin Mani Singh he went by Nepal to Kathmandu; turned back once near Kyirong, he went in again in June 1865 dressed as a Ladakhi, west to the Tadum monastery on the great Lhasa–Gartok road, then east along it with a Ladakhi merchant's caravan by Shigatse and the Yamdrok lake, and reached Lhasa on 10 January 1866. He lived there by teaching accounts, fixed the city's place by the stars and its height by boiling water, and in April went back west with the Ladakhis by the same road, past Lake Manasarovar, and over the Himalaya into Kumaon. His second journey, to the Thok Jalung goldfield in 1867, is not drawn; his third, from Leh in 1874–75, is nain-singh-3.",
+  "sources": ["nain-singh-rawat", "montgomerie-1868", "great-trigonometrical-survey"],
   "legs": [
     {
       "from": "Dehradun",
       "to": "Kathmandu",
-      "dates": "1865",
+      "dates": "Jan – 7 Mar 1865",
+      "start": "1865-01",
+      "end": "1865-03-07",
       "mode": "land",
       "line": "spline",
       "confidence": "inferred",
-      "source": "Nain Singh (Wikipedia): the Survey sent him in by Nepal, as Tibet was shut to Europeans; the stages between are not drawn from the text",
-      "points": [
-        [
-          78.03,
-          30.32
-        ],
-        [
-          79.66,
-          29.6
-        ],
-        [
-          81.1,
-          29.1
-        ],
-        [
-          83.0,
-          28.3
-        ],
-        [
-          85.32,
-          27.7
-        ]
-      ]
+      "source": "Montgomerie 1868: 'the Pundits started from Dehra, reached Moradabad on the 12th January, and Bareilly on the 23rd January, 1865'; 'They crossed the Nepalese frontier at Nepulgunj'; 'reaching the latter place on the 7th March, 1865'",
+      "note": "The road from Nepalgunj to Kathmandu is drawn by hand along the hills.",
+      "points": [[78.03, 30.32], [78.78, 28.84], [79.43, 28.37], [81.62, 28.05], [82.6, 27.95], [83.6, 27.75], [84.5, 27.65], [85.32, 27.7]]
     },
     {
       "from": "Kathmandu",
-      "to": "Lhasa",
-      "dates": "1865–Jan 1866",
+      "to": "Kyirong",
+      "dates": "3 Jun – Jul 1865",
+      "start": "1865-06-03",
+      "end": "1865-07",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Montgomerie 1868: 'Starting on the 3rd June with one servant and Dawa Nangal's man, he reached Shabru on the 20th of June'; 'Starting on the 6th July with one of the uncle's servants, the Pundit managed to make his way into Kirong'",
+      "note": "His first try by this road, in March 1865 with Mani Singh, was turned back near Kyirong; that out-and-back is not drawn.",
+      "points": [[85.32, 27.7], [85.25, 27.95], [85.33, 28.15], [85.3, 28.4]]
+    },
+    {
+      "from": "Kyirong",
+      "to": "Tadum",
+      "dates": "13 Aug – 6 Sep 1865",
+      "start": "1865-08-13",
+      "end": "1865-09-06",
       "mode": "land",
       "line": "spline",
       "confidence": "inferred",
-      "source": "Nain Singh (Wikipedia): north over the Himalaya into Tibet and east to Lhasa; the stage by Kyirong and Shigatse is the usual way, not checked against his report",
-      "doubt": "The Wikipedia summary names only Lhasa and the Tsangpo; the Tibetan stages follow the usual road from Nepal and are not checked against his report.",
-      "points": [
-        [
-          85.32,
-          27.7
-        ],
-        [
-          85.39,
-          28.26
-        ],
-        [
-          86.5,
-          28.9
-        ],
-        [
-          88.88,
-          29.27
-        ],
-        [
-          90.0,
-          29.4
-        ],
-        [
-          91.12,
-          29.65
-        ]
-      ]
+      "source": "Montgomerie 1868: 'Starting on the 13th August from Kirong'; 'On the 30th he reached Talla Labrong, and there first caught sight of the great river that flows towards Lhasa'; 'crossed in safety to the Tadum monastery on the 6th of September'",
+      "note": "Tadum and the ferry are placed by hand on the Tsangpo.",
+      "points": [[85.3, 28.4], [85.25, 28.8], [84.8, 29.2], [84.4, 29.45], [84.1, 29.6]]
+    },
+    {
+      "from": "Tadum",
+      "to": "Shigatse",
+      "dates": "3 – 29 Oct 1865",
+      "start": "1865-10-03",
+      "end": "1865-10-29",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Montgomerie 1868: 'Starting on the next morning with the Ladaki camp, he marched eastwards along the great road'; 'On the 19th October they reached Ralung'; 'On the 22nd October the party reached the town of Janglache'; 'On the 29th October they reached Digarcha, or Shigatze'",
+      "points": [[84.1, 29.6], [85.23, 29.42], [86.4, 29.3], [87.63, 29.15], [88.3, 29.25], [88.88, 29.27]]
+    },
+    {
+      "from": "Shigatse",
+      "to": "Lhasa",
+      "dates": "22 Dec 1865 – 10 Jan 1866",
+      "start": "1865-12-22",
+      "end": "1866-01-10",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Montgomerie 1868: 'The Pundit consequently remained in that town till the 22nd of December'; 'On the 25th December they reached the large town of Gyangze'; 'on the 2nd January reached Demalang, a village at the northern angle of the lake'; 'reached Lhasa on the 10th of January, 1866'",
+      "points": [[88.88, 29.27], [89.6, 28.92], [90.1, 28.9], [90.4, 28.97], [90.65, 29.12], [90.68, 29.32], [90.75, 29.37], [91.12, 29.65]]
+    },
+    {
+      "from": "Lhasa",
+      "to": "Tadum",
+      "dates": "21 Apr – 1 Jun 1866",
+      "start": "1866-04-21",
+      "end": "1866-06-01",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Montgomerie 1868: 'On the 21st April he left Lhasa with the Ladaki party, and marching back by the great road as before, reached Tadum monastery on the 1st of June'",
+      "points": [[91.12, 29.65], [90.75, 29.37], [90.68, 29.32], [90.65, 29.12], [90.4, 28.97], [89.6, 28.92], [88.88, 29.27], [88.3, 29.25], [87.63, 29.15], [86.4, 29.3], [85.23, 29.42], [84.1, 29.6]]
+    },
+    {
+      "from": "Tadum",
+      "to": "Darchan, by Manasarovar",
+      "dates": "Jun – 17 Jun 1866",
+      "start": "1866-06",
+      "end": "1866-06-17",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Montgomerie 1868: 'From Tadum he followed the great road to Mansarowar'; 'Crossing the Mariam-La mountains, the watershed between the Brahmaputra and the Sutlej, he reached Darchan, between the Mansarowar and the Rakas Tal, on the 17th of June'",
+      "points": [[84.1, 29.6], [83.3, 29.95], [82.6, 30.2], [82.0, 30.5], [81.45, 30.75]]
+    },
+    {
+      "from": "Darchan",
+      "to": "Dehradun",
+      "dates": "20 Jun – 27 Oct 1866",
+      "start": "1866-06-20",
+      "end": "1866-10-27",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Montgomerie 1868: 'Leaving Darchan on the 20th June, the Pundit reached Thajung on the 23rd'; 'he finally crossed the Himalayan range on the 26th June, and thence descended into British territory after absence of eighteen months'; 'they both reached the Head-Quarters of the Survey on the 27th of October, 1866'",
+      "note": "The report names no pass: the line goes over by Milam, his home valley, and down through Kumaon to Dehradun.",
+      "points": [[81.45, 30.75], [81.0, 30.55], [80.5, 30.6], [80.15, 30.44], [79.9, 29.9], [79.66, 29.6], [78.9, 30.0], [78.03, 30.32]]
     }
   ],
   "events": [
@@ -85,11 +113,33 @@
       "kind": "event",
       "lon": 91.12,
       "lat": 29.65,
-      "date": "1866",
+      "date": "10 Jan – 21 Apr 1866",
       "label": "Lhasa, its height and place fixed",
-      "source": "Nain Singh (Wikipedia)",
+      "source": "Nain Singh (Wikipedia); Montgomerie 1868",
       "cite": "nain-singh-rawat",
-      "text": "Nain Singh determined the location and altitude of Lhasa, and surveyed a large stretch of the Tsangpo. His reports were first made under the code name Number 9.",
+      "text": "He lodged where he could take the stars unseen, and lived by teaching Nepalese merchants the Hindi method of accounts. He estimated Lhasa's height by boiling water, close to the true figure, and its place by the stars. Two Muslims saw through his disguise and kept his secret; on seeing the Kyirong governor in the street he changed his lodging and seldom went out.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 88.88,
+      "lat": 29.27,
+      "date": "29 Oct – 22 Dec 1865",
+      "label": "Shigatse: an audience with the boy lama",
+      "source": "Montgomerie 1868",
+      "cite": "montgomerie-1868",
+      "text": "Waiting for the caravan's head merchant, he went with the Ladakhis to Tashilhunpo, afraid the lama 'ought to know the secrets of all hearts'; the lama, 'a boy of 11, only asked him three simple questions'.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 81.45,
+      "lat": 30.75,
+      "date": "17 Jun 1866",
+      "label": "Darchan: debts paid, a servant left behind",
+      "source": "Montgomerie 1868",
+      "cite": "montgomerie-1868",
+      "text": "A trader from British territory who knew him paid his debts. His servant, from Zanskar in Ladakh, who had stayed with him the whole way, was ill and stayed behind as a surety until the Pundit sent money back for him.",
       "confidence": "attested"
     }
   ],

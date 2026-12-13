@@ -1,0 +1,124 @@
+{
+  "id": "teixeira-1637-39",
+  "title": "Teixeira up the Amazon to Quito and back, 1637–39",
+  "short": "Teixeira",
+  "who": [
+    "pedro-teixeira"
+  ],
+  "when": "1637–1639",
+  "summary": "Two Franciscans had come down the whole Amazon in a canoe from the Spanish missions. The governor of Maranhão sent Pedro Teixeira up it against the current to Quito, to learn the river, make friends of its peoples and mark where Portugal’s claim ended. He left Cametá on 28 October 1637 with 47 large canoes, 70 soldiers and 1,200 Indigenous rowers and guides, passed the Rio Negro in January, the Napo in July, and reached Quito in September 1638: the first European to go both up and down the river. On the way back he founded Franciscana as the border mark on 16 August 1639, and was at Belém on 12 December.",
+  "sources": [
+    "wp-teixeira"
+  ],
+  "legs": [
+    {
+      "from": "Cametá",
+      "to": "the mouth of the Rio Negro",
+      "dates": "28 Oct 1637 – Jan 1638",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pedro Teixeira (Wikipedia): left Cametá on 28 October 1637; the mouth of the Rio Negro in January 1638",
+      "points": [
+        [-49.5, -2.24],
+        [-50.5, -1.6],
+        [-51.9, -1.4],
+        [-53.5, -1.9],
+        [-55, -2.2],
+        [-56.7, -2.5],
+        [-58.3, -3],
+        [-59.9, -3.13]
+      ]
+    },
+    {
+      "from": "the mouth of the Rio Negro",
+      "to": "the mouth of the Napo",
+      "dates": "Jan – 3 Jul 1638",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pedro Teixeira (Wikipedia): the mouth of the Napo on 3 July 1638",
+      "points": [
+        [-59.9, -3.13],
+        [-62, -3.5],
+        [-64.5, -3.6],
+        [-67, -3.4],
+        [-69.5, -4],
+        [-71.5, -4.1],
+        [-72.6, -3.3]
+      ]
+    },
+    {
+      "from": "the mouth of the Napo",
+      "to": "Quito",
+      "dates": "3 Jul – Sep 1638",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pedro Teixeira (Wikipedia): up to the Quijos river on 15 August, by Baeza to Quito in September 1638",
+      "points": [
+        [-72.6, -3.3],
+        [-73.6, -2.5],
+        [-75.2, -1],
+        [-76.5, -0.5],
+        [-77.8, -0.45],
+        [-77.88, -0.46],
+        [-78.5, -0.22]
+      ]
+    },
+    {
+      "from": "Quito",
+      "to": "Franciscana",
+      "dates": "16 Feb – 16 Aug 1639",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pedro Teixeira (Wikipedia): left Quito on 16 February 1639; founded Franciscana on 16 August, on a river thought to be the Aguarico",
+      "points": [
+        [-78.5, -0.22],
+        [-77.88, -0.46],
+        [-77, -0.3],
+        [-76, -0.2],
+        [-75.3, -0.95]
+      ]
+    },
+    {
+      "from": "Franciscana",
+      "to": "Belém",
+      "dates": "16 Aug – 12 Dec 1639",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pedro Teixeira (Wikipedia): back at Belém on 12 December 1639",
+      "points": [
+        [-75.3, -0.95],
+        [-73.6, -2.5],
+        [-72.6, -3.3],
+        [-71.5, -4.1],
+        [-69.5, -4],
+        [-67, -3.4],
+        [-64.5, -3.6],
+        [-62, -3.5],
+        [-59.9, -3.13],
+        [-56.7, -2.5],
+        [-53.5, -1.9],
+        [-51.9, -1.4],
+        [-50, -1.5],
+        [-48.5, -1.45]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -75.3,
+      "lat": -0.95,
+      "date": "16 Aug 1639",
+      "label": "Franciscana: Portugal’s border mark",
+      "confidence": "inferred",
+      "source": "Pedro Teixeira (Wikipedia)",
+      "cite": "wp-teixeira",
+      "text": "Named for the friars whose canoe journey began it all, the settlement was to mark the limit of Portugal’s Amazon. Little is left of it, and the border was later fixed on the Javary; but Portugal cited it for a century, as far as the Treaty of Madrid."
+    }
+  ]
+}

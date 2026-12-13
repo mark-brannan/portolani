@@ -1,0 +1,1392 @@
+{
+  "id": "vancouver",
+  "title": "Vancouver in the Discovery: the north-west coast and Hawaiʻi, 1791–95",
+  "short": "Vancouver",
+  "who": [
+    "george-vancouver",
+    "kualelo"
+  ],
+  "when": "1791–1795",
+  "summary": "HMS Discovery and the tender Chatham sailed from Falmouth to settle what Spain had seized at Nootka Sound and to chart the north-west coast of America. With them went Kualelo (Towereroo), a Hawaiian taken to England in 1788, going home. By the Cape, the south coast of Australia, Dusky Sound and Tahiti they reached Hawaiʻi, where he was put ashore. Three summers charted the coast from about 39° N to Cook Inlet, much of it in the ships' boats, whose courses are not drawn; three winters were spent in Hawaiʻi, where Kamehameha declared his accession to Britain in 1794. Home by Valparaíso, Cape Horn and St Helena, to the Thames in October 1795.",
+  "sources": [
+    "vancouver-expedition",
+    "george-vancouver",
+    "towereroo"
+  ],
+  "legs": [
+    {
+      "from": "Falmouth",
+      "to": "Santa Cruz de Tenerife",
+      "dates": "1 – 28 Apr 1791",
+      "start": "1791-04-01",
+      "end": "1791-04-28",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -4.92,
+          50.1
+        ],
+        [
+          -8,
+          46
+        ],
+        [
+          -12,
+          38
+        ],
+        [
+          -16.22,
+          28.35
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Santa Cruz de Tenerife",
+      "to": "Cape Town",
+      "dates": "7 May – 8 Jun 1791",
+      "start": "1791-05-07",
+      "end": "1791-06-08",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -16.22,
+          28.35
+        ],
+        [
+          -20,
+          15
+        ],
+        [
+          -22,
+          0
+        ],
+        [
+          -15,
+          -15
+        ],
+        [
+          0,
+          -28
+        ],
+        [
+          12,
+          -33
+        ],
+        [
+          18.38,
+          -33.8
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Cape Town",
+      "to": "King George Sound",
+      "dates": "17 Aug – 29 Sep 1791",
+      "start": "1791-08-17",
+      "end": "1791-09-29",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          18.38,
+          -33.8
+        ],
+        [
+          18.27,
+          -34.31
+        ],
+        [
+          30,
+          -38
+        ],
+        [
+          60,
+          -39.5
+        ],
+        [
+          90,
+          -38
+        ],
+        [
+          110,
+          -36
+        ],
+        [
+          118.01,
+          -35.1
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "King George Sound",
+      "to": "Dusky Sound",
+      "dates": "Oct – 2 Nov 1791",
+      "end": "1791-11-02",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          118.01,
+          -35.1
+        ],
+        [
+          121,
+          -34.6
+        ],
+        [
+          125,
+          -35.5
+        ],
+        [
+          135,
+          -40.5
+        ],
+        [
+          146,
+          -44.5
+        ],
+        [
+          156,
+          -46
+        ],
+        [
+          166.47,
+          -45.7
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Dusky Sound",
+      "to": "Matavai Bay, Tahiti",
+      "dates": "21 Nov – 30 Dec 1791",
+      "start": "1791-11-21",
+      "end": "1791-12-30",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          166.47,
+          -45.7
+        ],
+        [
+          166.6,
+          -48.3
+        ],
+        [
+          175,
+          -46.5
+        ],
+        [
+          -165,
+          -38
+        ],
+        [
+          -150,
+          -30
+        ],
+        [
+          -144.33,
+          -27.75
+        ],
+        [
+          -147,
+          -22
+        ],
+        [
+          -149.37,
+          -17.86
+        ],
+        [
+          -149.43,
+          -17.44
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand",
+      "note": "By the Snares and Rapa Iti; the Chatham sailed apart and found the Chatham Islands"
+    },
+    {
+      "from": "Matavai Bay, Tahiti",
+      "to": "Kawaihae, Hawaiʻi",
+      "dates": "Jan – Mar 1792",
+      "end": "1792-03",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -149.43,
+          -17.44
+        ],
+        [
+          -152,
+          -5
+        ],
+        [
+          -155,
+          10
+        ],
+        [
+          -156.1,
+          19.59
+        ],
+        [
+          -156,
+          20.1
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Kawaihae, Hawaiʻi",
+      "to": "the coast at 39° N",
+      "dates": "Mar – 16 Apr 1792",
+      "end": "1792-04-16",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -156,
+          20.1
+        ],
+        [
+          -158.2,
+          21.3
+        ],
+        [
+          -157.99,
+          21.24
+        ],
+        [
+          -157.61,
+          21.21
+        ],
+        [
+          -150,
+          28
+        ],
+        [
+          -135,
+          36
+        ],
+        [
+          -124.2,
+          39
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand",
+      "note": "By Oʻahu"
+    },
+    {
+      "from": "the coast at 39° N",
+      "to": "Possession Point",
+      "dates": "16 Apr – 4 Jun 1792",
+      "start": "1792-04-16",
+      "end": "1792-06-04",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -124.2,
+          39
+        ],
+        [
+          -124.7,
+          42
+        ],
+        [
+          -124.4,
+          46
+        ],
+        [
+          -124.9,
+          48.4
+        ],
+        [
+          -124,
+          48.3
+        ],
+        [
+          -123,
+          48.25
+        ],
+        [
+          -122.68,
+          48.08
+        ],
+        [
+          -122.69,
+          48.09
+        ],
+        [
+          -122.82,
+          48.2
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Possession Point",
+      "to": "the Strait of Georgia",
+      "dates": "Jun – Jul 1792",
+      "start": "1792-06",
+      "end": "1792-07",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -122.82,
+          48.2
+        ],
+        [
+          -122.82,
+          48.36
+        ],
+        [
+          -123.07,
+          48.7
+        ],
+        [
+          -123.3,
+          49
+        ],
+        [
+          -124,
+          49.4
+        ],
+        [
+          -124.64,
+          49.6
+        ],
+        [
+          -124.9,
+          49.95
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand",
+      "note": "The ships went on round Vancouver Island by Johnstone Strait, too narrow for the coast the map is checked against, so the line breaks there; the boat surveys are not drawn"
+    },
+    {
+      "from": "Queen Charlotte Strait",
+      "to": "Nootka Sound",
+      "dates": "Aug – 28 Aug 1792",
+      "end": "1792-08-28",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -127.48,
+          50.91
+        ],
+        [
+          -128.27,
+          50.9
+        ],
+        [
+          -128.5,
+          50.5
+        ],
+        [
+          -127.5,
+          49.9
+        ],
+        [
+          -126.66,
+          49.54
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Nootka Sound",
+      "to": "San Francisco",
+      "dates": "autumn – 14 Nov 1792",
+      "end": "1792-11-14",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -126.66,
+          49.54
+        ],
+        [
+          -125.2,
+          47.5
+        ],
+        [
+          -124.3,
+          46.2
+        ],
+        [
+          -124.54,
+          43.04
+        ],
+        [
+          -124.63,
+          42.84
+        ],
+        [
+          -124.46,
+          40.65
+        ],
+        [
+          -123.5,
+          38.5
+        ],
+        [
+          -122.66,
+          37.81
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand",
+      "note": "By the mouth of the Columbia, where only the Chatham crossed the bar"
+    },
+    {
+      "from": "San Francisco",
+      "to": "Hawaiʻi",
+      "dates": "Nov 1792 – early 1793",
+      "start": "1792-11",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -122.66,
+          37.81
+        ],
+        [
+          -122.3,
+          37
+        ],
+        [
+          -122.04,
+          36.87
+        ],
+        [
+          -121.93,
+          36.7
+        ],
+        [
+          -130,
+          30
+        ],
+        [
+          -145,
+          23
+        ],
+        [
+          -155.17,
+          20.1
+        ],
+        [
+          -156.04,
+          19.96
+        ],
+        [
+          -156.05,
+          19.58
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand",
+      "note": "By Monterey"
+    },
+    {
+      "from": "Hawaiʻi",
+      "to": "Fitz Hugh Sound",
+      "dates": "spring – 26 May 1793",
+      "end": "1793-05-26",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -156.05,
+          19.58
+        ],
+        [
+          -156.12,
+          19.75
+        ],
+        [
+          -156,
+          20.26
+        ],
+        [
+          -150,
+          30
+        ],
+        [
+          -138,
+          45
+        ],
+        [
+          -130.5,
+          50.8
+        ],
+        [
+          -128.21,
+          51.67
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Fitz Hugh Sound",
+      "to": "Port Protection",
+      "dates": "May – Sep 1793",
+      "start": "1793-05-26",
+      "end": "1793-09",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -128.21,
+          51.67
+        ],
+        [
+          -129.8,
+          52.7
+        ],
+        [
+          -131,
+          54
+        ],
+        [
+          -132.8,
+          54.6
+        ],
+        [
+          -133.6,
+          55.2
+        ],
+        [
+          -134,
+          55.9
+        ],
+        [
+          -133.75,
+          56.3
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand",
+      "note": "The ships went up the inside channels; the line runs outside them, and the boat surveys are not drawn"
+    },
+    {
+      "from": "Port Protection",
+      "to": "Hawaiʻi",
+      "dates": "22 Sep 1793 – early 1794",
+      "start": "1793-09-22",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -133.75,
+          56.3
+        ],
+        [
+          -134.6,
+          55
+        ],
+        [
+          -131,
+          51
+        ],
+        [
+          -127.93,
+          50.08
+        ],
+        [
+          -127.2,
+          49.82
+        ],
+        [
+          -127.26,
+          49.9
+        ],
+        [
+          -127.28,
+          49.94
+        ],
+        [
+          -127.36,
+          49.93
+        ],
+        [
+          -127.44,
+          49.87
+        ],
+        [
+          -127.3,
+          49.91
+        ],
+        [
+          -127.5,
+          49.83
+        ],
+        [
+          -127.36,
+          49.84
+        ],
+        [
+          -127.4,
+          49.82
+        ],
+        [
+          -127.46,
+          49.75
+        ],
+        [
+          -127.27,
+          49.86
+        ],
+        [
+          -127.33,
+          49.89
+        ],
+        [
+          -127.57,
+          49.77
+        ],
+        [
+          -127.35,
+          49.81
+        ],
+        [
+          -127.32,
+          49.85
+        ],
+        [
+          -127.48,
+          49.79
+        ],
+        [
+          -127.39,
+          49.78
+        ],
+        [
+          -127.43,
+          49.73
+        ],
+        [
+          -127.3,
+          49.8
+        ],
+        [
+          -127.39,
+          49.85
+        ],
+        [
+          -127.54,
+          49.73
+        ],
+        [
+          -127.37,
+          49.74
+        ],
+        [
+          -126.8,
+          49.5
+        ],
+        [
+          -124.6,
+          44
+        ],
+        [
+          -124.57,
+          43.08
+        ],
+        [
+          -124.42,
+          40.68
+        ],
+        [
+          -124.43,
+          40.25
+        ],
+        [
+          -123.6,
+          38
+        ],
+        [
+          -122.9,
+          36.5
+        ],
+        [
+          -127,
+          32
+        ],
+        [
+          -135,
+          28
+        ],
+        [
+          -150,
+          19
+        ],
+        [
+          -155.5,
+          18.6
+        ],
+        [
+          -156,
+          19.46
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand",
+      "note": "By Nootka and Alta California"
+    },
+    {
+      "from": "Hawaiʻi",
+      "to": "Cook Inlet",
+      "dates": "15 Mar – Apr 1794",
+      "start": "1794-03-15",
+      "end": "1794-04",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -156.05,
+          19.58
+        ],
+        [
+          -156.11,
+          19.62
+        ],
+        [
+          -155.92,
+          20.69
+        ],
+        [
+          -156,
+          30
+        ],
+        [
+          -154,
+          45
+        ],
+        [
+          -152.5,
+          57
+        ],
+        [
+          -152.16,
+          57.57
+        ],
+        [
+          -151.83,
+          58.32
+        ],
+        [
+          -152.01,
+          59.38
+        ],
+        [
+          -151.5,
+          60.5
+        ],
+        [
+          -151.43,
+          60.8
+        ],
+        [
+          -150.3,
+          61.15
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Cook Inlet",
+      "to": "Port Althorp",
+      "dates": "May – 9 Jul 1794",
+      "start": "1794-05",
+      "end": "1794-07-09",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -150.3,
+          61.15
+        ],
+        [
+          -150.69,
+          61.08
+        ],
+        [
+          -151.4,
+          60.79
+        ],
+        [
+          -151.93,
+          59.78
+        ],
+        [
+          -151.7,
+          59.61
+        ],
+        [
+          -152.11,
+          59.36
+        ],
+        [
+          -151.36,
+          59.14
+        ],
+        [
+          -150,
+          59.3
+        ],
+        [
+          -147.95,
+          59.95
+        ],
+        [
+          -147.87,
+          60.16
+        ],
+        [
+          -146.8,
+          60.5
+        ],
+        [
+          -146.5,
+          59.8
+        ],
+        [
+          -142,
+          59.7
+        ],
+        [
+          -138.5,
+          58.5
+        ],
+        [
+          -136.42,
+          58.24
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand",
+      "note": "By Prince William Sound"
+    },
+    {
+      "from": "Port Althorp",
+      "to": "Port Conclusion",
+      "dates": "Jul – 2 Aug 1794",
+      "end": "1794-08-02",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -136.42,
+          58.24
+        ],
+        [
+          -136.65,
+          58.09
+        ],
+        [
+          -136.6,
+          57.6
+        ],
+        [
+          -135.8,
+          56.8
+        ],
+        [
+          -135.1,
+          56.15
+        ],
+        [
+          -134.52,
+          56.25
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Port Conclusion",
+      "to": "Monterey",
+      "dates": "Aug – 6 Nov 1794",
+      "end": "1794-11-06",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -134.52,
+          56.25
+        ],
+        [
+          -134.2,
+          55
+        ],
+        [
+          -131,
+          51.5
+        ],
+        [
+          -127.71,
+          50.06
+        ],
+        [
+          -127.27,
+          49.84
+        ],
+        [
+          -127.25,
+          49.79
+        ],
+        [
+          -127.13,
+          49.78
+        ],
+        [
+          -127.18,
+          49.79
+        ],
+        [
+          -127.27,
+          49.74
+        ],
+        [
+          -127.21,
+          49.74
+        ],
+        [
+          -127.24,
+          49.7
+        ],
+        [
+          -127.17,
+          49.72
+        ],
+        [
+          -127.25,
+          49.63
+        ],
+        [
+          -126.66,
+          49.54
+        ],
+        [
+          -125,
+          45
+        ],
+        [
+          -124.44,
+          40.55
+        ],
+        [
+          -123.79,
+          39.03
+        ],
+        [
+          -122.41,
+          37.02
+        ],
+        [
+          -121.93,
+          36.7
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand",
+      "note": "By Nootka"
+    },
+    {
+      "from": "Monterey",
+      "to": "Valparaíso",
+      "dates": "2 Dec 1794 – 25 Mar 1795",
+      "start": "1794-12-02",
+      "end": "1795-03-25",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -121.93,
+          36.7
+        ],
+        [
+          -122.03,
+          36.54
+        ],
+        [
+          -118,
+          30
+        ],
+        [
+          -112.18,
+          25.51
+        ],
+        [
+          -112.27,
+          25.32
+        ],
+        [
+          -112.39,
+          25.24
+        ],
+        [
+          -112.28,
+          25.23
+        ],
+        [
+          -112.34,
+          25.2
+        ],
+        [
+          -112.29,
+          25.18
+        ],
+        [
+          -112.34,
+          25.14
+        ],
+        [
+          -112.28,
+          25.1
+        ],
+        [
+          -112.32,
+          24.68
+        ],
+        [
+          -111.69,
+          24.29
+        ],
+        [
+          -111.35,
+          24.14
+        ],
+        [
+          -111.05,
+          23.98
+        ],
+        [
+          -110.91,
+          23.87
+        ],
+        [
+          -110.73,
+          23.67
+        ],
+        [
+          -110.54,
+          23.58
+        ],
+        [
+          -110.16,
+          22.91
+        ],
+        [
+          -109.77,
+          22.81
+        ],
+        [
+          -109.57,
+          22.99
+        ],
+        [
+          -109.36,
+          23.25
+        ],
+        [
+          -109.36,
+          23.56
+        ],
+        [
+          -109.79,
+          24.04
+        ],
+        [
+          -106.8,
+          21.4
+        ],
+        [
+          -105.5,
+          18.5
+        ],
+        [
+          -98,
+          13
+        ],
+        [
+          -87.05,
+          5.4
+        ],
+        [
+          -90.5,
+          -0.2
+        ],
+        [
+          -90,
+          -10
+        ],
+        [
+          -81,
+          -28
+        ],
+        [
+          -78.73,
+          -33.6
+        ],
+        [
+          -71.69,
+          -32.95
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand",
+      "note": "By the Tres Marías, Cocos Island, the Galápagos and Juan Fernández"
+    },
+    {
+      "from": "Valparaíso",
+      "to": "St Helena",
+      "dates": "5 May – 2 Jul 1795",
+      "start": "1795-05-05",
+      "end": "1795-07-02",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -71.69,
+          -32.95
+        ],
+        [
+          -77.5,
+          -45
+        ],
+        [
+          -77.5,
+          -53
+        ],
+        [
+          -70,
+          -57.5
+        ],
+        [
+          -64,
+          -56.5
+        ],
+        [
+          -55,
+          -50
+        ],
+        [
+          -40,
+          -35
+        ],
+        [
+          -20,
+          -22
+        ],
+        [
+          -5.66,
+          -15.84
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand",
+      "note": "Round Cape Horn, looking for the Isla Grande, which does not exist"
+    },
+    {
+      "from": "St Helena",
+      "to": "Long Reach, the Thames",
+      "dates": "Jul – 20 Oct 1795",
+      "end": "1795-10-20",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -5.66,
+          -15.84
+        ],
+        [
+          -20,
+          5
+        ],
+        [
+          -25.5,
+          16
+        ],
+        [
+          -22,
+          35
+        ],
+        [
+          -12,
+          50
+        ],
+        [
+          -9.95,
+          52.55
+        ],
+        [
+          -11,
+          51
+        ],
+        [
+          -6,
+          49.6
+        ],
+        [
+          -1,
+          50.3
+        ],
+        [
+          1.5,
+          51.2
+        ],
+        [
+          0.77,
+          51.45
+        ]
+      ],
+      "source": "Wikipedia, Vancouver Expedition: the landfalls and dates; the line between them is drawn by hand",
+      "note": "By the Cape Verde Islands and the Shannon, where Vancouver went ashore"
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": 117.93,
+      "lat": -35.05,
+      "date": "29 Sep 1791",
+      "label": "King George Sound",
+      "source": "Wikipedia, Vancouver Expedition",
+      "cite": "vancouver-expedition",
+      "text": "Vancouver named the sound for George III. Kualelo went ashore botanising with Menzies, as he had at Tenerife: probably the first Hawaiian in South Africa, Australia and New Zealand.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 166.6,
+      "lat": -48.03,
+      "date": "23 Nov 1791",
+      "label": "The Snares",
+      "source": "Wikipedia, Vancouver Expedition",
+      "cite": "vancouver-expedition",
+      "text": "Both ships found the sub-Antarctic islets, which Vancouver named as a danger to shipping.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -176.5,
+      "lat": -43.9,
+      "date": "29 Nov 1791",
+      "label": "The Chatham Islands",
+      "source": "Wikipedia, Vancouver Expedition",
+      "cite": "vancouver-expedition",
+      "text": "Sailing apart from the Discovery, the Chatham found the islands named after her. The line drawn is the Discovery's.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -149.48,
+      "lat": -17.5,
+      "date": "30 Dec 1791",
+      "label": "Tahiti: Kualelo would stay",
+      "source": "Wikipedia, Towereroo",
+      "cite": "towereroo",
+      "text": "Kualelo wanted to stay in Tahiti and marry. The Admiralty had ordered him taken home, and the chief Pōmare, who sheltered him for some days, gave him back after much investigation and some coercion.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -155.83,
+      "lat": 20.04,
+      "date": "Mar 1792",
+      "label": "Kawaihae: Kualelo home",
+      "source": "Wikipedia, Towereroo",
+      "cite": "towereroo",
+      "text": "Molokaʻi, his island, was in famine, so Kualelo was put ashore at Kawaihae with the high chief Kaʻiana, who took his presents. He served Kamehameha, gained land and some 200 dependants, and was, Puget said, \"of infinite use in the management of the Natives\". Little is known of his end.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -122.38,
+      "lat": 47.9,
+      "date": "4 Jun 1792",
+      "label": "Possession Point: New Georgia",
+      "source": "Wikipedia, Vancouver Expedition",
+      "cite": "vancouver-expedition",
+      "text": "On the King's Birthday Vancouver took possession of the coast and hinterland about the Strait of Juan de Fuca and Puget Sound, as New Georgia.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -123.3,
+      "lat": 49.25,
+      "date": "21 Jun 1792",
+      "label": "Galiano and Valdés",
+      "source": "Wikipedia, Vancouver Expedition",
+      "cite": "vancouver-expedition",
+      "text": "Near the site of the city of Vancouver, Vancouver met the Spanish ships of Galiano and Valdés, mapping the Strait of Georgia. They shared the survey and their charts.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -126.62,
+      "lat": 49.6,
+      "date": "28 Aug 1792",
+      "label": "Nootka Sound: Bodega y Quadra",
+      "source": "Wikipedia, Vancouver Expedition",
+      "cite": "vancouver-expedition",
+      "text": "Vancouver and the Spanish commander Bodega y Quadra were friends, but could not reconcile their orders under the Nootka Convention.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -155.93,
+      "lat": 19.48,
+      "date": "25 Feb 1794",
+      "label": "Hawaiʻi: Kamehameha's proclamation",
+      "source": "Wikipedia, Vancouver Expedition",
+      "cite": "vancouver-expedition",
+      "text": "Kamehameha proclaimed his accession, the Hawaiians \"Tanata no Britanee\"; historians argue the Hawaiians took it for a protectorate. Vancouver's men built him an armed boat, the Britannia. The article gives no place; the mark stands at Kealakekua Bay.",
+      "confidence": "conventional"
+    },
+    {
+      "kind": "event",
+      "lon": -155.6,
+      "lat": 19.48,
+      "date": "16 Feb 1794",
+      "label": "Mauna Loa: the first recorded ascent",
+      "source": "Wikipedia, Vancouver Expedition",
+      "cite": "vancouver-expedition",
+      "text": "Joseph Baker, Menzies, the midshipman George McKenzie and a man whose name was not recorded climbed Mauna Loa and measured its height by barometer.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": 0.25,
+      "lat": 51.47,
+      "date": "20 Oct 1795",
+      "label": "Long Reach: home",
+      "source": "Wikipedia, Vancouver Expedition",
+      "cite": "vancouver-expedition",
+      "text": "Of up to 153 men, all but six came home. Vancouver did not live to finish his account; he died in 1798.",
+      "confidence": "attested"
+    }
+  ]
+}

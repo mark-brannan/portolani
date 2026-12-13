@@ -1,0 +1,340 @@
+{
+  "id": "hudson-1610-11",
+  "title": "Henry Hudson's last voyage, into Hudson Bay, 1610–11",
+  "short": "Hudson 1610–11",
+  "who": [
+    "henry-hudson",
+    "john-hudson"
+  ],
+  "when": "1610–1611",
+  "summary": "On his fourth voyage for a passage to Asia, this time for English backers in the Discovery, Henry Hudson took the strait north of Labrador into the great bay beyond, the first European to see either, and spent the autumn of 1610 mapping its eastern shores. In November the ice shut the ship in James Bay and the crew wintered ashore. In the spring Hudson meant to go on west; most of the crew wanted home, and in June 1611 they mutinied and put Hudson, his teenage son John and six or seven men, sick or loyal to him, into an open boat. The boat rowed after the ship until the mutineers spread more sail. What became of the castaways is unknown. The mutineers' own accounts are the only record, and eight of the thirteen reached home.",
+  "sources": [
+    "henry-hudson"
+  ],
+  "legs": [
+    {
+      "from": "London",
+      "to": "Iceland",
+      "dates": "spring – 11 May 1610",
+      "start": "1610",
+      "end": "1610-05-11",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          1.2,
+          51.5
+        ],
+        [
+          2.4,
+          53.0
+        ],
+        [
+          1.0,
+          56.5
+        ],
+        [
+          0.2,
+          59.5
+        ],
+        [
+          -0.6,
+          61.2
+        ],
+        [
+          -4.0,
+          62.4
+        ],
+        [
+          -9.0,
+          63.2
+        ],
+        [
+          -14.0,
+          63.7
+        ]
+      ],
+      "source": "Henry Hudson (Wikipedia): \"He reached Iceland on 11 May\"",
+      "note": "where and when he sailed from is not in the source; the leg starts in the Thames and goes round Shetland to the south-east coast of Iceland, drawn by hand"
+    },
+    {
+      "from": "Iceland",
+      "to": "South of Greenland",
+      "dates": "11 May – 4 Jun 1610",
+      "start": "1610-05-11",
+      "end": "1610-06-04",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -14.0,
+          63.7
+        ],
+        [
+          -18.0,
+          63.1
+        ],
+        [
+          -23.0,
+          63.0
+        ],
+        [
+          -30.0,
+          62.0
+        ],
+        [
+          -38.0,
+          60.5
+        ],
+        [
+          -42.5,
+          59.4
+        ],
+        [
+          -44.5,
+          59.3
+        ]
+      ],
+      "source": "Henry Hudson (Wikipedia): \"the south of Greenland on 4 June, and then rounded the southern tip of Greenland\""
+    },
+    {
+      "from": "South of Greenland",
+      "to": "Hudson Strait",
+      "dates": "4 – 25 Jun 1610",
+      "start": "1610-06-04",
+      "end": "1610-06-25",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -44.5,
+          59.3
+        ],
+        [
+          -48.0,
+          59.6
+        ],
+        [
+          -55.0,
+          60.5
+        ],
+        [
+          -61.0,
+          61.0
+        ],
+        [
+          -64.4,
+          61.1
+        ]
+      ],
+      "source": "Henry Hudson (Wikipedia): \"On 25 June, the explorers reached what is now the Hudson Strait at the northern tip of Labrador\""
+    },
+    {
+      "from": "Hudson Strait",
+      "to": "Hudson Bay",
+      "dates": "25 Jun – 2 Aug 1610",
+      "start": "1610-06-25",
+      "end": "1610-08-02",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -64.4,
+          61.1
+        ],
+        [
+          -66.5,
+          61.3
+        ],
+        [
+          -70.0,
+          61.8
+        ],
+        [
+          -72.8,
+          62.6
+        ],
+        [
+          -75.0,
+          62.95
+        ],
+        [
+          -78.0,
+          62.85
+        ],
+        [
+          -79.5,
+          62.5
+        ]
+      ],
+      "source": "Henry Hudson (Wikipedia): \"Following the southern coast of the strait on 2 August, the ship entered Hudson Bay\"",
+      "note": "along the southern side of the strait; drawn by hand"
+    },
+    {
+      "from": "Hudson Bay",
+      "to": "James Bay",
+      "dates": "Aug – Nov 1610",
+      "start": "1610-08-02",
+      "end": "1610-11",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -79.5,
+          62.5
+        ],
+        [
+          -80.6,
+          62.2
+        ],
+        [
+          -80.6,
+          61.2
+        ],
+        [
+          -79.6,
+          60.5
+        ],
+        [
+          -78.8,
+          58.5
+        ],
+        [
+          -78.0,
+          57.0
+        ],
+        [
+          -79.5,
+          55.5
+        ],
+        [
+          -80.3,
+          54.0
+        ],
+        [
+          -80.2,
+          52.8
+        ],
+        [
+          -79.7,
+          52.0
+        ]
+      ],
+      "source": "Henry Hudson (Wikipedia): \"Hudson spent the following months mapping and exploring its eastern shores, but he and his crew did not find a passage to Asia. In November, ice trapped the ship in James Bay , and the crew moved ashore for the winter\"",
+      "note": "down the eastern shore of the bay into James Bay; where they wintered is not in the source, so the leg ends in the south of the bay"
+    },
+    {
+      "from": "James Bay",
+      "to": "Ireland",
+      "dates": "Jun – autumn 1611",
+      "start": "1611-06",
+      "end": "1611",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -79.7,
+          52.0
+        ],
+        [
+          -80.2,
+          52.8
+        ],
+        [
+          -80.3,
+          54.0
+        ],
+        [
+          -79.5,
+          55.5
+        ],
+        [
+          -78.0,
+          57.0
+        ],
+        [
+          -78.8,
+          58.5
+        ],
+        [
+          -79.6,
+          60.5
+        ],
+        [
+          -80.6,
+          61.2
+        ],
+        [
+          -80.6,
+          62.2
+        ],
+        [
+          -79.5,
+          62.5
+        ],
+        [
+          -78.0,
+          62.85
+        ],
+        [
+          -75.0,
+          62.95
+        ],
+        [
+          -72.8,
+          62.6
+        ],
+        [
+          -70.0,
+          61.8
+        ],
+        [
+          -66.5,
+          61.3
+        ],
+        [
+          -64.4,
+          61.1
+        ],
+        [
+          -58.0,
+          59.5
+        ],
+        [
+          -45.0,
+          57.0
+        ],
+        [
+          -25.0,
+          54.0
+        ],
+        [
+          -11.0,
+          52.0
+        ]
+      ],
+      "source": "Henry Hudson (Wikipedia): \"Juet, who had been the navigator on the return journey, was said to have died of starvation a few days before the company reached Ireland\"; \"Only eight of the thirteen mutinous crewmen survived the return voyage to Europe\"",
+      "note": "the Discovery under the mutineers, without Hudson; the course home is not in the source and is drawn by hand back through the strait"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -80.0,
+      "lat": 53.3,
+      "date": "Jun 1611",
+      "label": "Hudson set adrift",
+      "confidence": "inferred",
+      "text": "When the ice cleared, Hudson meant to explore the bay further; most of the crew wanted to go home, and in June they mutinied. Hudson, his teenage son John and six or seven men, sick or loyal to him (the accounts differ), were put into the ship's shallop with clothes, powder and shot, a few pikes, an iron pot and some food. They rowed after the Discovery until the mutineers spread more sail and left them. Nobody saw them again; searches in 1612 and 1668–70 found nothing.",
+      "source": "Henry Hudson (Wikipedia)",
+      "cite": "henry-hudson",
+      "doubt": "The only account is Abacuk Pricket's, a mutineer who faced trial for piracy and laid the blame on Greene and Juet, both dead by then; historians have questioned it."
+    }
+  ]
+}

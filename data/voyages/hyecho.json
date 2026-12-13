@@ -1,0 +1,162 @@
+{
+  "id": "hyecho",
+  "title": "Hyecho's pilgrimage to the five kingdoms of India, c. 723–727",
+  "short": "Hyecho",
+  "who": ["hyecho"],
+  "when": "c. 723–727",
+  "summary": "A monk from Silla in Korea who studied esoteric Buddhism in Tang China under Śubhakarasiṃha and Vajrabodhi. About 723 or 724 he left China for India by sea, by way of Sumatra to Tāmralipti in Bengal. He visited the Buddhist holy places of the Ganges plain, Bodh Gaya, Kushinagar, Sarnath, Vaishali, Lumbini and Vulture Peak among them, went on to Kannauj, then walked three months south, two months north to a 'West India' the Arabs had conquered, and on by Jalandhar to Kashmir. From there he went by Gandhara to Kapisa in 726, to Bamiyan and Tokharistan, met a Chinese envoy in the Wakhan, and came back into Tang territory by Agni (Karasahr). He reached as far west as Nishapur, and his book mentions Samarkand and Ferghana; that loop, hard to follow in what survives, is not drawn. His Memoir of a Pilgrimage to the Five Kingdoms of India was lost until Paul Pelliot bought a fragment of it among the Dunhuang manuscripts in 1908. The account is dated 723 to 727 or 728 on one page and ends in 729 on another.",
+  "sources": ["wp-hyecho", "wp-wang-ocheonchukguk-jeon"],
+  "legs": [
+    {
+      "from": "the south China coast",
+      "to": "Sumatra",
+      "dates": "c. 723–724",
+      "start": "0723~",
+      "end": "0724~",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Hyecho (Wikipedia): 'Probably around 724, Hyech'o left China for India'; 'Hyech'o travelled by sea with his first stop along the route being Sumatra'",
+      "note": "The page names no Chinese port; the line starts at Guangzhou, the usual port for India, by our choice.",
+      "points": [[113.6,22.2], [112.5,21.2], [111.6,19.0], [110.6,16.5], [109.6,14.5], [109.2,11.5], [107.5,9.0], [105.5,6], [104.5,2.5], [104.25,1.25], [104.2,0.9], [104.4,0.5], [104.15,-0.2], [104.4,-0.85], [104.65,-1.4], [104.85,-2.0], [104.9,-2.2]]
+    },
+    {
+      "from": "Sumatra",
+      "to": "Tāmralipti",
+      "dates": "c. 724",
+      "start": "0724~",
+      "end": "0724~",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Hyecho (Wikipedia): 'He probably did not stay for long here and continued westwards by boat until he reached the port city of Tāmralipti in Bengal'",
+      "note": "The line through the Strait of Malacca and up the Bay of Bengal is drawn by hand.",
+      "points": [[104.9,-2.2], [104.85,-2.0], [104.65,-1.4], [104.4,-0.85], [104.15,-0.2], [104.4,0.5], [104.2,0.9], [104.25,1.25], [103.85,1.2], [103.3,1.3], [102.3,1.9], [101,2.7], [99.9,3.6], [98.8,4.5], [97.5,5.6], [95.5,7.5], [93.0,10.0], [92.0,10.3], [91.5,12.5], [91.2,15], [89.5,17], [88.3,20.5], [88.0,21.6]]
+    },
+    {
+      "from": "Tāmralipti",
+      "to": "Kannauj, by the holy places",
+      "dates": "c. 724–725",
+      "start": "0724~",
+      "end": "0725~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Hyecho (Wikipedia): 'His journal notes that he stopped at Bodh Gaya, Lumbini, Kushinagar, Sarnath, Vaishali, Vulture Peak amongst others'; 'Hyech'o's next destination is the area of Kannauj'; Wang ocheonchukguk jeon (Wikipedia): after arriving by sea he 'headed to the Indian Kingdom of Magadha (present-day Bihar), then moved on to visit Kushinagar and Varanasi'",
+      "note": "The pages give the places, not their order beyond Magadha, Kushinagar and Varanasi; the line takes Bodh Gaya, Vaishali, Kushinagar, Sarnath and Kannauj in turn, by our choice.",
+      "points": [[87.92,22.3], [86.5,23.6], [84.99,24.7], [85.13,25.99], [83.89,26.74], [83.02,25.38], [81.8,25.4], [80.3,26.5], [79.92,27.06]]
+    },
+    {
+      "from": "Kannauj",
+      "to": "the south, perhaps the Chalukya kingdom",
+      "dates": "c. 725",
+      "start": "0725~",
+      "end": "0725~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Hyecho (Wikipedia): 'For unknown reasons, Hyech'o begins to head south from Kannauj ... He writes that he walked for three months before reaching a kingdom ruled over by a King'; 'It is possible that Hyech'o was referring to the Ajanta Caves or the Nasik Caves'",
+      "doubt": "Which king he reached is speculation; some scholars link the kingdom to the Chalukyas, and the rock-cut monastery he saw may be Ajanta or Nasik.",
+      "points": [[79.92,27.06], [78.2,25.4], [77.4,23.3], [76.4,21.6], [75.7,20.55]]
+    },
+    {
+      "from": "the south",
+      "to": "Jalandhar, by 'West India'",
+      "dates": "c. 725",
+      "start": "0725~",
+      "end": "0725~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Hyecho (Wikipedia): 'from there he walked northwards for two months until he arrived in \"West India\"'; Lopez 'believes he is likely referring to the area of modern-day Sindh'; 'Hyech'o travelled northwards once again until he reached Jalandhar'",
+      "note": "The mark for 'West India' is drawn in Sindh, after Lopez.",
+      "points": [[75.7,20.55], [73.5,22.5], [70.5,24.3], [68.4,25.4], [69.5,27.5], [71.6,29.5], [74,30.9], [75.58,31.33]]
+    },
+    {
+      "from": "Jalandhar",
+      "to": "Kashmir",
+      "dates": "c. 725–726",
+      "start": "0725~",
+      "end": "0726~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Hyecho (Wikipedia): 'He also reported that the king of Kashmir was a devout Buddhist and that the land was filled with many monks and monasteries'; 'He also mentions local landmarks including Wular Lake'",
+      "note": "His side trip from Kashmir, fifteen days to Baltistan and Ladakh, is not drawn.",
+      "points": [[75.58,31.33], [75.3,32.4], [74.9,33.4], [74.8,34.08]]
+    },
+    {
+      "from": "Kashmir",
+      "to": "Tokharistan, by Gandhara, Kapisa and Bamiyan",
+      "dates": "726",
+      "start": "0726",
+      "end": "0726",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Wang ocheonchukguk jeon (Wikipedia), quoting him: 'From Kashmir I travelled further northwest. After one month's journey across the mountains I arrived at the country of Gandhara'; Hyecho (Wikipedia): his visit to Jibin (Kapisa) in 726; 'He also visited the nearby regions of Zabulistan and Bamiyan'; 'Hyech'o travelled north for twenty days until he arrived in Tokharistan'",
+      "note": "The mark for Tokharistan is drawn at Balkh. His visit to Gilgit from Kashmir, and to Zabulistan, are not drawn.",
+      "points": [[74.8,34.08], [73.5,34.2], [71.57,34.0], [70.4,34.4], [69.27,34.95], [67.83,34.82], [67.2,35.9], [66.9,36.76]]
+    },
+    {
+      "from": "Tokharistan",
+      "to": "Agni (Karasahr), into Tang territory",
+      "dates": "c. 726–727",
+      "start": "0726~",
+      "end": "0727~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Hyecho (Wikipedia): 'in Wakhan where he met a Chinese envoy ... From this point onwards, Hyech'o proceeds into Tang territory'; Wang ocheonchukguk jeon (Wikipedia): 'Hyech'o left India following the Silk Road towards the west, via Agni or Karasahr, to China'",
+      "note": "The way from the Wakhan by Kashgar and Kucha to Agni is the usual Silk Road, not named in the pages read.",
+      "points": [[66.9,36.76], [69.5,37.0], [71.6,36.9], [73.5,37.0], [74.8,37.6], [75.99,39.47], [79.0,40.6], [82.96,41.72], [86.57,42.06]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": 87.92,
+      "lat": 22.3,
+      "date": "c. 724",
+      "label": "Tāmralipti: India reached by sea",
+      "source": "Hyecho (Wikipedia)",
+      "cite": "wp-hyecho",
+      "text": "He reached the port city of Tāmralipti in Bengal, which the Chinese monk Yijing had also come through on his way to India.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 83.89,
+      "lat": 26.74,
+      "date": "c. 724–725",
+      "label": "The holy places of the Buddha",
+      "source": "Hyecho (Wikipedia)",
+      "cite": "wp-hyecho",
+      "text": "He visited Bodh Gaya, Lumbini, Kushinagar, Sarnath, Vaishali and Vulture Peak among others. One of the sacred sites was close to deserted, with a single monk living there; he saw a Pillar of Ashoka with its lion capital, and he saw Buddhism declining in India. The mark stands at Kushinagar.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 69.27,
+      "lat": 34.95,
+      "date": "726",
+      "label": "Kapisa: a Turk king who honoured the Three Jewels",
+      "source": "Wang ocheonchukguk jeon (Wikipedia)",
+      "cite": "wp-wang-ocheonchukguk-jeon",
+      "text": "'The natives of the country are Hu (Barbarians) people; the king and the cavalry are Turks ... The people of this country greatly revere the Three Jewels. There are many monasteries and monks.' In the great city a monastery kept the Buddha's ushnisha and relic bones, worshipped daily by king, officials and people.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 72.5,
+      "lat": 36.9,
+      "date": "c. 727",
+      "label": "The Wakhan: a Chinese envoy",
+      "source": "Hyecho (Wikipedia)",
+      "cite": "wp-hyecho",
+      "text": "His book rarely mentions meeting anyone; an exception is in the Wakhan, where he met a Chinese envoy who complained of the long distance he had to travel, and Hyecho did not sympathise.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

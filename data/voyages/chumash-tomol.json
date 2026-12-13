@@ -1,0 +1,79 @@
+{
+  "id": "chumash-tomol",
+  "title": "Hawaiʻi and the Chumash: the sewn-plank canoe, c. 400–800",
+  "short": "Chumash tomol",
+  "kind": "migration",
+  "who": [
+    "chumash-people"
+  ],
+  "when": "c. 400–800",
+  "summary": "Debated, and rejected by most archaeologists of the Chumash and Tongva. Kathryn Klar, Terry Jones and others have proposed that Hawaiians reached the Chumash of southern California between 400 and 800. The sewn-plank canoes of the Chumash and the neighbouring Tongva are unique among the peoples of North America but like the larger canoes Polynesians and Melanesians sailed on deep-sea voyages, and the Chumash word for one, tomolo'o, may come from the Hawaiian tumulaʻau, the logs a shipwright carves into planks. If the contact happened it left no genetic trace in California or Hawaiʻi, and most archaeologists of the two peoples hold that the canoe grew up at home, its development over several centuries well represented in the record. Some Chumash and Tongva today say \"this is something we have always known happened\".",
+  "sources": [
+    "pre-columbian-contact",
+    "tomol"
+  ],
+  "legs": [
+    {
+      "from": "Hawaiʻi",
+      "to": "the Santa Barbara Channel",
+      "dates": "c. 400–800",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "reach": [
+        0,
+        1
+      ],
+      "heads": "end",
+      "points": [
+        [
+          -157.85,
+          21.3
+        ],
+        [
+          -148,
+          26
+        ],
+        [
+          -137,
+          30.5
+        ],
+        [
+          -126,
+          33.5
+        ],
+        [
+          -119.9,
+          34.1
+        ]
+      ],
+      "source": "Pre-Columbian transoceanic contact theories (Wikipedia): \"Researchers including Kathryn Klar and Terry Jones have proposed a theory of contact between Hawaiians and the Chumash people of Southern California between 400 and 800 CE\"; the line is drawn by hand",
+      "note": "Starts at Oʻahu, standing for the Hawaiian islands; the way across is drawn by hand",
+      "doubt": "Most archaeologists of the Tongva and Chumash reject the contact, since the sewn-plank canoe's own development over several centuries is well represented in the material record."
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": -119.7,
+      "lat": 34.1,
+      "date": "c. 400–800",
+      "label": "The Santa Barbara Channel: the tomol",
+      "source": "Wikipedia, Tomol",
+      "cite": "tomol",
+      "confidence": "inferred",
+      "text": "The Chumash tomol and the Tongva ti'at were boats of split planks, redwood by preference, lashed together through drilled holes and caulked with tar and pine pitch. Some sources put their origin on Catalina Island thousands of years ago, others on the Northern Channel Islands in the first millennium; by 650 the tomol is believed to have been central to the Chumash and the Tongva."
+    },
+    {
+      "kind": "event",
+      "lon": -118.78,
+      "lat": 34.03,
+      "date": "1542",
+      "label": "Malibu: the town of canoes",
+      "source": "Wikipedia, Tomol",
+      "cite": "tomol",
+      "confidence": "inferred",
+      "text": "Juan Rodríguez Cabrillo saw so many tomols hauled up at one wealthy village that he named it pueblo de las canoas, the town of canoes. Settlers later called the place Malibu."
+    }
+  ]
+}

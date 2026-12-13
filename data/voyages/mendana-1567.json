@@ -1,0 +1,218 @@
+{
+  "id": "mendana-1567",
+  "title": "Mendaña to the Solomon Islands, 1567–69",
+  "short": "Mendaña 1567",
+  "who": [
+    "mendana",
+    "pedro-sarmiento-de-gamboa"
+  ],
+  "when": "1567–1569",
+  "summary": "Two ships, Los Reyes and Todos Santos, sailed from Callao under Álvaro de Mendaña, the governor of Peru's young nephew, to find the land in the west that Inca stories said was rich in gold. Pedro Sarmiento de Gamboa, whose plan it was, sailed as cosmographer and resented it. In February 1568 they reached Santa Isabel, the first Europeans in the Solomon Islands, and built a brigantine to explore Malaita, Guadalcanal and Makira. Barter for food turned to robbery and killing, and in August a council chose to go home. The ships ran north and east, past the Marshall Islands and Wake, to the coast of Mexico, losing many to scurvy.",
+  "sources": [
+    "alvaro-de-mendana"
+  ],
+  "legs": [
+    {
+      "from": "Callao",
+      "to": "Nui, Tuvalu",
+      "dates": "20 Nov 1567 – Jan 1568",
+      "start": "1567-11-20",
+      "end": "1568-01",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -77.25,
+          -12.05
+        ],
+        [
+          -90,
+          -12.5
+        ],
+        [
+          -110,
+          -11.5
+        ],
+        [
+          -130,
+          -9.5
+        ],
+        [
+          -150,
+          -8
+        ],
+        [
+          -170,
+          -7.3
+        ],
+        [
+          177.2,
+          -7.3
+        ]
+      ],
+      "source": "Wikipedia, Álvaro de Mendaña de Neira: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Nui, Tuvalu",
+      "to": "Santa Isabel",
+      "dates": "Jan – 7 Feb 1568",
+      "end": "1568-02-07",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          177.2,
+          -7.3
+        ],
+        [
+          170,
+          -7.6
+        ],
+        [
+          163,
+          -7.7
+        ],
+        [
+          159.7,
+          -7.9
+        ]
+      ],
+      "source": "Wikipedia, Álvaro de Mendaña de Neira: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Santa Isabel",
+      "to": "Makira (San Cristóbal)",
+      "dates": "Feb – Aug 1568",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          159.7,
+          -7.9
+        ],
+        [
+          159.98,
+          -8.47
+        ],
+        [
+          159.9,
+          -8.7
+        ],
+        [
+          160.1,
+          -9.2
+        ],
+        [
+          160.9,
+          -9.4
+        ],
+        [
+          161.7,
+          -10.1
+        ],
+        [
+          162.12,
+          -10.4
+        ]
+      ],
+      "source": "Wikipedia, Álvaro de Mendaña de Neira: the landfalls and dates; the line between them is drawn by hand",
+      "note": "The courses of the ships and the brigantine among the islands are not given; the line passes the islands named"
+    },
+    {
+      "from": "Makira (San Cristóbal)",
+      "to": "the coast of Mexico",
+      "dates": "Aug 1568 – late Jan 1569",
+      "start": "1568-08",
+      "end": "1569-01",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          162.12,
+          -10.4
+        ],
+        [
+          163.5,
+          -3
+        ],
+        [
+          167,
+          6
+        ],
+        [
+          168,
+          12
+        ],
+        [
+          167,
+          18.6
+        ],
+        [
+          175,
+          26
+        ],
+        [
+          -170,
+          31
+        ],
+        [
+          -150,
+          33
+        ],
+        [
+          -130,
+          30
+        ],
+        [
+          -115,
+          24
+        ],
+        [
+          -105.6,
+          19.8
+        ]
+      ],
+      "source": "Wikipedia, Álvaro de Mendaña de Neira: the landfalls and dates; the line between them is drawn by hand",
+      "note": "The article says only \"the Mexican coast\"; the line ends on it at about 20° N"
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": 159.7,
+      "lat": -8,
+      "date": "7 Feb 1568",
+      "label": "Santa Isabel: the Solomon Islands",
+      "source": "Wikipedia, Álvaro de Mendaña de Neira",
+      "cite": "alvaro-de-mendana",
+      "text": "The Spanish landed a few days after sighting the island, the first Europeans in the Solomons, and were made welcome at first. Their need for food, pigs above all, soon led to tension and fighting. The name Islas Salomon was given on the way home.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 177.15,
+      "lat": -7.25,
+      "date": "mid Jan 1568",
+      "label": "Nui, probably",
+      "source": "Wikipedia, Álvaro de Mendaña de Neira",
+      "cite": "alvaro-de-mendana",
+      "text": "A small island sighted in mid January, probably Nui in Tuvalu: with the Solomons, the voyage's first find for Europeans.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 166.6,
+      "lat": 19.3,
+      "date": "late 1568",
+      "label": "Isla de San Francisco: Wake, probably",
+      "source": "Wikipedia, Álvaro de Mendaña de Neira",
+      "cite": "alvaro-de-mendana",
+      "text": "An island seen on the way home, probably Wake. Two centuries later James Cook, looking for it, found the Hawaiian Islands instead.",
+      "confidence": "inferred"
+    }
+  ]
+}

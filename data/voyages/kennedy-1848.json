@@ -1,0 +1,154 @@
+{
+  "id": "kennedy-1848",
+  "title": "Kennedy and Jackey Jackey up Cape York, 1848",
+  "short": "Kennedy and Jackey Jackey",
+  "who": [
+    "edmund-kennedy",
+    "jackey-jackey"
+  ],
+  "when": "1848",
+  "summary": "Kennedy and twelve men sailed from Sydney on 28 April 1848 and landed at Rockingham Bay, near today's Cardwell, to walk up the Cape York Peninsula to a supply ship at its tip. Galmahra, a young Aboriginal man from Jerrys Plains, most likely Wonnarua, known to the colony as Jackey Jackey, was the guide. Swamps, rainforest and ranges held them: in nine weeks they were 12 miles north of the landing. By mid November they were starving, and Kennedy left eight men at Weymouth Bay and went on with four. Costigan shot himself by accident near Shelburne Bay and was left with Luff and Dunn; none of the three was seen again. Near the Escape River Kennedy was speared and died in Jackey Jackey's arms. Jackey Jackey reached the ship Ariel alone on 23 December and guided it back; at Weymouth Bay only Carron and Goddard were alive.",
+  "sources": [
+    "edmund-kennedy",
+    "jackey-jackey"
+  ],
+  "legs": [
+    {
+      "from": "Rockingham Bay",
+      "to": "Weymouth Bay",
+      "dates": "20 May – Nov 1848",
+      "start": "1848-05-20",
+      "end": "1848-11",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          146.1,
+          -18.0
+        ],
+        [
+          145.7,
+          -17.6
+        ],
+        [
+          145.3,
+          -17.0
+        ],
+        [
+          144.6,
+          -16.0
+        ],
+        [
+          144.0,
+          -15.0
+        ],
+        [
+          143.6,
+          -14.0
+        ],
+        [
+          143.35,
+          -12.6
+        ]
+      ],
+      "source": "Edmund Kennedy (Wikipedia): \"They arrived at Rockingham Bay 20 May\"; \"the decision was taken to leave eight men behind at Weymouth Bay\"",
+      "note": "the article gives the ends, the bog where the carts were left, and the missed meeting at Princess Charlotte Bay; the way between is the usual drawing up the peninsula"
+    },
+    {
+      "from": "Weymouth Bay",
+      "to": "the Escape River",
+      "dates": "Nov – Dec 1848",
+      "start": "1848-11",
+      "end": "1848-12",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          143.35,
+          -12.6
+        ],
+        [
+          143.0,
+          -12.3
+        ],
+        [
+          142.95,
+          -11.9
+        ],
+        [
+          142.8,
+          -11.4
+        ],
+        [
+          142.6,
+          -10.95
+        ]
+      ],
+      "source": "Edmund Kennedy (Wikipedia): \"Days after crossing the Pascoe River, when in the vicinity of Shelburne Bay\"; \"Near the banks of the Escape River, 20 miles from the tip of Cape York\"",
+      "note": "by the Pascoe River and Shelburne Bay, placed from the coast"
+    },
+    {
+      "from": "the Escape River",
+      "to": "the Ariel at Port Albany",
+      "dates": "Dec – 23 Dec 1848",
+      "start": "1848-12",
+      "end": "1848-12-23",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          142.6,
+          -10.95
+        ],
+        [
+          142.62,
+          -10.8
+        ],
+        [
+          142.6,
+          -10.73
+        ]
+      ],
+      "source": "Edmund Kennedy (Wikipedia): \"After a feat of endurance of about ten days with no supplies, Jackey Jackey made it to the supply ship alone 23 December 1848\"",
+      "note": "Jackey Jackey alone"
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": 146.1,
+      "lat": -18.0,
+      "date": "20 May 1848",
+      "label": "Rockingham Bay: the landing",
+      "source": "Edmund Kennedy (Wikipedia)",
+      "cite": "edmund-kennedy",
+      "confidence": "attested",
+      "text": "The party came in the barque Tam O' Shanter with HMS Rattlesnake. Inland were mangrove swamps, mountains and rainforest that horses, carts and sheep could hardly cross."
+    },
+    {
+      "kind": "event",
+      "lon": 143.35,
+      "lat": -12.6,
+      "date": "Nov 1848",
+      "label": "Weymouth Bay: eight men left",
+      "source": "Edmund Kennedy (Wikipedia)",
+      "cite": "edmund-kennedy",
+      "confidence": "attested",
+      "text": "Kennedy left eight men here and went on with four. When the Ariel came back, William Carron and William Goddard were the only two of the eight alive."
+    },
+    {
+      "kind": "event",
+      "lon": 142.95,
+      "lat": -11.9,
+      "date": "Dec 1848",
+      "label": "Shelburne Bay: Costigan, Luff and Dunn left",
+      "source": "Edmund Kennedy (Wikipedia)",
+      "cite": "edmund-kennedy",
+      "confidence": "inferred",
+      "text": "Costigan shot himself by accident while tending his horse; Luff and Dunn stayed with him. A search party from the Ariel found a few relics and no sign of the three."
+    }
+  ]
+}

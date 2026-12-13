@@ -1,0 +1,105 @@
+{
+  "id": "ibrahim-ibn-yaqub",
+  "title": "Ibrahim ibn Yaqub to Otto I and to Prague, 961–62 and 965 or 973",
+  "short": "Ibrahim ibn Yaqub",
+  "who": [
+    "ibrahim-ibn-yaqub"
+  ],
+  "when": "961–973",
+  "summary": "A Jew of Tortosa in al-Andalus, or a Muslim of Jewish birth, probably a merchant, who travelled in western and central Europe for the caliph of Córdoba. His own account is lost; extracts survive in al-Bakri and later writers. He met Otto I twice: at Rome in AH 350 (961–62), soon after Otto's crowning on 2 February 962, and again at Magdeburg in 965 or at Merseburg on 1 May 973. From the second meeting he went up the Elbe and the Saale, by Nienburg to the salt works near Halle that Jews ran, then east by Wurzen on the Mulde to Prague, which he is the first to name. He also described Mieszko I's Poland, the Obodrite stronghold of Mecklenburg and the Vikings at Hedeby, but where he went among them is not known, so only the road to Prague is drawn; nor is how he came north or went home.",
+  "sources": [
+    "ibrahim-ibn-yaqub",
+    "ibrahim-ibn-yaqub-de"
+  ],
+  "legs": [
+    {
+      "from": "Magdeburg",
+      "to": "Halle",
+      "dates": "965 or 973",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Ibrahim ibn Yaqub (German Wikipedia): up the Elbe and the Saale by Calbe (uncertain), then (certain) Nienburg, to the Jewish-run salt works near Halle",
+      "points": [
+        [
+          11.63,
+          52.13
+        ],
+        [
+          11.78,
+          51.91
+        ],
+        [
+          11.77,
+          51.84
+        ],
+        [
+          11.85,
+          51.65
+        ],
+        [
+          11.97,
+          51.48
+        ]
+      ],
+      "doubt": "Scholars read the meeting this road starts from as Magdeburg in 965 (Kowalski, Miquel) or the diet at Merseburg on 1 May 973 (Walther); the line starts at Magdeburg."
+    },
+    {
+      "from": "Halle",
+      "to": "Prague",
+      "dates": "965 or 973",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Ibrahim ibn Yaqub (German Wikipedia): from Halle east by Wurzen on the Mulde to Prague; the way over the Ore Mountains is not given",
+      "points": [
+        [
+          11.97,
+          51.48
+        ],
+        [
+          12.74,
+          51.37
+        ],
+        [
+          13.3,
+          50.95
+        ],
+        [
+          13.9,
+          50.6
+        ],
+        [
+          14.42,
+          50.09
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 12.48,
+      "lat": 41.9,
+      "date": "early Feb 962",
+      "label": "Meets Otto I at Rome, 962",
+      "source": "Ibrahim ibn Yaqub (Wikipedia)",
+      "cite": "ibrahim-ibn-yaqub",
+      "text": "Sent by the caliph of Córdoba, he travelled in western and central Europe and in Italy at least as far as Rome, where Otto I received him in the first week of February 962, just after Otto's crowning as emperor.",
+      "confidence": "attested",
+      "doubt": "Some, Abdurrahman Ali el-Hajji among them, have taken the 'king of Rome' he met for Pope John XII; Helmut G. Walther argues it was Otto."
+    },
+    {
+      "kind": "event",
+      "lon": 14.42,
+      "lat": 50.09,
+      "date": "965 or 973",
+      "label": "Reaches Prague",
+      "source": "Ibrahim ibn Yaqub (Wikipedia)",
+      "cite": "ibrahim-ibn-yaqub",
+      "text": "He is the first writer to mention the city of Prague and its Jewish community, and he names Boleslaus I, Duke of Bohemia.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}
