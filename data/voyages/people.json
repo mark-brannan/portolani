@@ -1246,6 +1246,21 @@
       "zoom": 3.5
     }
   },
+  "bell-beaker-people": {
+    "name": "The Bell Beaker people",
+    "aka": ["Beaker folk"],
+    "group": true,
+    "bio": "The people of the Bell Beaker culture, c. 2800–1800 BC, named for their inverted-bell drinking cup and known for copper daggers, archery, single graves and long-distance exchange, from Iberia and Britain to Hungary and Poland. Whether they were one people on the move or many peoples taking up one fashion has long been argued; ancient DNA suggests the early spread was mostly of the culture and the later one, above all into Britain, of people. No name of theirs survives.",
+    "sources": ["bell-beaker-culture"],
+    "view": { "lat": 47, "lon": 2, "zoom": 3.5 }
+  },
+  "atlantic-bronze-age-seafarers": {
+    "name": "The Atlantic Bronze Age seafarers",
+    "group": true,
+    "bio": "The coastal communities of Portugal, Galicia, Atlantic France, Cornwall, Ireland and Scotland, c. 1300–700 BC, linked by regular sea trade in bronze and the tin and copper it was made from. They built cliff castles and roundhouses and buried hoards of axes and swords in rivers, lakes and bogs. No name of theirs survives.",
+    "sources": ["atlantic-bronze-age", "tin-trade-antiquity"],
+    "view": { "lat": 47, "lon": -6, "zoom": 3.5 }
+  },
   "himilco": {
     "name": "Himilco",
     "bio": "A Carthaginian navigator of the early fifth century BC, sent to explore the Atlantic coast of Europe while Hanno went south. His own account is lost; it survives in brief notices by Pliny and the poet Avienus. Of his family, one scholar makes him Hanno's brother.",
