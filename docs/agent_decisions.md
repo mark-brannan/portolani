@@ -825,3 +825,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261212t232615z
 - A town's icon stands at least 0.75 of its ground tall, capped at 96 px Undo: change ICON_GROW and ICON_MAX in scripts/scene.mjs and run npm run golden ([#82](https://github.com/mark-brannan/portolani/pull/82))
+
+### 20261213t003747z
+- Every leg of bell-beaker-spread and atlantic-bronze-age-tin is speculative, by the card's rule for arrows on genetic or archaeological evidence alone Undo: set confidence to conventional on the legs ([#468](https://github.com/mark-brannan/portolani/pull/468))
