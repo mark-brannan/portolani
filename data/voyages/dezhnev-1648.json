@@ -1,0 +1,240 @@
+{
+  "id": "dezhnev-1648",
+  "title": "Dezhnev and Alekseyev round the end of Asia, 1648",
+  "short": "Dezhnev 1648",
+  "who": [
+    "semyon-dezhnev",
+    "fedot-alekseyev",
+    "alekseyev-yakut-wife"
+  ],
+  "when": "1648–1649",
+  "summary": "In search of a river to the east said to be rich in sable, walrus ivory and silver, the merchant's agent Fedot Alekseyev and the government man Semyon Dezhnev led seven koches, between 89 and 121 people, down the Kolyma into the Arctic in June 1648; Alekseyev's Yakut wife went with him. Four boats were lost on the way; Ankudinov's was wrecked at the 'great rocky projection', the end of Asia now called Cape Dezhnev, which they rounded before 20 September. A storm in October parted the last two. Dezhnev's was wrecked south of the Anadyr, and his 25 men walked ten weeks to its mouth; the next year the twelve left went up the river and built winter quarters. Alekseyev was not seen again. Dezhnev's report lay in the Yakutsk archives until 1736, and Bering is usually given the credit for the strait.",
+  "sources": [
+    "semyon-dezhnev",
+    "fedot-alekseyev-popov"
+  ],
+  "legs": [
+    {
+      "from": "Srednekolymsk",
+      "to": "Kolyma mouth",
+      "dates": "from 30 Jun 1648",
+      "start": "1648-06-30",
+      "end": "1648-07",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          153.7,
+          67.45
+        ],
+        [
+          156.5,
+          68.1
+        ],
+        [
+          158.5,
+          68.5
+        ],
+        [
+          161.0,
+          68.55
+        ],
+        [
+          161.3,
+          69.0
+        ],
+        [
+          161.1,
+          69.6
+        ]
+      ],
+      "source": "Semyon Dezhnev (Wikipedia): \"On 20 June 1648 (old style, 30 June new style), they departed from (most likely) Srednekolymsk and sailed down the river to the Arctic\"",
+      "note": "down the Kolyma by boat; the leg is drawn as land because the river is too narrow for the sea check. Dates here are new style"
+    },
+    {
+      "from": "Kolyma mouth",
+      "to": "The great rocky projection",
+      "dates": "Jul – Sep 1648",
+      "start": "1648-07",
+      "end": "1648-09-30",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          161.1,
+          69.6
+        ],
+        [
+          161.6,
+          69.85
+        ],
+        [
+          165.0,
+          70.0
+        ],
+        [
+          168.0,
+          70.4
+        ],
+        [
+          171.0,
+          70.45
+        ],
+        [
+          175.0,
+          70.3
+        ],
+        [
+          178.0,
+          70.0
+        ],
+        [
+          179.5,
+          69.5
+        ],
+        [
+          -176.0,
+          68.3
+        ],
+        [
+          -172.5,
+          67.3
+        ],
+        [
+          -170.3,
+          66.4
+        ],
+        [
+          -169.6,
+          66.1
+        ]
+      ],
+      "source": "Semyon Dezhnev (Wikipedia): \"Some time before 20 September (o.s) they rounded a 'great rocky projection'. Here Ankudinov's koch was wrecked and the survivors were transferred to the remaining two vessels\"; \"Dezhnyov rounded the eastern extremity of Asia, East Cape, now known to Russians as Cape Dezhnyov\"",
+      "note": "east along the Arctic coast of Chukotka, drawn by hand; two koches were wrecked and two lost on the way, and where is not recorded"
+    },
+    {
+      "from": "The great rocky projection",
+      "to": "South of the Anadyr",
+      "dates": "Sep – Oct 1648",
+      "start": "1648-09-30",
+      "end": "1648-10",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -169.6,
+          66.1
+        ],
+        [
+          -169.4,
+          65.6
+        ],
+        [
+          -170.6,
+          64.9
+        ],
+        [
+          -172.0,
+          64.1
+        ],
+        [
+          -175.0,
+          63.9
+        ],
+        [
+          -178.0,
+          63.6
+        ],
+        [
+          179.9,
+          62.6
+        ]
+      ],
+      "source": "Semyon Dezhnev (Wikipedia): \"At the beginning of October a storm blew up and Fedot's koch disappeared\"; \"Dezhnyov's koch was driven by the storm and was eventually wrecked somewhere south of the Anadyr\"",
+      "note": "through the strait and across the Gulf of Anadyr; the wreck is drawn near Cape Navarin, by hand",
+      "doubt": "Since 1777 some have doubted the voyage: the documents can be read to say only that Dezhnev rounded a cape on the Arctic coast, was wrecked there and walked south to the Anadyr, though most scholars accept it."
+    },
+    {
+      "from": "South of the Anadyr",
+      "to": "Anadyr mouth",
+      "dates": "Oct – Dec 1648",
+      "start": "1648-10",
+      "end": "1648-12",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          179.6,
+          62.7
+        ],
+        [
+          178.6,
+          63.4
+        ],
+        [
+          177.8,
+          64.1
+        ],
+        [
+          177.4,
+          64.65
+        ]
+      ],
+      "source": "Semyon Dezhnev (Wikipedia): \"The remaining 25 men wandered in unknown country for 10 weeks until they came to the mouth of the Anadyr\""
+    },
+    {
+      "from": "Anadyr mouth",
+      "to": "Anadyrsk",
+      "dates": "spring – summer 1649",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          177.4,
+          64.65
+        ],
+        [
+          176.0,
+          64.9
+        ],
+        [
+          174.5,
+          65.3
+        ],
+        [
+          173.3,
+          65.5
+        ],
+        [
+          171.8,
+          65.1
+        ],
+        [
+          170.4,
+          64.7
+        ]
+      ],
+      "source": "Semyon Dezhnev (Wikipedia): \"In the spring or early summer of 1649 the 12 remaining men built boats from driftwood and went up the Anadyr\"; \"About 320 miles upriver they built a zimovye (winter quarters) somewhere near Anadyrsk\"",
+      "note": "up the Anadyr by boat, drawn as land; the winter quarters are drawn at Markovo, near the later Anadyrsk"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -169.7,
+      "lat": 66.08,
+      "date": "Sep 1648",
+      "label": "Round the great rocky projection",
+      "confidence": "inferred",
+      "text": "Before 20 September (old style) the boats rounded the 'great rocky projection', the north-east tip of Asia, now Cape Dezhnev. Ankudinov's koch was wrecked here and its people shared out between the last two boats; Alekseyev was wounded in a fight with the Chukchi. The voyage showed that Asia and America are not joined, eighty years before Bering sailed the strait.",
+      "source": "Semyon Dezhnev (Wikipedia)",
+      "cite": "semyon-dezhnev",
+      "doubt": "Some have read the documents as describing a cape on the Arctic coast rather than East Cape; most scholars accept that it was East Cape."
+    }
+  ]
+}

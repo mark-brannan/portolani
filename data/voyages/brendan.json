@@ -1,0 +1,217 @@
+{
+  "id": "brendan",
+  "title": "Brendan's voyage, a legend, and Severin's Brendan, 1976–77",
+  "short": "Brendan",
+  "who": [
+    "brendan-of-clonfert",
+    "tim-severin"
+  ],
+  "when": "c. 512–530; 1976–1977",
+  "summary": "Fringe as a voyage to America, a legend; Severin showed it could be done, not that it was. The Navigatio Sancti Brendani, written perhaps in the second half of the eighth century, two centuries after Brendan of Clonfert, tells how he and fourteen monks, with three more who joined late, sailed a hide-covered boat from the Kerry coast for seven years in search of the Promised Land of the Saints: the Island of Sheep, the Island of Birds, a giant fish called Jasconius that they took for an island, fiery slag hurled from an island and great crystal pillars, which many read as Iceland's volcanoes and icebergs. Since Columbus some have tried to tie the legend to an early discovery of America, but there is no reliable evidence that Brendan reached Greenland or the Americas. In 1976 Tim Severin built a 36-foot currach of 49 ox hides, the Brendan, and with George Maloney, Arthur Magan and Tróndur Patursson sailed it from the Dingle Peninsula by the Hebrides, the Faroes and Iceland to Newfoundland, landing on 26 June 1977. The line is Severin's.",
+  "sources": [
+    "brendan-the-navigator",
+    "tim-severin",
+    "pre-columbian-contact-irish-welsh"
+  ],
+  "legs": [
+    {
+      "from": "the Dingle Peninsula",
+      "to": "the Hebrides",
+      "dates": "from 17 May 1976",
+      "start": "1976-05-17",
+      "end": "1976",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -10.27,
+          52.3
+        ],
+        [
+          -10.7,
+          52.6
+        ],
+        [
+          -10.6,
+          53.5
+        ],
+        [
+          -10.4,
+          54.4
+        ],
+        [
+          -8.9,
+          55.4
+        ],
+        [
+          -7.9,
+          56.2
+        ],
+        [
+          -7.7,
+          57
+        ]
+      ],
+      "source": "Tim Severin (Wikipedia): \"On May 17, 1976, Severin and his crew (George Maloney, Arthur Magan, Tróndur Patursson) sailed from the Dingle Peninsula\"; \"Along the way, they had stopped at the Hebrides, the Faroe Islands and Iceland\"",
+      "note": "The stops are the article's; the way between them and the place on each coast are drawn by hand"
+    },
+    {
+      "from": "the Hebrides",
+      "to": "the Faroe Islands",
+      "dates": "1976",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -7.7,
+          57
+        ],
+        [
+          -7.9,
+          58
+        ],
+        [
+          -7.4,
+          59.5
+        ],
+        [
+          -7,
+          61
+        ],
+        [
+          -6.35,
+          61.6
+        ],
+        [
+          -6.4,
+          61.95
+        ]
+      ],
+      "source": "Tim Severin (Wikipedia): \"Along the way, they had stopped at the Hebrides, the Faroe Islands and Iceland\"",
+      "note": "Drawn by hand"
+    },
+    {
+      "from": "the Faroe Islands",
+      "to": "Iceland",
+      "dates": "1976",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -6.4,
+          61.95
+        ],
+        [
+          -6.5,
+          62.5
+        ],
+        [
+          -8.5,
+          62.6
+        ],
+        [
+          -13.5,
+          63.4
+        ],
+        [
+          -17,
+          63.2
+        ],
+        [
+          -20.5,
+          63.2
+        ],
+        [
+          -22.9,
+          63.8
+        ],
+        [
+          -22.4,
+          64.2
+        ]
+      ],
+      "source": "Tim Severin (Wikipedia): \"Iceland (where they spent the winter until departing again on May 11)\"",
+      "note": "The article says Iceland, not where on it; the line ends in Faxaflói by hand"
+    },
+    {
+      "from": "Iceland",
+      "to": "Peckford Island, Newfoundland",
+      "dates": "11 May – 26 Jun 1977",
+      "start": "1977-05-11",
+      "end": "1977-06-26",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -22.4,
+          64.2
+        ],
+        [
+          -25,
+          63.5
+        ],
+        [
+          -35,
+          60.5
+        ],
+        [
+          -44,
+          58.3
+        ],
+        [
+          -51,
+          54.5
+        ],
+        [
+          -53.2,
+          51.5
+        ],
+        [
+          -53.85,
+          49.6
+        ]
+      ],
+      "source": "Tim Severin (Wikipedia): \"where they spent the winter until departing again on May 11\"; \"arriving at Canada on June 26, 1977, landing on Peckford Island, Newfoundland\"",
+      "note": "The way across is drawn by hand"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -10.24,
+      "lat": 52.21,
+      "date": "c. 512–530",
+      "label": "Mount Brandon: Brendan sets out",
+      "source": "Wikipedia, Brendan the Navigator",
+      "cite": "brendan-the-navigator",
+      "confidence": "conventional",
+      "text": "Brendan built monastic cells at Ardfert and at Shanakeel, at the foot of Mount Brandon, and from there, it is said, set out on his seven-year voyage for Paradise. On the Kerry coast he built a boat of wattle covered with hides tanned in oak bark, and he and the monks fasted forty days before they sailed.",
+      "doubt": "The Vita and the Navigatio give little reliable information on his travels, and there is no reliable evidence that he reached Greenland or the Americas."
+    },
+    {
+      "kind": "event",
+      "lon": -19,
+      "lat": 63.5,
+      "label": "Iceland? Fiery slag and crystal pillars",
+      "source": "Wikipedia, Brendan the Navigator",
+      "cite": "brendan-the-navigator",
+      "confidence": "speculative",
+      "text": "The Navigatio tells of great demons throwing down lumps of fiery slag from an island with rivers of gold fire, and of great crystal pillars. Many take them for volcanoes around Iceland and for icebergs."
+    },
+    {
+      "kind": "landfall",
+      "lon": -54,
+      "lat": 49.53,
+      "date": "26 Jun 1977",
+      "label": "Peckford Island: Severin lands",
+      "source": "Wikipedia, Tim Severin",
+      "cite": "tim-severin",
+      "confidence": "attested",
+      "text": "The Brendan reached Canada on 26 June 1977, more than 13 months and 4,500 miles from Ireland, landing on Peckford Island before the Canadian Coast Guard towed her to Musgrave Harbour. \"We've proved that a leather boat can cross the North Atlantic by a route that few modern yachtsmen would attempt,\" Severin said."
+    }
+  ]
+}

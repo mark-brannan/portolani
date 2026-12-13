@@ -1,0 +1,128 @@
+{
+  "id": "colter-1807-08",
+  "title": "Colter alone to Yellowstone and the Tetons, 1807–08",
+  "short": "Colter",
+  "who": [
+    "john-colter"
+  ],
+  "when": "1807–1808",
+  "summary": "John Colter left the Lewis and Clark expedition in 1806 to trap on the upper Missouri. Turned back by Manuel Lisa, he helped build Fort Raymond where the Bighorn meets the Yellowstone, and in October 1807 Lisa sent him to find the Crow. Alone through the winter he went some 500 miles: by the Shoshone River, over the Continental Divide, through Jackson Hole under the Tetons, over Teton Pass, and back by Yellowstone Lake: the first known person of European descent in what became Yellowstone. Few believed his tales of boiling springs.",
+  "sources": [
+    "wp-colter"
+  ],
+  "legs": [
+    {
+      "from": "Fort Raymond",
+      "to": "the Shoshone River",
+      "dates": "Oct 1807",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "John Colter (Wikipedia): left Fort Raymond in October 1807 to find the Crow; most likely near present-day Cody",
+      "note": "his route is reconstructed from what he told Clark; the article draws it only in outline",
+      "points": [
+        [-107.56, 46.15],
+        [-108, 45.5],
+        [-108.6, 45],
+        [-109.06, 44.53]
+      ]
+    },
+    {
+      "from": "the Shoshone River",
+      "to": "Jackson Hole",
+      "dates": "winter 1807–08",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "John Colter (Wikipedia): over the Continental Divide near Togwotee Pass or more likely Union Pass, by Jackson Lake into Jackson Hole",
+      "note": "drawn by Union Pass, which the article thinks the likelier",
+      "points": [
+        [-109.06, 44.53],
+        [-109.3, 43.95],
+        [-109.86, 43.47],
+        [-110.3, 43.65],
+        [-110.6, 43.85],
+        [-110.75, 43.6]
+      ]
+    },
+    {
+      "from": "Jackson Hole",
+      "to": "Pierre's Hole",
+      "dates": "winter 1807–08",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "John Colter (Wikipedia): over Teton Pass into Pierre’s Hole, now the Teton Basin",
+      "points": [
+        [-110.75, 43.6],
+        [-110.95, 43.5],
+        [-111.15, 43.75]
+      ]
+    },
+    {
+      "from": "Pierre's Hole",
+      "to": "Yellowstone Lake",
+      "dates": "winter 1807–08",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "John Colter (Wikipedia): north and then east, believed to have come to Yellowstone Lake",
+      "points": [
+        [-111.15, 43.75],
+        [-111.1, 44.15],
+        [-110.7, 44.4],
+        [-110.35, 44.45]
+      ]
+    },
+    {
+      "from": "Yellowstone Lake",
+      "to": "Fort Raymond",
+      "dates": "spring 1808",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "John Colter (Wikipedia): back at Fort Raymond, where few believed him",
+      "points": [
+        [-110.35, 44.45],
+        [-109.9, 44.8],
+        [-109, 45.3],
+        [-108.2, 45.75],
+        [-107.56, 46.15]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -109.06,
+      "lat": 44.53,
+      "date": "winter 1807–08",
+      "label": "Colter's Hell",
+      "source": "John Colter (Wikipedia)",
+      "cite": "wp-colter",
+      "text": "His tales of geysers, mudpots and steaming pools were laughed at, and the place was called Colter’s Hell: most likely the sulphurous Stinking Water, now the Shoshone River, at Cody.",
+      "doubt": "He may have seen a geyser basin in what is now Yellowstone; the article now thinks he was most likely near Cody."
+    },
+    {
+      "kind": "event",
+      "lon": -111.16,
+      "lat": 43.81,
+      "date": "1808",
+      "label": "The Colter Stone",
+      "source": "John Colter (Wikipedia)",
+      "cite": "wp-colter",
+      "text": "A lava rock carved as a man’s head, with \"John Colter\" and \"1808\", was turned up by a farmer at Tetonia in the early 1930s. Its weathering fits the date, but it has never been shown that Colter carved it.",
+      "doubt": "The stone has not been authenticated as Colter’s work."
+    },
+    {
+      "kind": "event",
+      "lon": -111.6,
+      "lat": 45.85,
+      "date": "1809",
+      "label": "Colter's Run",
+      "source": "John Colter (Wikipedia)",
+      "cite": "wp-colter",
+      "text": "Taken by the Blackfeet on the Jefferson River, where they killed John Potts, Colter was stripped and told to run. He outran all but one, killed him, hid in a beaver lodge on the Madison, and walked eleven days to a trader’s fort."
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "id": "bruce-blue-nile",
+  "title": "James Bruce to the source of the Blue Nile, 1768–1773",
+  "short": "James Bruce",
+  "who": [
+    "james-bruce"
+  ],
+  "when": "1768–1773",
+  "summary": "Bruce landed at Alexandria in June 1768 resolved to find the source of the Nile. He went up the Nile to Thebes, across the desert to Kosseir and down the Red Sea to Jidda, reached in May 1769, and landed at Massawa on 19 September. At Gondar, reached on 14 February 1770, Tekle Haymanot II and Ras Mikael Sehul took him into the court. On 14 November 1770 he stood at Gish Abay and toasted George III; the Jesuit Pedro Páez had stood there on 21 April 1618, a century and a half before, which Bruce denied. He left Gondar in December 1771 and came home down the Blue Nile by Sennar, the first European to trace it to the White Nile, then across the desert to Aswan, reached on 29 November 1772, and Cairo in January 1773. Doubted in London, his account has since been shown to be substantially accurate.",
+  "sources": [
+    "james-bruce",
+    "pedro-paez"
+  ],
+  "legs": [
+    {
+      "from": "Alexandria",
+      "to": "Thebes",
+      "dates": "June 1768 – 1768",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "James Bruce (Wikipedia): at Alexandria in June 1768, then Cairo, where Ali Bey supported him, and up the Nile to Thebes",
+      "start": "1768-06",
+      "points": [
+        [
+          29.92,
+          31.2
+        ],
+        [
+          31.24,
+          30.04
+        ],
+        [
+          30.8,
+          28.1
+        ],
+        [
+          31.2,
+          27.2
+        ],
+        [
+          32.64,
+          25.7
+        ]
+      ]
+    },
+    {
+      "from": "Thebes",
+      "to": "Kosseir",
+      "dates": "1768–1769",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "James Bruce (Wikipedia): after Thebes he crossed the desert to Kosseir",
+      "points": [
+        [
+          32.64,
+          25.7
+        ],
+        [
+          33.4,
+          25.9
+        ],
+        [
+          34.28,
+          26.1
+        ]
+      ]
+    },
+    {
+      "from": "Kosseir",
+      "to": "Jidda",
+      "dates": "1769 – May 1769",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "James Bruce (Wikipedia): after a long navigation of the Red Sea in a local vessel he reached Jidda in May 1769; the track is not given",
+      "end": "1769-05",
+      "points": [
+        [
+          34.35,
+          26.05
+        ],
+        [
+          34.9,
+          25.3
+        ],
+        [
+          36.0,
+          24.0
+        ],
+        [
+          37.3,
+          22.6
+        ],
+        [
+          38.5,
+          21.7
+        ],
+        [
+          39.1,
+          21.5
+        ]
+      ]
+    },
+    {
+      "from": "Jidda",
+      "to": "Massawa",
+      "dates": "1769 – 19 September 1769",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "James Bruce (Wikipedia): after a stay in Arabia he recrossed the Red Sea and landed at Massawa on 19 September",
+      "end": "1769-09-19",
+      "points": [
+        [
+          39.1,
+          21.4
+        ],
+        [
+          38.6,
+          20.5
+        ],
+        [
+          38.9,
+          19.0
+        ],
+        [
+          39.4,
+          17.5
+        ],
+        [
+          39.6,
+          16.2
+        ],
+        [
+          39.5,
+          15.65
+        ]
+      ]
+    },
+    {
+      "from": "Massawa",
+      "to": "Gondar",
+      "dates": "September 1769 – 14 February 1770",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "James Bruce (Wikipedia): from Massawa to Gondar, then the capital, reached on 14 February 1770; the road is not given and passes Axum",
+      "end": "1770-02-14",
+      "points": [
+        [
+          39.45,
+          15.6
+        ],
+        [
+          38.9,
+          15.1
+        ],
+        [
+          38.72,
+          14.13
+        ],
+        [
+          38.0,
+          13.3
+        ],
+        [
+          37.47,
+          12.6
+        ]
+      ]
+    },
+    {
+      "from": "Gondar",
+      "to": "Gish Abay",
+      "dates": "October – 14 November 1770",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "James Bruce (Wikipedia): he set out again in October 1770 with Balugani and Strates and reached Gish Abay on 14 November 1770",
+      "start": "1770-10",
+      "end": "1770-11-14",
+      "points": [
+        [
+          37.47,
+          12.6
+        ],
+        [
+          37.3,
+          12.0
+        ],
+        [
+          37.2,
+          11.5
+        ],
+        [
+          37.03,
+          10.98
+        ]
+      ]
+    },
+    {
+      "from": "Gondar",
+      "to": "Sennar",
+      "dates": "December 1771 – 1772",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "James Bruce (Wikipedia): from Gondar in December 1771, held at Al Qadarif, then on to Sennar; the road between is not given",
+      "start": "1771-12",
+      "points": [
+        [
+          37.47,
+          12.6
+        ],
+        [
+          36.5,
+          13.5
+        ],
+        [
+          35.38,
+          14.03
+        ],
+        [
+          34.5,
+          13.7
+        ],
+        [
+          33.63,
+          13.55
+        ]
+      ]
+    },
+    {
+      "from": "Sennar",
+      "to": "Aswan",
+      "dates": "1772 – 29 November 1772",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "James Bruce (Wikipedia): down the Blue Nile to the White, across the desert on the east side of the Nile bend, to Aswan on 29 November 1772; the stages are the usual road",
+      "end": "1772-11-29",
+      "points": [
+        [
+          33.63,
+          13.55
+        ],
+        [
+          32.53,
+          15.6
+        ],
+        [
+          33.43,
+          16.69
+        ],
+        [
+          33.98,
+          18.02
+        ],
+        [
+          33.5,
+          20.5
+        ],
+        [
+          32.9,
+          22.5
+        ],
+        [
+          32.9,
+          24.09
+        ]
+      ]
+    },
+    {
+      "from": "Aswan",
+      "to": "Cairo",
+      "dates": "December 1772 – January 1773",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "James Bruce (Wikipedia): in January 1773 Bruce reached Cairo",
+      "end": "1773-01",
+      "points": [
+        [
+          32.9,
+          24.09
+        ],
+        [
+          32.64,
+          25.7
+        ],
+        [
+          31.2,
+          27.2
+        ],
+        [
+          30.8,
+          28.1
+        ],
+        [
+          31.24,
+          30.04
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 37.47,
+      "lat": 12.6,
+      "date": "14 February 1770",
+      "label": "Gondar, at the court",
+      "source": "James Bruce (Wikipedia)",
+      "cite": "james-bruce",
+      "text": "Tekle Haymanot II, Ras Mikael Sehul and Weizero Aster received him well; he was made a Gentleman of the Bedchamber and commander of the household cavalry, and copied books, among them three of the Book of Enoch.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": 37.03,
+      "lat": 10.98,
+      "date": "14 November 1770",
+      "label": "Gish Abay, a century and a half after Páez",
+      "source": "James Bruce (Wikipedia)",
+      "cite": "james-bruce",
+      "text": "Bruce toasted George III from the spring. The Jesuit Pedro Páez had reached this source on 21 April 1618, 152 years before; Bruce disputed it and called the passage a forgery of Athanasius Kircher. Jerónimo Lobo's description of 1629, which Bruce also mocked, is now held to be right in its details.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 35.38,
+      "lat": 14.03,
+      "date": "1772",
+      "label": "Al Qadarif, held by its governor",
+      "source": "James Bruce (Wikipedia)",
+      "cite": "james-bruce",
+      "text": "The governor Fidele held him until cunning, diplomacy and a show of force by the Ethiopian governor of Ras Filuk got him free.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 33.63,
+      "lat": 13.55,
+      "date": "25 August 1772",
+      "label": "Sennar, a night attack",
+      "source": "James Bruce (Wikipedia)",
+      "cite": "james-bruce",
+      "text": "Thieves attacked his house at night; he suspected King Ismai'l knew of it. Beyond, they found the caravan of Mahomet Towash, which they had hoped to join, robbed and killed.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

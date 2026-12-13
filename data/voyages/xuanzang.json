@@ -1,0 +1,196 @@
+{
+  "id": "xuanzang",
+  "kind": "voyage",
+  "title": "Xuanzang's journey to India and back, 629–645",
+  "short": "Xuanzang 629",
+  "who": ["xuanzang"],
+  "when": "629–645",
+  "summary": "At twenty-seven, against the Tang ban on travel abroad, the monk Xuanzang left Chang'an to find the Sanskrit texts that would settle the quarrels of Chinese Buddhism. He went by the Silk Road through Gansu and Xinjiang, by Agni and Kucha over the Tian Shan to the Göktürk khagan at Tokmak, west to Tashkent and Samarkand, south to Balkh and the great Buddhas of Bamiyan, and down into India by Kapisa and Gandhara. He spent two years in Kashmir, crossed the Ganges plain to the places of the Buddha's life, and studied at Nalanda under Silabhadra. From there he went round the east of India, south as far as Kanchi and back by Ajanta and Malwa. He was the guest of the emperor Harsha at Kanyakubja and Prayag, and came home by the Khyber, Kashgar, Khotan and Dunhuang, reaching Chang'an in the first month of 645 with more than six hundred texts on twenty packhorses. He dictated his Records of the Western Regions, and spent the rest of his life translating. The articles date the start, Agni in 630 and the return; the stages between are drawn without years of their own.",
+  "sources": ["wp-xuanzang", "wp-records-western-regions"],
+  "legs": [
+    {
+      "from": "Chang'an",
+      "to": "Gaochang",
+      "dates": "629",
+      "start": "0629",
+      "end": "0629",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Records of the Western Regions (Wikipedia): 'Xuanzang's pilgrimage began in the imperial capital of Chang'an (now Xi'an in China's Shaanxi Province) and followed the overland Silk Road through what is now Gansu and Xinjiang in northwest China.'",
+      "doubt": "The year is disputed: three biographies by his collaborators begin the journey in 629, but one has him meet Yabghu Qaghan, who died in 628, and an East Asian version gives 627.",
+      "note": "Neither article names the stops before Agni; the line takes the Hexi Corridor, Hami and Turfan.",
+      "points": [[108.94, 34.27], [106.2, 35.0], [103.83, 36.06], [102.64, 37.93], [100.45, 38.93], [98.5, 39.77], [95.8, 40.5], [93.51, 42.83], [91.0, 42.9], [89.53, 42.85]]
+    },
+    {
+      "from": "Gaochang",
+      "to": "Aksu",
+      "dates": "630",
+      "start": "0630",
+      "end": "0630",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Xuanzang (Wikipedia): 'In 630 CE, he arrived in the kingdom of Agni'; 'Xuanzang thereafter reached the country of Kuchi'; 'Further west he passed Aksu'",
+      "note": "Agni is drawn at Yanqi (Karashahr), as the article names it.",
+      "points": [[89.53, 42.85], [87.8, 42.4], [86.57, 42.06], [84.5, 41.8], [82.96, 41.72], [81.5, 41.4], [80.26, 41.17]]
+    },
+    {
+      "from": "Aksu",
+      "to": "Tokmak",
+      "dates": "630",
+      "start": "0630",
+      "end": "0630",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Xuanzang (Wikipedia): 'before turning northwest to cross the Tian Shan and then further to Tokmak. He met the great Khagan of the Göktürks.'",
+      "note": "Over the Tian Shan by the Bedel pass and along the south shore of Issyk-Kul, his 'Great Pure Lake'; the article does not name the pass.",
+      "points": [[80.26, 41.17], [79.2, 41.3], [78.4, 41.4], [77.6, 41.9], [76.6, 42.15], [76.0, 42.5], [75.0, 42.8]]
+    },
+    {
+      "from": "Tokmak",
+      "to": "Balkh",
+      "dates": "630–645",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Xuanzang (Wikipedia): 'Xuanzang continued west then southwest to Tashkent'; 'He crossed the countries of Samarkand'; then 'he crosses into country of Bactra (modern Balkh)'",
+      "note": "By the Iron Gate and Termez, which the article does not name.",
+      "points": [[75.0, 42.8], [72.5, 42.6], [71.0, 42.0], [69.24, 41.3], [68.2, 40.4], [66.96, 39.65], [66.9, 38.6], [66.9, 38.2], [67.28, 37.22], [66.9, 36.76]]
+    },
+    {
+      "from": "Balkh",
+      "to": "Kapisa",
+      "dates": "630–645",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Xuanzang (Wikipedia): 'South of Bactra is the country of Kacik, then the Great Snow Mountains'; 'Crossing this pass, thereafter is the country of Bamiyana'; 'Heading east and crossing the Black range, Xuanzang describes the country of Kapishi'",
+      "points": [[66.9, 36.76], [67.1, 36.0], [67.5, 35.3], [67.83, 34.82], [68.6, 34.8], [69.27, 34.95]]
+    },
+    {
+      "from": "Kapisa",
+      "to": "Kashmir",
+      "dates": "630–645",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Xuanzang (Wikipedia): Lampaka and Nagarahara, Gandhara ('its capital is Purusapura'), 'the city of Pushkalavati', 'the country of Udayana', 'Xuanzang arrived in Taxila'; 'he passed through the country of Simhapura (Kalabagh), of Urasa (now Hazara), and then into Kashmira'",
+      "note": "Simhapura is not drawn: the article's Kalabagh lies well off the way to Hazara.",
+      "points": [[69.27, 34.95], [70.2, 34.68], [70.45, 34.43], [71.57, 34.01], [71.74, 34.15], [72.36, 34.78], [72.4, 34.2], [72.83, 33.75], [73.2, 34.2], [73.6, 34.3], [74.3, 34.2], [74.8, 34.08]]
+    },
+    {
+      "from": "Kashmir",
+      "to": "Kanyakubja",
+      "dates": "630–645",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Xuanzang (Wikipedia): 'He stays in Kashmira for two years'; then 'leaving the city of Sakala'; Jalamdhara; 'the country of Sthanesvara'; 'After crossing Ganges, he entered into the country of Matipura'; then Kanyakubja",
+      "note": "Mathura, Kuluta and Srughna, which the article also lists, are not drawn; their order in the article is not a road.",
+      "points": [[74.8, 34.08], [74.6, 33.3], [74.53, 32.49], [75.0, 31.9], [75.58, 31.33], [76.3, 30.6], [76.83, 29.97], [77.5, 29.7], [78.1, 29.4], [78.9, 28.4], [79.92, 27.06]]
+    },
+    {
+      "from": "Kanyakubja",
+      "to": "Nalanda",
+      "dates": "630–645",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Xuanzang (Wikipedia): 'About 600 li to the southeast is the country of Ayodhya'; Prayaga; 'Five hundred li from Prayaga is the country of Kausambi'; Shravasti, 'From Shravasti, Xuanzang travelled southeast to the country of Kapilavastu', Kushinagara, Baranasi, Vaishali; then Magadha, Gaya and 'Rajagriha (present-day Rajgir) and Nalanda University. He stayed and studied at Nalanda.'",
+      "note": "Nepala, which the article visits from Vaishali, is not drawn.",
+      "points": [[79.92, 27.06], [82.2, 26.8], [81.85, 25.43], [81.38, 25.34], [82.0, 26.3], [82.04, 27.52], [83.05, 27.58], [83.89, 26.74], [83.0, 25.32], [85.13, 25.99], [85.14, 25.61], [84.99, 24.7], [85.42, 25.03], [85.44, 25.14]]
+    },
+    {
+      "from": "Nalanda",
+      "to": "Kanchi",
+      "dates": "630–645",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Xuanzang (Wikipedia): 'From Nalanda, Xuanzang travelled through several kingdoms, including Iranaparvata, Champa, from there to Pundravardhana'; 'He visited Kamarupa (present-day Assam and northeastern India), Samatata, Tamralipti, Kalinga'; 'Xuanzang turned southward and travelled towards Andhradesa to visit the viharas at the Amaravati Stupa'; 'He later proceeded to Kanchi, the capital of the Pallavas'",
+      "points": [[85.44, 25.14], [86.98, 25.25], [89.36, 24.96], [91.75, 26.14], [91.18, 23.46], [89.5, 22.9], [87.92, 22.3], [85.82, 20.3], [83.3, 17.8], [80.36, 16.57], [80.0, 14.5], [79.7, 12.83]]
+    },
+    {
+      "from": "Kanchi",
+      "to": "Nalanda",
+      "dates": "630–645",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Xuanzang (Wikipedia): 'He continued travelling to Nasik, Ajanta, Malwa; from there he went to Mulasthana and Pravata before returning to Nalanda again.'",
+      "note": "Mulasthana is Multan; Pravata is not placed, and the way back from Multan is a broad brush.",
+      "points": [[79.7, 12.83], [77.5, 15.5], [75.5, 18.5], [73.79, 20.0], [75.7, 20.55], [75.78, 23.18], [73.5, 26.5], [71.47, 30.2], [74.5, 29.5], [77.67, 27.49], [80.5, 26.4], [83.0, 25.32], [85.44, 25.14]]
+    },
+    {
+      "from": "Nalanda",
+      "to": "Kanyakubja, by Prayag",
+      "dates": "630–645",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Xuanzang (Wikipedia): 'Xuanzang was welcomed to Kanyakubja at the request of the Emperor Harshavardhana'; 'Emperor Harsha invited Xuanzang to Kumbha Mela in Prayag'; 'After visiting Prayag, he returned to the imperial capital of Kanyakubja where he was given a grand farewell by Emperor Harsha.'",
+      "points": [[85.44, 25.14], [84.0, 25.5], [82.5, 26.3], [79.92, 27.06], [80.8, 26.2], [81.85, 25.43], [80.9, 26.1], [79.92, 27.06]]
+    },
+    {
+      "from": "Kanyakubja",
+      "to": "Kashgar",
+      "dates": "630–645",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Xuanzang (Wikipedia): 'Travelling through the Khyber Pass of the Uparisyena mountain range, Xuanzang passed through Kashgar'",
+      "note": "Between the Khyber and Kashgar the article names nothing; the line crosses the Hindu Kush and the Pamirs by Badakhshan, the Wakhan and Tashkurgan.",
+      "points": [[79.92, 27.06], [77.67, 28.8], [76.83, 29.97], [75.58, 31.33], [74.0, 32.3], [72.83, 33.75], [71.57, 34.01], [71.1, 34.08], [70.45, 34.43], [70.6, 35.6], [70.8, 36.6], [71.6, 36.9], [73.0, 37.0], [74.5, 37.3], [75.23, 37.77], [75.6, 38.6], [75.99, 39.47]]
+    },
+    {
+      "from": "Kashgar",
+      "to": "Chang'an",
+      "dates": "644 – 7th day of 1st month 645",
+      "start": "0644",
+      "end": "0645-02~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Xuanzang (Wikipedia): 'Xuanzang passed through Kashgar, Khotan, and Dunhuang on his way back to China. He arrived in the capital, Chang'an, on the seventh day of the first month of 645, 16 years after he left Chinese territory'",
+      "note": "By the south side of the Taklamakan from Khotan to Dunhuang. The day is a lunar date, so the ISO month is approximate.",
+      "points": [[75.99, 39.47], [77.24, 38.42], [78.5, 37.6], [79.93, 37.11], [82.7, 37.0], [85.5, 38.1], [88.17, 39.02], [90.5, 39.6], [92.5, 39.9], [94.66, 40.14], [98.5, 39.77], [100.45, 38.93], [102.64, 37.93], [103.83, 36.06], [106.2, 35.0], [108.94, 34.27]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 67.83,
+      "lat": 34.82,
+      "date": "after 630",
+      "label": "Bamiyan: the great Buddhas",
+      "source": "Xuanzang (Wikipedia); Records of the Western Regions (Wikipedia)",
+      "cite": "wp-xuanzang",
+      "text": "He describes a standing Buddha carved from the rock, some 140 feet tall and decorated with gems, and monks served by the people and the king of the valley. His Records are the earliest written evidence for the Buddhist sculptures at Bamiyan.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 85.44,
+      "lat": 25.14,
+      "date": "between 630 and 645",
+      "label": "Nalanda: Xuanzang studies under Silabhadra",
+      "source": "Xuanzang (Wikipedia)",
+      "cite": "wp-xuanzang",
+      "text": "Among several thousand monks he studied logic, grammar, Sanskrit and the Yogacara school with Silabhadra, and through him took the heritage of Mahayana thought back to China. His Records later served archaeologists as a guide to the ruins of Nalanda.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 108.94,
+      "lat": 34.27,
+      "date": "645",
+      "label": "Chang'an: the return",
+      "source": "Xuanzang (Wikipedia)",
+      "cite": "wp-xuanzang",
+      "text": "A great procession met him. He brought back 'over six hundred Mahayana and Hinayana texts, seven statues of the Buddha and more than a hundred sarira relics', refused the posts Emperor Taizong offered, and retired to a monastery to translate.",
+      "confidence": "attested"
+    }
+  ]
+}

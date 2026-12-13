@@ -1,0 +1,316 @@
+{
+  "id": "baker-florence",
+  "title": "Samuel and Florence Baker to Lake Albert, 1861–1865",
+  "short": "Samuel and Florence Baker",
+  "who": [
+    "florence-baker",
+    "samuel-baker"
+  ],
+  "when": "1861–1865",
+  "summary": "Samuel Baker set out in March 1861 to find the sources of the Nile and meet Speke and Grant, with Florence, whom he had taken from the slave market at Vidin in 1859. They spent a year on the Sudan–Ethiopian frontier exploring the Atbara, came to Khartoum, and in December 1862 went up the White Nile to Gondokoro, where Florence settled a quarrel between Baker and his men, and where Speke and Grant came down in early 1863 and told them of a lake to the west. After months of fever and of being held by rulers on the way, they saw Lake Albert on 14 March 1864, the first Europeans there, and found the Murchison Falls. They were back in England by November 1865, when they married in London. Their roads to the Atbara, from Gondokoro to the lake and home are drawn as the usual ones.",
+  "sources": [
+    "samuel-baker",
+    "florence-baker"
+  ],
+  "legs": [
+    {
+      "from": "Cairo",
+      "to": "Berber",
+      "dates": "March 1861",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Samuel Baker (Wikipedia): he started in March 1861; the road up the Nile to the Atbara is not given",
+      "start": "1861-03",
+      "points": [
+        [
+          31.24,
+          30.04
+        ],
+        [
+          31.2,
+          27.2
+        ],
+        [
+          32.64,
+          25.7
+        ],
+        [
+          32.9,
+          24.09
+        ],
+        [
+          32.9,
+          22.5
+        ],
+        [
+          33.5,
+          20.5
+        ],
+        [
+          33.98,
+          18.02
+        ]
+      ]
+    },
+    {
+      "from": "Berber",
+      "to": "Khartoum",
+      "dates": "1861–1862",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Samuel Baker (Wikipedia): a year on the Sudan–Ethiopian frontier exploring the Atbara and other tributaries, then Khartoum; the line goes up the Atbara and back by the Blue Nile, not by a recorded road",
+      "doubt": "The article names the Atbara and Khartoum only; the line through the frontier country is a guess at its shape.",
+      "points": [
+        [
+          33.98,
+          18.02
+        ],
+        [
+          35.0,
+          16.5
+        ],
+        [
+          36.0,
+          15.0
+        ],
+        [
+          36.4,
+          14.0
+        ],
+        [
+          35.38,
+          14.03
+        ],
+        [
+          34.5,
+          14.5
+        ],
+        [
+          32.53,
+          15.6
+        ]
+      ]
+    },
+    {
+      "from": "Khartoum",
+      "to": "Gondokoro",
+      "dates": "December 1862 – February 1863",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Samuel Baker (Wikipedia): left Khartoum in December 1862 up the White Nile, and at Gondokoro two months later",
+      "start": "1862-12",
+      "end": "1863-02",
+      "points": [
+        [
+          32.53,
+          15.6
+        ],
+        [
+          32.66,
+          13.17
+        ],
+        [
+          32.3,
+          11.2
+        ],
+        [
+          31.65,
+          9.53
+        ],
+        [
+          30.5,
+          9.4
+        ],
+        [
+          30.9,
+          8.0
+        ],
+        [
+          31.56,
+          6.2
+        ],
+        [
+          31.65,
+          4.9
+        ]
+      ]
+    },
+    {
+      "from": "Gondokoro",
+      "to": "Lake Albert",
+      "dates": "1863 – 14 March 1864",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Samuel Baker (Wikipedia): from Gondokoro on the information of Speke and Grant to Lake Albert, first sighted 14 March 1864; the road by Bunyoro is the usual one",
+      "end": "1864-03-14",
+      "points": [
+        [
+          31.65,
+          4.9
+        ],
+        [
+          32.3,
+          3.6
+        ],
+        [
+          32.25,
+          2.3
+        ],
+        [
+          31.72,
+          1.68
+        ],
+        [
+          31.1,
+          1.6
+        ]
+      ]
+    },
+    {
+      "from": "Lake Albert",
+      "to": "Gondokoro",
+      "dates": "1864–1865",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Samuel Baker (Wikipedia): after exploring the lake and the falls, home; the road back to Gondokoro is not given",
+      "points": [
+        [
+          31.1,
+          1.6
+        ],
+        [
+          31.4,
+          2.0
+        ],
+        [
+          31.68,
+          2.28
+        ],
+        [
+          32.25,
+          2.6
+        ],
+        [
+          32.3,
+          3.6
+        ],
+        [
+          31.65,
+          4.9
+        ]
+      ]
+    },
+    {
+      "from": "Gondokoro",
+      "to": "Cairo",
+      "dates": "1865",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Florence Baker (Wikipedia): back in England by their London wedding of 4 November 1865; the Nile road home is not given",
+      "points": [
+        [
+          31.65,
+          4.9
+        ],
+        [
+          31.56,
+          6.2
+        ],
+        [
+          30.9,
+          8.0
+        ],
+        [
+          30.5,
+          9.4
+        ],
+        [
+          31.65,
+          9.53
+        ],
+        [
+          32.3,
+          11.2
+        ],
+        [
+          32.66,
+          13.17
+        ],
+        [
+          32.53,
+          15.6
+        ],
+        [
+          33.98,
+          18.02
+        ],
+        [
+          33.5,
+          20.5
+        ],
+        [
+          32.9,
+          22.5
+        ],
+        [
+          32.9,
+          24.09
+        ],
+        [
+          32.64,
+          25.7
+        ],
+        [
+          31.2,
+          27.2
+        ],
+        [
+          31.24,
+          30.04
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 31.65,
+      "lat": 4.9,
+      "date": "February 1863",
+      "label": "Gondokoro, Florence keeps the expedition together",
+      "source": "Florence Baker (Wikipedia)",
+      "cite": "florence-baker",
+      "text": "Gondokoro was a base for ivory and slaves where the boats could go no further. Florence settled a quarrel between Baker and his men; Speke and Grant came down from the south and told them of another branch of the Nile, and left her out of their books, as Baker had asked.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": 31.1,
+      "lat": 1.6,
+      "date": "14 March 1864",
+      "label": "Lake Albert, the first Europeans there",
+      "source": "Samuel Baker (Wikipedia)",
+      "cite": "samuel-baker",
+      "text": "Speke and Grant had been told of the lake; the Bakers were the first Europeans to see it, and Baker showed that the Nile flowed through it. The mark stands on the east shore, where the place of the sighting is not given.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 31.68,
+      "lat": 2.28,
+      "date": "1864",
+      "label": "Murchison Falls",
+      "source": "Florence Baker (Wikipedia)",
+      "cite": "florence-baker",
+      "text": "Florence and Samuel Baker found the Murchison Falls, where the Nile drops toward Lake Albert.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

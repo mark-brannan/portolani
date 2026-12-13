@@ -1,0 +1,128 @@
+{
+  "id": "kintup",
+  "title": "Kintup down the Tsangpo, 1880–84",
+  "short": "Kintup 1880",
+  "who": ["kintup"],
+  "when": "1880–1884",
+  "summary": "Nobody knew whether the Tsangpo of Tibet became the Brahmaputra. In 1880 Captain Harman of the Survey sent a Chinese lama from Darjeeling to follow it down, or else throw 500 marked logs into it while men watched the Dihang in Assam; Kintup, a Lepcha of Sikkim who had been down the river once before with the explorer G. M. N., went as his assistant. By Gyantse and Lhasa they went down the Tsangpo past Tsetang to Gyala, where the gorge stopped them. In May 1881 the lama sold Kintup as a slave to the governor of Tongyuk Dzong and went home. Kintup escaped in March 1882, was caught, and was sold again to the head lama of the Marpung monastery, who let him go on pilgrimages: on one he went to Lhasa and had a letter sent to Darjeeling naming the days the logs would come down, and when he was freed he cut and threw the 500 logs from Bipung. Harman had died, the letter went unread, and nobody watched. He then went down the river as far as Onlet, some 35 miles from the plains of India, and came home by Lhasa; he was back in Darjeeling on 17 November 1884. His story, taken down by the Survey's Lama U. G., was doubted for thirty years.",
+  "sources": ["kinthup", "kinthup-1911", "pundit-explorer"],
+  "legs": [
+    {
+      "from": "Darjeeling",
+      "to": "Lhasa",
+      "dates": "Jul – 1 Sep 1880",
+      "start": "1880-07",
+      "end": "1880-09-01",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Kinthup 1911 (Tanner): 'In July 1880 a Chinese Lama of Giardong was despatched by the late Captain Harman from Darjeeling to Tibet'; Kinthup's narrative: 'The Explorer Kinthup crossed the Donkhya La (Dongkhya La) (pass) on the 7th August, 1880'; 'reaching Gyang-tse in seven days (90 miles)'; 'he reached Lha-sa on the 1st September'",
+      "note": "Up the Teesta by Lachen to the Donkhya La; the pass and the road to Gyantse are drawn by hand.",
+      "points": [[88.26, 27.04], [88.5, 27.4], [88.55, 27.72], [88.75, 28.05], [89.2, 28.45], [89.6, 28.92], [90.4, 28.97], [90.68, 29.32], [91.12, 29.65]]
+    },
+    {
+      "from": "Lhasa",
+      "to": "Tsetang",
+      "dates": "Sep 1880",
+      "start": "1880-09",
+      "end": "1880-09~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Kinthup's narrative: 'Kinthup and the Lama then returned to Chu-shul by boat down the Lha-sa or Kyi Chu river, whence they took another boat'; 'On the 20th they stopped at a small harbour with the great Sam-ye monastery 4 miles to the north-west'; 'The Lama fell ill at Chetang, and lived with a Chinese friend for 20 days'",
+      "note": "By boat, down the Kyi Chu and the Tsangpo; drawn as land, since the river is inland.",
+      "points": [[91.12, 29.65], [90.9, 29.45], [90.73, 29.35], [91.0, 29.28], [91.5, 29.28], [91.77, 29.25]]
+    },
+    {
+      "from": "Tsetang",
+      "to": "Gyala",
+      "dates": "Oct 1880 – early 1881",
+      "start": "1880-10",
+      "end": "1881~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Kinthup's narrative: 'From Chetang they went to Makmoj (Ma-Moi of Explorer U.G.) and Rong-chha-ka Dzong'; 'On the 16th October, 1880, they reached Rizur'; 'At Dakpu Dongpa they found about 160 houses'; 'From Gu-ru Chokhang they went to Gya-La'; 'They returned to Gya-La as there was no road to proceed further'",
+      "note": "Over the Putang La and down the river by Dakpo and Nang Dzong; the stages are drawn by hand along the Tsangpo.",
+      "points": [[91.77, 29.25], [92.3, 29.1], [92.9, 29.05], [93.4, 29.1], [94.0, 29.4], [94.5, 29.55], [94.93, 29.61]]
+    },
+    {
+      "from": "Gyala",
+      "to": "Tongyuk Dzong",
+      "dates": "spring – May 1881",
+      "start": "1881-03~",
+      "end": "1881-05",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Kinthup (Wikipedia): 'However, in May 1881 near Tongyuk Dzong, the Chinese lama sold Kinthup to a regional lord to become his slave'",
+      "note": "Tongyuk Dzong is placed by hand in Pome, north of the great bend.",
+      "points": [[94.93, 29.61], [95.0, 29.8], [94.9, 30.05]]
+    },
+    {
+      "from": "Tongyuk Dzong",
+      "to": "Marpung",
+      "dates": "7 Mar 1882",
+      "start": "1882-03-07",
+      "end": "1882-03~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Kinthup's narrative: 'But on the evening of the 7th March, 1882, he succeeded in escaping to Nam-ding-phukpa'; 'At Marpung he found a monastery with 15 nuns and 30 priests'; Kinthup (Wikipedia): 'he followed the gorge southward until he was captured by servants of his former master and again sold into slavery to the head abbot of a monastery'",
+      "note": "Marpung is placed by hand in Pemako, below the great bend.",
+      "points": [[94.9, 30.05], [95.1, 29.85], [95.2, 29.6], [95.3, 29.4]]
+    },
+    {
+      "from": "Marpung",
+      "to": "Onlet",
+      "dates": "1882–1884",
+      "start": "1882~",
+      "end": "1884~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Kinthup's narrative: 'After a month he made his way to Bipung where he stayed ten days, and threw the 500 logs into the Tsang-po'; 'He could proceed no further than Onlet'; Tanner: 'Kinthup was informed at Onlet that Miri Padam was about three days' journey or 35 miles from the nearest plains of India'",
+      "note": "Bipung and Onlet are placed by hand down the Tsangpo (the Siang) towards Assam.",
+      "doubt": "Wikipedia says his account was doubted by some geographers and not acknowledged until Bailey and Morshead confirmed it in 1913; Tanner, who cross-questioned him in 1886–87, had 'no doubt that his account is a bona-fide story of his travels'.",
+      "points": [[95.3, 29.4], [95.3, 29.25], [95.15, 29.0], [95.05, 28.7]]
+    },
+    {
+      "from": "Onlet",
+      "to": "Darjeeling, by Lhasa",
+      "dates": "1884 – 17 Nov 1884",
+      "start": "1884~",
+      "end": "1884-11-17",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Kinthup's narrative: 'was obliged to retrace his steps to Pemakoichen where he stayed two months in search of provisions before returning to Darjeeling through Lha-sa'; 'he arrived there on the 17th November, 1884'",
+      "note": "Back up the river to Lhasa and home by his outward road; drawn by hand.",
+      "points": [[95.05, 28.7], [95.15, 29.0], [95.3, 29.25], [95.3, 29.4], [94.93, 29.61], [94.0, 29.4], [92.9, 29.05], [91.77, 29.25], [91.12, 29.65], [90.68, 29.32], [90.4, 28.97], [89.6, 28.92], [88.75, 28.05], [88.55, 27.72], [88.26, 27.04]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 94.9,
+      "lat": 30.05,
+      "date": "May 1881 – 7 Mar 1882",
+      "label": "Tongyuk Dzong: sold as a slave",
+      "source": "Kinthup's narrative (1911); Kinthup (Wikipedia)",
+      "cite": "kinthup-1911",
+      "text": "The governor's men took his pistol and a compass; the lama went off 'for two or three days' and never came back. Tending the governor's horses, Kintup learned from a man he knew that he had been sold, and served the governor for ten months before he escaped.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 95.3,
+      "lat": 29.25,
+      "date": "c. 1883",
+      "label": "Bipung: the 500 logs thrown in",
+      "source": "Kinthup's narrative (1911); Kinthup (Wikipedia)",
+      "cite": "kinthup-1911",
+      "text": "From Lhasa he had sent word that he would throw '50 logs per day into the Tsang-po from Bipung in Pemakoichen' on set days of the tenth Tibetan month. Freed by the lama of Marpung, he threw all 500. 'Harman had died in the interim and Kinthup's letter went unread, so nobody checked for the appearance of the logs.'",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

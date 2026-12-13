@@ -263,8 +263,20 @@ test('mouse: the drawers open on a click, not a hover, one at a time below the r
       assert.ok(apart(box, row0), `${d} covers the row: ${JSON.stringify(box)}, row ${JSON.stringify(row0)}`);
     }
     assert.equal(await page.locator('.drawer .close, #close').count(), 0, 'a close button is back');
+    // what can be tapped is 44 px: the row, the compass, the skull and the quarter turns
+    for (const sel of ['#where .row button:not([hidden])', '#compass', '#sweep', '#walkLeft', '#walkRight']) {
+      for (const bx of await page.locator(sel).evaluateAll((els) => els.map((e) => { const r = e.getBoundingClientRect(); return [e.id, r.width, r.height]; }))) {
+        assert.ok(bx[1] >= 43.9 && bx[2] >= 43.9, `${bx[0]} is ${bx[1]} x ${bx[2]}, under 44 px`);
+      }
+    }
     await page.click('#charts');
     assert.equal(await opened('chartsDrawer'), false, 'a second click left the charts open');
+    // the settings open on the map's own controls, not on the two switches being tried
+    await page.click('#open');
+    await page.waitForTimeout(400);
+    const tops = await page.evaluate(() => ({ sea: document.getElementById('h-mood').getBoundingClientRect().top, trying: document.getElementById('peopleViewRow').getBoundingClientRect().top, hover: document.getElementById('hoverRow').getBoundingClientRect().top }));
+    assert.ok(tops.sea < tops.trying && tops.sea < tops.hover, `the settings open on the switches: ${JSON.stringify(tops)}`);
+    await page.click('#open');
 
     await page.click('#voyages');
     assert.equal(await opened('voyagesPanel'), true);
@@ -618,13 +630,15 @@ test('people and voyages: two vertical drawers no wider than the charts, earlies
     assert.ok(await page.$$eval('#peopleList .head', (hs) => hs.every((h) => h.getAttribute('aria-expanded') === 'false')), 'a heading open on opening');
     assert.ok(await page.$$eval('#peopleList > li.era:not([hidden])', (es) => es.every((e) => e.querySelectorAll('.deep .band').length === 7 && e.querySelector('.deep .band.own').getBoundingClientRect().width > 0)), 'a heading without its bar or its own stretch');
     assert.equal(await page.$$eval('#peopleList .deep .tick', (ts) => ts.filter((t) => t.getBoundingClientRect().width > 0).length), 0, 'ticks on a shut heading\'s bar');
-    // one level of headings: no family heading. The Bronze Age opened: the Austronesian-speaking voyagers, the Marianas
-    // and Micronesia, then the Lapita (the user's order on #399), each a tick on its bar
+    // one level of headings: no family heading. The Bronze Age opened: the Austronesian-speaking voyagers, the Gulf
+    // traders of Sumer, the Marianas and Micronesia, then the Lapita (earliest first, the order on #399), each a tick on its bar
     assert.equal(await page.$$eval('#peopleList li.family, #peopleList .head[data-head^="family:"]', (es) => es.length), 0, 'a family heading: one level of headings only');
     await page.click(head('The Bronze Age'));
     assert.equal(await page.getAttribute(head('The Bronze Age'), 'aria-expanded'), 'true');
     const bronze = await visibleRows();
-    assert.deepEqual(bronze.slice(0, 3), ['austronesian-voyagers', 'marianas-micronesia-settlers', 'lapita-people'], `the Bronze Age out of the user's order: ${bronze}`);
+    // the four the user ordered keep their order; others, such as the Egyptians, fall among them by their dates
+    const ordered = ['austronesian-voyagers', 'gulf-traders', 'marianas-micronesia-settlers', 'lapita-people'];
+    assert.deepEqual(bronze.filter((id) => ordered.includes(id)), ordered, `the Bronze Age out of the user's order: ${bronze}`);
     assert.equal(await page.$eval('#peopleList li.era[data-era="The Bronze Age"]', (e) => [...e.querySelectorAll('.deep .tick')].filter((t) => t.getBoundingClientRect().width > 0).length), bronze.length, 'a Bronze Age row is not a tick on its bar');
     // one era open at a time: each opened in turn, every person shown once, earliest first, the mansa before Musa right before him
     const shownPeople = [];

@@ -1,0 +1,276 @@
+{
+  "id": "leo-africanus",
+  "title": "Leo Africanus, from Fez to Timbuktu, Cairo and Rome, c. 1510–1520",
+  "short": "Leo Africanus",
+  "who": [
+    "leo-africanus"
+  ],
+  "when": "c. 1510–1520",
+  "summary": "Al-Hasan al-Wazzan, born in Granada about 1494 and raised in Fez, went with an uncle on a diplomatic mission as far as Timbuktu about 1510. In 1517, back from a mission to Constantinople for the Sultan of Fez, he was at Rosetta when the Ottomans took Egypt, and went on by Cairo and Aswan across the Red Sea to Arabia, probably to Mecca. Sailing back to Tunis in 1518 he was taken by Spanish corsairs, more probably near Crete than Djerba, held on Rhodes and given to Pope Leo X in Rome, where he was baptised in 1520. His Description of Africa, finished in 1526, was Europe's standard account of the continent for centuries. How far he went himself is doubted: Masonen argues he may never have crossed the Sahara at all. Where he went after Rome, and when he died, are not known.",
+  "sources": [
+    "leo-africanus"
+  ],
+  "legs": [
+    {
+      "from": "Fez",
+      "to": "Timbuktu",
+      "dates": "c. 1510",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Leo Africanus (Wikipedia): with an uncle on a diplomatic mission as far as Timbuktu, c. 1510; the road is not given, and the line is the western caravan road by Sijilmasa and Taghaza",
+      "doubt": "Pekka Masonen argues the belief in his further travels rests on reading his book as an itinerary; he may never have crossed the Sahara.",
+      "points": [
+        [
+          -4.98,
+          34.03
+        ],
+        [
+          -4.27,
+          31.28
+        ],
+        [
+          -4.97,
+          23.6
+        ],
+        [
+          -4.0,
+          19.5
+        ],
+        [
+          -3.0,
+          16.77
+        ]
+      ]
+    },
+    {
+      "from": "Rosetta",
+      "to": "Aswan",
+      "dates": "1517",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Leo Africanus (Wikipedia): from Rosetta through Cairo and up the Nile to Aswan in 1517",
+      "points": [
+        [
+          30.42,
+          31.4
+        ],
+        [
+          31.24,
+          30.04
+        ],
+        [
+          31.1,
+          27.2
+        ],
+        [
+          32.6,
+          25.7
+        ],
+        [
+          32.9,
+          24.09
+        ]
+      ]
+    },
+    {
+      "from": "Aswan",
+      "to": "Mecca",
+      "dates": "1517",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Leo Africanus (Wikipedia): across the Red Sea to Arabia, where he probably made the pilgrimage to Mecca; the crossing and the ports are not named",
+      "doubt": "The article says he probably went to Mecca; the visit is not certain.",
+      "points": [
+        [
+          32.9,
+          24.09
+        ],
+        [
+          34.5,
+          23.0
+        ],
+        [
+          36.5,
+          22.3
+        ],
+        [
+          38.4,
+          21.7
+        ],
+        [
+          39.83,
+          21.42
+        ]
+      ]
+    },
+    {
+      "from": "off Crete",
+      "to": "Rhodes",
+      "dates": "1518",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Leo Africanus (Wikipedia): on his way back to Tunis in 1518 he was taken by Spanish corsairs, more probably near Crete, and held on Rhodes",
+      "points": [
+        [
+          25.0,
+          35.7
+        ],
+        [
+          26.3,
+          36.0
+        ],
+        [
+          27.4,
+          36.2
+        ],
+        [
+          28.0,
+          36.5
+        ],
+        [
+          28.25,
+          36.5
+        ]
+      ]
+    },
+    {
+      "from": "Rhodes",
+      "to": "Rome",
+      "dates": "1518–1520",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Leo Africanus (Wikipedia): moved from Rhodes to the Castel Sant'Angelo in Rome; the sea road by Messina is the usual one, not recorded",
+      "points": [
+        [
+          28.3,
+          36.5
+        ],
+        [
+          28.8,
+          36.3
+        ],
+        [
+          28.6,
+          35.6
+        ],
+        [
+          26.5,
+          34.5
+        ],
+        [
+          24.0,
+          34.2
+        ],
+        [
+          21.0,
+          35.0
+        ],
+        [
+          19.0,
+          35.8
+        ],
+        [
+          16.5,
+          36.8
+        ],
+        [
+          15.6,
+          37.9
+        ],
+        [
+          15.65,
+          38.2
+        ],
+        [
+          15.55,
+          38.4
+        ],
+        [
+          15.3,
+          39.3
+        ],
+        [
+          14.3,
+          40.3
+        ],
+        [
+          13.5,
+          40.6
+        ],
+        [
+          12.9,
+          41.1
+        ],
+        [
+          12.25,
+          41.7
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": -3.0,
+      "lat": 16.77,
+      "date": "c. 1510",
+      "label": "Timbuktu, in the Songhai Empire",
+      "source": "Leo Africanus (Wikipedia)",
+      "cite": "leo-africanus",
+      "text": "He found Timbuktu a thriving Islamic city of scholars, with the Djinguereber mosque and its library, trading in gold, cottons, slaves and books.",
+      "confidence": "inferred",
+      "doubt": "Masonen doubts that he went south of the Sahara himself rather than hearing of it in Morocco."
+    },
+    {
+      "kind": "event",
+      "lon": 28.97,
+      "lat": 41.01,
+      "date": "1517",
+      "label": "Constantinople, a mission for the Sultan of Fez",
+      "source": "Leo Africanus (Wikipedia)",
+      "cite": "leo-africanus",
+      "text": "He was coming back from a diplomatic mission to Constantinople for Muhammad II of Fez when the Ottomans conquered Egypt; how he went there is not given.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 30.42,
+      "lat": 31.4,
+      "date": "1517",
+      "label": "Rosetta, the Ottoman conquest",
+      "source": "Leo Africanus (Wikipedia)",
+      "cite": "leo-africanus",
+      "text": "He was in the port of Rosetta during the Ottoman conquest of Egypt.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 25.0,
+      "lat": 35.7,
+      "date": "1518",
+      "label": "Taken by corsairs",
+      "source": "Leo Africanus (Wikipedia)",
+      "cite": "leo-africanus",
+      "text": "Spanish corsairs took him on his way back to Tunis; the usual fate of an unransomed Muslim captive was the galleys.",
+      "confidence": "inferred",
+      "doubt": "The article gives Djerba or, more probably, Crete; the mark stands off Crete."
+    },
+    {
+      "kind": "event",
+      "lon": 12.46,
+      "lat": 41.9,
+      "date": "1520",
+      "label": "Rome, baptised in St Peter's",
+      "source": "Leo Africanus (Wikipedia)",
+      "cite": "leo-africanus",
+      "text": "Freed and given a pension, he was baptised in St Peter's in 1520 as Johannes Leo de Medicis, and finished his Description of Africa in Rome in 1526.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

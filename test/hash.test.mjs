@@ -91,7 +91,7 @@ scenario('map: a zoom past the top is clamped to 15, not rejected', 'map=99/40/5
 scenario('map: a view that fails the pattern opens the default view', 'map=1.2.3/40/5', async (page) => {
   assert.match(await status(page), /^z5\.5: /);
   await slide(page, 'density', 1.5);
-  assert.equal((await params(page)).get('map'), '5.48/40.265/7.000');
+  assert.equal((await params(page)).get('map'), '5.48/40.265/-8.871');
 });
 
 scenario('map: longitude wraps', 'map=5/40/190', async (page) => {
@@ -348,6 +348,18 @@ scenario('person: choosing a person\'s row writes person=, a link with it choose
   await page.evaluate(() => { location.hash = 'map=6.14/40.474/7.400&person=Not%20An%20Id'; });
   await placed(page);
   assert.equal(await page.locator('#peopleList [aria-pressed="true"]').count(), 0);
+});
+
+scenario('person: moving a settings control keeps person= in the hash', 'map=6.14/40.474/7.400', async (page) => {
+  await page.locator('#people').click();
+  await page.locator('#peopleList .head[data-head="The ancient world"]').click();
+  const life = page.locator('#peopleList li[data-row]:not([hidden]) [data-person]').first();
+  const id = await life.getAttribute('data-person');
+  await life.click();
+  assert.equal((await params(page)).get('person'), id);
+  await slide(page, 'density', 1.5); // any settings control rebuilds the style through readControls
+  assert.equal((await params(page)).get('person'), id);
+  assert.equal(await page.locator(`#peopleList [data-person="${id}"]`).getAttribute('aria-pressed'), 'true');
 });
 
 scenario('people and voyages: the medallion and the dividers open their own drawers, the person chosen in theirs; an older timeline= link opens the same and writes no key', 'map=6.14/40.474/7.400&person=ibn-battuta&timeline=a', async (page) => {

@@ -1,0 +1,172 @@
+{
+  "id": "pundits-kishen-singh",
+  "title": "Kishen Singh, the Pundit A–K, through Tibet to Dunhuang and back, 1878–82",
+  "short": "Kishen Singh 1878",
+  "who": ["kishen-singh"],
+  "when": "1878–1882",
+  "summary": "Nain Singh's cousin, known in the Survey's reports only as A–K, was sent in 1878 to cross the Tibetan plateau north into Mongolia and come back by a parallel road, with a sextant, a rosary to count his paces and a prayer barrel to hide his field books. He went by Darjeeling and Bhutan's western valley to Lhasa, waited a year there for a caravan, and in September 1879 crossed the empty Chang-tang to the Tsaidam basin. Robbers took his goods; his servant robbed and left him; he and his companion worked as herdsmen and in January 1881 crossed the Altyn Tagh to Dunhuang, where the governor held them as spies for seven months. A lama they had known freed them, took them south as his servants to the Yangtze, and from Kangding they worked west across the gorges of the Mekong and the Salween to Rima in Zayul, within eighty miles of Assam. Warned the Mishmi would kill them, they went round by the Tsangpo and reached Darjeeling on 12 November 1882, ragged and penniless, with all their instruments and field books: a survey of some 2,800 miles kept unbroken.",
+  "sources": ["kishen-singh", "walker-1885", "pundit-explorer"],
+  "legs": [
+    {
+      "from": "Darjeeling",
+      "to": "Lhasa",
+      "dates": "Apr – Sep 1878",
+      "start": "1878-04",
+      "end": "1878-09",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Walker 1885: 'he left Darjiling in April 1878, and travelling via Chumbi and Phari Jong'; 'proceeded vid Giangche and the lake encircling a great island'; 'to Khambabarji, on the right bank of the Sanpo river'; 'He then proceeded to Lhasa, where he arrived in September'",
+      "points": [[88.26, 27.04], [88.6, 27.2], [88.93, 27.5], [89.18, 27.73], [89.6, 28.92], [90.4, 28.97], [90.68, 29.32], [91.12, 29.65]]
+    },
+    {
+      "from": "Lhasa",
+      "to": "Thingkali, in the Tsaidam",
+      "dates": "17 Sep – Nov 1879",
+      "start": "1879-09-17",
+      "end": "1879-11",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Walker 1885: 'on the 17th of September, 1879, his unavoidably prolonged residence at Lhasa came to an end, and he started northwards, in the company of a caravan comprising about 100 individuals'; 'The route taken was that from Lhasa to Chaidam'; 'After a march of five weeks at this great elevation'; 'they descended into the plains of Chaidam'",
+      "note": "The Lani La, the Shiabden monastery, the Dingla range and the Kunlun crossing are not placed; the line is drawn by hand north across the Chang-tang. Thingkali is placed in the southern Tsaidam.",
+      "points": [[91.12, 29.65], [91.5, 30.3], [92.0, 31.4], [92.0, 32.6], [92.4, 33.8], [93.3, 35.0], [94.5, 35.9], [95.3, 36.4]]
+    },
+    {
+      "from": "Thingkali",
+      "to": "Yembi, in Saithang",
+      "dates": "Dec 1879 – Apr 1880",
+      "start": "1879-12",
+      "end": "1880-04",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Walker 1885: 'He crossed the Chaidam plateau, and reached Hoiduthara towards the end of December 1879, with his companion and servant'; 'Towards the end of March they resumed their travels northwards, and in a fortnight reached Yembi in Saithang'",
+      "note": "Hoiduthara and Yembi are placed by hand in the northern Tsaidam and the Saithang basin below the Altyn Tagh.",
+      "points": [[95.3, 36.4], [95.8, 37.0], [95.4, 37.6], [94.8, 38.2], [94.3, 38.6]]
+    },
+    {
+      "from": "Yembi",
+      "to": "Dunhuang (Sachu)",
+      "dates": "3 – c. 9 Jan 1881",
+      "start": "1881-01-03",
+      "end": "1881-01~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Walker 1885: 'They started from Yembi on the 3rd January, 1881, with a party of traders, crossed the Altyn Tag range by a pass 14,000 feet high'; 'On the sixth day they reached the important town which the Chinese call Tung-Hwan-Hsien, but which Tibetans call Saitu, and Mongolians Sachu'",
+      "points": [[94.3, 38.6], [94.4, 39.2], [94.5, 39.7], [94.66, 40.14]]
+    },
+    {
+      "from": "Dunhuang",
+      "to": "Thuden Gomba",
+      "dates": "Aug – autumn 1881",
+      "start": "1881-08",
+      "end": "1881~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Walker 1885: 'They left Sachu with their new master in August 1881, returning over their former line of route through Saithang to Hoiduthara; there they struck into a new line which took them southwards over the plain of Upper Chaidam to Jin'; 'which they crossed at the Namohan Pass'; 'Five days onwards brought them to the home of their Lama master in Thuden Gomba'",
+      "note": "Jin, the Namohan Pass, Niamcho and Thuden Gomba are placed by hand; Thuden Gomba is drawn on the Yangtze (Di-chu) above Jyekundo.",
+      "points": [[94.66, 40.14], [94.5, 39.7], [94.3, 38.6], [95.4, 37.6], [96.6, 37.0], [97.6, 36.0], [97.9, 35.0], [97.5, 34.0], [97.1, 33.3]]
+    },
+    {
+      "from": "Jyekundo (Kegudo)",
+      "to": "Kangding (Darchendo)",
+      "dates": "12 Jan – 5 Feb 1882",
+      "start": "1882-01-12",
+      "end": "1882-02-05",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Walker 1885: 'Leaving this place on the 12th of January, 1882, the Pandit and his companion proceeded for some distance through the valley of the Di-chu'; 'halted at the famous monastery of Kanzego'; 'they bore straight for Darchendo, which place they reached on the 5th of February, having travelled a distance of about 420 miles in 25 days'",
+      "points": [[97.1, 33.3], [97.0, 33.0], [98.3, 32.5], [99.95, 31.62], [100.9, 30.9], [101.96, 30.05]]
+    },
+    {
+      "from": "Kangding",
+      "to": "Rima, in Zayul",
+      "dates": "Feb – May 1882",
+      "start": "1882-02",
+      "end": "1882-05",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Walker 1885: 'Turning westwards from Darchendo he took the route to Batang'; 'he proceeded to Litang'; 'Batang was reached in the middle of March'; 'ascended the western highlands to the important town of Garthok'; 'he entered the Zayul valley'; 'It was now the middle of May, 1882'",
+      "note": "Garthok is drawn at Markam; the Mekong, Dayul, the Salween and the Tila La between it and Zayul are placed by hand. Sama, where he turned back, is drawn with Rima.",
+      "points": [[101.96, 30.05], [101.0, 30.0], [100.27, 29.99], [99.1, 30.0], [98.6, 29.68], [98.0, 29.4], [97.6, 29.0], [97.47, 28.47]]
+    },
+    {
+      "from": "Rima",
+      "to": "Tsetang",
+      "dates": "9 Jul – autumn 1882",
+      "start": "1882-07-09",
+      "end": "1882-10~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Walker 1885: 'On the 9th of July the Pandit started northwards up the valley of the Rong Thod river'; 'at Lhojong he struck what is called the Junglam, or official road between Baitang and Lhasa'; 'the Pandit descended to Chomorawa at the head of the Kichu valley'; 'At this place the Pandit left the road to Lhasa, and turned southwards to the Sanpo river'; 'he crossed it at Chetang'",
+      "note": "Lhojong is drawn at Lhorong; the way between it and the Kichu is drawn by hand.",
+      "points": [[97.47, 28.47], [97.2, 29.2], [96.6, 29.9], [95.82, 30.73], [94.5, 30.6], [93.2, 30.2], [92.3, 29.9], [91.9, 29.5], [91.77, 29.25]]
+    },
+    {
+      "from": "Tsetang",
+      "to": "Darjeeling",
+      "dates": "autumn – 12 Nov 1882",
+      "start": "1882-10~",
+      "end": "1882-11-12",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Walker 1885: 'he then proceeded up the right bank to his original starting-point Khambabarji. This done, his work was accomplished, and he returned as rapidly as he could, reaching Darjiling with his companion on the 12th of November, 1882'",
+      "note": "From Khambabarji home the line takes his outward road by Gyantse and Phari; Walker names none.",
+      "points": [[91.77, 29.25], [91.2, 29.28], [90.68, 29.32], [90.4, 28.97], [89.6, 28.92], [89.18, 27.73], [88.93, 27.5], [88.6, 27.2], [88.26, 27.04]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 91.12,
+      "lat": 29.65,
+      "date": "Sep 1878 – Sep 1879",
+      "label": "Lhasa: a year's wait, and a map of the city",
+      "source": "Walker 1885",
+      "cite": "walker-1885",
+      "text": "No caravan would name a day for Mongolia, for fear robbers would hear of it, so he waited a year. He surveyed the city, watched the New Year festivals and learned Mongolian; later, out of money, he earned his way by reciting the sacred books from village to village.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 95.3,
+      "lat": 36.4,
+      "date": "late 1879",
+      "label": "Thingkali: robbed by 200 riders",
+      "source": "Walker 1885",
+      "cite": "walker-1885",
+      "text": "Some 200 mounted robbers fell on the Thingkali camp and carried off most of his trade goods and all his baggage animals, though none of his instruments; he pressed on north regardless.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 94.66,
+      "lat": 40.14,
+      "date": "Jan – Aug 1881",
+      "label": "Dunhuang: held seven months as spies",
+      "source": "Walker 1885",
+      "cite": "walker-1885",
+      "text": "Setting out for Lop Nur, they were fetched back by the governor's horseman and watched for seven months. A lama they had known in Saithang, come to visit the nearby temple of the 'thousand images', most likely the Mogao caves Stein reached in 1907, recognised them and took them away as his servants. Here, for the first time, they dared take no observations.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 97.47,
+      "lat": 28.47,
+      "date": "May – Jul 1882",
+      "label": "Zayul: eighty miles from Assam, and turned back",
+      "source": "Walker 1885",
+      "cite": "walker-1885",
+      "text": "At Sama, on the edge of the Mishmi country, he was within 80 miles of the British frontier but was told he would be killed crossing it, as two French missionaries had been. He earned his fare reciting scripture and sat out 22 days of smallpox quarantine at Rima before going round by the Tsangpo. His survey showed that the Tsangpo could not flow into the Irrawaddy.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

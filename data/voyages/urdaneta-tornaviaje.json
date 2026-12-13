@@ -1,0 +1,99 @@
+{
+  "id": "urdaneta-tornaviaje",
+  "title": "Urdaneta's tornaviaje: the way back across the Pacific, 1565",
+  "short": "Urdaneta",
+  "who": ["andres-de-urdaneta", "felipe-de-salcedo"],
+  "when": "1565",
+  "summary": "Ships had crossed the Pacific westward since Magellan, but none had found a way back east: the Trinidad, Saavedra in 1529 and de la Torre in 1543 all failed. Legazpi's fleet reached the Philippines in 1565 with Andrés de Urdaneta aboard, an Augustinian friar who had spent eight years in the Spice Islands as a young man. On his advice the San Pedro, under Legazpi's seventeen-year-old grandson Felipe de Salcedo, left Cebu on 1 June 1565 on the south-west monsoon, ahead of the typhoons. She threaded the islands, sailed north-east to about the 38th parallel off Japan, and ran east on the westerlies. She sighted Catalina Island on 18 September and reached Acapulco on 8 October, four months and eight days out, with only 18 men strong enough to work her. Alonso de Arellano's San Lucas, suspected of deserting the fleet, had come back first by a more southerly course, but Urdaneta's notes made the route, and the Manila galleons sailed it until 1815.",
+  "sources": ["wp-andres-de-urdaneta", "wp-manila-galleon", "wp-alonso-de-arellano"],
+  "legs": [
+    {
+      "id": "cebu-san-bernardino",
+      "from": "Cebu",
+      "to": "the San Bernardino Strait",
+      "dates": "1 Jun 1565",
+      "start": "1565-06-01",
+      "end": "1565-06",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Andrés de Urdaneta (Wikipedia): 'On the first leg of their journey they threaded their way through the dangerous passages of the Philippine archipelago'",
+      "note": "The page names no strait; the line takes the San Bernardino Strait, the way the galleons later used.",
+      "points": [[123.95,10.3], [124.1,10.5], [124.2,10.9], [124.15,11.3], [124.25,11.7], [124.4,12.1], [124.3,12.45], [124.25,12.6], [124.5,12.75], [125,12.9]]
+    },
+    {
+      "id": "pacific-to-california",
+      "from": "the San Bernardino Strait",
+      "to": "Catalina Island",
+      "dates": "Jun – 18 Sep 1565",
+      "start": "1565-06",
+      "end": "1565-09-18",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Andrés de Urdaneta (Wikipedia): 'After reaching clear water, the San Pedro sailed northeast to the 38th parallel where the ship encountered favorable westerly winds that carried them across the Pacific'; 'they finally spotted Catalina Island on 18 September 1565'",
+      "note": "Manila galleon (Wikipedia): they went 'all the way to the 38th parallel north, off the east coast of Japan'. The line between is drawn by hand.",
+      "points": [[125,12.9], [128,16], [133,22], [138,28], [143,33], [148,36.5], [155,38.2], [165,38.8], [175,39], [-175,39], [-160,38.5], [-145,37], [-132,35], [-122,33.5], [-118.7,33.2]]
+    },
+    {
+      "id": "california-acapulco",
+      "from": "Catalina Island",
+      "to": "Acapulco",
+      "dates": "18 Sep – 8 Oct 1565",
+      "start": "1565-09-18",
+      "end": "1565-10-08",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Andrés de Urdaneta (Wikipedia): 'From there, they followed the coast and reached Acapulco on 8 October 1565'; Manila galleon (Wikipedia): 'followed the shoreline south to San Blas and later to Acapulco'",
+      "points": [[-118.7,33.2], [-117.6,32.3], [-116.9,30.5], [-116.1,28.5], [-115.2,26.8], [-113.5,24.6], [-111.5,23.2], [-110.2,22.6], [-108.5,22], [-106.2,21.2], [-105.9,20.3], [-104.8,19.1], [-103,18], [-101.2,17.2], [-99.95,16.75]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 123.9,
+      "lat": 10.29,
+      "date": "1 Jun 1565",
+      "label": "Cebu: out on the monsoon",
+      "source": "Andrés de Urdaneta (Wikipedia)",
+      "cite": "wp-andres-de-urdaneta",
+      "text": "On Urdaneta's advice they left Cebu on 1 June, the right time to catch the south-west monsoon and miss the typhoons later in the season. The San Pedro, the largest ship and the one in best condition, carried a crew of 200, food and water for up to nine months, and a small cargo of spices.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -118.42,
+      "lat": 33.38,
+      "date": "18 Sep 1565",
+      "label": "Catalina Island sighted",
+      "source": "Andrés de Urdaneta (Wikipedia)",
+      "cite": "wp-andres-de-urdaneta",
+      "text": "After considerable debate about where they were in relation to the coast of North America, they sighted Catalina Island, and followed the coast south.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -104.68,
+      "lat": 19.2,
+      "date": "Aug 1565",
+      "label": "Arellano back first, at Barra de Navidad",
+      "source": "Andrés de Urdaneta (Wikipedia); Alonso de Arellano (Wikipedia)",
+      "cite": "wp-alonso-de-arellano",
+      "text": "The San Lucas under Alonso de Arellano had become separated from the fleet on 1 December 1564, found islands that included Lib, Truk, Pulap and Ngulu, and sailed back to Mexico ahead of Urdaneta, arriving at Barra de Navidad in August. He was detained on suspicion of desertion; his account was vague, and the credit went to Urdaneta's detailed notes. His own course is not drawn.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": -99.88,
+      "lat": 16.85,
+      "date": "8 Oct 1565",
+      "label": "Acapulco: the way back found",
+      "source": "Andrés de Urdaneta (Wikipedia)",
+      "cite": "wp-andres-de-urdaneta",
+      "text": "The San Pedro reached Acapulco four months and eight days out of Cebu. Most of the crew had scurvy, and only 18 were strong enough to sail the ship. For more than 200 years the Manila galleons used 'Urdaneta's route'.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

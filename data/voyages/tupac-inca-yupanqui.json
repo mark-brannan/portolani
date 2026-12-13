@@ -1,0 +1,131 @@
+{
+  "id": "tupac-inca-yupanqui",
+  "title": "Túpac Inca Yupanqui's voyage into the Pacific, c. 1465–70",
+  "short": "Túpac Inca",
+  "who": [
+    "tupac-inca-yupanqui"
+  ],
+  "when": "c. 1465–1470",
+  "summary": "Spanish chroniclers, Sarmiento de Gamboa first, wrote down an Inca account. While his father Pachacuti reigned, Túpac Inca Yupanqui heard at Tumbes from merchants who had come by sea on sailing rafts of rich islands to the west, Avachumbi and Ninachumbi. He built a great fleet of balsas, sailed for nine months or a year, and came back with captives, gold, a brass chair and the skin and jawbone of a horse. Several Peruvian historians take his islands for Mangareva and Easter Island, and the line is drawn there. Others doubt the voyage ever happened, or would put it at the Galápagos, so it is drawn doubted.",
+  "sources": [
+    "topa-inca-yupanqui",
+    "pre-columbian-contact"
+  ],
+  "legs": [
+    {
+      "from": "Tumbes",
+      "to": "Mangareva, by Rapa Nui",
+      "dates": "c. 1465–1470",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -80.59,
+          -3.45
+        ],
+        [
+          -90,
+          -12
+        ],
+        [
+          -101,
+          -21
+        ],
+        [
+          -109.45,
+          -27.25
+        ],
+        [
+          -121,
+          -25.5
+        ],
+        [
+          -134.9,
+          -23.2
+        ]
+      ],
+      "source": "Wikipedia, Topa Inca Yupanqui: the landfalls and dates; the line between them is drawn by hand",
+      "note": "The islands are the identification of Rostworowski, Espinoza, del Busto and Daude; the way is drawn by hand",
+      "doubt": "Some historians doubt the voyage took place, and critics say that if it did it may have reached the Galápagos or another part of the Americas, not Oceania."
+    },
+    {
+      "from": "Mangareva",
+      "to": "Tumbes",
+      "dates": "c. 1465–1470",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          -134.9,
+          -23.2
+        ],
+        [
+          -125,
+          -17
+        ],
+        [
+          -108,
+          -11
+        ],
+        [
+          -92,
+          -6
+        ],
+        [
+          -80.59,
+          -3.45
+        ]
+      ],
+      "source": "Wikipedia, Topa Inca Yupanqui: the landfalls and dates; the line between them is drawn by hand",
+      "doubt": "Some historians doubt the voyage took place at all."
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": -80.45,
+      "lat": -3.57,
+      "date": "c. 1465–1470",
+      "label": "Tumbes: merchants on sailing rafts",
+      "source": "Wikipedia, Topa Inca Yupanqui",
+      "cite": "topa-inca-yupanqui",
+      "text": "Sarmiento writes that merchants came to Tumbes by sea from the west, on rafts with sails, and told of islands called Avachumbi and Ninachumbi with many people and much gold. The Inca had a great number of rafts built and embarked, Sarmiento says, more than 20,000 chosen men.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": -109.4,
+      "lat": -27.1,
+      "date": "c. 1465–1470",
+      "label": "Rapa Nui: Ninachumbi?",
+      "source": "Wikipedia, Topa Inca Yupanqui",
+      "cite": "topa-inca-yupanqui",
+      "text": "One of the two islands, by the reading of several Peruvian historians. Rapa Nui's own oral traditions tell of long-eared people, the hanau eepe, who came from an unknown land.",
+      "confidence": "speculative"
+    },
+    {
+      "kind": "event",
+      "lon": -134.95,
+      "lat": -23.12,
+      "date": "c. 1465–1470",
+      "label": "Mangareva: Avachumbi?",
+      "source": "Wikipedia, Pre-Columbian transoceanic contact theories",
+      "cite": "pre-columbian-contact",
+      "text": "The other island, by the same reading. Del Busto took the \"black-skinned people\" brought back for Melanesians and the horse skin for a Polynesian boar's.",
+      "confidence": "speculative"
+    },
+    {
+      "kind": "event",
+      "lon": -90.5,
+      "lat": -0.6,
+      "date": "c. 1465–1470",
+      "label": "Or the Galápagos?",
+      "source": "Wikipedia, Pre-Columbian transoceanic contact theories",
+      "cite": "pre-columbian-contact",
+      "text": "Critics of the Oceania reading say that the expedition, if it took place, could have reached the Galápagos or another part of the Americas.",
+      "confidence": "speculative"
+    }
+  ]
+}
