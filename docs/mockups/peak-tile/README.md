@@ -14,8 +14,8 @@ also shows `comment`, and C shows `note`'s PeakBagger credit.
 |---|---|---|
 | Today | the name, and the height in m and ft | first column |
 | A. Notes as lines | "Also called …", the region, and "Read: Wikidata Q…", each on its own line | [candidate-a.png](candidate-a.png) |
-| B. One meta line | "or …" under the title; height · region on the italic meta line; NE's comment as text; "Read: Wikipedia · Wikidata" | [candidate-b.png](candidate-b.png) |
-| C. Gazetteer entry | labelled lines (Also., Where., Height.) in the style of a laid chart's note; a source line naming Natural Earth, PeakBagger where NE credits it, and the Wikidata id | [candidate-c.png](candidate-c.png) |
+| B. One meta line | "or …" under the title; height · region on one line; NE's comment; Wikipedia and Wikidata links | [candidate-b.png](candidate-b.png) |
+| C. Gazetteer entry | labelled Also. / Where. / Height. lines; a source line (Natural Earth, PeakBagger, Q-id) | [candidate-c.png](candidate-c.png) |
 
 B is the agent's pick. It adds the fewest lines and keeps the tile's current shape (title, meta
 line, text, links). Its Wikipedia link is what a reader is most likely to follow. The link
