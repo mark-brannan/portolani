@@ -1,0 +1,937 @@
+{
+  "id": "odoric",
+  "title": "Odoric of Pordenone from Venice to Khanbaliq, c. 1318–30",
+  "short": "Odoric",
+  "who": [
+    "odoric-of-pordenone",
+    "james-of-ireland"
+  ],
+  "when": "1318–1330",
+  "summary": "A Franciscan friar from Friuli who went east to preach, not as an envoy. Some time after 1318 he left Venice for Constantinople and Trebizond, went by Tabriz and Sultaniyeh into Persia, and took ship at Hormuz for India, where he gathered the relics of four friars martyred at Thane. He sailed on by the Malabar coast and the shrine of St Thomas near Chennai to Sumatra, Java, Borneo and Champa, and so to Guangzhou, Quanzhou, Hangzhou and, by the Grand Canal, to Khanbaliq, where he spent three years. His order of the islands is muddled: he places the Nicobars, Ceylon and a 'Dondin' after Champa, and they are not drawn. His way home overland is told too vaguely to draw. He was home by 1330 and dictated his Relatio at Padua that May; Friar James of Ireland was with him for at least part of the road.",
+  "sources": [
+    "odoric-of-pordenone"
+  ],
+  "legs": [
+    {
+      "from": "Venice",
+      "to": "Constantinople",
+      "dates": "after 1318",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          12.45,
+          45.38
+        ],
+        [
+          12.9,
+          44.8
+        ],
+        [
+          13.5,
+          44.3
+        ],
+        [
+          14.4,
+          43.6
+        ],
+        [
+          14.9,
+          42.6
+        ],
+        [
+          16.7,
+          41.9
+        ],
+        [
+          17.4,
+          41.5
+        ],
+        [
+          18.3,
+          40.7
+        ],
+        [
+          19.0,
+          40.0
+        ],
+        [
+          19.2,
+          39.4
+        ],
+        [
+          19.2,
+          38.6
+        ],
+        [
+          19.8,
+          37.4
+        ],
+        [
+          20.6,
+          36.4
+        ],
+        [
+          22.4,
+          36.0
+        ],
+        [
+          24.0,
+          36.0
+        ],
+        [
+          25.65,
+          36.0
+        ],
+        [
+          25.65,
+          36.5
+        ],
+        [
+          25.65,
+          37.1
+        ],
+        [
+          25.6,
+          37.5
+        ],
+        [
+          25.6,
+          37.9
+        ],
+        [
+          25.0,
+          38.25
+        ],
+        [
+          24.5,
+          38.5
+        ],
+        [
+          24.9,
+          38.7
+        ],
+        [
+          24.9,
+          39.1
+        ],
+        [
+          25.4,
+          39.6
+        ],
+        [
+          25.8,
+          39.95
+        ],
+        [
+          26.18,
+          40.0
+        ],
+        [
+          26.6,
+          40.33
+        ],
+        [
+          26.75,
+          40.42
+        ],
+        [
+          27.5,
+          40.7
+        ],
+        [
+          28.0,
+          40.85
+        ],
+        [
+          28.98,
+          40.98
+        ]
+      ],
+      "source": "Odoric (Wikipedia): from Venice he went first to Constantinople; the way by sea is not told, and the line is the usual galley road"
+    },
+    {
+      "from": "Constantinople",
+      "to": "Trebizond",
+      "dates": "after 1318",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          28.98,
+          40.98
+        ],
+        [
+          29.0,
+          41.03
+        ],
+        [
+          29.06,
+          41.08
+        ],
+        [
+          29.07,
+          41.15
+        ],
+        [
+          29.13,
+          41.25
+        ],
+        [
+          30.0,
+          41.5
+        ],
+        [
+          31.5,
+          41.9
+        ],
+        [
+          33.0,
+          42.3
+        ],
+        [
+          35.1,
+          42.4
+        ],
+        [
+          36.0,
+          42.1
+        ],
+        [
+          37.5,
+          41.6
+        ],
+        [
+          39.0,
+          41.3
+        ],
+        [
+          39.72,
+          41.1
+        ]
+      ],
+      "source": "Odoric (Wikipedia): crossed the Black Sea to Trebizond"
+    },
+    {
+      "from": "Trebizond",
+      "to": "Sultaniyeh",
+      "dates": "after 1318",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          39.72,
+          41.0
+        ],
+        [
+          40.5,
+          40.4
+        ],
+        [
+          41.27,
+          39.9
+        ],
+        [
+          43.0,
+          39.6
+        ],
+        [
+          44.8,
+          38.6
+        ],
+        [
+          46.29,
+          38.08
+        ],
+        [
+          47.6,
+          37.3
+        ],
+        [
+          48.8,
+          36.43
+        ]
+      ],
+      "source": "Odoric (Wikipedia): southeast along the caravan route by Erzurum and Tabriz to Sultaniyeh"
+    },
+    {
+      "from": "Sultaniyeh",
+      "to": "Baghdad",
+      "dates": "after 1318",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          48.8,
+          36.43
+        ],
+        [
+          50.0,
+          35.0
+        ],
+        [
+          51.44,
+          33.98
+        ],
+        [
+          53.0,
+          32.9
+        ],
+        [
+          54.37,
+          31.9
+        ],
+        [
+          53.6,
+          30.6
+        ],
+        [
+          52.89,
+          29.93
+        ],
+        [
+          50.5,
+          31.0
+        ],
+        [
+          47.5,
+          32.5
+        ],
+        [
+          44.36,
+          33.31
+        ]
+      ],
+      "source": "Odoric (Wikipedia): from Sultaniyeh his travels become confused; he seems to have wandered by Kashan, Yazd, Persepolis and Baghdad, and the line takes them in the order the article names them"
+    },
+    {
+      "from": "Baghdad",
+      "to": "the head of the Gulf",
+      "dates": "c. 1321–22",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          44.36,
+          33.31
+        ],
+        [
+          45.5,
+          32.5
+        ],
+        [
+          46.3,
+          31.5
+        ],
+        [
+          47.0,
+          31.0
+        ],
+        [
+          47.8,
+          30.5
+        ]
+      ],
+      "source": "Odoric (Wikipedia): from Baghdad he travelled along the Persian Gulf; the way down to the Gulf is drawn by the Tigris, and no port at its head is named"
+    },
+    {
+      "from": "the head of the Gulf",
+      "to": "Hormuz",
+      "dates": "c. 1321–22",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          48.9,
+          29.85
+        ],
+        [
+          49.5,
+          29.5
+        ],
+        [
+          51.0,
+          28.0
+        ],
+        [
+          54.0,
+          26.4
+        ],
+        [
+          55.8,
+          26.5
+        ],
+        [
+          56.4,
+          26.9
+        ]
+      ],
+      "source": "Odoric (Wikipedia): along the Persian Gulf to Hormuz, where he took ship for India"
+    },
+    {
+      "from": "Hormuz",
+      "to": "Thane",
+      "dates": "c. 1321–22",
+      "mode": "sea",
+      "line": "great-circle",
+      "confidence": "inferred",
+      "points": [
+        [
+          56.4,
+          26.9
+        ],
+        [
+          57.5,
+          25.6
+        ],
+        [
+          62.0,
+          24.5
+        ],
+        [
+          68.0,
+          22.0
+        ],
+        [
+          72.7,
+          18.9
+        ]
+      ],
+      "source": "Odoric (Wikipedia): at Hormuz he embarked for India and landed on the western coast at Tana (Thane)"
+    },
+    {
+      "from": "Thane",
+      "to": "Kodungallur",
+      "dates": "c. 1322",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          72.7,
+          18.9
+        ],
+        [
+          72.6,
+          17.0
+        ],
+        [
+          73.3,
+          15.4
+        ],
+        [
+          74.0,
+          14.0
+        ],
+        [
+          74.3,
+          13.0
+        ],
+        [
+          74.8,
+          12.5
+        ],
+        [
+          75.3,
+          11.4
+        ],
+        [
+          75.9,
+          10.4
+        ],
+        [
+          76.1,
+          10.22
+        ]
+      ],
+      "source": "Odoric (Wikipedia): from Tana down the Malabar coast, stopping at Kodungallur"
+    },
+    {
+      "from": "Kodungallur",
+      "to": "Quilon",
+      "dates": "c. 1322",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          76.1,
+          10.22
+        ],
+        [
+          76.0,
+          9.6
+        ],
+        [
+          76.25,
+          9.0
+        ],
+        [
+          76.5,
+          8.85
+        ]
+      ],
+      "source": "Odoric (Wikipedia): and Quilon"
+    },
+    {
+      "from": "Quilon",
+      "to": "St Thomas's shrine, near Chennai",
+      "dates": "c. 1322",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          76.5,
+          8.85
+        ],
+        [
+          77.0,
+          8.0
+        ],
+        [
+          77.5,
+          7.6
+        ],
+        [
+          79.5,
+          5.7
+        ],
+        [
+          81.6,
+          5.8
+        ],
+        [
+          82.2,
+          7.5
+        ],
+        [
+          81.6,
+          9.6
+        ],
+        [
+          80.6,
+          11.5
+        ],
+        [
+          80.35,
+          13.03
+        ]
+      ],
+      "source": "Odoric (Wikipedia): round the southern tip of India and up the southeast coast to the shrine of Thomas the Apostle; the line goes round Ceylon, since the way is not told"
+    },
+    {
+      "from": "St Thomas's shrine, near Chennai",
+      "to": "Sumatra",
+      "dates": "c. 1322",
+      "mode": "sea",
+      "line": "great-circle",
+      "confidence": "inferred",
+      "points": [
+        [
+          80.35,
+          13.03
+        ],
+        [
+          84.0,
+          11.0
+        ],
+        [
+          90.0,
+          8.0
+        ],
+        [
+          94.5,
+          6.4
+        ],
+        [
+          95.5,
+          5.8
+        ]
+      ],
+      "source": "Odoric (Wikipedia): from India he sailed in a junk to northern Sumatra"
+    },
+    {
+      "from": "Sumatra",
+      "to": "Java",
+      "dates": "c. 1322",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          95.5,
+          5.8
+        ],
+        [
+          97.5,
+          5.7
+        ],
+        [
+          99.5,
+          4.0
+        ],
+        [
+          100.6,
+          2.75
+        ],
+        [
+          101.5,
+          2.3
+        ],
+        [
+          102.6,
+          1.6
+        ],
+        [
+          103.6,
+          1.15
+        ],
+        [
+          104.0,
+          1.2
+        ],
+        [
+          104.3,
+          1.27
+        ],
+        [
+          104.6,
+          1.3
+        ],
+        [
+          104.9,
+          1.0
+        ],
+        [
+          105.0,
+          0.0
+        ],
+        [
+          105.15,
+          -1.0
+        ],
+        [
+          106.0,
+          -1.4
+        ],
+        [
+          106.9,
+          -2.1
+        ],
+        [
+          108.0,
+          -4.0
+        ],
+        [
+          110.5,
+          -5.6
+        ],
+        [
+          112.1,
+          -6.7
+        ]
+      ],
+      "source": "Odoric (Wikipedia): Java; where in Java he landed is not told, and the line makes land on the north coast"
+    },
+    {
+      "from": "Java",
+      "to": "Borneo",
+      "dates": "c. 1322–23",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          112.1,
+          -6.7
+        ],
+        [
+          113.5,
+          -5.5
+        ],
+        [
+          114.5,
+          -4.1
+        ]
+      ],
+      "source": "Odoric (Wikipedia): and Borneo, the first recorded visit by a European; where he touched Borneo is not told"
+    },
+    {
+      "from": "Borneo",
+      "to": "Champa",
+      "dates": "c. 1323",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          114.5,
+          -4.1
+        ],
+        [
+          112.0,
+          -4.4
+        ],
+        [
+          110.0,
+          -3.7
+        ],
+        [
+          109.0,
+          -2.5
+        ],
+        [
+          108.6,
+          0.5
+        ],
+        [
+          108.6,
+          3.0
+        ],
+        [
+          109.6,
+          6.0
+        ],
+        [
+          109.8,
+          10.5
+        ],
+        [
+          109.4,
+          13.8
+        ]
+      ],
+      "source": "Odoric (Wikipedia): after Champa, on the coast of Vietnam, his order becomes confused"
+    },
+    {
+      "from": "Champa",
+      "to": "Guangzhou",
+      "dates": "c. 1323",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          109.4,
+          13.8
+        ],
+        [
+          110.6,
+          15.0
+        ],
+        [
+          111.9,
+          18.0
+        ],
+        [
+          112.6,
+          20.6
+        ],
+        [
+          113.6,
+          22.1
+        ]
+      ],
+      "source": "Odoric (Wikipedia): next to Guangzhou, which he knew as Chin-Kalan or Mahachin",
+      "doubt": "He puts the Nicobars, Ceylon and Dondin between Champa and Guangzhou; Dondin may be the Andamans or a fiction, and the order may not be his road."
+    },
+    {
+      "from": "Guangzhou",
+      "to": "Quanzhou (Zayton)",
+      "dates": "c. 1323–24",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          113.26,
+          23.13
+        ],
+        [
+          114.4,
+          23.1
+        ],
+        [
+          115.4,
+          23.0
+        ],
+        [
+          116.7,
+          23.4
+        ],
+        [
+          117.6,
+          24.5
+        ],
+        [
+          118.59,
+          24.9
+        ]
+      ],
+      "source": "Odoric (Wikipedia): overland to the great port of Zayton, possibly Quanzhou, where his order had two houses"
+    },
+    {
+      "from": "Quanzhou (Zayton)",
+      "to": "Hangzhou",
+      "dates": "c. 1324",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          118.59,
+          24.9
+        ],
+        [
+          119.3,
+          26.08
+        ],
+        [
+          119.0,
+          27.3
+        ],
+        [
+          119.0,
+          28.4
+        ],
+        [
+          119.65,
+          29.08
+        ],
+        [
+          120.16,
+          30.27
+        ]
+      ],
+      "source": "Odoric (Wikipedia): from Fuzhou across the mountains into Zhejiang to Hangzhou (Cansay)"
+    },
+    {
+      "from": "Hangzhou",
+      "to": "Khanbaliq",
+      "dates": "c. 1324",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "points": [
+        [
+          120.16,
+          30.27
+        ],
+        [
+          120.6,
+          31.3
+        ],
+        [
+          119.95,
+          31.8
+        ],
+        [
+          118.78,
+          32.06
+        ],
+        [
+          119.42,
+          32.39
+        ],
+        [
+          119.0,
+          33.6
+        ],
+        [
+          117.2,
+          34.26
+        ],
+        [
+          116.6,
+          35.4
+        ],
+        [
+          115.7,
+          36.84
+        ],
+        [
+          116.3,
+          37.45
+        ],
+        [
+          117.2,
+          39.1
+        ],
+        [
+          116.65,
+          39.9
+        ],
+        [
+          116.39,
+          39.91
+        ]
+      ],
+      "source": "Odoric (Wikipedia): north by Nanjing, across the Yangzi, and by the Grand Canal to Khanbaliq; he also saw Yangzhou"
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 72.97,
+      "lat": 19.2,
+      "date": "c. 1321–22",
+      "label": "The martyrs of Thane, c. 1322",
+      "text": "Four Franciscans had lately been killed at Thane for 'blaspheming' Muhammad before the qadi. Odoric took up their relics and carried them with him, and left them in one of his order's two houses at Zayton; a letter of Andrew of Perugia, dated 1326, confirms they arrived.",
+      "source": "Odoric of Pordenone (Wikipedia)",
+      "cite": "odoric-of-pordenone",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 85.83,
+      "lat": 19.8,
+      "date": "c. 1322",
+      "label": "The car of Jagannath, Puri",
+      "text": "He saw the procession of Jagannath at Puri, the Ratha Yatra. When he went there is not known, and no leg is drawn to it.",
+      "source": "Odoric of Pordenone (Wikipedia)",
+      "cite": "odoric-of-pordenone",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 120.16,
+      "lat": 30.27,
+      "date": "c. 1324",
+      "label": "Hangzhou, greater than any city in the world",
+      "text": "He called Cansay 'a greater city than any other in the world, being 100 miles around', with ten or twelve families to a house and cities larger than Venice or Padua at each of its twelve gates.",
+      "source": "Odoric of Pordenone (Wikipedia)",
+      "cite": "odoric-of-pordenone",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 116.39,
+      "lat": 39.91,
+      "date": "c. 1324–27",
+      "label": "Three years at Khanbaliq",
+      "text": "He stayed three years at the Great Khan’s capital, probably 1324 to 1327, no doubt with one of the churches of the aged Archbishop John of Monte Corvino.",
+      "source": "Odoric of Pordenone (Wikipedia)",
+      "cite": "odoric-of-pordenone",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 11.88,
+      "lat": 45.41,
+      "date": "May 1330",
+      "label": "The Relatio dictated, Padua, 1330",
+      "text": "Home after more than ten years, he told his story in May 1330 at the Franciscan house at Padua, and Friar William of Solagna took it down in plain Latin. It was copied across Europe and fed Mandeville’s Travels.",
+      "source": "Odoric of Pordenone (Wikipedia)",
+      "cite": "odoric-of-pordenone",
+      "confidence": "attested",
+      "doubt": "The same article has William of Solagna say he took the dictation at Bologna, not Padua."
+    }
+  ]
+}

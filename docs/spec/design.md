@@ -231,6 +231,26 @@ Feature: A drawer stays open on a click or a choice
     When the user taps a button, a chip, a link or a checkbox inside it, picks a place in it, or taps the map
     Then the sheet stays open and the map does what was asked behind it
     And the sheet closes only from its own button, another instrument's button or Esc; a tap on the map does not close it
+  Scenario: a lip on every drawer shuts it
+    Source: the user, 2026-11-07, on #404: "Every drawer should have a small down arrow 'lip' at the edge of the drawer to hide it again easily."
+    Given any drawer open, on a wide screen or a phone, upright or turned
+    When the user looks at the drawer's edge
+    Then a small tab, the lip, sits on it, held there as the drawer scrolls, with an arrow pointing the way the drawer shuts: down on a phone's bottom sheet, toward the window's right edge for a drawer on a wide screen, toward the left edge for a drawer docked at the left on a phone turned
+    When the user clicks or taps the lip
+    Then the drawer shuts, as its own button shuts it, and the map is as it was
+  Scenario: a phone turned to landscape
+    Source: the user, 2026-11-06, on #272: "When flipping the phone to landscape, the drawers are unusable because of being cramped. We also do not need the clockwise and counterclockwise rotate buttons (they're not needed for mobile) but they show up in this view for some reason."
+    Given a phone turned to landscape: wider than 520 px, but no more than 520 px tall, and touched rather than pointed at
+    When the user opens any drawer
+    Then it docks at the window's left edge, the window's whole height and a little over half its width, clear of the row of instruments and of the compass and the skull at the right, and scrolls inside
+    And it stays up when the map is tapped, as the bottom sheet does upright
+    And the lower right has the compass and the skull, small, with no phrase beside the skull and no walk-around buttons, as upright
+  Scenario: turned to landscape and back, everything where it was
+    Source: the user, 2026-11-06, on #272: "When flipping the phone to landscape and then back, the buttons are partially obscured at the edge of the pages. It needs to go back to the same orientation and the same button positions."
+    Given a phone upright, the row of instruments at the top right and the compass and the skull at the lower right
+    When the user turns it to landscape and back upright
+    Then the page is as it was: the row and the skull whole, at the window's edges, none cut off
+    And the page itself never zooms or scrolls, by a pinch or by a turn; a pinch is the map's, and a drawer still scrolls inside
 
 Feature: A voyage's row in the Voyages drawer
   Source: the user on [#259](https://github.com/mark-brannan/portolani/pull/259), 2026-10-29: "Clicking a new voyage button always zooms to that voyages target window."; "The first time any given voyage is selected after opening the drawer, if it was not previously selected, zoom to the window for that voyage and then animate the line from the start to the finish."; "Each voyage has a show/hide button to the right of it, before the color selector. The show hide always does a quick show/hide action for the line without changing the zoom or view."; "The voyages colors should not "jump" or reset when multiple voyages were selected and an earlier one is then de-selected. The colors in the current display should remain 'sticky' to the voyage they were already assigned to." The pace of the first draw, after comparing three: "A but faster, maybe 1s +/- .5s." (A: an even pace along the line; B: the voyage's dates) This replaces the rule that a voyage put on stays where it is if any of its track is in view, and that a click on a shown voyage takes it off (`public/page.js` at `6960f78`).
@@ -239,7 +259,7 @@ Feature: A voyage's row in the Voyages drawer
     When the user looks at a voyage's row
     Then it reads, left to right: the voyage's name, a show/hide icon (the same eye as a chart's row), a play button, then its colour picker
   Scenario: the name shows that voyage alone and draws it; the eye is on or off for one voyage
-    Source: the user on the [#295](https://github.com/mark-brannan/portolani/pull/295) demo, 2026-10-30: "When you just click the voyage, it resets to that voyage view and redoes the animation, clearing the others.  The show/hide buttons on the other hand, work with no animations and are on/off for individual voyages."; the pace: "The voyage travel does move too fast.  Let's try 2.5s default but I want a slider from 1s to 5s (on the voyages page) so we can play with it and fine tune." These overtake the draw on the first showing only, and its pace of about a second.
+    Source: the user on the [#295](https://github.com/mark-brannan/portolani/pull/295) demo, 2026-10-30: "When you just click the voyage, it resets to that voyage view and redoes the animation, clearing the others.  The show/hide buttons on the other hand, work with no animations and are on/off for individual voyages."; the pace: "The voyage travel does move too fast.  Let's try 2.5s default but I want a slider from 1s to 5s (on the voyages page) so we can play with it and fine tune." These overtake the draw on the first showing only, and its pace of about a second. Overtaken in turn, 2026-11-07, by docs/spec/voyages.md, "choosing a voyage by its name adds it, in a colour of its own" (the others stay shown) and "no play, one speed" (no slider, no play button).
     Given a voyage in the list, other voyages shown or not
     When the user clicks its name
     Then the map flies to the view that frames the whole voyage, whether or not any of it was already in view
@@ -353,10 +373,22 @@ Feature: Every chart turns, a quarter at a time
     When the user clicks one with no sheet shown
     Then the world turns that way round to the next of north, east, south and west up
     And from one of those quarter turns, four clicks the same way come back to where they began
+  Scenario: the compass over the skull on a wide screen; a twist on a phone
+    Source: the user, 2026-11-06: "On mobile the compass icon on the lower ride size is not draggable, and the two rotate buttons are removed. For mobile, the usual 2 finger pinch and twist gesture for rotating maps is used to rotate the map orientation only. On desktop the compass is larger, the same diameter as the skull, and appears directly over the skull at the far right, while the two 90 degree rotate buttons appear to the left of the compass and are slightly smaller." This overtakes "either side of the compass" and "always shown" above for both screens.
+    Given a wide screen
+    When the user looks at the right gutter's foot
+    Then the compass stands directly above the skull at the far right, the skull's diameter, and the two walk-around buttons stand side by side to its left, a little smaller
+    And the compass still turns the world under a drag, and a click on it turned still sets north up
+    Given a phone, upright or turned to landscape
+    When the user looks at the lower right
+    Then the compass is there to read and to tap for north up, and it turns the world under a drag round it, as on a wide screen; there are no walk-around buttons
+    Source, for the drag: the user, 2026-11-07, on #404: "I want to allow the compass in mobile to allow for rotation the same way that it does in desktop (rotate buttons are still suppressed)". This overtakes "the compass icon on the lower ride size is not draggable" above, for phones.
+    When the user twists two fingers on the map
+    Then the world, and every sheet on it, turns with them about their midpoint as the pinch zooms, the way a phone's maps turn; the turn is the map's alone, never a card's
   Scenario: the chart's own up
     Given any chart shown, drawn to be read another way up (de la Cosa's west up) or north up (every chart with no other up)
     When the user looks at its row
-    Then its up chip ("West up", "North up") is there on a line of its own, and lit exactly while the world stands at that chart's up, however the user got there: the up chip, the walk-around buttons, a corner drag or the compass
+    Then its up chip ("West up", "North up") is there on a line of its own, and lit exactly while the world stands at that chart's up, however the user got there: the up chip, the walk-around buttons, a corner drag, the compass or a two-finger twist on a phone
     When the user clicks the up chip unlit
     Then the world turns to the chart's up, framing the sheet as it will stand
     When the user clicks it lit
@@ -584,6 +616,105 @@ Feature: A person's picture card
     Then it shows 👁, and a click on it enlarges the card to near full size
     And the enlarged card shows ⟳ to turn it over, and a put-away control drawn as an X like the one that marks buried treasure on a map, or a small skull and crossbones
     And the card's old resize icon goes
+  Overtaken: "put away, and on top" and "look, then flip and put away" give way to "A card on the table: a click looks, three buttons, Pulverum" below (2026-11-06). The card's back, its size and its link glyph's look stand.
+
+Feature: A card on the table: a click looks, three buttons, Pulverum
+  Source: the user, 2026-11-06, on the cards for people or places dealt onto the map: "we're simplifying the controls"; "view/zoom is simply clicking the picture/card or tapping on mobile. The eye and link icons are removed from the initial 'dealt' cards and no grabbing is needed."; "the view when clicking should go full screen for mobile and a moderately large zoom for desktop"; "After focused/zoomed it should be allowed to zoom in closer to the full resolution or pan, using the normal controls for desktop or mobile (i.e. pinch, drag, scroll wheel, etc.) without the underlying main map moving. Only the view of the card moves."; "when a card is zoomed/focused, then we have three buttons on the right side, lower corner in this order from top to bottom: "read more", "flip", and "put away" (this is the user assist text or on desktop, appears as text right of the button)."; "The icons are the link for read more, loop circle for flip, and the down arrow for put away."; "The read, flip, and away buttons are in the same position on the front and back of the card, so that when flipping is quick and easy to flip back once more and not be disoriented by relative position changes of the buttons."; "Put away merely returns the card to its original position, it does not 'close' as it did previously."; "On the back of the card, the button currently labeled "X Put away" is moved to the lower right inside of the card back, near the other icons. The text is changed to "X Pulverum" in red and an italicized latin script"; "The link icon following the text on the back of the card is removed, only the link icon to the lower right side of the card is needed." And in the same session, choosing from options put to them: Read more opens the subject's article, not the picture's Commons page. The choice "a dealt card is not dragged" was amended the same day to the frame's grab below.
+  Scenario: a dealt card carries no controls
+    Given a person's or a sight's cards dealt on the table
+    When the user looks at a card
+    Then it shows its picture alone: no 👁, no link glyph, no grab handle
+    And the pointer over the card's body on a wide screen is `zoom-in`, and over its frame `grab`
+  Scenario: the frame's edge grabs; the body looks
+    Source: the user, 2026-11-06, amending "no drag": "when the pictures are dealt out, a drag from the corners/margins of the frame allows grabbing and changing focus without zooming. So the edge of card behind, can be used to raise it or pull it out to the side over others. The edge of a card in front can be used to drag it aside to reveal others. Clicking/tapping anywhere inside the main body of the card zooms and focuses."
+    Given cards dealt on the table, some overlapping
+    When the user drags from a card's frame, its margin or a corner, on a wide screen or a phone
+    Then the card comes to the top of the pile and moves with the pointer, without looking: a card behind is raised or pulled out over the others, a card in front is drawn aside to show the ones under it
+    And the frame's hit band is wide enough for a finger on a phone, however narrow the drawn margin
+    When the user clicks or taps anywhere inside the card's body, the picture
+    Then the card is looked at, as below; a drag that starts on the body pans the map
+  Scenario: a click or a tap looks
+    Source: the user, 2026-11-07, on this PR: "I don't like the extra matte/background behind the picture for mobile. a slight background for the card is ok but the map is not dimmed or obscured. And I do not like the way we removed the skull on mobile. bring that back!"
+    Given a card dealt on the table
+    When the user clicks it, or taps it on a phone
+    Then the card flies from its place on the table to the middle of the window, face up, and the map behind it holds still, dimmed on a wide screen
+    And on a wide screen it stands moderately large: its longer side about three quarters of the window's shorter side, never past the picture's own pixels
+    And on a phone, upright or turned, it is the picture fitted whole in the part of the window clear of the row of instruments, an open drawer, the compass and the skull, on a slight card margin, with room at its right for its buttons; the map round it is neither dimmed nor covered, and the skull stays
+    And a dealt card is in the Tab order, and Enter or Space on it looks, as the click does; Escape puts it away as below
+  Scenario: a looked-at card zooms and pans, the map stays
+    Given a card looked at on a wide screen
+    When the user scrolls the wheel over it or pinches it, then drags it
+    Then the picture zooms about the pointer or the fingers' midpoint, up to its full resolution and never smaller than its look size, and a drag pans it inside its frame
+    And the map under it neither pans, zooms nor turns, whatever the gesture; the card's view alone moves
+    And a double-click or a double-tap toggles between the look size and full resolution at that point; on a dealt card a double-click is one look, the second click doing nothing more
+  Scenario: on a phone, a pinch zooms the card and the map together
+    Source: the user, 2026-11-06, on #272: "The pinch to zoom on mobile is unexpected. It zooms a card's image inside the boarder which makes it look artificially like a 'window' rather than as a physical card. Instead, just keep the card and the base map together and pinch to zoom, zooms them both. It should be easy to do a close up view of the card on mobile." This overtakes the scenario above on a phone.
+    Given a card looked at on a phone, upright or turned
+    When the user pinches it, then drags it
+    Then the whole card grows or shrinks, frame and all, about the fingers' midpoint, and the map under it zooms by the same amount about the same point, so the two stay together as a card lying on the chart would; a drag moves both
+    And the picture always fills its frame; it is never zoomed or panned inside it
+    And the card grows up to its picture's full resolution and never below its look size; a double-tap toggles between the two, the map with it
+    And its three buttons stay where they stood beside it at its look size, so they are in reach however close the card is
+    And put away, the card flies home from where it stands to its place on the table, which the map has carried with it
+  Scenario: three buttons at the lower right, the same on both faces
+    Given a card looked at, face up or face down
+    When the user looks at its lower right
+    Then three round buttons stand in a column at the card's right edge, low, top to bottom: Read more (a link glyph), Turn over (a loop circle, ⟳), Put away (a down arrow, ↓)
+    And on a wide screen the column straddles the card's right edge and each button's name stands as text to its right, outside the card, over the dimmed map; on a phone the column stands just outside the card's right edge, beside the picture and never on it, and the names are the buttons' accessible names and their long-press hint, not drawn
+    Source, for the phone: the user, 2026-11-06, on #272: "The buttons on mobile should not cover the image on the card if possible. They can be placed a little below, or slightly further to the right. The card image could also be moved a little higher and the buttons lower (for landscape pictures). To save space for portrait pictures, we might consider placing the compass and skull side by side or slightly lower."
+    And turning the card over leaves all three exactly where they were, so a second click on Turn over turns it straight back
+  Scenario: Read more opens the subject's article
+    Given a card looked at, a person's or a place's
+    When the user clicks Read more
+    Then the person's or the place's article opens in a new tab, never the picture's page on Wikimedia Commons
+    And a person's article is their first source, as a voyage's Read more is, else their Wikipedia article by name; a place's is its Wikipedia article by name
+  Scenario: Put away sends the card home
+    Given a card looked at
+    When the user clicks Put away, presses Escape, or clicks the map round it
+    Then the card flies back face up to its place on the table, where it was dealt or last dragged, at its dealt size, and the map behind it brightens; it stays dealt
+  Scenario: the back's own controls
+    Given a card looked at, turned to its back
+    When the user reads the back
+    Then the text ends with the credit and no link glyph after it; Read more at the lower right is the one link button
+    And where a card has more than one link worth following (the picture's page on Wikimedia Commons, a place the person is tied to, another source), they are listed as plain text links in the body of the back, each named for where it goes
+    Source, for the list: the user, 2026-11-06: "we can pick any sensible default for the link button for read more, but if we do have more than one viable link for a given card (a commons link, a separate place link from the person to where they are related, etc.) then we could list multiple links inside the body of the back of the card."
+    And inside the back, at its lower right beside the three buttons, is ✘ *Pulverum*: the cross, then the word in red, in an italic script hand
+    When the user clicks ✘ *Pulverum*
+    Then that card alone leaves the table as the skull's clear takes a card, and a click on the person or the mark again deals it back
+  Scenario: on a wide screen the looked-at card is about three quarters of the window
+    Source: the user, 2026-11-07, on #404: "When focusing a card on desktop, the images need to be much larger, maybe 3/4 of the screen if the size is above the min pixel size (do we have one?)" This overtakes "its longer side about three quarters of the window's shorter side, never past the picture's own pixels" in "a click or a tap looks".
+    Given a card looked at on a wide screen
+    Then it fits three quarters of the window's width and most of its height, whichever binds, leaving room at its right for its buttons and their names
+    And a picture whose long side is 400 px or more grows past its own pixels to fill that; a smaller one grows to no more than twice its pixels
+  Scenario: Pulverum is the third button, a red chi
+    Source: the user, 2026-11-07, on #404: "\"put away\" should be replaced with a Red Chi symbol and be Pulverum (remove it from the back of the card)". This overtakes Put away in "three buttons at the lower right, the same on both faces" and ✘ *Pulverum* inside the back in "the back's own controls".
+    Given a card looked at, face up or face down
+    Then its buttons, top to bottom, are Read more, Turn over and Pulverum, a red Χ (the Greek chi), the same on both faces
+    And the back carries no Pulverum of its own
+    When the user clicks Pulverum
+    Then that card alone leaves the table, as ✘ *Pulverum* did
+    And Escape, or a click on the map off the card, still puts it away
+  Scenario: the looked-at card is held where it can be dragged, and a click turns it over
+    Source: the user, 2026-11-07, on #404: "Do not show the grab hand if a thing is not grabbable/draggable in some way. The card should either be draggable or we should not show the hand (and the click on the card puts it away). IF the hand is shown and can be used for grab, we should also allow a click with no drag to be an alternative for of 'flip'. The dragging behavior should be aligned with the mobile experience if possible." This overtakes "a looked-at card zooms and pans, the map stays" on a wide screen too: the card and the map move together everywhere, as on a phone, and the double-click or double-tap toggle goes, since a click turns the card over.
+    Given a card looked at on a wide screen, face up or face down
+    When the pointer rests on it
+    Then the pointer is a hand, and while the user drags it the card and the map move together, and the wheel zooms both about the pointer, as a pinch does on a phone
+    When the user clicks the card and moves nothing
+    Then it turns over, front to back or back to front; a click on a link on its back follows the link
+    And off the card the pointer is no hand: a click there puts the card away
+    And everywhere on the page the hand shows only where a press and drag moves something: the map, a chart's sheet, a dealt card's frame, a corner card, the compass
+  Scenario: the buttons stand to the right of the card on a wide screen
+    Source: the user, 2026-11-07, on #404: "The buttons should be to the right of the card, not covering it." This overtakes "the column straddles the card's right edge" in "three buttons at the lower right, the same on both faces".
+    Given a card looked at on a wide screen
+    Then its three buttons stand in a column just outside its right edge, low, each name to its right, none of them on the card
+    And they stay in the window while the card is dragged or zoomed
+  Scenario: on a phone the card is not crowded by its buttons, and a tap turns it over
+    Source: the user, 2026-11-07, on #404: "The mobile buttons should also not limit the visibility of the card. For mobile, clicking the card again flips to the back, clicking the middle of the back flips to the front. IF there is room the link button and flip and Chi can be on the right side above the compass and skull. IF there is not room they can just be hidden" This overtakes "with room at its right for its buttons" in "a click or a tap looks" and the phone's column beside the card in "three buttons at the lower right, the same on both faces".
+    Given a card looked at on a phone, upright or turned
+    Then it takes the whole of its part of the window, keeping no column for its buttons, rising within that part when that clears room above the compass
+    And its three buttons stand in the right gutter above the compass and the skull where they fit clear of the card at its look size; where they do not, they are not shown
+    When the user taps the card's front
+    Then it turns to its back; a tap on the back, anywhere but a link, turns it to the front
 
 Feature: A sight's pictures on the chart table
   Source: the user's design for the sights' pictures, 2026-10-30, on [#310](https://github.com/mark-brannan/portolani/pull/310): a sight's tile opened on the map deals its pictures onto the map "as onto a chart table", exactly as a chosen person's pictures are; Tyre first, from the candidates in `docs/ruin-marks/tyre.md`; where the row lies and the split by mark, the user's review of [#326](https://github.com/mark-brannan/portolani/pull/326), 2026-10-30, as #326's body records it (paraphrase: a sight's cards are dealt in a row along the foot of the window, in its bottom third, clear of the mark, the map flying there first from afar; a sight with several marks splits its pictures by mark, Tyre's city site and Al-Bass). This overtakes the row "just south of its marks, centred under them" and the tile that opened all of a sight's pictures.
@@ -634,7 +765,14 @@ Feature: A place's note and details in the Points of interest drawer
     Given the Points of interest drawer open
     When the user clicks a place's row
     Then the map flies there, and the place's details show at the drawer's foot: its name and date, its tile's text, and its pictures as thumbnails that put a picture on the table or take it off
-    And the click on the row deals nothing; a mark on the map deals
+    And the place's cards are dealt as the map arrives, as a tap on its mark deals them, with no tap on a thumbnail first; a place with no pictures only flies
+    Source, for the deal: the user, 2026-11-06, on #272: "I notice that cards are not being dealt for places right now, unless the images inside the drawer are selected first. That increases the users effort and shouldn't be so, deal the cards for them automatically". This overtakes "the click on the row deals nothing; a mark on the map deals".
+  Scenario: on a phone, one card for the place, and the rows round it in reach
+    Source: the user, 2026-11-07, on #404: "In mobile, when selecting places, many cities do an overlay of both the tile on the map and a tile in the drawer, but the map tile covers the one in drawer. Both tiles cover the other adjacent locations in the drawer and those should be visible and available to select." This overtakes "at the drawer's foot" above on a phone.
+    Given a phone, upright or turned, the Locations drawer open
+    When the user taps a place's row (Tyre, Alexandria)
+    Then the place's details show once, in the drawer, directly under its row, in the list's flow; no tile opens on the map beside them, and a tile already open there shuts
+    And nothing covers the list: the rows above and below the place stay in sight as the list scrolls, and a tap on any of them chooses it
 
 Feature: A flight sweeps the table, then deals on arrival
   Source: the user on [#326](https://github.com/mark-brannan/portolani/pull/326), 2026-10-30, in the session walk: "cards need to sweep themselves for now whenever we do a fly action. I typically want that for people cards too...so it should be the same action if possible. sweep then fly."; "I notice that cards for people are getting dealt before we fly and so they are mysteriously in place when we get to the outer zoom. We should fly and then deal cards when we are nearing the target zoom levels, or the target field of view."
@@ -644,17 +782,37 @@ Feature: A flight sweeps the table, then deals on arrival
     Then every card on the table is put away first, a person's or a sight's alike, as the skull puts them away
     And then the map flies
     And the chosen subject's cards, a person's or a sight's alike, are dealt only as the flight nears its target view, never before it sets off or while the map is still far from it
+  Scenario: the map is there before the deal
+    Source: the user, 2026-11-06: "Whenever flying to a new location with cards, the flying occurs first and then the cards are dealt after arriving at the target position (dealing is allowed to happen before the final zoom is reached, while the lat/lon position should be reached before dealing.)"
+    Given a flight to a subject with cards
+    When the flight is under way
+    Then no card is dealt until the middle of the window has reached the latitude and longitude the flight is bound for, its own centre rather than the subject's mark
+    And the deal may begin while the zoom is still settling into the target view
+  Scenario: a person's voyages draw on as the map arrives
+    Source: the user, 2026-11-06: "When arriving at the target position for a person, the voyages are all animated"; and, choosing from options put to them, all draw on together.
+    Given a person chosen, the map flying to frame them
+    When the map arrives at the target position, as the cards are dealt
+    Then every voyage of theirs that is shown draws its line on at once, together, at the pen's pace (the Voyages drawer's slider)
+    And with reduced motion the lines are simply there
   Scenario: no flight, no sweep
     Given a choice that does not move the map (a sight's mark opened where the map already is)
     When its cards are dealt
     Then they are dealt at once, in the view the map is in
+  Scenario: on a phone every card is dealt in sight, never under the drawer
+    Source: the user, 2026-11-06, on #272: "The card dealing on mobile should deal the cards in a way that we can see them all on the screen. Right now there are two problems: the drawer is rendered towards the bottom of the screen, showing the map in the upper part (but then the drawer covers the cards). The cards are also dealt in a wide, landscape friendly, pattern but that makes room for only 1 or 2 cards on the screen. The drawer should not cover the cards upon selecting a person (or place) because then the user has no way to tell that the cards are waiting for inspection on the map (if they will simply deselect the drawer and try touching a card). Whether this means the drawer occupies the top portion or the bottom is open to interpretation. I assume the drawer at the bottom for mobile was an earlier UX choice (though I do not know) to hopefully conserve screen space. The same problem exists for the drawers for the compass or the astrolabe."
+    Given a phone, upright or turned to landscape, a drawer open or shut (People, Locations, Go)
+    When the user chooses a person or a place with cards
+    Then every card is dealt in the part of the window left clear: under the row of instruments, above the open bottom sheet (upright) or beside the drawer docked at the left (turned), and clear of the compass and the skull
+    And they are laid in as many rows, up to three, as shows them largest there, so a narrow upright window holds them all
+    And the map lands with the person's travels or the place in the clear part above the cards
+    And the drawer stays at the foot upright; shut later, it uncovers only map, the cards staying where they were dealt
 
 Feature: The skull in the lower right puts the map back
   Source: the user on [#326](https://github.com/mark-brannan/portolani/pull/326), 2026-10-30, in the session walk: "I don't like the broom. Use a skull and cross bones and put some latin script text below it. I want us to cycle through a handful of phrases about mortality and death/dust that would have been in common use in the period: "Memento, homo, quia pulvis es, et in pulverem reverteris", "Pulvis et umbra sumus", "Hodie mihi, cras tibi", "Mors certa, hora incerta", "All flesche is grasse", "Erthe out of erthe is wonderly wrought, Erthe hath of erthe a dignite of nought", "Ogni uomo è polvere", "Ricordati che devi morire", "Polvo eres, y en polvo te has de convertir", "Nuestras vidas son los ríos que van a dar en la mar, que es el morir", "Recuerda que eres polvo". You may use an animated broom effect on the map when the skull is clicked and the cards are being swept but then the broom disappears. I want the skull and the flavor text to always appear in the lower right persistently. It can always be used to clear things back to the normal state." That one control puts every card away, a person's or a sight's alike, is the earlier call of the same review, as #326's body records it (paraphrase). The broom supersedes nothing older: the sweep was first drawn as a broom on #326, shown only while a card lay on the table and keeping the subject chosen, and the user replaced it with the skull the same day.
   Scenario: the skull is always there
     Given the chart at any view, with cards on the table or none
     When the user looks at the lower right of the window
-    Then a skull and crossbones is there, with one period phrase on mortality under it, in the phrase's own language, untranslated
+    Then a skull and crossbones is there, its period phrase on mortality in its hover text (below, "the skull's hover text"), not beside it
     And it is there at all times, not only while a card lies on the table
   Scenario: the phrases turn
     Given the skull shown
@@ -667,6 +825,12 @@ Feature: The skull in the lower right puts the map back
     Then every card is put away, a person's or a sight's alike, every tile closes, and no subject is chosen: the map is in its normal state
     And a large, faint skull flashes over the map as the cards go, then is gone (the broom is retired: docs/spec/drawer.md, "The skull stays in reach while a drawer is in use"); with reduced motion the cards go with no wipe
     And a click with nothing on the table does no harm: the map is already in its normal state
+  Scenario: on a phone, the skull alone, smaller
+    Source: the user, 2026-11-06: "On mobile, the memento mori text near the skull is suppressed for space constraints. Only the skull is shown and it is a reduced size. The red animated text still appears in both mobile and desktop on the skull button press."
+    Given a phone
+    When the user looks at the lower right
+    Then the skull is there alone, smaller than on a wide screen, with no phrase beside it
+    And a press still raises the phrase large in red over the map, as on a wide screen
 
 Feature: The skull is the one clear  (`#sweep`, page.js `clearMap`)
   Source: the user, 2026-11-04: "The skull is the universal 'clear' button.  It should work on any drawer or feature where we need clear/reset functionality.  Charts are cleared/reset with the skull.  Voyages are cleared/reset with the skull.  People, of course.  There is an unneeded 'clear' button in voyages.  When in the context view for a POI, it clears cards but does not reset any view position or zoom."; "It does not clear the rose config settings, map projection settings, position, or view." This widens "The skull in the lower right puts the map back" from the table to every drawer's content, and retires the Voyages drawer's own Clear (docs/spec/voyages.md). A settings group's Clear and Defaults (the figures, the hills) are settings, not the map's content, and stay.
@@ -709,37 +873,61 @@ Feature: The skull's clear is shown  (`#sweep`, page.js `skullRise`, `wordsRise`
     Given cards, voyages or charts' sheets on the map
     When the user clicks the skull
     Then everything cleared leaves together over the same time
-    And each card leaves as it was dealt onto the table, mirrored and at the same pace: off to the left, shrinking and turning, one after another
+    And each card leaves as it was dealt onto the table, mirrored: off to the left, shrinking and turning, one after another, and turns to fine dust as it goes, to nothing; the grains are dust-sized, never large pixels
+    And ✘ *Pulverum* takes its one card off the table the same way
+    Source, for the dust: the user, 2026-11-07, on #404: "The clear effect is to "Deal" the card out to the left ("exit stage left") but also to do a fade "to dust" effect where it fades into nothingness or small pixelated nothingness (not large pixels, 'dust' sized pixels)."
     And a voyage's line only fades away, never swept off or broken into dust
     And with reduced motion it goes at once
   Scenario: the phrase is read large, then fades last
     When the user clicks the skull
-    Then the phrase that was beside the skull is drawn large at the foot of the map, in the italic hand, in the chart's red, on one line or, set as a couplet, two
+    Then the phrase that was in the skull's hover text is drawn large at the foot of the map, in the italic hand, in the chart's red, on one line or, set as a couplet, two
     And it comes and fades, slower than the skull, so it can be read
     And a long phrase with a comma near its middle is set as a couplet, on two lines split after the comma
     And a phrase that is verse in its source, Manrique's, keeps that verse's lines
-    And the next phrase takes its place beside the skull, the one the next click shows
-  Scenario: the phrase beside the skull never moves it
-    Given any phrase beside the skull, the longest included
-    When the user looks at the skull
-    Then the skull is in the same place as with the shortest phrase, and the phrase is on one line where the window allows
-  Scenario: the skull's hover text is the phrase in English
-    When the user hovers over the skull
-    Then it reads "Clear the map: " and the English of the phrase beside it
+    And the next phrase takes its place in the skull's hover text, the one the next click shows
+  Scenario: the large phrase is never under the skull or the compass
+    Source: the user, 2026-11-06, on #272: "The skull (and potentially the compass) are obscuring the red memento mori text on mobile. IT should be either drawn over those buttons, or displayed slightly higher up above the level of the buttons so that it is fully visible during its animation."
+    Given a phone, or any window where the phrase would reach down to the skull and the compass
+    When the user clicks the skull
+    Then the large phrase stands with its foot above the compass and the skull, and grows upward from there, so every letter of it is in sight from its first frame to its last
+  Scenario: the skull's hover text is the phrase, in its own language and in English, and nothing is beside the skull
+    Source: the user, 2026-11-07, on #404: "I want to remove the memento mori text adjacent to the skull button on desktop. The alt text should change to "Clear the Map: <Latin Text>\n<English Text>"". This overtakes "the phrase beside the skull never moves it", "with one period phrase on mortality under it" and the hover text "Clear the map: <translation>" above; the large red phrase a click raises stays.
+    Given the skull, on any screen
+    When the user looks at it
+    Then no phrase stands beside it
+    When the user hovers over it, or a screen reader reads it
+    Then its text is "Clear the Map: ", the phrase the next click raises in its own language, a new line, and that phrase in English
+    And a click raises that phrase large in red, as above, and the next phrase takes its place in the hover text
 
 Feature: People and voyages, each a vertical timeline
-  Source: the user on the timeline [#304](https://github.com/mark-brannan/portolani/pull/304) merged, 2026-11-04: "The entire drawer is way too WIDE! It should not be wider than the drawer for charts or settings/config (480px). We should consider whether we need to reorient it to be a vertical timeline instead of horizontal. Somehow we need to fit things more nicely."; "I do not like AT ALL how we treat people groups. The people group migrations MUST be in the people drawer with people. Nevermind that all the European examples are individuals... people are people. Lapita gets a row in people (not merely voyages)."; "When you click on people in the people drawer it should expand their notes and their voyages should appear directly below that. NOT below all the other people, and not as a naive copy/paste from the voyages drawer of all voyages. If I select Ibn Battuta, then I should get a tile with his notes... then each of the voyages below that (with the notes for that voyage)." This overtakes the one horizontal timeline of two lanes, its Earlier tab and its era bands (the UI walk of [#292](https://github.com/mark-brannan/portolani/pull/292), 2026-10-30), which #304 built and the user turned down on sight.
+  Source: the user on the timeline [#304](https://github.com/mark-brannan/portolani/pull/304) merged, 2026-11-04: "The entire drawer is way too WIDE! It should not be wider than the drawer for charts or settings/config (480px). We should consider whether we need to reorient it to be a vertical timeline instead of horizontal. Somehow we need to fit things more nicely."; "I do not like AT ALL how we treat people groups. The people group migrations MUST be in the people drawer with people. Nevermind that all the European examples are individuals... people are people. Lapita gets a row in people (not merely voyages)."; "When you click on people in the people drawer it should expand their notes and their voyages should appear directly below that. NOT below all the other people, and not as a naive copy/paste from the voyages drawer of all voyages. If I select Ibn Battuta, then I should get a tile with his notes... then each of the voyages below that (with the notes for that voyage)." This overtakes the one horizontal timeline of two lanes, its Earlier tab and its era bands (the UI walk of [#292](https://github.com/mark-brannan/portolani/pull/292), 2026-10-30), which #304 built and the user turned down on sight. And the user's mockup session on [#399](https://github.com/mark-brannan/portolani/pull/399), 2026-11-07: the People drawer's headings start shut, each over a heading bar from 50,000 BC to today. And on the same PR, the same day, of the earliest seafaring: "yeah, I think Sahul and Wallacea are interesting for sure. Does a million years work if we stay on that log scale? maybe that's how we make it work for wallacea": the bar runs back to the first crossing into Wallacea, about 1,000,000 BC.
   Scenario: two drawers, no wider than the charts
+    Source, for the one layout: the user, 2026-11-06: "The voyages drawer is separate from the persons drawer, they are NOT combined."; "the person drawer, when a person is selected, shows the subset of voyages that person was a part of, below their tile inside the drawer." The page still opens the one wide timeline (`#timelinePanel`, the A layout) when the hash has no `timeline=`; the two drawers are the only layout, and A, its `timeline=` key and its chip in the settings drawer go. And, the same day: "voyages is a distinct drawer. people is a distinct drawer. Voyages could (in the future) contain links to people inside a voyage but fundamentally, voyages is a different presentation of the data and a different drawer. People will have links to one or more voyages, but it is a different presentation of the voyage data related to a single person."
     Given the instrument row
     When the user clicks the medallion `#people` or the dividers `#voyages`
     Then the People drawer `#peoplePanel` or the Voyages drawer `#voyagesPanel` opens alone, each `width: min(480px, 100vw - 24px)`, the Charts drawer's width, never wider on any screen; on a phone each is a bottom sheet like the others
     And nothing in either scrolls sideways: a row, a tile and a voyage's notes wrap
   Scenario: time reads top to bottom
+    Source: the user, 2026-11-07, on #399: separate the Bronze Age from prehistory and the ancient world; end the age of discovery in the 1600s and give Cook's era its own label; "The medieval Indian Ocean and Asia" held Viking explorers and is not a clear category.
     Given either drawer
     When the user looks down it
-    Then the rows run earliest first down a thin rail, from the Lapita voyages, about 1500 BC: a person by their birth, else by their first voyage; a voyage by the year it set out
-    And the Sights eras head the rows that fall in them, as small italic headings with the era's years (`1500 BC – AD 500`, `500 – 1450`, `1450 – 1800`, `from 1800`); a year before Christ reads `BC`
+    Then the rows run earliest first down a thin rail: a person by their birth, else by their first voyage; a voyage by the year it set out
+    And the eras head the rows that fall in them, as small italic headings with the era's years, slices of time apart from the Sights groups: deep history (`1,000,000 – 3300 BC`), the Bronze Age (`3300 – 1200 BC`), the ancient world (`1200 BC – AD 500`), the medieval world (`500 – 1450`), the age of discovery (`1450 – 1650`), the age of Enlightenment (`1650 – 1800`) and the modern world (`from 1800`); a year before Christ reads `BC`
     And a person's row is the name and the years as the record writes them (`24 Feb 1304 – c. 1369`, `born c. 350 BC`, `died 1510`); a people's row carries the years of their voyage (`c. 1500–800 BC`)
+  Scenario: the People drawer's eras start shut, each over a bar of all time
+    Given the People drawer just opened
+    Then every era heading is shut, deep history first, and no row shows; a click or a tap on a heading, or Enter on it, opens it and shows its rows, and again shuts it
+    And under each heading runs a faded grey bar from 1,000,000 BC to today, every era a pale grey band on it and the heading's own era darker; while the heading is open its rows are thin ticks on the bar at their years
+    And the bar's scale is log10(years ago + 500), so deep history takes about 68% of it, the Bronze Age 6%, the ancient world 8%, the medieval world 8%, the age of discovery 3%, the age of Enlightenment 2% and the modern world 5%
+    And an open heading's rows keep their life bars, on that era's own scale under its ruler
+    And a person chosen from the link or the map opens the headings over their row
+    And the Voyages drawer's headings are the same eras, open always
+  Scenario: one level of headings; a family's ties in the user's order
+    Source: the user's review of [#399](https://github.com/mark-brannan/portolani/pull/399), 2026-11-07: "I do not want multiple levels of fold out menus here. There is just a fold out for the slice of time we are choosing."; "The ordering within this group should be as follows: austornesian speaking voyagers, first settlers of marianas and micronesia, the Lapita". This overtakes the mockup session's family heading under Prehistory, the same day.
+    Given the People drawer
+    Then each row sits under the heading of its own era, and no heading sits under another
+    And the peoples whose record in `people.json` has `family: "austronesian"` sit by their own years; where two share a year they go in the family's order: the Austronesian-speaking voyagers, the first settlers of the Marianas and Micronesia, the Lapita
+    And the mansa before Musa sits right before Mansa Musa, whatever their years
   Scenario: a people is a person
     Given a migration, or a voyage whose crew nobody named: the Lapita expansion, the settlement of East Polynesia, Necho's Phoenicians
     When the People drawer lists people
@@ -748,6 +936,33 @@ Feature: People and voyages, each a vertical timeline
   Scenario: a chosen person's tile and their voyages sit directly under their row
     Given the People drawer open
     When the user clicks a person's name
-    Then the person is chosen as before (their pictures dealt, their voyages lit in red, the map flown to frame them, `person=` in the hash) and a tile slides open directly under their row, before the next person's: their notes, their pictures as thumbnails, then one row per voyage of theirs in the index's order, each with its title and years, its notes, Read more, and the same eye and play as the Voyages drawer's rows, so a voyage is shown, hidden or played from here
+    Then the person is chosen as before (their pictures dealt, the map flown to frame them, `person=` in the hash) and a tile slides open directly under their row, before the next person's: their notes, their pictures as thumbnails, then one row per voyage of theirs in the index's order, each with its title and years, its notes, Read more, and the same name and eye as the Voyages drawer's rows, so a voyage is shown or hidden from here
     And only the chosen person's tile is open; choosing another shuts it and opens theirs under their own row; clicking the chosen person again lets them go and shuts the tile
-    And the eye reads on for every voyage of theirs drawn lit; put off, it hides that one voyage while the person stays chosen, and the hash carries it as `voyages=<id>~`
+    And every eye in the tile starts off: choosing the person shows none of their voyages for good
+  Scenario: a chosen person's travels pulse, then fade, leaving the cards
+    Source: the user, 2026-11-07: "The voyage overlay for the people drawer should change to use our short animation 'pulse' style similar to the chart POI pulses. Then the voyage lines should fade out so that only the cards are on the board. The show/hide buttons all start as not shown. The play button plays and shows. Additional presses on play will show additional voyages in a new/different color."; and, later in the same message: "The voyages on the people drawer should behave the same. Play is suppressed and when clicking the voyage (it needs to have it's own line for each voyage) then it plays at the faster speed. Every new voyage gets a different color." This overtakes "their voyages lit in red" and the eye that read on for each of them, above, and, for a chosen person, the dimming of every other voyage shown.
+    Given the People drawer open, no voyage shown
+    When the user chooses Ibn Battuta
+    Then once the map has flown to him and his cards are dealt, all his voyages show at once and pulse, as a chart's notes pulse: three beats, each bright and then fainter, about 4 seconds in all, the last fading out
+    And when the pulse is over no line of his is on the map, only his dealt cards and his birth's mark; every eye in his tile reads `aria-pressed=false` and `voyages=` is absent from the hash
+    And a voyage shown before he was chosen stays shown in its own colour, undimmed, and does not pulse
+    And under reduced motion the lines show once and fade, with no beats
+  Scenario: a voyage's row in the tile adds it, in a new colour
+    Source: as the pulse, above.
+    Given Ibn Battuta chosen, the pulse over
+    When the user clicks the name in his row for his third journey, then the name in his row for his fourth
+    Then the third is shown in the first colour its palette has free (the chart's red, or a high-contrast colour for a voyage with dashed legs) and drawn on in the draw's seconds (2.5), then the fourth is added in the next colour of the cycle and drawn on, the third staying shown
+    And the map does not fly, since it frames him already, and his cards stay on the table and he stays chosen
+    And there is no play button in his tile; the eye hides or shows one voyage, and the skull clears them all
+    And the hash carries them as the Voyages drawer's do (`voyages=ibn-battuta-3,ibn-battuta-4`, with their colours), and letting him go leaves them shown
+
+Feature: A rose sits where rhumb lines meet  (scene.mjs `placeSheetRoses`, `latticeOf`)
+  Source: the user on [#431](https://github.com/mark-brannan/portolani/pull/431), 2026-11-25: "A rose that does not sit on rhumb lines is no rose.  This should be a spec and immovable.  A rose must sit on rhumb lines or it is merely pointless, non-functional (and historically incorrect) decorate."
+  Tested by: `test/rose-sheets.test.mjs`, for de la Cosa's sheet and the first page's rose; not yet for every view.
+  Scenario: every rose drawn is a meeting point of the lines drawn
+    Given any view with roses and rhumb lines on
+    Then every rose stands on a point the drawn rhumb lines radiate from: a sheet's hub, a node of its ring, or a hub whose own lines are drawn
+    And no rose stands anywhere else, whatever sea is open there
+  Scenario: a rose lent to a chart that has none takes one of that chart's meeting points
+    Given a chart that draws no rose of its own, lent another chart's
+    Then the lent rose stands at the chart's hub or on a node of its ring, and the chart's lines are not moved to suit it

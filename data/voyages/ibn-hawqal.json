@@ -1,0 +1,184 @@
+{
+  "id": "ibn-hawqal",
+  "title": "Ibn Hawqal from Baghdad to al-Andalus and Sijilmasa, 943–951",
+  "short": "Ibn Hawqal",
+  "who": [
+    "ibn-hawqal"
+  ],
+  "when": "943–951",
+  "summary": "A merchant of Nisibis, raised in Baghdad, who travelled for some thirty years and wrote The Face of the Earth (Surat al-Ard), finished in 977, a revision of al-Istakhri's geography with what he had seen himself. The drawn part is his road west: from Baghdad in 943 to al-Mahdiya in Ifriqiya in 946–47, across to al-Andalus in 947–48, probably by Almería, and to Sijilmasa in 951, and tells of a bill for 42,000 dinars drawn on a trader at Awdaghust. Only the stations and their years are given; the roads between are drawn the usual way. His later journeys, to the Caucasus in 955 and to Basra and Fars in 961, have no course in the sources and are not drawn. He was in Sicily, by one account in 950 and by another in 973–74.",
+  "sources": [
+    "ibn-hawqal",
+    "ibn-hauqal-de",
+    "sijilmasa",
+    "muslim-sicily"
+  ],
+  "legs": [
+    {
+      "from": "Baghdad",
+      "to": "al-Mahdiya",
+      "dates": "943 – 947",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Ibn Hauqal (German Wikipedia): he left Baghdad in 943 and reached al-Mahdiya in 946–47; the way between is not given, and the line takes the road by Syria and Egypt, whose oases his book describes",
+      "points": [
+        [
+          44.37,
+          33.31
+        ],
+        [
+          40.5,
+          34.6
+        ],
+        [
+          36.3,
+          33.5
+        ],
+        [
+          34.4,
+          31.3
+        ],
+        [
+          31.25,
+          30.05
+        ],
+        [
+          29.9,
+          31.0
+        ],
+        [
+          25.0,
+          31.6
+        ],
+        [
+          20.1,
+          31.0
+        ],
+        [
+          15.1,
+          32.3
+        ],
+        [
+          11.06,
+          35.5
+        ]
+      ]
+    },
+    {
+      "from": "al-Mahdiya",
+      "to": "Almería",
+      "dates": "947–48",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Ibn Hauqal (German Wikipedia): in 947–48 he crossed to al-Andalus, 'probably by way of Almería'",
+      "points": [
+        [
+          11.12,
+          35.52
+        ],
+        [
+          11.4,
+          36.3
+        ],
+        [
+          11.3,
+          37.25
+        ],
+        [
+          9.6,
+          37.7
+        ],
+        [
+          5.0,
+          37.35
+        ],
+        [
+          0.0,
+          36.55
+        ],
+        [
+          -2.45,
+          36.78
+        ]
+      ]
+    },
+    {
+      "from": "al-Andalus",
+      "to": "Sijilmasa",
+      "dates": "951",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Ibn Hauqal (German Wikipedia): 'In 951 he travelled to Sijilmasa'; the road out of al-Andalus is not given, and the line takes the Strait and Fez",
+      "points": [
+        [
+          -2.46,
+          36.84
+        ],
+        [
+          -3.6,
+          37.18
+        ],
+        [
+          -4.9,
+          36.6
+        ],
+        [
+          -5.6,
+          36.0
+        ],
+        [
+          -5.0,
+          34.03
+        ],
+        [
+          -4.5,
+          32.6
+        ],
+        [
+          -4.27,
+          31.28
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 44.37,
+      "lat": 33.31,
+      "date": "943",
+      "label": "Leaves Baghdad, 943",
+      "source": "Ibn Hauqal (German Wikipedia)",
+      "cite": "ibn-hauqal-de",
+      "text": "He left Baghdad in 943 and spent about thirty years on the road, from the Indus to the Atlantic.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": -4.27,
+      "lat": 31.28,
+      "date": "951",
+      "label": "At Sijilmasa, 951",
+      "source": "Sijilmasa (Wikipedia)",
+      "cite": "sijilmasa",
+      "text": "Sijilmasa was the gate to the gold of the western Sudan. Ibn Hawqal tells of a bill issued to a trader at Awdaghust for 42,000 dinars from a merchant of Sijilmasa, a sum he says he never heard of anywhere else in his travels.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 13.36,
+      "lat": 38.12,
+      "date": "950 or 973–74",
+      "label": "In Palermo",
+      "source": "Muslim Sicily (Wikipedia)",
+      "cite": "muslim-sicily",
+      "text": "He described Palermo under its Kalbid emirs: the walled Kasr with its great Friday mosque, and the Khalisa quarter with the emir's palace and baths. His account of the island's Christians is hostile.",
+      "confidence": "attested",
+      "doubt": "Wikipedia's article on Muslim Sicily has him visit in 950; German and Italian Wikipedia put the visit in 973–74."
+    }
+  ],
+  "kind": "voyage"
+}

@@ -1,0 +1,421 @@
+{
+  "id": "daikokuya-kodayu",
+  "title": "Daikokuya Kōdayū, castaway to Russia and home, 1783–92",
+  "short": "Kōdayū",
+  "who": [
+    "daikokuya-kodayu"
+  ],
+  "when": "1783–1792",
+  "summary": "The captain of the Shinshō-maru, a coasting ship of Shiroko in Ise carrying rice for Edo, blown out to sea by a storm at the start of 1783 (the twelfth month of the second year of Tenmei; the English article says 1782). After seven months adrift the crew came ashore on Amchitka in the Aleutians and lived there four years among Aleuts and Russian trappers, until they sailed with the Russians to Kamchatka in a boat they built from wreck and driftwood. By Okhotsk and Yakutsk they reached Irkutsk, where the naturalist Kirill Laxmann took up their cause; in 1791 Kōdayū went with him to St Petersburg, and Catherine the Great let them go home. Adam Laxman brought Kōdayū, Isokichi and Koichi to Nemuro in 1792. Of the seventeen who sailed, two converted and stayed in Irkutsk, and only Kōdayū and Isokichi reached Edo; his account became Katsuragawa Hoshū’s Hokusa Bunryaku.",
+  "sources": [
+    "daikokuya-kodayu",
+    "daikokuya-kodayu-ja",
+    "adam-laxman"
+  ],
+  "legs": [
+    {
+      "from": "Shiroko, Ise",
+      "to": "Amchitka",
+      "dates": "Jan – Aug 1783",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          136.68,
+          34.78
+        ],
+        [
+          136.85,
+          34.62
+        ],
+        [
+          136.97,
+          34.54
+        ],
+        [
+          137.25,
+          34.3
+        ],
+        [
+          137.6,
+          34.1
+        ],
+        [
+          140.0,
+          33.6
+        ],
+        [
+          144.0,
+          35.0
+        ],
+        [
+          150.0,
+          39.0
+        ],
+        [
+          158.0,
+          43.5
+        ],
+        [
+          166.0,
+          47.5
+        ],
+        [
+          173.0,
+          50.0
+        ],
+        [
+          178.0,
+          51.0
+        ],
+        [
+          179.2,
+          51.32
+        ]
+      ],
+      "source": "Daikokuya Kōdayū (Japanese Wikipedia): \"1783年1月（天明2年12月）、光太夫は……神昌丸で紀州藩の囲米を積み、伊勢国白子の浦から江戸へ向かい出航するが、駿河沖付近で暴風に遭い航路を外れる。7か月あまりの漂流ののち……アムチトカ島へ漂着\" (In January 1783 he sailed from Shiroko in Ise for Edo with the Kishū domain's rice, met a storm off Suruga and was blown off course; after more than seven months adrift they came ashore on Amchitka). The drift's course is not recorded; the line is drawn by hand",
+      "doubt": "The English article puts the storm off Enshū, the Japanese off Suruga."
+    },
+    {
+      "from": "Amchitka",
+      "to": "Kamchatka",
+      "dates": "1787",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          179.2,
+          51.32
+        ],
+        [
+          175.0,
+          51.6
+        ],
+        [
+          168.0,
+          52.6
+        ],
+        [
+          162.0,
+          52.4
+        ],
+        [
+          158.9,
+          52.85
+        ]
+      ],
+      "source": "Daikokuya Kōdayū (Wikipedia): \"the 25 Russians and 9 Kōdayū's people escaped from the island by building a new ship of driftwood with sails made of otter skins. They sailed for one and a half months\"; the Japanese article gives the year, 1787. No landing place is named; the line ends at Avacha Bay"
+    },
+    {
+      "from": "Kamchatka",
+      "to": "Okhotsk",
+      "dates": "1787 – 1788",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          158.9,
+          52.85
+        ],
+        [
+          158.6,
+          51.6
+        ],
+        [
+          157.5,
+          50.5
+        ],
+        [
+          156.0,
+          49.9
+        ],
+        [
+          155.1,
+          49.7
+        ],
+        [
+          154.5,
+          50.5
+        ],
+        [
+          154.5,
+          51.8
+        ],
+        [
+          151.0,
+          55.0
+        ],
+        [
+          146.5,
+          58.0
+        ],
+        [
+          143.4,
+          59.25
+        ]
+      ],
+      "source": "Daikokuya Kōdayū (Wikipedia): \"A captain in Kamchatka, possibly by the name Khotkevich, led Kōdayū's people to Okhotsk.\" The way is not given; the line goes round the northern Kurils"
+    },
+    {
+      "from": "Okhotsk",
+      "to": "Irkutsk",
+      "dates": "to 1789",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          143.24,
+          59.36
+        ],
+        [
+          136.0,
+          60.5
+        ],
+        [
+          129.73,
+          62.03
+        ],
+        [
+          120.0,
+          60.4
+        ],
+        [
+          113.0,
+          59.2
+        ],
+        [
+          108.1,
+          57.78
+        ],
+        [
+          105.8,
+          54.5
+        ],
+        [
+          104.28,
+          52.29
+        ]
+      ],
+      "source": "Daikokuya Kōdayū (Japanese Wikipedia): \"その後はカムチャツカ、オホーツク、ヤクーツクを経由して1789年（寛政元年）にイルクーツクに至る\" (they went on by Kamchatka, Okhotsk and Yakutsk and reached Irkutsk in 1789). The road between is not given"
+    },
+    {
+      "from": "Irkutsk",
+      "to": "St Petersburg",
+      "dates": "1791",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          104.28,
+          52.29
+        ],
+        [
+          92.87,
+          56.01
+        ],
+        [
+          84.95,
+          56.49
+        ],
+        [
+          73.37,
+          54.98
+        ],
+        [
+          68.25,
+          58.2
+        ],
+        [
+          60.6,
+          56.84
+        ],
+        [
+          49.1,
+          55.8
+        ],
+        [
+          37.62,
+          55.75
+        ],
+        [
+          30.32,
+          59.94
+        ]
+      ],
+      "source": "Daikokuya Kōdayū (Wikipedia): \"Kōdayū then left for Saint Petersburg in order to accompany Kirill to ask to be returned home in 1791.\" The road is not given; the line follows the Siberian road by Tobolsk, Kazan and Moscow"
+    },
+    {
+      "from": "St Petersburg",
+      "to": "Okhotsk",
+      "dates": "1791 – 1792",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          30.32,
+          59.94
+        ],
+        [
+          37.62,
+          55.75
+        ],
+        [
+          49.1,
+          55.8
+        ],
+        [
+          60.6,
+          56.84
+        ],
+        [
+          68.25,
+          58.2
+        ],
+        [
+          73.37,
+          54.98
+        ],
+        [
+          84.95,
+          56.49
+        ],
+        [
+          92.87,
+          56.01
+        ],
+        [
+          104.28,
+          52.29
+        ],
+        [
+          108.1,
+          57.78
+        ],
+        [
+          113.0,
+          59.2
+        ],
+        [
+          120.0,
+          60.4
+        ],
+        [
+          129.73,
+          62.03
+        ],
+        [
+          136.0,
+          60.5
+        ],
+        [
+          143.24,
+          59.36
+        ]
+      ],
+      "source": "Daikokuya Kōdayū (Japanese Wikipedia): \"日本に対して漂流民を返還する目的で遣日使節アダム・ラクスマン（キリルの次男）に伴われ\" (taken home by Adam Laxman, envoy to Japan). Neither article gives the way back or the port; the line goes back by the road out to Okhotsk"
+    },
+    {
+      "from": "Okhotsk",
+      "to": "Nemuro",
+      "dates": "1792 – 9 Oct 1792",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "points": [
+        [
+          143.4,
+          59.2
+        ],
+        [
+          145.0,
+          55.5
+        ],
+        [
+          146.5,
+          50.5
+        ],
+        [
+          146.3,
+          46.8
+        ],
+        [
+          145.5,
+          45.0
+        ],
+        [
+          145.4,
+          44.4
+        ],
+        [
+          145.35,
+          44.0
+        ],
+        [
+          145.4,
+          43.7
+        ],
+        [
+          145.5,
+          43.55
+        ],
+        [
+          145.62,
+          43.4
+        ]
+      ],
+      "source": "Adam Laxman (Wikipedia): \"Laxman landed on Hokkaidō on 9 October 1792\"; Daikokuya Kōdayū (Japanese Wikipedia): \"漂流から約10年を経て磯吉、小市と3人で根室へ上陸、帰国を果たした\" (some ten years after the drift he landed at Nemuro with Isokichi and Koichi). The port they sailed from is not named; the line starts at Okhotsk"
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": 179.3,
+      "lat": 51.5,
+      "date": "Aug 1783",
+      "label": "Amchitka: four years among Aleuts and Russians",
+      "source": "Wikipedia, Daikokuya Kōdayū",
+      "cite": "daikokuya-kodayu",
+      "text": "After seven months adrift one man died, and just after it they found Amchitka, where Russians and Aleut people lived. The crew saw the Aleuts rise in 1784. When the Russian ship sent to fetch the trappers sank before their eyes, Russians and Japanese together built a boat of driftwood with sails of otter skin and got away.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 158.65,
+      "lat": 53.02,
+      "date": "1787",
+      "label": "Kamchatka: Lesseps meets Kōdayū",
+      "source": "Wikipedia, Daikokuya Kōdayū",
+      "cite": "daikokuya-kodayu",
+      "text": "The officials at first would not believe they had come from Amchitka in a hand-made boat. The French diplomat Barthélemy de Lesseps wrote of Kōdayū that the crew had a special attachment and respect for him, that his Russian was fast and heavily accented, and that he wore Japanese clothes open at the throat in the freezing cold. The mark stands at Petropavlovsk; the article does not say where they met.",
+      "confidence": "conventional"
+    },
+    {
+      "kind": "event",
+      "lon": 30.4,
+      "lat": 59.72,
+      "date": "1791",
+      "label": "Tsarskoye Selo: before Catherine the Great",
+      "source": "Wikipedia, Daikokuya Kōdayū",
+      "cite": "daikokuya-kodayu",
+      "text": "With Kirill Laxmann’s help Kōdayū was received by Catherine the Great at Tsarskoye Selo, and his people were allowed home in the same year. Russia meant to use their return to open trade with Japan.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "landfall",
+      "lon": 145.58,
+      "lat": 43.33,
+      "date": "9 Oct 1792",
+      "label": "Nemuro: home, and a winter’s wait",
+      "source": "Japanese Wikipedia, 大黒屋光太夫; Wikipedia, Adam Laxman",
+      "cite": "daikokuya-kodayu-ja",
+      "text": "Adam Laxman landed on Hokkaidō on 9 October 1792. The Matsumae clan had to ask Edo what to do, and the party wintered at Nemuro, where Koichi died, probably of scurvy. Laxman was refused Edo and given a permit for one Russian ship at Nagasaki; Kōdayū and Isokichi were sent on to Edo and questioned before the shōgun Ienari.",
+      "confidence": "attested"
+    }
+  ]
+}

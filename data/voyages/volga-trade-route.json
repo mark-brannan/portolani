@@ -1,0 +1,293 @@
+{
+  "id": "volga-trade-route",
+  "kind": "migration",
+  "title": "The Volga trade route, the Baltic to the Caspian and Baghdad, c. 800–1041",
+  "short": "Volga route",
+  "who": [
+    "rus-merchants"
+  ],
+  "when": "c. 800–1041",
+  "summary": "The eastern river road of the Rus: from the Baltic to Staraya Ladoga and Novgorod, the same way as the road to the Greeks, then up the Lovat and over a portage of about 3 km to the head of the Volga, down the Volga through Finnic and Permian country to the Volga Bulghars and the Khazar capital Atil, across the Caspian, and sometimes on by camel to Baghdad. Furs, honey and slaves went south; Arab silver dirhams came north, and the hoards of them in Scandinavia run from at least 786 to 1009. The road lost its importance in the 11th century as the caliphate's silver ran short; Ingvar the Far-Travelled's failed expedition of about 1041 was the last Norse attempt on it. Ibn Fadlan met Rus traders at the Bulghar capital in 922; his own record tells it.",
+  "sources": [
+    "volga-trade-route",
+    "varangians-to-greeks"
+  ],
+  "legs": [
+    {
+      "sameAs": "varangians-to-greeks/birka-neva",
+      "dates": "c. 800–1041"
+    },
+    {
+      "sameAs": "varangians-to-greeks/neva-ladoga",
+      "dates": "c. 800–1041"
+    },
+    {
+      "sameAs": "varangians-to-greeks/ladoga-ilmen",
+      "dates": "c. 800–1041"
+    },
+    {
+      "from": "Lake Ilmen",
+      "to": "the head of the Volga",
+      "dates": "c. 800–1041",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Volga trade route (Wikipedia): along the Lovat, then a portage of around 3 km to the sources of the Volga; the line is the usual drawing",
+      "reach": [
+        0.3,
+        0.32
+      ],
+      "heads": "both",
+      "points": [
+        [
+          31.4,
+          58.05
+        ],
+        [
+          31.5,
+          57.75
+        ],
+        [
+          32,
+          57.45
+        ],
+        [
+          32.47,
+          57.25
+        ]
+      ]
+    },
+    {
+      "from": "the head of the Volga",
+      "to": "Bolghar",
+      "dates": "c. 800–1041",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Volga trade route (Wikipedia): down the Volga through Finnic and Permian country to the Volga Bulghars; the river's course",
+      "reach": [
+        0.32,
+        0.5
+      ],
+      "heads": "both",
+      "points": [
+        [
+          32.47,
+          57.25
+        ],
+        [
+          34.33,
+          56.26
+        ],
+        [
+          35.9,
+          56.86
+        ],
+        [
+          38.33,
+          57.53
+        ],
+        [
+          39.87,
+          57.63
+        ],
+        [
+          40.93,
+          57.77
+        ],
+        [
+          44,
+          56.33
+        ],
+        [
+          47.25,
+          56.13
+        ],
+        [
+          49.1,
+          55.78
+        ],
+        [
+          49.05,
+          54.97
+        ]
+      ]
+    },
+    {
+      "from": "Bolghar",
+      "to": "Atil",
+      "dates": "c. 800–1041",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Volga trade route (Wikipedia): on down the Volga to the Khazar capital Atil on the Caspian; the river's course",
+      "reach": [
+        0.5,
+        0.68
+      ],
+      "heads": "both",
+      "points": [
+        [
+          49.05,
+          54.97
+        ],
+        [
+          50.1,
+          53.2
+        ],
+        [
+          47.3,
+          52
+        ],
+        [
+          46,
+          51.5
+        ],
+        [
+          44.5,
+          48.7
+        ],
+        [
+          46.4,
+          47.5
+        ],
+        [
+          48.03,
+          46.35
+        ]
+      ]
+    },
+    {
+      "from": "Atil",
+      "to": "Jurjan",
+      "dates": "c. 800–1041",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Volga trade route (Wikipedia): across the Caspian, the Sea of Jurjan, to whichever shore they wished, in ibn Khordadbeh's words; drawn to Jurjan, where the camel road to Baghdad began",
+      "reach": [
+        0.68,
+        0.85
+      ],
+      "heads": "both",
+      "points": [
+        [
+          48.03,
+          46.35
+        ],
+        [
+          49,
+          45.3
+        ],
+        [
+          50.5,
+          43
+        ],
+        [
+          51.5,
+          40.5
+        ],
+        [
+          52.3,
+          38.5
+        ],
+        [
+          53.5,
+          37.1
+        ],
+        [
+          54.43,
+          36.84
+        ]
+      ]
+    },
+    {
+      "from": "Jurjan",
+      "to": "Baghdad",
+      "dates": "c. 800–1041",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Volga trade route (Wikipedia): 'Sometimes, they carry their goods from Jurjan by camel to Baghdad' (ibn Khordadbeh); the road is not named, and the line takes the caravan road by Rayy and Hamadan",
+      "reach": [
+        0.85,
+        1
+      ],
+      "heads": "end",
+      "points": [
+        [
+          54.43,
+          36.84
+        ],
+        [
+          51.43,
+          35.59
+        ],
+        [
+          48.51,
+          34.8
+        ],
+        [
+          46,
+          34.4
+        ],
+        [
+          44.37,
+          33.31
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": 32.3,
+      "lat": 60,
+      "date": "early 9th century",
+      "label": "Staraya Ladoga, Aldeigjuborg",
+      "source": "Volga trade route (Wikipedia)",
+      "cite": "volga-trade-route",
+      "text": "The Varangians who settled in north-western Russia in the early 9th century built Ladoga, Aldeigjuborg to the Norse, about 10 km up the Volkhov from Lake Ladoga. A hoard from Petergof near St Petersburg holds dirhams scratched with Arabic, Khazar, Greek and Norse runes, the latest dated 804–805."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 39.75,
+      "lat": 57.55,
+      "date": "late 8th century onward",
+      "label": "Timerevo, the earliest dirhams",
+      "source": "Volga trade route (Wikipedia)",
+      "cite": "volga-trade-route",
+      "text": "Rus trading on the Volga goes back to the end of the 8th century. The earliest and richest finds of Arabic coins in Europe are along the Volga, at Timerevo near Yaroslavl."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 49.05,
+      "lat": 54.97,
+      "date": "9th–10th century",
+      "label": "Bolghar, the Volga Bulghars' market",
+      "source": "Volga trade route (Wikipedia)",
+      "cite": "volga-trade-route",
+      "text": "The Volga Bulghars traded down the river with the Rus and Scandinavians. Ibn Rustah says the Rus raided the Slavs and sold the captives at Khazaran and Bolghar, dealt in sable, squirrel and other furs, and kept their silver in their belts. Ibn Fadlan's meeting with them here in 922 is on his own record."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 48.03,
+      "lat": 46.35,
+      "date": "9th–10th century",
+      "label": "Atil, the Khazar capital",
+      "source": "Volga trade route (Wikipedia)",
+      "cite": "volga-trade-route",
+      "text": "The capital of the Khazar Khaganate, a busy market on the Caspian shore. Ibn Khordadbeh says the Khazar ruler took a tithe of the Rus merchants. Until the early 10th century the trade with the caliphate passed through Khazaria; after that it went by Volga Bulgaria and the caravans to Khwarazm."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 54.43,
+      "lat": 36.84,
+      "date": "c. 885–886",
+      "label": "Jurjan, and the camels to Baghdad",
+      "source": "Volga trade route (Wikipedia), quoting ibn Khordadbeh",
+      "cite": "volga-trade-route",
+      "text": "Around 885–886 ibn Khordadbeh wrote that the Rus brought beaver hides, black fox pelts and swords, crossed the Sea of Jurjan and landed on whichever shore they wished, and sometimes carried their goods by camel from Jurjan to Baghdad, with Slav slaves as their interpreters."
+    }
+  ]
+}

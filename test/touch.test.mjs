@@ -8,8 +8,9 @@
 // each of the seven drawers hangs below the row without covering or moving it, one at a time; several voyages
 // are drawn at once, each in its own ink, and the link carries them. With the hover chips on, a mouse resting on a grouped
 // list's shut heading opens its section after the dwell; off (hover=0 in the link), only a click does; a phone has no chips.
-// A person's picture on the map is looked at large, put away by the pointer or the keyboard, and dealt back by choosing
-// the person again; the last one touched or focused lies on top; the link to its Commons page is a glyph labelled in full.
+// A person's card on the map is grabbed by its frame and looked at by a click or a tap on its body, put away by the
+// pointer or the keyboard, taken off by Pulverum and dealt back by choosing the person again; two fingers twisted on the
+// map turn the world; a flight deals only once the map is there.
 //
 // Needs the built preview (`npm run build:preview` -> _site/), playwright-core and a Chromium
 // (`npx playwright-core install chromium-headless-shell`); without them it skips, since `npm test`
@@ -240,7 +241,7 @@ test('mouse: the drawers open on a click, not a hover, one at a time below the r
     const page = await (await browser.newContext({ viewport: { width: 1100, height: 740 } })).newPage();
     const errors = [];
     page.on('pageerror', (e) => errors.push(e.message));
-    await page.goto(`http://localhost:${server.address().port}/#map=7/40/12&timeline=b`);
+    await page.goto(`http://localhost:${server.address().port}/#map=7/40/12`);
     await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
     const opened = (id) => page.evaluate((i) => document.getElementById(i).classList.contains('open') && getComputedStyle(document.getElementById(i)).visibility === 'visible', id);
     const row = () => page.locator('#where .row').boundingBox();
@@ -262,8 +263,20 @@ test('mouse: the drawers open on a click, not a hover, one at a time below the r
       assert.ok(apart(box, row0), `${d} covers the row: ${JSON.stringify(box)}, row ${JSON.stringify(row0)}`);
     }
     assert.equal(await page.locator('.drawer .close, #close').count(), 0, 'a close button is back');
+    // what can be tapped is 44 px: the row, the compass, the skull and the quarter turns
+    for (const sel of ['#where .row button:not([hidden])', '#compass', '#sweep', '#walkLeft', '#walkRight']) {
+      for (const bx of await page.locator(sel).evaluateAll((els) => els.map((e) => { const r = e.getBoundingClientRect(); return [e.id, r.width, r.height]; }))) {
+        assert.ok(bx[1] >= 43.9 && bx[2] >= 43.9, `${bx[0]} is ${bx[1]} x ${bx[2]}, under 44 px`);
+      }
+    }
     await page.click('#charts');
     assert.equal(await opened('chartsDrawer'), false, 'a second click left the charts open');
+    // the settings open on the map's own controls, not on the two switches being tried
+    await page.click('#open');
+    await page.waitForTimeout(400);
+    const tops = await page.evaluate(() => ({ sea: document.getElementById('h-mood').getBoundingClientRect().top, trying: document.getElementById('peopleViewRow').getBoundingClientRect().top, hover: document.getElementById('hoverRow').getBoundingClientRect().top }));
+    assert.ok(tops.sea < tops.trying && tops.sea < tops.hover, `the settings open on the switches: ${JSON.stringify(tops)}`);
+    await page.click('#open');
 
     await page.click('#voyages');
     assert.equal(await opened('voyagesPanel'), true);
@@ -465,7 +478,7 @@ test('charts: the eye shows or hides one sheet and leaves the others and the map
   }
 });
 
-test('voyages: several drawn at once, each in its own ink, carried by the link; the eye shows or hides one, the name shows it alone and draws it on every time; an older single voyage= link opens; the skull empties the list, the drawer open and no Clear of its own', { skip, timeout: 240000 }, async () => {
+test('voyages: several drawn at once, each in its own ink, carried by the link; the eye shows or hides one, really off the map; the name adds it and draws it on every time; no play and no slider; an older single voyage= link opens; the skull empties the list, the drawer open and no Clear of its own', { skip, timeout: 240000 }, async () => {
   const server = createServer(async (req, res) => {
     let p = path.join(site, decodeURIComponent(new URL(req.url, 'http://x').pathname));
     if (p.endsWith('/')) p = path.join(p, 'index.html');
@@ -476,7 +489,7 @@ test('voyages: several drawn at once, each in its own ink, carried by the link; 
     const page = await (await browser.newContext({ viewport: { width: 1100, height: 740 } })).newPage();
     const errors = [];
     page.on('pageerror', (e) => errors.push(e.message));
-    await page.goto(`http://localhost:${server.address().port}/#map=2/15/-20&voyage=magellan&timeline=b`);
+    await page.goto(`http://localhost:${server.address().port}/#map=2/15/-20&voyage=magellan`);
     await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
     await page.click('#voyages');
     await page.waitForSelector('#voyageList [data-voyage]');
@@ -510,29 +523,42 @@ test('voyages: several drawn at once, each in its own ink, carried by the link; 
     await page.waitForTimeout(400);
     assert.equal(await viewNow(), where, 'the eye moved the view');
     for (const [id, c] of Object.entries(await inkOf())) assert.equal(c, before[id], `${id} changed ink when another was hidden`);
-    // the pen's seconds: 2.5 by default, a slider from 1 to 5 in halves, shown beside it and carried by the link
-    assert.equal(await page.$eval('#voyageDrawOut', (o) => o.textContent), '2.5 s');
-    assert.deepEqual(await page.$eval('#voyageDraw', (i) => [i.min, i.max, i.step, i.value]), ['1', '5', '0.5', '2.5']);
-    await page.$eval('#voyageDraw', (i) => { i.value = '1'; i.dispatchEvent(new Event('input', { bubbles: true })); });
-    assert.equal(await page.$eval('#voyageDrawOut', (o) => o.textContent), '1 s');
-    assert.match(await hash(), /voyagedraw=1(&|$)/);
-    // the name: that voyage alone, framed, and drawn on afresh every time; the others hidden, their colours kept
+    // no play: no play button shown, no calendar band, no Drawn-in slider (docs/spec/voyages.md, "no play, one speed")
+    assert.equal(await page.$$eval('#voyageList [data-play]', (bs) => bs.filter((b) => b.offsetParent).length), 0, 'a play button shows');
+    assert.equal(await page.$eval('#voyageDraw', (i) => Boolean(i.offsetParent)), false, 'the Drawn-in slider shows');
+    // the name: that voyage added to those shown, framed, and drawn on afresh every time; the others kept, their colours too
     await pen();
     await page.click('#voyageList [data-voyage="magellan"]');
-    assert.deepEqual(await on(), ['magellan'], 'the name did not show it alone');
-    assert.match(await hash(), /voyages=magellan\.[0-9a-f]{6},columbus\.[0-9a-f]{6}~,drake\.[0-9a-f]{6}~(&|$)/);
+    assert.deepEqual(await on(), ['columbus', 'magellan', 'drake'], 'the name hid another, or did not show it');
+    assert.match(await hash(), /voyages=magellan\.[0-9a-f]{6},columbus\.[0-9a-f]{6},drake\.[0-9a-f]{6}(&|$)/);
     await drawing();
     await settled();
     assert.notEqual(await viewNow(), where, 'the name did not fly to frame the voyage');
-    for (const [id, c] of Object.entries(await inkOf())) assert.equal(c, before[id], `${id} changed ink when the name hid it`);
+    for (const [id, c] of Object.entries(await inkOf())) assert.equal(c, before[id], `${id} changed ink when the name added another`);
+    assert.equal(new Set(Object.values(await inkOf())).size, 3, 'two voyages shown share an ink');
     await pen();
     await page.click('#voyageList [data-voyage="magellan"]');
-    assert.deepEqual(await on(), ['magellan'], 'a second click on the name changed what is shown');
+    assert.deepEqual(await on(), ['columbus', 'magellan', 'drake'], 'a second click on the name changed what is shown');
     await drawing(); // a second click draws it on again
     await settled();
-    await page.click('#voyageList [data-eye="columbus"]');
-    await page.click('#voyageList [data-eye="drake"]');
-    assert.deepEqual(await on(), ['columbus', 'magellan', 'drake'], 'the eyes did not show them again');
+    // the eye off takes the line off the map: the pixels in Magellan's ink go
+    const inkPixels = (hex) => page.evaluate((hex) => {
+      const c = document.querySelector('canvas'), d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data, [r, g, b] = [1, 3, 5].map((k) => parseInt(hex.slice(k, k + 2), 16));
+      let n = 0;
+      for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - r) + Math.abs(d[i + 1] - g) + Math.abs(d[i + 2] - b) < 60) n++;
+      return n;
+    }, hex);
+    // the voyage shown in a high-contrast ink with most of it in view (the chart's red is also the rhumbs' and the names')
+    const counts = await Promise.all(Object.entries(await inkOf()).filter(([, c]) => c !== '#8c2f1e').map(async ([id, c]) => [id, c, await inkPixels(c)]));
+    const [offId, offInk, drawn] = counts.sort((a, b) => b[2] - a[2])[0];
+    assert.ok(drawn > 200, `${offId} is not drawn: ${drawn} px in its ink`);
+    const status = await page.$eval('#status', (s) => s.textContent);
+    await page.click(`#voyageList [data-eye="${offId}"]`);
+    await page.waitForFunction((was) => { const t = document.getElementById('status').textContent; return t !== was && t.includes('total'); }, status, { timeout: 60000 });
+    const left = await inkPixels(offInk);
+    assert.ok(left < drawn / 10, `the eye off left ${offId} on the map: ${left} of ${drawn} px in its ink`);
+    await page.click(`#voyageList [data-eye="${offId}"]`);
+    assert.deepEqual(await on(), ['columbus', 'magellan', 'drake'], 'the eye did not show it again');
     await page.$eval('#voyageList [data-ink="drake"]', (i) => { i.value = '#16727a'; i.dispatchEvent(new Event('input', { bubbles: true })); });
     assert.match(await hash(), /voyages=magellan\.[0-9a-f]{6},columbus\.[0-9a-f]{6},drake:16727a/);
     await page.click('#voyageWidth [data-value="2.2"]');
@@ -559,7 +585,7 @@ test('voyages: several drawn at once, each in its own ink, carried by the link; 
   }
 });
 
-test('people and voyages: two vertical drawers no wider than the charts, earliest first under era headings; a chosen person\'s tile and their voyages sit directly under their row; a people has a row', { skip, timeout: 240000 }, async () => {
+test('people and voyages: two vertical drawers no wider than the charts, earliest first under era headings, the People headings shut until opened, each with its heading bar, one level of them; a chosen person\'s tile and their voyages sit directly under their row; a people has a row', { skip, timeout: 240000 }, async () => {
   const server = createServer(async (req, res) => {
     let p = path.join(site, decodeURIComponent(new URL(req.url, 'http://x').pathname));
     if (p.endsWith('/')) p = path.join(p, 'index.html');
@@ -570,7 +596,7 @@ test('people and voyages: two vertical drawers no wider than the charts, earlies
     const page = await (await browser.newContext({ viewport: { width: 1280, height: 800 } })).newPage();
     const errors = [];
     page.on('pageerror', (e) => errors.push(e.message));
-    await page.goto(`http://localhost:${server.address().port}/#map=2/15/-20&timeline=b`);
+    await page.goto(`http://localhost:${server.address().port}/#map=2/15/-20`);
     await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
     const opened = (id) => page.evaluate((i) => document.getElementById(i).classList.contains('open'), id);
     const box = (sel) => page.locator(sel).boundingBox();
@@ -582,7 +608,7 @@ test('people and voyages: two vertical drawers no wider than the charts, earlies
     const charts = await box('#chartsDrawer');
     // the medallion opens the People drawer alone, no wider than the charts, every person once, earliest first
     await page.click('#people');
-    await page.waitForSelector('#peopleList [data-person]');
+    await page.waitForSelector('#peopleList .head');
     await page.waitForTimeout(400); // the slide
     assert.equal(await opened('peoplePanel'), true, 'the medallion did not open the People drawer');
     assert.equal(await opened('voyagesPanel'), false, 'the Voyages drawer opened with the people');
@@ -594,20 +620,50 @@ test('people and voyages: two vertical drawers no wider than the charts, earlies
     const index = JSON.parse(await readFile(path.join(root, 'data/voyages/index.json'), 'utf8'));
     const records = JSON.parse(await readFile(path.join(root, 'data/voyages/people.json'), 'utf8'));
     const persons = Object.entries(records).filter(([, p]) => p && typeof p === 'object').map(([id]) => id);
-    const shownPeople = await page.$$eval('#peopleList [data-person]', (bs) => bs.map((b) => b.dataset.person));
-    assert.deepEqual([...shownPeople].sort(), [...persons].sort(), 'a person missing or twice');
-    assert.equal(shownPeople[0], 'lapita-people', 'the Lapita people, 1500 BC, are not the first row');
-    assert.ok(shownPeople.indexOf('east-polynesian-voyagers') > shownPeople.indexOf('leif-erikson') && shownPeople.indexOf('east-polynesian-voyagers') < shownPeople.indexOf('marco-polo'), 'the East Polynesian voyagers are out of order');
+    const allPeople = await page.$$eval('#peopleList [data-person]', (bs) => bs.map((b) => b.dataset.person));
+    assert.deepEqual([...allPeople].sort(), [...persons].sort(), 'a person missing or twice');
+    // every heading shut on opening, no row shown; deep history the first heading; each heading with its bar, its own stretch darker
+    const visibleRows = () => page.$$eval('#peopleList li[data-row]:not([hidden]) > [data-person]', (bs) => bs.map((b) => b.dataset.person));
+    const head = (key) => `#peopleList .head[data-head="${key}"]`;
+    assert.deepEqual(await visibleRows(), [], 'a row shown before its heading was opened');
+    assert.deepEqual(await page.$$eval('#peopleList > li.era:not([hidden])', (es) => es.map((e) => e.dataset.era)), ['Deep history', 'The Bronze Age', 'The ancient world', 'The medieval world', 'The age of discovery', 'The age of Enlightenment', 'The modern world'], 'the era headings');
+    assert.ok(await page.$$eval('#peopleList .head', (hs) => hs.every((h) => h.getAttribute('aria-expanded') === 'false')), 'a heading open on opening');
+    assert.ok(await page.$$eval('#peopleList > li.era:not([hidden])', (es) => es.every((e) => e.querySelectorAll('.deep .band').length === 7 && e.querySelector('.deep .band.own').getBoundingClientRect().width > 0)), 'a heading without its bar or its own stretch');
+    assert.equal(await page.$$eval('#peopleList .deep .tick', (ts) => ts.filter((t) => t.getBoundingClientRect().width > 0).length), 0, 'ticks on a shut heading\'s bar');
+    // one level of headings: no family heading. The Bronze Age opened: the Austronesian-speaking voyagers, the Gulf
+    // traders of Sumer, the Marianas and Micronesia, then the Lapita (earliest first, the order on #399), each a tick on its bar
+    assert.equal(await page.$$eval('#peopleList li.family, #peopleList .head[data-head^="family:"]', (es) => es.length), 0, 'a family heading: one level of headings only');
+    await page.click(head('The Bronze Age'));
+    assert.equal(await page.getAttribute(head('The Bronze Age'), 'aria-expanded'), 'true');
+    const bronze = await visibleRows();
+    // the four the user ordered keep their order; others, such as the Egyptians, fall among them by their dates
+    const ordered = ['austronesian-voyagers', 'gulf-traders', 'marianas-micronesia-settlers', 'lapita-people'];
+    assert.deepEqual(bronze.filter((id) => ordered.includes(id)), ordered, `the Bronze Age out of the user's order: ${bronze}`);
+    assert.equal(await page.$eval('#peopleList li.era[data-era="The Bronze Age"]', (e) => [...e.querySelectorAll('.deep .tick')].filter((t) => t.getBoundingClientRect().width > 0).length), bronze.length, 'a Bronze Age row is not a tick on its bar');
+    // one era open at a time: each opened in turn, every person shown once, earliest first, the mansa before Musa right before him
+    const shownPeople = [];
+    for (const era of ['Deep history', 'The Bronze Age', 'The ancient world', 'The medieval world', 'The age of discovery', 'The age of Enlightenment', 'The modern world']) {
+      if (await page.getAttribute(head(era), 'aria-expanded') !== 'true') await page.click(head(era));
+      shownPeople.push(...await visibleRows());
+    }
+    assert.deepEqual([...shownPeople].sort(), [...persons].sort(), 'a person not shown, era by era');
     assert.ok(shownPeople.indexOf('pytheas') < shownPeople.indexOf('ibn-battuta') && shownPeople.indexOf('ibn-battuta') < shownPeople.indexOf('christopher-columbus'), 'not earliest first');
-    assert.deepEqual(await page.$$eval('#peopleList .era', (es) => es.map((e) => e.dataset.era)), ['The ancient world', 'The medieval Indian Ocean and Asia', 'The age of discovery'], 'the era headings');
+    assert.equal(shownPeople.indexOf('abu-bakr-ii') + 1, shownPeople.indexOf('mansa-musa'), 'the mansa before Musa is not right before him');
+    // a shut heading hides its rows again
+    await page.click(head('The age of discovery'));
+    assert.equal(await page.isVisible('#peopleList [data-person="christopher-columbus"]'), true, 'opening a heading did not show its rows');
+    await page.click(head('The age of discovery'));
+    assert.equal(await page.isVisible('#peopleList [data-person="christopher-columbus"]'), false, 'shutting a heading left its rows shown');
+    await page.click(head('The age of discovery'));
     assert.ok(await page.$eval('#peopleList [data-person="lapita-people"]', (b) => b.querySelector('.chip')?.textContent === 'a people' && /1500–800 BC/.test(b.textContent)), 'the Lapita row lacks its chip or its BC years');
     assert.ok(await page.$eval('#peopleList [data-person="ibn-battuta"]', (b) => /1304/.test(b.textContent) && !b.querySelector('.chip')), 'Ibn Battuta\'s row lacks his years or has a chip');
     assert.equal(await page.$eval('#peopleList .era', (e) => getComputedStyle(e).fontStyle), 'italic');
     // the rows read top to bottom, one under the other, each the drawer's width
-    const rows = await page.$$eval('#peopleList [data-person]', (bs) => bs.map((b) => { const r = b.getBoundingClientRect(); return [r.top, r.left, r.width]; }));
+    const rows = await page.$$eval('#peopleList li[data-row]:not([data-in]):not([hidden]) > [data-person]', (bs) => bs.map((b) => { const r = b.getBoundingClientRect(); return [r.top, r.left, r.width]; }));
     rows.forEach(([top], i) => { if (i) assert.ok(top > rows[i - 1][0], 'a row not below the one before'); });
     assert.ok(rows.every(([, left, width]) => Math.abs(left - rows[0][1]) < 1 && width > 300), 'the rows are not one column');
-    // Ibn Battuta chosen: his row lit, his tile slid open directly under it, his nine voyages inside with eyes and play, all drawn
+    // Ibn Battuta chosen: his row lit, his tile slid open directly under it, his nine voyages inside, each its own row with its name and eye, every eye off
+    await page.click(head('The medieval world'));
     await page.click('#peopleList [data-person="ibn-battuta"]');
     await page.waitForTimeout(400);
     assert.match(await hash(), /person=ibn-battuta/);
@@ -625,32 +681,43 @@ test('people and voyages: two vertical drawers no wider than the charts, earlies
     assert.deepEqual(await page.$$eval('#personCard .pvoyages li[data-row]', (ls) => ls.map((l) => l.dataset.row)), ib, 'his voyages, in the index\'s order');
     assert.equal(ib.length, 9);
     assert.ok(await page.$eval('#personCard .bio', (b) => b.textContent.length > 40), 'no notes in the tile');
-    assert.ok(await page.$$eval('#personCard .pvoyages li', (ls) => ls.every((l) => l.querySelector('[data-eye]') && l.querySelector('[data-play]') && l.querySelector('.vsum').textContent.length > 20 && l.querySelector('.vsum a'))), 'a voyage row without its eye, play, summary or link');
-    assert.ok(await page.$$eval('#personCard [data-eye]', (es) => es.every((e) => e.getAttribute('aria-pressed') === 'true')), 'his voyages are drawn, so their eyes read on');
+    assert.ok(await page.$$eval('#personCard .pvoyages li', (ls) => ls.every((l) => l.querySelector('[data-voyage]') && l.querySelector('[data-eye]') && l.querySelector('.vsum').textContent.length > 20 && l.querySelector('.vsum a'))), 'a voyage row without its name, eye, summary or link');
+    assert.equal(await page.$$eval('#personCard [data-play]', (bs) => bs.filter((b) => b.offsetParent).length), 0, 'a play button shows in his tile');
+    assert.ok(await page.$$eval('#personCard [data-eye]', (es) => es.every((e) => e.getAttribute('aria-pressed') === 'false')), 'an eye in his tile starts on');
     assert.equal(await noSideScroll('peoplePanel'), true, 'the tile made the drawer scroll sideways');
-    // the eye in his tile puts that one voyage off, and the drawer stays open; the hash carries it hidden
-    await page.click('#personCard [data-eye="ibn-battuta-3"]');
-    assert.equal(await page.getAttribute('#personCard [data-eye="ibn-battuta-3"]', 'aria-pressed'), 'false');
-    assert.match(await hash(), /voyages=ibn-battuta-3(\.[0-9a-f]{6})?~/);
-    assert.match(await hash(), /person=ibn-battuta/, 'the eye let the person go');
-    assert.equal(await opened('peoplePanel'), true);
-    // the eye back on leaves nothing behind: letting him go takes the voyage off with him
+    // the eye in his tile puts that one voyage on, then off, and the drawer stays open; the hash carries it
     await page.click('#personCard [data-eye="ibn-battuta-3"]');
     assert.equal(await page.getAttribute('#personCard [data-eye="ibn-battuta-3"]', 'aria-pressed'), 'true');
-    assert.doesNotMatch(await hash(), /voyages=/, 'the eye back on left the voyage chosen');
+    assert.match(await hash(), /voyages=ibn-battuta-3\.[0-9a-f]{6}(&|$)/);
+    assert.match(await hash(), /person=ibn-battuta/, 'the eye let the person go');
+    assert.equal(await opened('peoplePanel'), true);
+    await page.click('#personCard [data-eye="ibn-battuta-3"]');
+    assert.equal(await page.getAttribute('#personCard [data-eye="ibn-battuta-3"]', 'aria-pressed'), 'false');
+    assert.match(await hash(), /voyages=ibn-battuta-3\.[0-9a-f]{6}~/);
+    // a name in his tile adds that voyage in a colour of its own, the person kept; letting him go leaves it shown
+    await page.click('#personCard [data-voyage="ibn-battuta-4"]');
+    await page.click('#personCard [data-voyage="ibn-battuta-5"]');
+    assert.match(await hash(), /voyages=ibn-battuta-3\.[0-9a-f]{6}~,ibn-battuta-4\.([0-9a-f]{6}),ibn-battuta-5\.(?!\1)[0-9a-f]{6}(&|$)/, 'the names did not add two voyages in two colours');
+    assert.match(await hash(), /person=ibn-battuta/, 'a voyage\'s name let the person go');
     await page.click('#peopleList [data-person="ibn-battuta"]');
-    assert.doesNotMatch(await hash(), /voyages=|person=/, 'letting him go left a voyage of his chosen');
+    assert.doesNotMatch(await hash(), /person=/);
+    assert.match(await hash(), /voyages=/, 'letting him go took the voyages chosen from his tile');
     await page.click('#peopleList [data-person="ibn-battuta"]');
     // the people and the voyages carry their spans as bars, on each era's scale under its ruler
-    assert.ok(await page.$$eval('#peopleList .era', (es) => es.every((e) => e.querySelector('.ruler span'))), 'an era heading without its ruler');
+    assert.ok(await page.$$eval('#peopleList > li.era:not([data-era="Deep history"])', (es) => es.every((e) => e.querySelector('.ruler span'))), 'a heading over life bars without its ruler');
     assert.ok(await page.$eval('#peopleList [data-person="ibn-battuta"] .bar', (b) => b.getBoundingClientRect().width > 8), 'Ibn Battuta\'s life bar is missing or a sliver');
     // another person chosen: his tile shuts, theirs opens under their own row
+    await page.click(head('The Bronze Age'));
     await page.click('#peopleList [data-person="lapita-people"]');
     await page.waitForTimeout(400);
     assert.deepEqual(await page.$$eval('#peopleList li.open', (ls) => ls.map((l) => l.dataset.row)), ['lapita-people']);
     assert.equal(await page.$eval('#personCard', (c) => c.closest('li[data-row]')?.dataset.row), 'lapita-people');
     assert.deepEqual(await page.$$eval('#personCard .pvoyages li[data-row]', (ls) => ls.map((l) => l.dataset.row)), ['lapita-expansion']);
     assert.match(await hash(), /person=lapita-people/);
+    // the map flies to the Lapita's Pacific, across the date line, not out to the whole world (#399)
+    await page.waitForFunction(() => Number(/map=([\d.]+)/.exec(location.hash)?.[1]) > 2.5, null, { timeout: 10000 }).catch(() => {});
+    const lapitaZoom = Number(/map=([\d.]+)/.exec(await hash())?.[1]);
+    assert.ok(lapitaZoom > 2.5, `choosing the Lapita zoomed out to ${lapitaZoom}`);
     // the dividers swap it for the Voyages drawer: as wide, every voyage once, earliest first under the same headings, nothing sideways
     await page.click('#voyages');
     await page.waitForSelector('#voyageList [data-voyage]');
@@ -663,9 +730,9 @@ test('people and voyages: two vertical drawers no wider than the charts, earlies
     assert.equal(await noSideScroll('voyagesPanel'), true, 'the Voyages drawer scrolls sideways');
     const shownVoyages = await page.$$eval('#voyageList [data-voyage]', (bs) => bs.map((b) => b.dataset.voyage));
     assert.deepEqual([...shownVoyages].sort(), [...index].sort(), 'a voyage missing or twice');
-    assert.equal(shownVoyages[0], 'lapita-expansion');
-    assert.deepEqual(await page.$$eval('#voyageList .era', (es) => es.map((e) => e.dataset.era)), ['The ancient world', 'The medieval Indian Ocean and Asia', 'The age of discovery']);
-    assert.ok(await page.$$eval('#voyageList li[data-row]', (ls) => ls.every((l) => l.querySelector('[data-eye]') && l.querySelector('[data-play]') && l.querySelector('[data-ink]') && l.querySelector('path'))), 'a voyage row without its eye, play, swatch or line sample');
+    assert.equal(shownVoyages[0], 'wallacea-crossing');
+    assert.deepEqual(await page.$$eval('#voyageList .era', (es) => es.map((e) => e.dataset.era)), ['Deep history', 'The Bronze Age', 'The ancient world', 'The medieval world', 'The age of discovery', 'The age of Enlightenment', 'The modern world']);
+    assert.ok(await page.$$eval('#voyageList li[data-row]', (ls) => ls.every((l) => l.querySelector('[data-eye]') && l.querySelector('[data-ink]') && l.querySelector('path'))), 'a voyage row without its eye, swatch or line sample');
     const tools = await box('#voyagesPanel .vtools'), list = await box('#voyageList');
     assert.ok(tools.y + tools.height <= list.y + 1, 'the tools do not head the list');
     assert.equal(await page.$$eval('#voyageWidth [role=radio], #voyageWidth button', (cs) => cs.length > 0), true, 'no line-weight chips');
@@ -674,9 +741,10 @@ test('people and voyages: two vertical drawers no wider than the charts, earlies
     // a phone: each a bottom sheet, the page never scrolling sideways, the Lapita row there
     const phone = await (await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true })).newPage();
     phone.on('pageerror', (e) => errors.push(e.message));
-    await phone.goto(`http://localhost:${server.address().port}/#map=2/15/-20&timeline=b`);
+    await phone.goto(`http://localhost:${server.address().port}/#map=2/15/-20`);
     await phone.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
     await phone.tap('#people');
+    await phone.tap('#peopleList .head[data-head="The Bronze Age"]');
     await phone.waitForSelector('#peopleList [data-person="lapita-people"]');
     await phone.waitForTimeout(400);
     const sheet = await phone.locator('#peoplePanel').boundingBox();
@@ -692,161 +760,88 @@ test('people and voyages: two vertical drawers no wider than the charts, earlies
   }
 });
 
-test('timeline A (timeline=a): people above the axis, voyages below, each once, the era bands across it end to end, Earlier widens it; each button opens it at its own lane', { skip, timeout: 240000 }, async () => {
-  const server = createServer(async (req, res) => {
-    let p = path.join(site, decodeURIComponent(new URL(req.url, 'http://x').pathname));
-    if (p.endsWith('/')) p = path.join(p, 'index.html');
-    try { res.writeHead(200, { 'content-type': TYPES[path.extname(p)] ?? 'application/octet-stream' }).end(await readFile(p)); } catch { res.writeHead(404).end(); }
-  }).listen(0);
-  const browser = await chromium.launch();
-  try {
-    const page = await (await browser.newContext({ viewport: { width: 1100, height: 740 } })).newPage();
-    const errors = [];
-    page.on('pageerror', (e) => errors.push(e.message));
-    await page.goto(`http://localhost:${server.address().port}/#map=2/15/-20&timeline=a`);
-    await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
-    const opened = () => page.evaluate(() => document.getElementById('timelinePanel').classList.contains('open'));
-    const lit = () => page.$$eval('.lanecap.lit', (cs) => cs.map((c) => c.id));
-    const box = (sel) => page.locator(sel).boundingBox();
-    await page.click('#people');
-    await page.waitForSelector('#peopleStrip [data-person]');
-    await page.waitForSelector('#laneVoyages [data-voyage]');
-    assert.equal(await opened(), true, 'the medallion did not open the timeline');
-    assert.deepEqual([await page.getAttribute('#people', 'aria-expanded'), await page.getAttribute('#voyages', 'aria-expanded')], ['true', 'false']);
-    assert.deepEqual(await lit(), ['peopleCap']);
-    // the two lanes on either side of one axis
-    const [people, axis, voyages] = [await box('#peopleStrip'), await box('#timeAxis'), await box('#laneVoyages')];
-    assert.ok(people.y + people.height <= axis.y + 1 && voyages.y >= axis.y + axis.height - 1, 'the people are not above the axis and the voyages below it');
-    // every voyage and every person, once each
-    const root = fileURLToPath(new URL('..', import.meta.url));
-    const index = JSON.parse(await readFile(path.join(root, 'data/voyages/index.json'), 'utf8'));
-    const records = JSON.parse(await readFile(path.join(root, 'data/voyages/people.json'), 'utf8'));
-    const persons = Object.entries(records).filter(([, p]) => p && typeof p === 'object').map(([id]) => id);
-    const shownVoyages = await page.$$eval('#laneVoyages [data-voyage]', (bs) => bs.map((b) => b.dataset.voyage));
-    const shownPeople = await page.$$eval('#peopleStrip [data-person]', (bs) => bs.map((b) => b.dataset.person));
-    assert.deepEqual([...shownVoyages].sort(), [...index].sort(), 'a voyage missing or twice');
-    assert.deepEqual([...shownPeople].sort(), [...persons].sort(), 'a person missing or twice');
-    // the era bands run from the axis's left edge to its right, end to end, each named once
-    // measured in one go, relative to the track, so a drawer still sliding in cannot skew them
-    const measure = () => page.evaluate(() => {
-      const t = document.getElementById('track').getBoundingClientRect();
-      return { t: { x: 0, width: t.width }, bs: [...document.querySelectorAll('#eras .band')].map((b) => { const r = b.getBoundingClientRect(); return { name: b.dataset.era, left: r.left - t.left, right: r.right - t.left, label: b.textContent }; }) };
-    });
-    const track = async () => (await measure()).t;
-    await page.waitForTimeout(400); // the drawer's slide
-    let { t, bs } = await measure();
-    assert.deepEqual(bs.map((b) => b.name), ['The ancient world', 'The medieval Indian Ocean and Asia', 'The age of discovery', 'The modern world']);
-    assert.ok(bs.every((b) => b.label === b.name), 'a band not named once');
-    assert.ok(Math.abs(bs[0].left - t.x) < 1 && Math.abs(bs.at(-1).right - (t.x + t.width)) < 1, 'the bands do not cover the axis');
-    bs.forEach((b, i) => { if (i) assert.ok(Math.abs(b.left - bs[i - 1].right) < 1, `a gap before ${b.name}`); });
-    // Earlier: the track half as wide again, the earlier stretch to the left with its windows and no entries, the main stretch unchanged in width
-    const w0 = t.width, mainW = bs.at(-1).right - bs[0].left;
-    await page.click('#earlier');
-    ({ t, bs } = await measure());
-    assert.equal(await page.getAttribute('#earlier', 'aria-pressed'), 'true');
-    assert.ok(Math.abs(t.width - w0 * 1.5) < 1, `Earlier did not widen the axis: ${w0} -> ${t.width}`);
-    assert.ok(Math.abs(bs.at(-1).right - bs[0].left - mainW) < 1, 'the main stretch changed width');
-    assert.ok(bs[0].left - t.x > w0 * 0.49, 'no earlier stretch to the left of Lapita');
-    assert.deepEqual(await page.$$eval('#eras .mark', (ms) => ms.map((m) => m.dataset.mark)), ['Sahul', 'Beringia', 'Clovis']);
-    assert.ok((await page.textContent('#timeAxis')).includes('50,000 BC'));
-    const firstEntry = Math.min(...await page.$$eval('#peopleStrip .bar, #laneVoyages .vbar', (es) => { const t = document.getElementById('track').getBoundingClientRect().left; return es.map((e) => e.getBoundingClientRect().left - t); }));
-    assert.ok(firstEntry >= bs[0].left - 1, 'an entry on the earlier stretch');
-    await page.click('#earlier');
-    assert.ok(Math.abs((await track()).width - w0) < 1, 'Earlier again did not bring the axis back');
-    // the dividers: the same drawer, at the voyages' lane; a second click shuts it
-    await page.click('#voyages');
-    assert.equal(await opened(), true, 'the dividers shut the timeline');
-    assert.deepEqual([await page.getAttribute('#people', 'aria-expanded'), await page.getAttribute('#voyages', 'aria-expanded')], ['false', 'true']);
-    assert.deepEqual(await lit(), ['voyagesCap']);
-    const panel = await box('#timelinePanel'), axisNow = await box('#timeAxis');
-    assert.ok(axisNow.y >= panel.y && axisNow.y < panel.y + 60, `the voyages' lane is not in view: axis at ${axisNow.y}, drawer at ${panel.y}`);
-    await page.click('#voyages');
-    assert.equal(await opened(), false, 'a second click on the dividers left the timeline open');
-    // a phone: the timeline scrolls sideways, opened at its right end, where most of it is
-    const phone = await (await browser.newContext({ viewport: { width: 412, height: 800 }, hasTouch: true, isMobile: true })).newPage();
-    phone.on('pageerror', (e) => errors.push(e.message));
-    await phone.goto(`http://localhost:${server.address().port}/#map=2/15/-20&timeline=a`);
-    await phone.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
-    await phone.tap('#people');
-    await phone.waitForSelector('#peopleStrip [data-person]');
-    await phone.waitForSelector('#laneVoyages [data-voyage]');
-    const sc = await phone.$eval('#timeScroll', (e) => ({ sw: e.scrollWidth, cw: e.clientWidth, left: e.scrollLeft }));
-    assert.ok(sc.sw > sc.cw, `the phone's timeline does not scroll sideways: ${JSON.stringify(sc)}`);
-    assert.ok(sc.left >= sc.sw - sc.cw - 1, `the phone's timeline did not open at its right end: ${JSON.stringify(sc)}`);
-    assert.equal(await phone.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, 'the page scrolls sideways');
-    assert.deepEqual(errors, []);
-  } finally {
-    await browser.close();
-    server.close();
+// A card on the table (docs/spec/design.md, "A card on the table: a click looks, three buttons, Pulverum"): dealt, it
+// carries no controls; its frame grabs it without looking, its body looks; looked at, it is a hand that drags it and
+// the map together, the wheel zooms both, and off it no hand; Esc sends it home and it stays dealt; Pulverum, the third
+// button right of the card, takes it off the table; choosing the person again deals it back. And a flight deals only once the map's middle has reached the place (docs/spec/design.md, "the map is there
+// before the deal").
+const serve = () => createServer(async (req, res) => {
+  let p = path.join(site, decodeURIComponent(new URL(req.url, 'http://x').pathname));
+  if (p.endsWith('/')) p = path.join(p, 'index.html');
+  try { res.writeHead(200, { 'content-type': TYPES[path.extname(p)] ?? 'application/octet-stream' }).end(await readFile(p)); } catch { res.writeHead(404).end(); }
+}).listen(0);
+const COLUMBUS = '#map=4/-50/-30&person=christopher-columbus&pictures=0,1&pictureat=0:-30,-50,0.015_1:-10,-50,0.015'; // two of his pictures apart on open sea, the first at the view's centre
+const mapOf = (h) => /map=([^&]+)/.exec(h)?.[1].split('/').map(Number).join('/'); // as numbers: the page rewrites 4 as 4.00
+// the cursor a pointer resting at (x, y) on the map finds, as a press there would find what lies under it
+const cursorAt = (page, x, y) => page.evaluate(({ x, y }) => { const m = document.getElementById('map'); m.dispatchEvent(new PointerEvent('pointermove', { clientX: x, clientY: y, isPrimary: true, bubbles: true })); return m.style.cursor; }, { x, y });
+// from the middle rightward, where the first card's body ends and its frame's band ends
+async function frameOf(page, cx, cy) {
+  let body = null, frame = null;
+  for (let x = cx; x < cx + 400; x += 2) {
+    const c = await cursorAt(page, x, cy);
+    if (c === 'zoom-in') body = x; else if (c === 'grab') frame = x; else if (body != null) break;
   }
-});
+  return { body, frame };
+}
 
-
-test('people: a picture on the map is looked at, put away and dealt back by choosing the person again; the last touched lies on top; its Commons link is a glyph', { skip, timeout: 240000 }, async () => {
-  const server = createServer(async (req, res) => {
-    let p = path.join(site, decodeURIComponent(new URL(req.url, 'http://x').pathname));
-    if (p.endsWith('/')) p = path.join(p, 'index.html');
-    try { res.writeHead(200, { 'content-type': TYPES[path.extname(p)] ?? 'application/octet-stream' }).end(await readFile(p)); } catch { res.writeHead(404).end(); }
-  }).listen(0);
+test('people: a dealt card carries no controls; its frame grabs it, its body looks; looked at, a drag or the wheel moves it with the map; Esc sends it home, Pulverum takes it off; the deal waits for the map', { skip, timeout: 240000 }, async () => {
+  const server = serve();
   const browser = await chromium.launch();
   try {
     const page = await (await browser.newContext({ viewport: { width: 1100, height: 740 } })).newPage();
     const errors = [];
     page.on('pageerror', (e) => errors.push(e.message));
-    // two of Columbus's pictures laid apart on open sea, the first at the view's centre
-    await page.goto(`http://localhost:${server.address().port}/#map=4/-50/-30&person=christopher-columbus&pictures=0,1&pictureat=0:-30,-50,0.015_1:-10,-50,0.015&timeline=b`);
+    await page.goto(`http://localhost:${server.address().port}/${COLUMBUS}`);
     await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
     await page.waitForFunction(() => document.querySelectorAll('#pictureKeys li').length === 2, null, { timeout: 60000 });
     await page.waitForTimeout(1200); // dealt in
     const z = () => page.$$eval('#pictureKeys li', (ls) => Object.fromEntries(ls.map((l) => [l.dataset.pic, Number(l.dataset.z)])));
     const hash = () => page.evaluate(() => decodeURIComponent(location.hash));
-
-    // the link to its page is the glyph alone, the sentence its label
-    const link = await page.$eval('#pictureKeys [data-pic="0"] a', (a) => ({ text: a.textContent, label: a.getAttribute('aria-label'), title: a.title, href: a.href }));
-    assert.deepEqual({ text: link.text, label: link.label, title: link.title }, { text: '⧉', label: 'Its page on Wikimedia Commons', title: 'Its page on Wikimedia Commons' });
-    assert.match(link.href, /^https:\/\/commons\.wikimedia\.org\//);
-
-    // the last touched lies on top: by the pointer, then by the keyboard's focus
-    assert.deepEqual(await z(), { 0: 0, 1: 1 }, 'the record\'s order before any touch');
-    const c = await page.locator('#map').boundingBox(), cx = c.x + c.width / 2, cy = c.y + c.height / 2;
-    await page.mouse.move(cx, cy); await page.mouse.down(); await page.mouse.up();
-    assert.deepEqual(await z(), { 0: 1, 1: 0 }, 'the picture grabbed is not on top');
-    await page.focus('#pictureKeys [data-pic="1"] a');
-    assert.deepEqual(await z(), { 0: 0, 1: 1 }, 'the picture focused is not on top');
-    await page.keyboard.press('Tab');
-    assert.equal(await page.evaluate(() => document.activeElement.getAttribute('aria-label')?.startsWith('Look: ')), true, 'Look is not next in the keyboard\'s order');
-    await page.evaluate(() => document.activeElement.blur());
-
-    // Look, by the button on the first picture's edge (the only place the cursor is a magnifier), lays it upright in the
-    // middle of the window, 0.85 of it at most and no more than its own pixels; Esc lays it back
     const looked = () => page.$eval('#pictureKeys [data-look="0"]', (b) => b.getAttribute('aria-pressed'));
-    const zoomIn = await page.evaluate(({ x0, y0 }) => {
-      const m = document.getElementById('map'), out = [];
-      for (let y = y0; y < y0 + 400; y += 3) for (let x = x0; x < x0 + 400; x += 3) {
-        m.dispatchEvent(new PointerEvent('pointermove', { clientX: x, clientY: y, isPrimary: true, bubbles: true }));
-        if (m.style.cursor === 'zoom-in') out.push([x, y]);
-      }
-      return out;
-    }, { x0: cx - 200, y0: cy - 200 });
-    assert.ok(zoomIn.length, 'no Look button on the first picture');
-    const lookAt = { x: zoomIn.reduce((s, p) => s + p[0], 0) / zoomIn.length, y: zoomIn.reduce((s, p) => s + p[1], 0) / zoomIn.length };
-    // pressed once the pointer over it finds Look (its magnifier): a press sent at once, while a picture laid back is still settling, was lost now and then under load
-    // and pressed again, up to three times, until the picture is looked at: on CI a press right after a drawer shuts was
-    // lost about one run in three (the 'did not look at it again' failure), as a hand would press again
-    const look = async () => {
-      for (let tries = 0; tries < 3; tries++) {
-        await page.waitForFunction(({ x, y }) => { const m = document.getElementById('map'); m.dispatchEvent(new PointerEvent('pointermove', { clientX: x, clientY: y, isPrimary: true, bubbles: true })); return m.style.cursor === 'zoom-in'; }, lookAt, { timeout: 10000, polling: 100 });
-        await page.mouse.click(lookAt.x, lookAt.y);
-        if (await page.waitForFunction(() => document.querySelector('#pictureKeys [data-look="0"]')?.getAttribute('aria-pressed') === 'true', null, { timeout: 2000, polling: 100 }).then(() => true, () => false)) return;
-      }
-    };
-    await look();
-    assert.equal(await looked(), 'true');
+    const c = await page.locator('#map').boundingBox(), cx = c.x + c.width / 2, cy = c.y + c.height / 2;
+
+    // the body under the pointer is a magnifier, the frame round it a hand, a band wider than the drawn margin
+    const { body, frame } = await frameOf(page, cx, cy);
+    assert.ok(body != null && frame != null && frame - body >= 8, `no body then frame across the card: ${JSON.stringify({ body, frame })}`);
+
+    // a drag from the frame raises the card and moves it, without looking; the map stays
+    assert.deepEqual(await z(), { 0: 0, 1: 1 }, 'the record\'s order before any touch');
+    const before = await hash();
+    await page.mouse.move(frame - 2, cy); await page.mouse.down();
+    for (let i = 1; i <= 6; i++) await page.mouse.move(frame - 2 - i * 10, cy + i * 5);
+    await page.mouse.up();
+    await page.waitForFunction((h) => location.hash !== h, before, { timeout: 10000 });
+    assert.deepEqual(await z(), { 0: 1, 1: 0 }, 'the card dragged by its frame is not on top');
+    assert.equal(await looked(), 'false', 'a drag from the frame looked at the card');
+    assert.equal(mapOf(await hash()), mapOf(before), 'a drag from the frame moved the map');
+    assert.notEqual(/pictureat=([^&]+)/.exec(await hash())[1], /pictureat=([^&]+)/.exec(before)[1], 'the card did not move');
+
+    // a click on the body looks; over it the pointer is a hand, off it not; a drag on it pans the map with it, the wheel
+    // zooms both (design.md, "the looked-at card is held where it can be dragged"); Esc puts it away, still dealt
+    const { body: body2 } = await frameOf(page, cx - 60, cy + 30);
+    await page.mouse.click(body2 - 30, cy + 30);
+    await page.waitForFunction(() => document.querySelector('#pictureKeys [data-look="0"]')?.getAttribute('aria-pressed') === 'true', null, { timeout: 5000 });
+    await page.waitForTimeout(500);
+    assert.equal(await cursorAt(page, cx, cy), 'grab', 'no hand over the card looked at');
+    assert.equal(await cursorAt(page, c.x + 4, c.y + c.height - 4), 'default', 'a hand off the card looked at, where a press only puts it away');
+    const still = await hash();
+    await page.mouse.move(cx, cy); await page.mouse.down();
+    for (let i = 1; i <= 6; i++) await page.mouse.move(cx + i * 10, cy);
+    await page.mouse.up();
+    await page.waitForFunction((h) => location.hash !== h, still, { timeout: 10000 });
+    assert.notEqual(mapOf(await hash()), mapOf(still), 'a drag on the card looked at left the map still');
+    assert.equal(await looked(), 'true', 'a drag on the card looked at put it away');
+    const dragged = await hash();
+    await page.mouse.move(cx, cy); await page.mouse.wheel(0, -300); await page.mouse.wheel(0, -300);
+    await page.waitForTimeout(600);
+    assert.ok(Number(mapOf(await hash()).split('/')[0]) > Number(mapOf(dragged).split('/')[0]), 'the wheel on a card looked at left the map\'s zoom');
     await page.keyboard.press('Escape');
-    assert.equal(await looked(), 'false', 'Esc did not lay the picture back');
-    // by the keyboard with the People drawer open, Esc lays the picture back and leaves the drawer open
+    assert.equal(await looked(), 'false', 'Esc did not put the card away');
+    assert.equal(await page.$$eval('#pictureKeys li', (ls) => ls.length), 2, 'put away, the card left the table');
+
+    // by the keyboard with the People drawer open, Esc puts the card away and leaves the drawer open
     await page.click('#people');
-    await page.evaluate(() => document.activeElement.blur()); // the drawer focused its first control; moving focus from there to the map is a focus outside, which shuts it
+    await page.evaluate(() => document.activeElement.blur()); // moving focus from the drawer to the map is a focus outside, which shuts it
     await page.focus('#pictureKeys [data-look="0"]');
     await page.keyboard.press('Enter');
     assert.equal(await looked(), 'true');
@@ -854,31 +849,107 @@ test('people: a picture on the map is looked at, put away and dealt back by choo
     assert.equal(await looked(), 'false');
     assert.equal(await page.$eval('#peoplePanel', (d) => d.classList.contains('open')), true, 'Esc shut the drawer too');
     await page.keyboard.press('Escape'); // and the next shuts it
-    assert.equal(await page.$eval('#peoplePanel', (d) => d.classList.contains('open')), false);
     await page.evaluate(() => document.activeElement.blur());
-    await look();
-    assert.equal(await looked(), 'true', 'Look on the picture\'s edge did not look at it again');
-    // looked at, its buttons from the right corner of its lower edge: Put away, Turn over, the link (13 CSS px round)
-    const [iw, ih] = await page.evaluate(async () => { const m = (await (await fetch('packs/overlays/people/people.json')).json()).pictures['Portrait_of_a_Man,_Said_to_be_Christopher_Columbus_2.jpg']; return [m.width, m.height]; });
-    const k = Math.min((c.width * 0.85) / iw, (Math.min(740, c.y + c.height) - Math.max(0, c.y)) * 0.85 / ih, 1), my = (Math.max(0, c.y) + Math.min(740, c.y + c.height)) / 2;
-    const away = { x: cx + (iw * k) / 2 - 13 * 0.4, y: my + (ih * k) / 2 };
-    // pressed once the pointer over it finds Put away (its cursor): a press sent at once was lost now and then under load
-    await page.waitForFunction(({ x, y }) => { const m = document.getElementById('map'); m.dispatchEvent(new PointerEvent('pointermove', { clientX: x, clientY: y, isPrimary: true, bubbles: true })); return m.style.cursor === 'pointer'; }, away, { timeout: 10000, polling: 100 });
-    await page.mouse.click(away.x, away.y);
-    await page.waitForFunction(() => document.querySelectorAll('#pictureKeys li').length === 1, null, { timeout: 10000 });
-    assert.match(await hash(), /pictures=1(&|$)/, 'put away, the picture is still in the link');
-    // the other by the keyboard
-    await page.focus('#pictureKeys [data-away="1"]');
-    await page.keyboard.press('Enter');
-    await page.waitForFunction(() => document.querySelectorAll('#pictureKeys li').length === 0, null, { timeout: 10000 });
-    assert.match(await hash(), /pictures=none(&|$)/);
 
-    // choosing the person again, one click, deals every picture back
+    // looked at, Pulverum is the lowest of three round buttons just right of the card; it takes that card alone off the
+    // table, and a click on the person deals it back
+    await page.focus('#pictureKeys [data-look="0"]'); await page.keyboard.press('Enter'); await page.evaluate(() => document.activeElement.blur());
+    const [iw, ih] = await page.evaluate(async () => { const m = (await (await fetch('packs/overlays/people/people.json')).json()).pictures['Portrait_of_a_Man,_Said_to_be_Christopher_Columbus_2.jpg']; return [m.width, m.height]; });
+    const x0 = Math.max(0, c.x), x1 = Math.min(1100, c.x + c.width), y0 = Math.max(0, c.y), y1 = Math.min(740, c.y + c.height); // the map in the window
+    const ww = x1 - x0, k = Math.min(Math.min(0.75 * ww, ww - 2 * (5 + 15 * 2.7 + 110)) / iw, (0.85 * (y1 - y0)) / ih, Math.max(iw, ih) >= 400 ? Infinity : 2);
+    const dust = { x: (x0 + x1) / 2 + (iw * k) / 2 + 5 + 15 * 1.4, y: (y0 + y1) / 2 + (ih * k) / 2 - 15 * 1.5 };
+    await page.waitForFunction(({ x, y }) => { const m = document.getElementById('map'); m.dispatchEvent(new PointerEvent('pointermove', { clientX: x, clientY: y, isPrimary: true, bubbles: true })); return m.style.cursor === 'pointer'; }, dust, { timeout: 10000, polling: 100 });
+    await page.mouse.click(dust.x, dust.y);
+    await page.waitForFunction(() => document.querySelectorAll('#pictureKeys li').length === 1, null, { timeout: 10000 });
+    assert.match(await hash(), /pictures=1(&|$)/);
+    assert.equal(await page.$('#pictureKeys [data-away]'), null, 'a Put away button is left');
     await page.click('#people');
     await page.click('#peopleList [data-person="christopher-columbus"]');
-    assert.match(await hash(), /person=/);
     await page.waitForFunction(() => document.querySelector('#pictureKeys [data-pic="0"]') && document.querySelector('#pictureKeys [data-pic="1"]'), null, { timeout: 60000 });
-    assert.doesNotMatch(await hash(), /pictures=/);
+    assert.match(await hash(), /person=christopher-columbus/, 'the click let the person go');
+
+    // the map is there before the deal: a flight across the world deals once the window's middle is at the place
+    await page.click('#peopleList .head[data-head="The medieval world"]'); // the People headings start shut
+    await page.click('#peopleList [data-person="zheng-he"]');
+    await page.evaluate(() => { window.dealtAt = null; const look = () => { if (document.querySelectorAll('#pictureKeys li').length) window.dealtAt = location.hash; else requestAnimationFrame(look); }; requestAnimationFrame(look); });
+    await page.waitForFunction(() => window.dealtAt, null, { timeout: 60000 });
+    await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 60000 });
+    const [, dlat, dlon] = mapOf(await page.evaluate(() => window.dealtAt)).split('/').map(Number), [, lat, lon] = mapOf(await hash()).split('/').map(Number);
+    assert.ok(Math.abs(dlat - lat) < 0.5 && Math.abs(dlon - lon) < 0.5, `dealt before the map reached the place: ${dlat},${dlon} for ${lat},${lon}`);
+    assert.deepEqual(errors, []);
+  } finally {
+    await browser.close();
+    server.close();
+  }
+});
+
+test('phone: a tap looks, a pinch on the card zooms the map with it; a finger drags a card by its frame; two fingers twisted turn the world; the compass tapped sets north up and dragged turns it; the lip shuts a drawer', { skip, timeout: 240000 }, async () => {
+  const server = serve();
+  const browser = await chromium.launch();
+  try {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 740 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
+    const page = await ctx.newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.goto(`http://localhost:${server.address().port}/${COLUMBUS}`);
+    await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+    await page.waitForFunction(() => document.querySelectorAll('#pictureKeys li').length === 2, null, { timeout: 60000 });
+    await page.waitForTimeout(1200);
+    const cdp = await ctx.newCDPSession(page);
+    const touch = (type, pts) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map(([x, y], id) => ({ x, y, id })) });
+    const hash = () => page.evaluate(() => decodeURIComponent(location.hash));
+    const looked = () => page.$eval('#pictureKeys [data-look="0"]', (b) => b.getAttribute('aria-pressed'));
+    const cx = 195, cy = 370; // the window's middle, where the first card lies
+
+    // a finger on the frame's band (wider than the drawn margin, for a finger) drags the card without looking
+    const { body, frame } = await frameOf(page, cx, cy);
+    assert.ok(body != null && frame != null && frame - body >= 14, `the frame's band is too narrow for a finger: ${JSON.stringify({ body, frame })}`);
+    const before = await hash();
+    await touch('touchStart', [[frame - 2, cy]]);
+    for (let i = 1; i <= 6; i++) await touch('touchMove', [[frame - 2, cy - i * 12]]);
+    await touch('touchEnd', []);
+    await page.waitForFunction((h) => location.hash !== h, before, { timeout: 10000 });
+    assert.equal(await looked(), 'false', 'a drag from the frame looked at the card');
+    assert.equal(mapOf(await hash()), mapOf(before), 'a drag from the frame moved the map');
+
+    // a tap on the body looks; a pinch on the card looked at zooms the map with it about the same point (design.md, "on a phone, a pinch zooms the card and the map together")
+    await page.touchscreen.tap(cx - 20, cy - 60);
+    await page.waitForFunction(() => document.querySelector('#pictureKeys [data-look="0"]')?.getAttribute('aria-pressed') === 'true', null, { timeout: 5000 });
+    const still = await hash();
+    await touch('touchStart', [[cx - 30, cy], [cx + 30, cy]]);
+    for (let i = 1; i <= 8; i++) await touch('touchMove', [[cx - 30 - i * 8, cy + i * 3], [cx + 30 + i * 8, cy - i * 3]]);
+    await touch('touchEnd', []);
+    await page.waitForTimeout(600);
+    const [z0] = mapOf(still).split('/').map(Number), [z1] = mapOf(await hash()).split('/').map(Number);
+    assert.ok(z1 > z0, `a pinch out on the card looked at left the map at zoom ${z1} (was ${z0})`);
+    assert.doesNotMatch(await hash(), /bearing=/, 'a twist on the card turned the map');
+    await page.keyboard.press('Escape');
+    assert.equal(await looked(), 'false');
+    await page.waitForTimeout(600); // flown home, off the open map the twist is on
+
+    // two fingers twisted a quarter clockwise on open map turn the world a quarter clockwise, bearing 270
+    const h0 = await hash(), [mx, my] = [195, 560]; // below the card, which the pinch left lying larger
+    await touch('touchStart', [[mx - 50, my], [mx + 50, my]]);
+    for (let i = 1; i <= 15; i++) { const a = (i / 15) * (Math.PI / 2); await touch('touchMove', [[mx - 50 * Math.cos(a), my - 50 * Math.sin(a)], [mx + 50 * Math.cos(a), my + 50 * Math.sin(a)]]); }
+    await touch('touchEnd', []);
+    await page.waitForFunction((h) => location.hash !== h && /bearing=/.test(location.hash), h0, { timeout: 10000 });
+    const bearing = Number(/bearing=([^&]+)/.exec(await hash())[1]);
+    assert.ok(Math.abs(bearing - 270) < 3, `twisted a quarter clockwise, bearing ${bearing}`);
+    assert.equal(await page.$eval('#walkLeft', (b) => getComputedStyle(b).display), 'none', 'a phone shows the walk-around buttons');
+    await page.tap('#compass');
+    await page.waitForFunction(() => !/bearing=/.test(location.hash), null, { timeout: 10000 });
+    // a finger dragged round the compass turns the world, as a mouse does on a wide screen (design.md, the compass)
+    const c = await page.$eval('#compass', (b) => { const r = b.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
+    await touch('touchStart', [[c[0], c[1] - 18]]);
+    for (let i = 1; i <= 8; i++) { const a = -Math.PI / 2 + (i / 8) * (Math.PI / 2); await touch('touchMove', [[c[0] + 18 * Math.cos(a), c[1] + 18 * Math.sin(a)]]); }
+    await touch('touchEnd', []);
+    await page.waitForFunction(() => /bearing=/.test(location.hash), null, { timeout: 10000 });
+    // the lip on a drawer's edge shuts it (design.md, "a lip on every drawer shuts it")
+    await page.tap('#sights');
+    await page.waitForFunction(() => document.getElementById('sightsPanel').classList.contains('open'));
+    await page.waitForTimeout(400);
+    await page.tap('#sightsPanel .lip button');
+    await page.waitForFunction(() => !document.getElementById('sightsPanel').classList.contains('open'), null, { timeout: 5000 });
     assert.deepEqual(errors, []);
   } finally {
     await browser.close();

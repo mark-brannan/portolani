@@ -14,12 +14,12 @@
 // selection those chose, and are written back in the new form.
 // For a while, `debug=sheets[,rings]` and `tune=name:value,...` carry the under-the-hood section
 // (docs/atlas/under-the-hood.md), off by default.
-import { createScene, towerGlyph, REGION_LANGS, REGION_SETS, REGION_STYLES, REGION_SAMPLES, drawScene, drawGround, anchorScene, drawAnchored, panView, zoomView, clampView, viewOfFrame, viewProjection, voyageMarks, doubtMarks, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, covers, DEFAULT_VIEW, RENDERINGS, KINDS, DEFAULT_KINDS, LANDS, SCALE_BORDERS, MAX_ZOOM, OVERLAP_RULES, DEFAULT_OVERLAP, RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, PEAK_STYLES, peakInkSvg, TREE_STYLES, TOWN_SIZES, readManifests, listSprites, defaultSprites, chooseSprites, PROJECTION_NAMES, SCALE_NAMES, parsePlacement, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, W, H, parseTune, parseDebug, TUNE_KNOBS, ROSE_SHARE, SHEET_ROSES, WIDE, VOYAGE_WIDTH, VOYAGE_WIDTHS, VOYAGE_DRAW, voyageDrawSeconds, VOYAGE_PLAY, voyagePlaySeconds, calendarOf, penOn, dayText, vaguer, voyageColours, settleInks, CONFIDENCE_PHRASES, isBroken, legPath, voyageView, CONTINENT_ZOOM_END, readVoyage, chronological, voyageLink, sightMarks, sightHits, drawnMarks, drawnPeaks, peakHits, SIGHT_TILES, noteMarks, pickMark, markClear, tileSpot, groupMarks, dateSpan, readDate, noteCount, drawNoteMark, drawNoteRing, notePulse, drawBadge, fitLineAt, fitLineMoving, drawFitLine, drawMarkGlyph, ZOOM } from './scene.mjs';
+import { createScene, towerGlyph, REGION_LANGS, REGION_SETS, REGION_STYLES, REGION_SAMPLES, drawScene, drawGround, anchorScene, drawAnchored, panView, zoomView, clampView, viewOfFrame, viewProjection, voyageMarks, doubtMarks, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, covers, DEFAULT_VIEW, RENDERINGS, KINDS, DEFAULT_KINDS, LANDS, SCALE_BORDERS, MAX_ZOOM, OVERLAP_RULES, DEFAULT_OVERLAP, RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, PEAK_STYLES, peakInkSvg, TREE_STYLES, TOWN_SIZES, readManifests, listSprites, defaultSprites, chooseSprites, PROJECTION_NAMES, SCALE_NAMES, parsePlacement, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, W, H, parseTune, parseDebug, TUNE_KNOBS, ROSE_SHARE, SHEET_ROSES, WIDE, VOYAGE_WIDTH, VOYAGE_WIDTHS, VOYAGE_DRAW, voyageDrawSeconds, VOYAGE_PLAY, voyagePlaySeconds, calendarOf, penOn, dayText, vaguer, voyageColours, settleInks, CONFIDENCE_PHRASES, isBroken, legPath, voyageView, CONTINENT_ZOOM_END, readVoyage, chronological, voyageLink, sightMarks, sightHits, figureHits, drawnMarks, drawnPeaks, peakHits, SIGHT_TILES, noteMarks, pickMark, markClear, tileSpot, groupMarks, dateSpan, readDate, noteCount, drawNoteMark, drawNoteRing, notePulse, drawBadge, fitLineAt, fitLineMoving, drawFitLine, drawMarkGlyph, ZOOM } from './scene.mjs';
 import { playedOn, playDateText, playPace, isLong } from './scene.mjs'; // the play's band and pen (scripts/voyages.mjs)
 import { ORIGINS } from './atlas.mjs';
 import { OVERLAY_DEFAULTS, effectiveOpacity, sheetOpacity, overlayFromHash, overlayToHash, sheetCorners, onSheet, sheetView, sameSheet, drawSheet } from './overlays.mjs';
 import { POIS, POI_ZOOM } from './pois.mjs';
-import { PEOPLE_FILE, PICTURES_FILE, SIGHT_PICTURES_FILE, SIGHT_MANIFEST_FILE, sightDeal, laneAxis, eraBands, EARLIER_MARKS, timelineVariant, eraOf, eraYears, eraScale, barOn, lifeSpan, firstYear, yearsText, PERSON_RED, pictureCredit, pictureNote, commonsPage, voyageYears, parsePictures, parsePictureAt, pictureAtText, picturePlaces, frameOf, sightFrame, viewContaining, withPictures, peopleOf, whoOf, deathOf, sightPicturesOf, MEMENTO, MEMENTO_EN, mementoNext, mementoLines } from './people.mjs';
+import { PEOPLE_FILE, PICTURES_FILE, SIGHT_PICTURES_FILE, SIGHT_MANIFEST_FILE, SIGHT_DEAL, sightDeal, eraOf, eraYears, eraScale, DRAWER_ERAS, deepBands, lensBands, lensX, familyOrder, withRightBefore, barOn, lifeSpan, firstYear, yearsText, PERSON_RED, pictureCredit, pictureNote, licenceText, commonsPage, voyageYears, parsePictures, parsePictureAt, pictureAtText, picturePlaces, frameOf, sightFrame, viewContaining, withPictures, peopleOf, whoOf, deathOf, sightPicturesOf, MEMENTO, MEMENTO_EN, mementoNext, mementoLines } from './people.mjs';
 import { fold, bestPlace, withoutPartsOfFrames } from './placename.mjs';
 import { nextInCycle } from './cycle.mjs';
 import { planFlight, ease as flyEase, FLY_KNOBS, flyDefaults } from './flight.mjs';
@@ -35,16 +35,19 @@ const once = (key, make) => {
 // A chart of several pages (packs/overlays/overlays.json `panels`) loads page by page: each page that lands redraws
 // the map, a few landings at once in one redraw, so the sheet fills in rather than waiting for the last.
 let panelLanded = 0;
+const imageOf = (p) => new Promise((ok, no) => {
+  const img = new Image();
+  img.onload = () => ok(img);
+  img.onerror = () => no(new Error(`${p}: image failed`));
+  img.src = p;
+});
 const env = {
+  skipFailed: true, // a sprite that will not load is left out, so one bad file never blanks the map
   onPanel: () => { clearTimeout(panelLanded); panelLanded = setTimeout(() => render(), 120); },
   createCanvas: (w, h) => Object.assign(document.createElement('canvas'), { width: w, height: h }),
   readJSON: (p) => once(p, () => fetch(p).then((r) => { if (!r.ok) throw new Error(`${p}: ${r.status}`); return r.json(); })),
-  loadImage: (p) => once(p, () => new Promise((ok, no) => {
-    const img = new Image();
-    img.onload = () => ok(img);
-    img.onerror = () => no(new Error(`${p}: image failed`));
-    img.src = p;
-  })),
+  // a picture that fails is tried once more; a second failure rejects, and the scene draws on without it
+  loadImage: (p) => once(p, () => imageOf(p).catch(() => new Promise((r) => setTimeout(r, 500)).then(() => imageOf(p)))),
   loadFont: (family) => once('font', async () => {
     const faces = [new FontFace(family, 'url(font/IMFeENrm28P.ttf)'), new FontFace(family, 'url(font/IMFeENit28P.ttf)', { style: 'italic' })];
     for (const face of faces) document.fonts.add(await face.load());
@@ -56,6 +59,10 @@ const canvas = $('map'), ctx = canvas.getContext('2d');
 // A phone (under 520 px wide): a drawer is a bottom sheet, and the cartouche and the scale bar sit on
 // cards beside the map, not on the sea.
 const phone = matchMedia('(max-width: 520px)');
+// A phone turned to landscape: wider than `phone`, but short and touched. Its drawers dock at the left, the window's
+// whole height (index.html), and stay up while the map is tapped, as a phone's do.
+const turnedPhone = matchMedia('(min-width: 521px) and (max-height: 520px) and (pointer: coarse)');
+const handheld = () => phone.matches || turnedPhone.matches;
 
 // The styles chosen from a list, each by the id of its chips, the hash key it rides under and the list it is drawn from:
 // read from the hash, shown and read back from the drawer by one loop each (writeHash keeps its own order, which links carry).
@@ -95,8 +102,8 @@ const hashParams = () => new URLSearchParams(location.hash.slice(1));
 const ALL_CHARTS = [hashParams(), new URLSearchParams(location.search)].some((q) => q.get('charts') === 'all');
 // whether a grouped list's section opens when a mouse rests on its heading (`hover=`); on is written as no key, `hover=0` is off
 const hoverFromHash = () => hashParams().get('hover') !== '0';
-// which people and voyages timeline the medallion and the dividers open (people.mjs timelineVariant); A is written as no key
-const timelineFromHash = () => timelineVariant(hashParams().get('timeline'));
+// which People drawer the medallion opens, while both are tried: Lens (the default, no key) or Inset ruler (`drawer=inset`)
+const peopleViewFromHash = () => (hashParams().get('drawer') === 'inset' ? 'inset' : 'lens');
 
 function viewFromHash() {
   const q = hashParams(), m = /^(-?[\d.]+)\/(-?[\d.]+)\/(-?[\d.]+)$/.exec(q.get('map') ?? '');
@@ -185,7 +192,7 @@ function writeHash() {
   if (v.projection !== PROJECTION_NAMES[0]) q.set('projection', v.projection);
   if (v.bearing) q.set('bearing', String(Math.round(v.bearing * 10) / 10)); // the world turned: the compass direction at the top, north up written as no key
   if (!hoverOpen) q.set('hover', '0');
-  if (timeline !== 'a') q.set('timeline', timeline);
+  if (peopleView !== 'lens') q.set('drawer', peopleView);
   if (!sameSet(selection, DEFAULT_SET)) q.set('sprites', SPRITES.filter((s) => selection.has(s.key)).map((s) => encodeKey(s.key)).join(','));
   if (st.townSize !== DEFAULTS.townSize) q.set('townsize', st.townSize);
   if (!st.names) q.set('names', '0');
@@ -268,7 +275,7 @@ function thumb(s, label) {
   Object.assign(b, { type: 'button', className: 'thumb', title: s.id });
   b.dataset.key = s.key;
   b.setAttribute('aria-label', `${s.id}, ${label}`);
-  if (s.file) b.append(Object.assign(new Image(), { src: `packs/${s.pack}/${s.file}`, alt: '', decoding: 'async' }));
+  if (s.file) b.append(Object.assign(new Image(), { loading: 'lazy', decoding: 'async', alt: '', src: `packs/${s.pack}/${s.file}` }));
   else b.innerHTML = GLYPHS[s.id] ?? towerGlyph(s.id); // the towers draw their own
   return b;
 }
@@ -379,11 +386,6 @@ const HOVER_GLYPHS = {
   off: svg(`<path d="M2 4h13" ${stroke('currentColor', 1.4)}/>${ARROW}<path d="M14.5 1.5l1.2 1.2M13.5 5h1.6M14.5 8.5l1.2-1.2" ${stroke('currentColor', 0.8)}/>`),
   on: svg(`<path d="M2 4h13" ${stroke('currentColor', 1.4)}/><path d="M5 8.5h9M5 12h7M5 15.5h8" ${stroke('currentColor', 0.7)}/>${ARROW}<path d="M25 2.5a2.6 2.6 0 1 1-2.6-.1" ${stroke('currentColor', 0.8)}/>`),
 };
-// the two people and voyages timelines, by their shape: A one wide bar, B two tall columns
-const TIMELINE_GLYPHS = {
-  a: svg(`<rect x="1.5" y="5" width="25" height="8" rx="1.5" ${stroke('currentColor', 1.3)}/><path d="M4 8h9M9 10.5h12" ${stroke('currentColor', 1.2)}/>`),
-  b: svg(`<rect x="5" y="1.5" width="8" height="15" rx="1.5" ${stroke('currentColor', 1.3)}/><rect x="15" y="1.5" width="8" height="15" rx="1.5" ${stroke('currentColor', 1.3)}/>`),
-};
 const MAP_LINES = '<path d="M0 4q8-3 14 2t14-1M0 13q9 3 15-1t13 2" fill="none" stroke="currentColor" stroke-width=".7" opacity=".6"/>';
 const BORDER_GLYPHS = {
   bordered: svg(`<rect width="28" height="18" fill="none"/>${MAP_LINES}<rect x="4" y="4" width="20" height="10" fill="#e9d8b4" stroke="#8c2f1e" stroke-width="1"/><rect x="6" y="6" width="16" height="6" fill="none" stroke="#8c2f1e" stroke-width=".6"/>`),
@@ -431,6 +433,10 @@ const HOOD_GLYPHS = {
 };
 const ROSE_AT = `${Math.abs(ORIGINS.rose.lon)}°${ORIGINS.rose.lon < 0 ? 'W' : 'E'} ${Math.abs(ORIGINS.rose.lat)}°${ORIGINS.rose.lat < 0 ? 'S' : 'N'}`;
 const NAME_SAMPLE = (text) => `<em class="nm">${text}</em>`; // a region name as the map letters it, italic
+const PEOPLE_GLYPHS = {
+  lens: svg(`<rect x="1.5" y="6" width="25" height="6" rx="2" ${stroke('currentColor', 1.2)}/><rect x="8" y="6" width="15" height="6" fill="currentColor" opacity="0.5"/>`),
+  inset: svg(`<rect x="1.5" y="1.5" width="25" height="3" rx="1.5" ${stroke('currentColor', 1)}/><path d="M18 4.5L1.5 12M21 4.5L26.5 12" ${stroke('currentColor', 0.7)} stroke-dasharray="1 1.5"/><rect x="1.5" y="12" width="25" height="4.5" rx="1.5" fill="currentColor" opacity="0.5"/>`),
+};
 const CHOICES = {
   overlap: [['smallest', 'Smallest', 'only the smallest of the charts that overlap'], ['fit', 'Fit', 'the chart nearest one window wide'], ['cut', 'All, cut', 'every chart, its lines stopping at a smaller chart\'s edge'], ['uncut', 'All, uncut', 'every chart in full']].map(([value, label, note]) => [value, label, note, OVERLAP_GLYPHS[value]]),
   projection: [['mercator', 'Mercator', 'rhumb lines straight'], ['plate-carree', 'Plate carrée', 'equal degrees'], ['miller', 'Miller', 'poles tamed'], ['equal-area', 'Equal-area', 'Gall–Peters'], ['orthographic', 'Globe', 'orthographic'], ['azimuthal-equidistant', 'Azimuthal equidistant', 'true from the centre'], ['stereographic', 'Stereographic', 'the polar chart']].map(([value, label, note = '']) => [value, label, note, PROJECTION_GLYPHS[value]]),
@@ -460,7 +466,7 @@ const CHOICES = {
   overlayMode: [['sheet', 'One sheet', 'the whole scan, opaque, laid level and centred, dragged by hand', HOOD_GLYPHS.sheets], ['pieces', 'Warped pieces', 'each piece warped onto today\'s coast, at the opacity below', HOOD_GLYPHS.rings]],
   tuneOrigin: [['rose', `Catalan rose (${ROSE_AT})`, 'every band\'s grid has a corner on the rose', HOOD_GLYPHS.rose], ['zero', '0° 0°', 'NOAA\'s own zero', HOOD_GLYPHS.zero]],
   tuneCurated: [['1', 'On', 'the curated charts take the place of the grid cells they hold', HOOD_GLYPHS.curated], ['0', 'Off', 'grid cells everywhere', HOOD_GLYPHS.grid]],
-  timelineVariant: [['a', 'A · horizontal', 'one wide drawer for people and voyages, their bars on one axis', TIMELINE_GLYPHS.a], ['b', 'B · vertical', 'a People drawer and a Voyages drawer, each a list down the years', TIMELINE_GLYPHS.b]],
+  peopleView: [['lens', 'Lens', 'one bar for all history, the open era stretched on it to a straight scale', PEOPLE_GLYPHS.lens], ['inset', 'Inset ruler', 'the bar for all history as it is, the open era magnified on a ruler under it', PEOPLE_GLYPHS.inset]],
   hoverOpen: [['off', 'Off', 'a click opens a section', HOVER_GLYPHS.off], ['on', 'On', 'resting the pointer on a heading opens its section', HOVER_GLYPHS.on]],
   tuneRoselines: [['1', 'On', 'the rose\'s 32 lines as one more hub at every zoom', HOOD_GLYPHS.roselines], ['0', 'Off', 'only the sheet the rose falls in', HOOD_GLYPHS.off]],
   flyShape: [['step', 'Step', 'out about the place left, across at the top, down onto the place; Blend lets the pan run alongside the zoom'], ['hyperbolic', 'Hyperbolic', 'van Wijk & Nuij, as MapLibre flies: pan and zoom together on one curve, Curve setting its height']],
@@ -581,6 +587,7 @@ function readControls() {
     ...readHood(),
     voyages: style.voyages, voyageWidth: Number($('voyageWidth').value), voyageDraw: style.voyageDraw, voyagePlay: style.voyagePlay, // chosen in the voyages drawer, and the link
     overlays: style.overlays, sheets: style.sheets, opacities: style.opacities, // chosen in the charts drawer, and by dragging a sheet
+    person: style.person, sight: style.sight, site: style.site, pictures: style.pictures, pictureAt: style.pictureAt, // chosen in the People drawer or by a sight's tile, not by a settings control
   };
   // hills are the Catalan sprites: the chip selects all of them or none
   const hills = $('hills').value === 'catalan';
@@ -654,7 +661,7 @@ const kindKeys = (kind) => SPRITES.filter((s) => s.kind === kind).map((s) => s.k
 const sampleOf = (s) => {
   const el = document.createElement('span');
   el.className = 'sample';
-  if (s.file) el.append(Object.assign(new Image(), { src: `packs/${s.pack}/${s.file}`, alt: '', decoding: 'async' }));
+  if (s.file) el.append(Object.assign(new Image(), { loading: 'lazy', decoding: 'async', alt: '', src: `packs/${s.pack}/${s.file}` }));
   else el.innerHTML = GLYPHS[s.id] ?? towerGlyph(s.id);
   return el;
 };
@@ -791,13 +798,14 @@ if (UI) {
 }
 
 let hoverOpen = hoverFromHash();
-let timeline = timelineFromHash(); // 'a' or 'b'
+let peopleView = peopleViewFromHash(); // 'lens' or 'inset', the People drawer's look while both are tried
 let view = viewFromHash();
 let style = styleFromHash();
 let selection = selectionFromHash();
 showStyle();
 if (LEGACY_KEYS.some((k) => hashParams().has(k))) writeHash(); // an older link, rewritten in the new form
 let ground = null; // { world, coarse, bg, anchored } from the last placement, all a moving frame needs
+let voyagePulse = null; // { ids, ready, since, t0 } while a chosen person's voyages pulse and fade (startVoyagePulse)
 // the People drawer's data, once loaded ({ people, pictures, sources, voyages }), the frames of the people chosen, their
 // pictures' images, and the picture held by hand (the section "people" below)
 let peopleData = null, peopleLoad = null, holding = null, dealt = null, flips = new Map();
@@ -819,7 +827,8 @@ async function render() {
       continents: style.continentsZoom > 0, continentsZoom: style.continentsZoom,
       regions: style.regionsZoom > 0 ? style.regions : 'off', regionSet: style.regionSet, regionStyle: style.regionStyle, regionsZoom: style.regionsZoom,
       sprites: [...selection], kinds, view, pinned: !phone.matches, pinTitle: style.autoTitle ? pinTitle : null,
-      voyages: style.voyages.filter((v) => !v.hidden || litBy(v.id)).map((v) => ({ id: v.id, colour: ink[v.id], width: style.voyageWidth, ...(v.hidden && { hidden: true }) })), person: style.person, voyageWidth: style.voyageWidth,
+      voyages: [...style.voyages.filter((v) => !v.hidden).map((v) => ({ id: v.id, colour: ink[v.id], width: style.voyageWidth })), ...pulsing().map((id) => ({ id, colour: PERSON_RED, width: style.voyageWidth }))],
+      person: style.person, personLit: false, voyageWidth: style.voyageWidth,
       overlays: style.overlays.map((id) => ({ id, mode: style.overlayMode, sheet: style.sheets[id] ?? null, opacity: sheetOpacity(style, id), clip: style.compare === 'off' ? null : style.comparePos })),
       sights: sightTiles().map(({ lon, lat, tile }) => ({ name: tile.title, lon, lat, ruin: tile.ruin ?? false, ...(tile.site != null && { site: tile.site }) })),
       debug: parseDebug(style.debug).debug, tune: parseTune(style.tune).tune,
@@ -827,7 +836,7 @@ async function render() {
     if (me !== run) return; // a newer change or a move superseded this one
     ground = { world, coarse, bg, voyages: scene.voyages, marks: drawnMarks(scene, data), peaks: drawnPeaks(scene, data), anchored: anchorScene(scene, data), overlays: scene.overlays, cards: { cartouche: kinds.includes('cartouche') ? scene.cartouche : null, scaleSprite: scene.scaleSprite, scale: style.scale, bg } };
     if (JSON.stringify(voyageInk()) !== inkKey) { showVoyage(); render(); return; } // the sheet laid or lifted changed which voyages cross it: draw again in their inks
-    applyReveal();
+    applyReveal(); applyPulse();
     if (style.autoTitle) $('title').value = scene.cartouche.title; // the box shows what the cartouche letters, and cannot be edited
     placed = view;
     if (keepTile) keepTile = false; else hideTile(); // its mark may be gone: another voyage, or none; a sight's tile just opened stays
@@ -846,9 +855,13 @@ async function render() {
     preparePictures().then((fresh) => { if (fresh && me === run) repaint('pictures dealt'); }, () => {}); // the chosen subject's pictures, drawn once loaded
     const t2 = performance.now();
     $('status').textContent = `z${view.zoom.toFixed(1)}: load ${timing.load.toFixed(0)} ms, placement + parchment ${timing.place.toFixed(0)} ms, draw ${(t2 - t1).toFixed(0)} ms (total ${(t2 - t0).toFixed(0)} ms)`;
+    if ($('status').parentElement !== $('drawerFoot')) $('drawerFoot').prepend($('status')); // the timings leave the map for the drawer's foot
+    document.documentElement.classList.add('drawn'); // the loading plate gives way to the chart (index.html)
+    document.documentElement.classList.remove('failed');
   } catch (e) {
     keepTile = false; // a sight's tile kept for this render is not kept for the next
     $('status').textContent = `Failed: ${e.message}`;
+    document.body.append($('status')); document.documentElement.classList.add('failed'); // a failure is read on the map, not in a shut drawer (index.html)
     throw e;
   }
 }
@@ -873,6 +886,9 @@ function drawCards(scaleOnly = false) { // scaleOnly: a moving frame, where only
   }
 }
 addEventListener('resize', () => { drawCards(); hideTile(); $('cornerTurn').hidden = true; }); // the cards' width follows the window, in rotation too, and the tile was placed in its px
+// Turned to landscape and back, the page stands where it stood, never scrolled, so the row of instruments and the skull
+// keep to the window's edges
+addEventListener('resize', () => { if (scrollX || scrollY) scrollTo(0, 0); });
 phone.addEventListener('change', () => { drawCards(); if (ground) render(); }); // the sheet is placed again with or without them
 
 // ---------------------------------------------------------------- the drawers
@@ -890,40 +906,47 @@ phone.addEventListener('change', () => { drawCards(); if (ground) render(); }); 
 // text box, on a wide screen only, so a phone's keyboard does not cover the sheet); shut by the keyboard,
 // the focus goes back to the button that opened it.
 const where = $('where');
-// The medallion's and the dividers' drawers are the timeline's (placeTimeline): A's one drawer for both, or B's two.
 const drawers = [[$('open'), $('drawer')], [$('go'), $('goPanel')], [$('sights'), $('sightsPanel')], [$('voyages'), $('voyagesPanel')], [$('people'), $('peoplePanel')], [$('charts'), $('chartsDrawer')], [$('anchor'), $('anchorPanel')]];
 const openDrawer = () => drawers.find(([, d]) => d.classList.contains('open'))?.[1] ?? false;
 let openedBy = null; // the button the open drawer was opened by
-const focusable = (d) => [...d.querySelectorAll('button, input, a[href]')].find((e) => !e.disabled && e.getClientRects().length);
+const focusable = (d) => [...d.querySelectorAll('button, input, a[href]')].find((e) => !e.disabled && e.getClientRects().length && !e.closest('.lip'));
 function setDrawer(open, byKeyboard = false, by = drawers.find(([, d]) => d === open)?.[0] ?? null) { // the drawer to open, or false for none
   const was = openDrawer(), wasBy = openedBy;
   if (open === was && (!open || by === openedBy)) return;
   openedBy = open ? by : null;
   for (const [b, d] of drawers) { d.classList.toggle('open', d === open); b.setAttribute('aria-expanded', String(d === open && b === openedBy)); }
   if (open?.id === 'voyagesPanel') fillVoyages(); else if (open?.id === 'peoplePanel') fillPeople(); // the lists load on the first open
-  else if (open?.id === 'timelinePanel') fillTimeline(by === $('voyages') ? 'voyages' : 'people', open !== was); // A: the other button keeps it open and moves to its lane
   placeBand();
-  if (open === was) return; // the same drawer again: A's other button, at its own lane
+  if (open === was) return;
   document.documentElement.classList.toggle('sheet', !!open && !open.classList.contains('menu')); // on a phone the map makes room above the settings or the charts; a lighter drawer sits over its foot
   if (open?.id === 'chartsDrawer') chartsFresh = !style.overlays.length;
   if (open) (open.id === 'goPanel' ? (phone.matches ? null : $('coordsText')) : focusable(open))?.focus({ preventScroll: true });
   else if (byKeyboard) wasBy?.focus({ preventScroll: true });
   else if (was.contains(document.activeElement)) document.activeElement.blur(); // a phone's keyboard goes with it
 }
-for (const entry of drawers) { const [b] = entry; b.addEventListener('click', (e) => { const d = entry[1]; setDrawer(d === openDrawer() && b === openedBy ? false : d, e.detail === 0, b); }); } // detail 0: Enter or Space; the drawer read at the click, as the timeline may have swapped it
+// Every drawer's lip: a small tab on its edge, its arrow the way the drawer shuts (down on a phone's bottom sheet, toward
+// the window's edge for a side drawer: index.html turns it), a click on it shuts the drawer (docs/spec/design.md, "A lip")
+for (const [, d] of drawers) {
+  const lip = document.createElement('div');
+  lip.className = 'lip';
+  lip.innerHTML = '<button type="button" aria-label="Shut this drawer" title="Shut"><svg viewBox="0 0 16 10" aria-hidden="true"><path d="M2 2 8 8 14 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>';
+  lip.firstChild.addEventListener('click', (e) => setDrawer(false, e.detail === 0));
+  d.prepend(lip);
+}
+for (const entry of drawers) { const [b] = entry; b.addEventListener('click', (e) => { const d = entry[1]; setDrawer(d === openDrawer() && b === openedBy ? false : d, e.detail === 0, b); }); } // detail 0: Enter or Space
 addEventListener('keydown', (e) => { if (e.key === 'Escape' && openDrawer()) setDrawer(false, true); });
 // the play band is not the map, nor is the skull: their buttons leave a drawer open, so the table is cleared mid-use
 const outside = (t) => { const d = openDrawer(); return d && t instanceof Node && !where.contains(t) && !d.contains(t) && !$('voyageBand').contains(t) && !$('memento').contains(t); };
-// On a phone every drawer stays up while the map is tapped or moved.
-addEventListener('pointerdown', (e) => { if (outside(e.target) && !(phone.matches && e.target === canvas)) setDrawer(false); });
+// On a phone, upright or turned, every drawer stays up while the map is tapped or moved.
+addEventListener('pointerdown', (e) => { if (outside(e.target) && !(handheld() && e.target === canvas)) setDrawer(false); });
 addEventListener('focusout', (e) => { if (e.relatedTarget && outside(e.relatedTarget)) setDrawer(false); }); // tabbed out; a click that focuses nothing has no relatedTarget
 
-// Reset: every control back to its default, the view (place, projection and bearing), the hover and the timeline kept. The hash holds the whole
+// Reset: every control back to its default, the view (place, projection and bearing) and the hover kept. The hash holds the whole
 // style, so a hash with only the view is the default style; the hashchange handler below redraws from it.
 $('reset').addEventListener('click', () => {
   const m = hashParams().get('map'), p = hashParams().get('projection'), b = hashParams().get('bearing');
   $('shareUrl').hidden = true; $('shareNote').textContent = '';
-  location.hash = [m && `map=${m}`, p && `projection=${p}`, b && `bearing=${b}`, !hoverOpen && 'hover=0', timeline !== 'a' && `timeline=${timeline}`].filter(Boolean).join('&');
+  location.hash = [m && `map=${m}`, p && `projection=${p}`, b && `bearing=${b}`, !hoverOpen && 'hover=0'].filter(Boolean).join('&');
 });
 // Copy link: the hash is kept current by writeHash. Where the clipboard is refused (an insecure page,
 // a denied permission) the link is put in a box, selected, to copy by hand.
@@ -1098,10 +1121,19 @@ const toCanvas = (cx, cy) => {
 
 const pointers = new Map(); // pointerId -> [x, y] in canvas px
 let tap = null; // a lone pointer's start, [x, y] in canvas px, until it moves far enough to be a drag
-const pinch = () => {
-  const [[ax, ay], [bx, by]] = pointers.values();
-  return { d: Math.hypot(bx - ax, by - ay), x: (ax + bx) / 2, y: (ay + by) / 2 };
+const pinch = (from = pointers) => {
+  const [[ax, ay], [bx, by]] = from.values();
+  return { d: Math.hypot(bx - ax, by - ay), x: (ax + bx) / 2, y: (ay + by) / 2, a: (Math.atan2(by - ay, bx - ax) * 180) / Math.PI };
 };
+// Two fingers twisted on the map turn the world, and every sheet on it, about their midpoint as the pinch zooms, the
+// way a phone's maps turn; the turn starts once the twist passes TWIST_START, so a pinch alone does not turn it.
+const TWIST_START = 8; // degrees
+let twist = null; // { swept, on } while two fingers are down
+function turnAbout(v, by, x, y) { // `by` degrees clockwise on the window, about canvas point (x, y)
+  const r = (-by * Math.PI) / 180, ox = W / 2 - x, oy = H / 2 - y; // the point the middle shows once turned
+  const sx = x + ox * Math.cos(r) - oy * Math.sin(r), sy = y + ox * Math.sin(r) + oy * Math.cos(r);
+  return clampView({ ...panView(v, W / 2 - sx, H / 2 - sy), bearing: (v.bearing ?? 0) - by });
+}
 
 // A sheet (a chart's scan laid whole over the map) is moved by hand: held anywhere on it, it is dragged (the top one where
 // they overlap), and where it is let go lands in the link (sheet=). Held by any of its four corners, the world turns and
@@ -1159,6 +1191,7 @@ function showCornerIcon(hit) {
 }
 canvas.addEventListener('pointerleave', () => showCornerIcon(null));
 canvas.addEventListener('dblclick', (e) => {
+  if (looking != null) return; // a card looked at takes its own double click (lookUp)
   const hit = sheetHit(toCanvas(e.clientX, e.clientY));
   if (hit?.kind !== 'turn') return;
   e.preventDefault();
@@ -1298,14 +1331,16 @@ function showSnap(corner, w, h) {
   Object.assign(snap.style, { display: 'block', width: `${w * kx}px`, height: `${h * ky}px`,
     left: `${r.left + (corner[1] === 'l' ? m : W - m - w) * kx}px`, top: `${r.top + (corner[0] === 't' ? m : H - m - h) * ky}px` });
 }
+let bodyTap = null; // the card whose body a press began on: a tap there looks at it, a drag pans the map
 canvas.addEventListener('pointerdown', (e) => {
   takeOver(); // a touch takes over from a flight
+  if (looking != null) { lookDown(e); return; } // the map holds still under a card looked at
   if (!pointers.size && e.isPrimary && !held && !holding) {
     const p = toCanvas(e.clientX, e.clientY), pic = pictureHit(p), hit = pic ? null : sheetHit(p);
-    if (looking != null && pic?.i !== looking) { endLook(); return; } // a press off the picture looked at lays it back, and only that
+    bodyTap = pic?.kind === 'body' ? pic.i : null;
     showCornerIcon(null);
-    if (pic) holdPicture(pic, p); else if (hit) { hideTile(); holdSheet(hit, p); sheetTap = p; }
-    if (pic || hit) { canvas.setPointerCapture(e.pointerId); canvas.style.cursor = 'grabbing'; return; }
+    if (pic && pic.kind !== 'body') holdPicture(pic, p); else if (hit) { hideTile(); holdSheet(hit, p); sheetTap = p; }
+    if ((pic && pic.kind !== 'body') || hit) { canvas.setPointerCapture(e.pointerId); canvas.style.cursor = 'grabbing'; return; }
   }
   if (!pointers.size && e.isPrimary && (carried = cardAt(toCanvas(e.clientX, e.clientY)))) {
     carried.corner = style[carried.key];
@@ -1316,16 +1351,20 @@ canvas.addEventListener('pointerdown', (e) => {
   canvas.setPointerCapture(e.pointerId);
   pointers.set(e.pointerId, toCanvas(e.clientX, e.clientY));
   tap = pointers.size === 1 ? pointers.get(e.pointerId) : null;
+  twist = pointers.size === 2 ? { swept: 0, on: false } : null;
   hideTile();
   clearTimeout(settle);
 });
 canvas.addEventListener('pointermove', (e) => {
   if (holding) { dragPicture(toCanvas(e.clientX, e.clientY)); return; }
+  if (cardPointers.has(e.pointerId)) { lookMove(e); return; }
   if (held) { const p = toCanvas(e.clientX, e.clientY); if (sheetTap && Math.hypot(p[0] - sheetTap[0], p[1] - sheetTap[1]) > cssPx(TAP_SLOP)) sheetTap = null; if (!sheetTap) dragSheet(p); return; }
   if (carried) { carried.corner = cornerAt(toCanvas(e.clientX, e.clientY)); showSnap(carried.corner, carried.w, carried.h); return; }
   if (!pointers.size) { // a picture over the marks under it, as a press finds it
-    const p = toCanvas(e.clientX, e.clientY), pic = pictureHit(p)?.kind, card = cardAt(p), mark = !card && !pic && markAt(p), hit = card || pic || mark ? null : sheetHit(p);
-    canvas.style.cursor = card ? 'grab' : pic ? ({ move: 'grab', look: 'zoom-in', flip: 'pointer', link: 'pointer', away: 'pointer' }[pic] ?? '') : mark ? 'pointer' : { move: 'grab', turn: TURN_CURSOR }[hit?.kind] ?? '';
+    const p = toCanvas(e.clientX, e.clientY), pic = pictureHit(p)?.kind;
+    if (looking != null) { canvas.style.cursor = pic ? (pic === 'held' ? 'grab' : 'pointer') : 'default'; return; } // off the card a click puts it away: no hand
+    const card = cardAt(p), mark = !card && !pic && markAt(p), hit = card || pic || mark ? null : sheetHit(p);
+    canvas.style.cursor = card ? 'grab' : pic ? ({ move: 'grab', body: 'zoom-in' }[pic] ?? '') : mark ? 'pointer' : { move: 'grab', turn: TURN_CURSOR }[hit?.kind] ?? '';
     showCornerIcon(hit?.kind === 'turn' ? hit : null);
     return;
   }
@@ -1336,7 +1375,14 @@ canvas.addEventListener('pointermove', (e) => {
     const before = pinch();
     pointers.set(e.pointerId, p);
     const after = pinch();
-    moved(zoomView(panView(view, after.x - before.x, after.y - before.y), after.d / before.d, after.x, after.y));
+    let next = zoomView(panView(view, after.x - before.x, after.y - before.y), after.d / before.d, after.x, after.y);
+    if (twist) {
+      const d = ((after.a - before.a + 540) % 360) - 180;
+      twist.swept += d;
+      if (!twist.on && Math.abs(twist.swept) >= TWIST_START) { twist.on = true; next = turnAbout(next, twist.swept, after.x, after.y); } // the twist so far, at once
+      else if (twist.on) next = turnAbout(next, d, after.x, after.y);
+    }
+    moved(next);
   } else if (pointers.size === 1) {
     const [x, y] = pointers.get(e.pointerId);
     pointers.set(e.pointerId, p);
@@ -1345,6 +1391,7 @@ canvas.addEventListener('pointermove', (e) => {
 });
 const lift = (e) => {
   if (holding) { canvas.style.cursor = ''; dropPicture(e); return; }
+  if (cardPointers.has(e.pointerId)) { lookUp(e); return; }
   if (held) { const at = sheetTap; sheetTap = null; canvas.style.cursor = ''; if (at) { const turn = held.kind === 'turn'; held = null; if (e.type === 'pointerup' && !turn) showTileAt(at); } else dropSheet(); return; } // a tap moved nothing: no render, which would hide the tile
   if (carried) { // dropped: the corner is kept, the sheet placed again
     const { key, corner } = carried;
@@ -1353,19 +1400,22 @@ const lift = (e) => {
     return;
   }
   if (!pointers.delete(e.pointerId)) return;
+  if (pointers.size < 2) twist = null;
   if (pointers.size === 0) stopped();
 };
 canvas.addEventListener('pointerup', (e) => {
-  const at = tap; tap = null;
+  const at = tap, body = bodyTap; tap = null; bodyTap = null;
   lift(e);
-  if (at && view === placed) showTileAt(at);
+  if (at && body != null) lookAt(body); // a tap on a card's body looks at it
+  else if (at && view === placed) showTileAt(at);
 });
-canvas.addEventListener('pointercancel', (e) => { tap = null; lift(e); });
+canvas.addEventListener('pointercancel', (e) => { tap = null; bodyTap = null; lift(e); });
 canvas.addEventListener('wheel', (e) => {
   e.preventDefault();
-  takeOver(); // the wheel takes over from a flight
   const [x, y] = toCanvas(e.clientX, e.clientY);
   const px = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY; // lines to px
+  if (looking != null) { zoomLook(2 ** (-px / 300), x, y); return; } // the card's view alone moves
+  takeOver(); // the wheel takes over from a flight
   moved(zoomView(view, 2 ** (-px / 300), x, y));
   stopped(300);
 }, { passive: false });
@@ -1483,13 +1533,16 @@ function regionMarks(proj, rect) {
     return [{ x, y, h: 2 * hh, hit, area: 4 * hw * hh, up: 0, tile: o.tile }];
   });
 }
+// The ships and sea monsters on the map (scene.mjs figureHits), less those a laid chart's sheet covers
+const figuresSeen = (proj) => figureHits(ground?.anchored, proj, FULL, placed.zoom)
+  .filter((m) => !(ground?.overlays ?? []).some((u) => u.mode === 'sheet' && u.sheet && onSheet(u, proj, u.sheet, m.x, m.y)));
 // `group`: the marks within a tap's reach of each other (groupMarks) that the one found is among, when it is a drawn mark
 const FULL = { x0: 0, y0: 0, x1: W, y1: H };
 function markAt(at) { return pickAt(at).best; }
 function pickAt(at) {
   const proj = viewProjection(placed), reach = cssPx(TAP_REACH), points = pointMarks(proj, placed.zoom);
   const doubts = (ground?.voyages ?? []).filter((v) => !(v.reveal < 1)).flatMap((v) => doubtMarks(v, proj, FULL));
-  const best = pickMark([...regionMarks(proj, FULL), ...points, ...doubts, ...peakHits(ground?.peaks ?? [], proj, FULL), ...laidNotes(proj, FULL)], at, reach);
+  const best = pickMark([...regionMarks(proj, FULL), ...points, ...doubts, ...peakHits(ground?.peaks ?? [], proj, FULL), ...laidNotes(proj, FULL), ...figuresSeen(proj)], at, reach);
   return { best, group: best && points.includes(best) ? groupMarks(points, reach).find((g) => g.marks.includes(best)) : null };
 }
 // The drawn marks a tap finds, which group and take a badge: the shown voyages' events, and the sights at POI_ZOOM and in
@@ -1731,14 +1784,15 @@ const LOCATIONS = [...ANCHORAGES.slice(0, 2), ...SIGHTS, ...ANCHORAGES.slice(2)]
 // at the top: data/voyages/index.json in the order the voyages set out (chronological; the file's order breaks ties),
 // an era's heading before the first row in it, each row the voyage's short name and years
 // (the title is its tooltip), an eye, a play button, then its ink, a swatch to pick another. A shown voyage has its summary and a link
-// to its first source under its row. They load on the first open and stay cached. A click on the name shows that
-// voyage alone (every other one is hidden), flies to frame the whole of it and draws its line on from start to end,
-// every time, in the seconds the Drawn-in slider at the drawer's head sets. The eye only shows or hides that one voyage, at once: no
+// to its first source under its row. They load on the first open and stay cached. A click on the name adds that
+// voyage to those shown, flies to frame the whole of it and draws its line on from start to end,
+// every time, in the draw's seconds (chooseVoyage). The eye only shows or hides that one voyage, at once: no
 // flight, no pen, no other voyage touched. A voyage hidden keeps its place in the list, so its colour, and every other
-// voyage's, stays put. A voyage shown takes the first colour no shown voyage has, the chart's red first (settleInks).
+// voyage's, stays put. A voyage shown takes the first colour of its palette no shown voyage has (settleInks).
 // The play button sails the voyage again on its own calendar (playVoyage, below), with a band at the map's foot.
 // At the drawer's head, the line weight for them all and how long the pen takes; the skull clears them (clearMap). The
 // choice rides in the link (`voyages=`, `voyagewidth=`, `voyagedraw=`) like any style.
+const VOYAGE_PLAY_ON = false; // the play buttons, the calendar band and the Drawn-in slider, suppressed for now: docs/spec/voyages.md, "no play, one speed"
 let band = null; // the voyage the play button plays, { id, cal, ms, state: wait | run | paused | done, since, t0, at, title } (playVoyage)
 const PLAY_GLYPH = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
 const PAUSE_GLYPH = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5.5" width="4" height="13" rx="1"/><rect x="13.5" y="5.5" width="4" height="13" rx="1"/></svg>';
@@ -1756,27 +1810,13 @@ function voyageItem(id, v, sources, { name = true, bar = '' } = {}) {
     (name ? `<button type="button" class="vname" data-voyage="${escapeHTML(id)}" title="${full}${when ? `, ${when}` : ''}">` +
       `<svg viewBox="0 0 28 18" aria-hidden="true"><path d="M2 9h24" fill="none" stroke-linecap="round"/></svg>` +
       `<span class="brief">${brief}${when ? `<span class="when">${when}</span>` : ''}</span></button>`
-      : `<b class="vtitle">${full}</b>${years}`) +
+      : `<button type="button" class="vname vtitle" data-voyage="${escapeHTML(id)}" title="${full}${when ? `, ${when}` : ''}">` +
+        `<svg viewBox="0 0 28 18" aria-hidden="true"><path d="M2 9h24" fill="none" stroke-linecap="round"/></svg><b>${full}</b>${years}</button>`) +
     `<button type="button" class="eye" data-eye="${escapeHTML(id)}" aria-pressed="false" aria-label="Show ${full}" title="Show or hide ${full}">${EYE}</button>` +
-    `<button type="button" class="play" data-play="${escapeHTML(id)}" aria-pressed="false" aria-label="Play ${full} on its own calendar" title="Play ${full} on its own calendar">${PLAY_GLYPH}</button>` +
+    `<button type="button" class="play" data-play="${escapeHTML(id)}" aria-pressed="false" aria-label="Play ${full} on its own calendar" title="Play ${full} on its own calendar"${VOYAGE_PLAY_ON ? '' : ' hidden'}>${PLAY_GLYPH}</button>` +
     (name ? `<input type="color" data-ink="${escapeHTML(id)}" aria-label="Colour of ${full}" title="Colour of ${full}" hidden>` : '') + bar + '</div>' +
     (summary || more ? `<p class="vsum">${name ? `<b>${full}</b>. ` : ''}${summary}${more}</p>` : '') + '</li>';
 }
-// Timeline A's voyage row, at its place on the axis: the bar over its years, and the row to the bar's right where there
-// is room, else to its left: the name button, the eye, the play button and the swatch; its summary under it while on
-function laneItem(id, v, sources, [x0, x1]) {
-  const full = escapeHTML(v.title ?? id), brief = escapeHTML(v.short ?? v.title ?? id), when = escapeHTML(v.when), summary = escapeHTML(v.summary), link = voyageLink(v, sources), eid = escapeHTML(id);
-  const right = x1 < 0.6, at = right ? `left:calc(${pc(x1)} + 4px)` : `right:calc(${pc(1 - x0)} + 4px)`;
-  return `<li data-row="${eid}" data-title="${full}"><div class="vline"><span class="vbar" style="left:${pc(x0)};width:${pc(Math.max(0.006, x1 - x0))}"></span><span class="vctl" style="${at}">` +
-  `<button type="button" class="vname" data-voyage="${eid}" title="${full}${when ? `, ${when}` : ''}">` +
-  `<svg viewBox="0 0 28 18" aria-hidden="true"><path d="M2 9h24" fill="none" stroke-linecap="round"/></svg>` +
-  `<span class="full">${full}</span><span class="brief">${brief}${when ? `<span class="when">${when}</span>` : ''}</span></button>` +
-  `<button type="button" class="eye" data-eye="${eid}" aria-pressed="false" aria-label="Show ${full}" title="Show or hide ${full}">${EYE}</button>` +
-  `<button type="button" class="play" data-play="${eid}" aria-pressed="false" aria-label="Play ${full} on its own calendar" title="Play ${full} on its own calendar">${PLAY_GLYPH}</button>` +
-  `<input type="color" data-ink="${eid}" aria-label="Colour of ${full}" title="Colour of ${full}" hidden></span></div>` +
-  (summary || link ? `<p class="vsum" style="${right ? `margin-left:${pc(x0)}` : `margin-left:auto;margin-right:${pc(1 - x1)}`}"><b>${full}</b>. ${summary}${link ? ` <a href="${escapeHTML(link.url)}" target="_blank" rel="noopener" title="${escapeHTML(link.label)}">Read more</a>` : ''}</p>` : '') + '</li>';
-}
-let timeAxis = laneAxis(), timeLane = 'people'; // timeline A's axis (Earlier widens it) and the lane its drawer was opened at
 // the ink of every voyage in the list, hidden ones too, so a colour stays with its voyage
 // (a voyage with no colour picked takes one from the high-contrast palette while any of it crosses a sheet, or if a leg is dashed or dotted)
 // the sheets laid as the style has them now (not as last drawn), each with the placement it lies at; none unless whole sheets
@@ -1802,22 +1842,19 @@ const crossing = () => {
 const settleVoyageInks = (fresh) => { const s = settleInks(style.voyages, crossing(), fresh); if (s !== style.voyages) { style = { ...style, voyages: s }; writeHash(); } };
 const voyageInk = () => { settleVoyageInks(); return Object.fromEntries(style.voyages.map((v) => [v.id, v.colour ?? v.ink])); };
 const isShown = (id) => style.voyages.some((v) => v.id === id && !v.hidden);
-const isHidden = (id) => style.voyages.some((v) => v.id === id && v.hidden);
-// the chosen person's voyages are drawn lit (the scene's `person`, people.mjs withPerson) unless an eye has hidden them
-function litBy(id) { return Boolean(peopleData?.people.find((p) => p.id === style.person)?.voyages.includes(id)); }
-const isDrawn = (id) => isShown(id) || (litBy(id) && !isHidden(id));
+// a voyage is drawn while it is shown: a chosen person lights none for good, their voyages only pulse (voyagePulse)
+const isDrawn = isShown;
 // Every voyage row, in the Voyages drawer and in the chosen person's tile, as the voyages stand: on or off, its ink,
 // its eye, its play button (playing, paused) and its swatch
 function showVoyage() {
   const ink = voyageInk();
-  for (const row of document.querySelectorAll('#voyageList li[data-row], #laneVoyages li[data-row], #personCard li[data-row]')) {
+  for (const row of document.querySelectorAll('#voyageList li[data-row], #personCard li[data-row]')) {
     const id = row.dataset.row, full = row.dataset.title, listed = id in ink, on = isDrawn(id);
     const b = row.querySelector('[data-voyage]'), line = row.querySelector('path'), pick = row.querySelector('[data-ink]'), eye = row.querySelector('[data-eye]'), play = row.querySelector('[data-play]');
     row.classList.toggle('on', on);
-    row.querySelector('.vbar')?.style.setProperty('--c', litBy(id) && on ? PERSON_RED : listed ? ink[id] : '#6b5a44'); // timeline A's bar
     if (b) b.dataset.shown = String(on);
     if (line) {
-      line.setAttribute('stroke', litBy(id) && on ? PERSON_RED : listed ? ink[id] : 'currentColor');
+      line.setAttribute('stroke', listed ? ink[id] : 'currentColor');
       line.setAttribute('stroke-width', String(style.voyageWidth));
       line.setAttribute('stroke-dasharray', on ? '' : '2 3');
       line.setAttribute('opacity', on ? '1' : '0.45');
@@ -1841,23 +1878,18 @@ function fillVoyages() {
       for (const [i, [id]] of voyages.entries()) { brokenSeen.add(id); if (isBroken(whole[i])) brokenIds.add(id); }
       for (const [i, [id]] of voyages.entries()) voyageDots.set(id, (whole[i]?.legs ?? []).flatMap((leg) => (leg.points?.length > 1 ? legPath(leg) : [])).filter((_, k) => k % 4 === 0));
       voyageRows = { voyages, sources }; drawVoyages();
-    }), (e) => { voyageList = null; for (const l of [$('voyageList'), $('laneVoyages')]) l.innerHTML = `<li>${escapeHTML(e.message)}</li>`; });
+    }), (e) => { voyageList = null; $('voyageList').innerHTML = `<li>${escapeHTML(e.message)}</li>`; });
   showVoyage();
   return voyageList;
 }
-// the Voyages drawer's rows (B), earliest first, an era's heading before the first row in it; an undated voyage comes
-// last; and timeline A's voyages' lane on its axis, where an undated voyage sits at the axis's right end
+// the Voyages drawer's rows, earliest first, an era's heading before the first row in it; an undated voyage comes last
 function drawVoyages() {
   if (!voyageRows) return;
   const { voyages, sources } = voyageRows;
   let era = null;
   $('voyageList').innerHTML = voyages.map(([id, v]) => {
     const ys = voyageYears(v.when), e = eraOf(ys[0]), head = e && e !== era ? eraItem(era = e) : '';
-    return head + voyageItem(id, v, sources, { bar: spanBar(e, ys) });
-  }).join('');
-  $('laneVoyages').innerHTML = voyages.map(([id, v]) => {
-    const [a, b] = voyageYears(v.when);
-    return laneItem(id, v, sources, [Number.isFinite(a) ? timeAxis.x(a) : 1, Number.isFinite(b) ? timeAxis.x(b) : 1]);
+    return head + voyageItem(id, v, sources, { bar: spanBarOn(e && eraScale(e), ys) });
   }).join('');
   showVoyage();
 }
@@ -1881,11 +1913,8 @@ function voyageControl(e) {
   if (eye) {
     const id = eye.dataset.eye;
     if (band?.id === id) closeBand();
-    if (voyagePen?.id === id) voyagePen = null; // a pen on it stops, and the line is whole
-    // a chosen person's voyage hidden by its eye and turned back on: its hidden entry goes, rather than staying listed
-    // as shown, so letting the person go takes it off the map with them
-    if (litBy(id) && isHidden(id)) { style = { ...style, voyages: style.voyages.filter((v) => v.id !== id) }; showVoyage(); writeHash(); render(); }
-    else showVoyages({ [id]: !isDrawn(id) });
+    if (voyagePen?.id === id || voyagePen?.ids?.includes(id)) voyagePen = null; // a pen on it stops, and the line is whole
+    showVoyages({ [id]: !isShown(id) });
     return true;
   }
   if (play) {
@@ -1897,18 +1926,23 @@ function voyageControl(e) {
   }
   return false;
 }
-// a click in either timeline's voyages
-async function voyageClick(e) {
+// A voyage's name, in the Voyages drawer or a person's tile (docs/spec/voyages.md, "choosing a voyage by its name adds
+// it"): that voyage shown beside those already shown, in a colour none of them has, framed and drawn on afresh
+// (from a person's tile the map stays: it frames the person already, and a flight would put their cards away)
+async function chooseVoyage(id, fly = true) {
+  closeBand();
+  showVoyages({ [id]: true });
+  if (fly) await flyToVoyage(id);
+  if (isShown(id) && !matchMedia('(prefers-reduced-motion: reduce)').matches) drawOn([id]);
+}
+// a click in the Voyages drawer's rows
+function voyageClick(e) {
   if (voyageControl(e)) return;
   const b = e.target.closest('[data-voyage]');
-  if (!b) return;
-  const id = b.dataset.voyage; // that voyage alone, framed, and drawn on afresh
-  closeBand();
-  showVoyages({ [id]: true }, false);
-  await flyToVoyage(id);
-  if (isShown(id) && !matchMedia('(prefers-reduced-motion: reduce)').matches) drawOn(id);
+  if (b) chooseVoyage(b.dataset.voyage);
 }
-for (const l of [$('voyageList'), $('laneVoyages')]) l.addEventListener('click', voyageClick);
+$('voyageList').addEventListener('click', voyageClick);
+if (!VOYAGE_PLAY_ON) $('voyageDraw').closest('.vdraw').hidden = true;
 // How long the pen takes, in seconds (VOYAGE_DRAW): the slider shows the seconds, and its sample line draws itself on
 // at that pace each time it moves. Only the next drawing changes, so nothing is drawn again.
 // (showStyle calls showVoyageDraw before this part of the page has run, so it reads the slider afresh)
@@ -1927,43 +1961,77 @@ drawSlider.addEventListener('input', () => {
     drawSample = $('voyageDrawSample').querySelector('path').animate([{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { duration: style.voyageDraw * 1000, easing: 'linear' });
   }
 });
-// The pen: a voyage's line drawn from its start to its end in the slider's seconds, at an even pace along the line,
-// once the flight has landed and the scene is placed. The scene's voyage carries `reveal` (scene.mjs drawTrack).
-let voyagePen = null; // { id, since, t0, ms } while drawing, t0 null until it starts
+// The pen: voyages' lines drawn from their starts to their ends together, in the slider's seconds, each at an even pace
+// along its line, once `ready` says (by default the flight has landed and the scene is placed). The scene's voyage
+// carries `reveal` (scene.mjs drawTrack).
+let voyagePen = null; // { ids, since, t0, ms } while drawing, t0 null until it starts; a play's is { id, band }
 function applyReveal() {
-  const v = voyagePen && ground?.voyages?.find((x) => x.id === voyagePen.id);
-  if (!v) return;
+  if (!voyagePen || !ground?.voyages) return;
   if (voyagePen.band) { // a play: the line as far as the pen has come on the voyage's calendar (each branch of a migration on its own), and the events it has passed
-    const b = voyagePen.band;
-    Object.assign(v, playedOn(v.voyage, b.cal, playDay(b)));
-  } else v.reveal = voyagePen.t0 == null ? 0 : Math.min(1, (performance.now() - voyagePen.t0) / voyagePen.ms);
+    const v = ground.voyages.find((x) => x.id === voyagePen.id), b = voyagePen.band;
+    if (v) Object.assign(v, playedOn(v.voyage, b.cal, playDay(b)));
+    return;
+  }
+  const reveal = voyagePen.t0 == null ? 0 : Math.min(1, (performance.now() - voyagePen.t0) / voyagePen.ms);
+  for (const v of ground.voyages) if (voyagePen.ids.includes(v.id)) v.reveal = reveal;
 }
 // every exit of the pen puts the line back whole: a pen that stops early must not leave its voyage hidden
 function finish(id) { const v = ground?.voyages?.find((x) => x.id === id); if (v && ('reveal' in v || 'played' in v)) { delete v.reveal; delete v.played; delete v.legReveal; render(); } }
-function drawOn(id) {
+const landed = () => flightTo == null && placed === view;
+function drawOn(ids, ready = landed, wait = 10000) {
   closeBand();
-  const pen = voyagePen = { id, since: performance.now(), t0: null, ms: style.voyageDraw * 1000 };
+  const pen = voyagePen = { ids, since: performance.now(), t0: null, ms: (VOYAGE_PLAY_ON ? style.voyageDraw : VOYAGE_DRAW.seconds) * 1000 };
+  const done = () => { // every exit puts the lines back whole, drawn again once
+    let any = false;
+    for (const v of ground?.voyages ?? []) if (ids.includes(v.id) && ('reveal' in v || 'played' in v)) { delete v.reveal; delete v.played; delete v.legReveal; any = true; }
+    if (any) render();
+  };
   const step = () => {
     if (voyagePen !== pen) { // stopped by a later click, which repaints: a new pen (on the same voyage it owns the reveal), or an eye's render
-      const v = ground?.voyages?.find((x) => x.id === id);
-      if (v && voyagePen?.id !== id) delete v.reveal;
+      for (const v of ground?.voyages ?? []) if (ids.includes(v.id) && !voyagePen?.ids?.includes(v.id) && voyagePen?.id !== v.id) delete v.reveal;
       return;
     }
     const now = performance.now();
-    if (pen.t0 == null) { // wait for the flight to land and the scene to be placed with this voyage in it
-      if (flightTo == null && placed === view && ground?.voyages?.some((x) => x.id === id)) pen.t0 = now;
-      else if (now - pen.since > 10000) { voyagePen = null; return finish(id); }
+    if (pen.t0 == null) { // wait for the map to be there and the scene to have these voyages in it
+      if (ready() && ground?.voyages?.some((x) => ids.includes(x.id))) pen.t0 = now;
+      else if (now - pen.since > wait) { voyagePen = null; return done(); }
     }
     applyReveal();
     if (pen.t0 != null) paintFrame('drawing');
     if (pen.t0 != null && now - pen.t0 >= pen.ms) {
       voyagePen = null;
-      finish(id); // whole again, with its marks
+      done(); // whole again, with their marks
       return;
     }
     requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
+}
+// A chosen person's travels (docs/spec/design.md, "a chosen person's travels pulse, then fade"): those of their voyages
+// not shown are drawn in the chart's red for the length of a chart's notes' pulse (notePulse), beating with its rings
+// and fading with it, once `ready` says (the cards dealt) and the map has landed; then drawn no more.
+const pulsing = () => (voyagePulse && style.person ? voyagePulse.ids.filter((id) => !isShown(id)) : []);
+function startVoyagePulse(ids, ready) {
+  voyagePulse = ids.length ? { ids, ready, since: performance.now(), t0: null } : null;
+  if (voyagePulse) requestAnimationFrame(voyagePulseStep);
+}
+function applyPulse(now = performance.now()) {
+  if (!voyagePulse || !ground?.voyages) return;
+  const p = voyagePulse.t0 == null ? { alpha: 1, ring: 0 } : notePulse(now - voyagePulse.t0, reducedMotion()), on = pulsing();
+  for (const v of ground.voyages) if (on.includes(v.id)) v.alpha = p ? p.alpha * (1 - 0.6 * p.ring) : 0;
+}
+function voyagePulseStep(now) {
+  const vp = voyagePulse;
+  if (!vp || voyagePulse !== vp) return;
+  if (!style.person) { voyagePulse = null; return; }
+  if (vp.t0 == null) {
+    if (vp.ready() && landed() && ground?.voyages?.some((v) => vp.ids.includes(v.id))) vp.t0 = now;
+    else if (now - vp.since > 20000) vp.t0 = -Infinity; // never ready: over at once
+  }
+  if (vp.t0 != null && !notePulse(now - vp.t0, reducedMotion())) { voyagePulse = null; render(); return; } // over: drawn without them
+  applyPulse(now);
+  if (vp.t0 != null) paintFrame('pulsing');
+  requestAnimationFrame(voyagePulseStep);
 }
 // The play button (docs/spec/design.md, "the play button sails the voyage on its own calendar"): the voyage shown if it
 // was hidden (no other voyage hidden), the map flown to its frame unless the whole of it is in view, and its line drawn
@@ -2106,7 +2174,7 @@ function placeBand() {
   const d = !phone.matches && openDrawer(), r = el.getBoundingClientRect(), dr = d && d.getBoundingClientRect();
   if (dr && dr.left > r.left && dr.left < r.right && dr.bottom > r.top) el.style.maxWidth = `${Math.max(280, dr.left - r.left - 12)}px`;
 }
-for (const d of new Set([...drawers.map(([, d]) => d), $('timelinePanel'), $('voyagesPanel'), $('peoplePanel')])) d.addEventListener('transitionend', placeBand);
+for (const [, d] of drawers) d.addEventListener('transitionend', placeBand);
 addEventListener('resize', placeBand);
 $('bandPlay').addEventListener('click', () => (band?.state === 'run' || band?.state === 'wait' ? pausePlay() : resumePlay()));
 $('bandStop').addEventListener('click', closeBand);
@@ -2130,7 +2198,7 @@ function flyToVoyage(id) {
     if (to) { voyageFlown = n; if (style.sheetHides) clearSheetFor(to, true); goTo(to); }
   }, () => {});
 }
-for (const l of [$('voyageList'), $('laneVoyages')]) l.addEventListener('input', (e) => {
+$('voyageList').addEventListener('input', (e) => {
   const id = e.target.dataset?.ink;
   if (!id) return;
   style = { ...style, voyages: style.voyages.map((v) => (v.id === id ? { ...v, colour: e.target.value.toLowerCase() } : v)) };
@@ -2143,11 +2211,11 @@ for (const l of [$('voyageList'), $('laneVoyages')]) l.addEventListener('input',
 // The people: the People drawer, a vertical timeline of one row per person (data/voyages/people.json,
 // scripts/people.mjs), earliest first with the eras as headings: the name and the years the record gives, a chip for a
 // people (the Lapita) rather than one person. A click on a row chooses that person (a second click lets them go): their
-// row is lit, their voyages are drawn lit in the chart's red and every other voyage chosen is dimmed (the scene's
-// `person`), their birth is marked, the map flies to frame them, and all their pictures are dealt onto the map as onto
+// row is lit, their voyages not shown pulse once in the chart's red and fade (startVoyagePulse), their birth is
+// marked, the map flies to frame them, and all their pictures are dealt onto the map as onto
 // a chart table, a little askew, to drag by hand, resize by a corner and turn over to read what each is and follow it
 // to its page. Directly under their row their tile slides open: the bio, the pictures as thumbnails, each of which takes
-// it off the table or puts it back, and then a row per voyage of theirs with its notes and the Voyages drawer's eye and play.
+// it off the table or puts it back, and then a row per voyage of theirs with its notes and the Voyages drawer's name and eye.
 // The choice rides in the link (`person=`, `pictures=`, `pictureat=`).
 //
 // A sight whose tile is opened (showTileAt) is chosen the same way: its pictures (data/sights/pictures.json, built into
@@ -2182,18 +2250,19 @@ function subject() {
 }
 async function loadSubject() { if (style.person) await loadPeople(); else if (style.sight) await loadSights(); return subject(); }
 // A sight chosen: its pictures (`pictures`, else those of the mark opened, `site`, else all) onto the table, a person's
-// off it. Opening the same mark's tile again changes nothing while any of its pictures lie on the table; once all are
+// off it. Opening the same mark's tile again changes nothing while all its pictures lie on the table; once any is
 // put away it deals them again. A sight with several marks (Tyre's city site and Al-Bass) splits its pictures between
 // them by each record's `site`, the mark's place in its tile's `at`; the link carries it as `site=`.
 let keepTile = false;
-function chooseSight(name, pictures = DEFAULTS.pictures, site = null, tile = null) { // `tile`: the mark's tile it was opened from
-  if (style.sight === name && style.site === site && !style.person && style.pictures?.length !== 0) return;
+// `aim`, a place's row in the Locations drawer: the view it flies to, its cards dealt as the map arrives, every time.
+function chooseSight(name, pictures = DEFAULTS.pictures, site = null, tile = null, aim = null) { // `tile`: the mark's tile it was opened from
+  if (!aim && style.sight === name && style.site === site && !style.person && style.pictures == null) return; // all on the table: nothing to deal back
   const hadPerson = clearTable(false); // whatever lies on the table put away first, as the skull does; the tile just opened stays
   style = { ...style, sight: name, site, pictures };
-  dealViews.delete(sightKey());
+  dealViews.delete(sightKey()); dealRects.delete(sightKey());
   dealing = sightKey(); // dealt where dealSight says: in place, or as the map arrives
   showPeople(); showSightCard(); writeHash();
-  if (sightData) dealSight(tile); else loadSights().then(() => dealSight(tile), () => { dealing = null; });
+  if (sightData) dealSight(tile, aim); else loadSights().then(() => dealSight(tile, aim), () => { dealing = null; if (aim) goTo(aim); });
   if (hadPerson) { keepTile = true; render(); } // the person's voyages back in their own inks
 }
 function dealNow(key = dealing) {
@@ -2213,7 +2282,7 @@ function clearTable(hide = true, wipe = true) {
   if (hide) hideTile();
   if (style.person || style.sight || style.pictures != null || Object.keys(style.pictureAt ?? {}).length) {
     style = { ...style, person: null, sight: null, site: null, pictures: DEFAULTS.pictures, pictureAt: {} };
-    flips.clear(); links.clear(); raised = []; looking = null; focusedPic = null;
+    flips.clear(); links.clear(); raised = []; looking = null; homing = null; lookZoom = NO_ZOOM; cardPointers.clear(); focusedPic = null;
     showPeople(); showSightCard(); writeHash();
   }
   if (lay) { if (wipe) wipeSkull(); if (ground) repaint('pictures swept'); }
@@ -2225,6 +2294,9 @@ function clearTable(hide = true, wipe = true) {
 const SIGHT_ZOOM = 9.5, FLY_WIDER = 1; // the zoom a sight is dealt at from afar; how much wider than it counts as afar
 let reopen = null; // the tile of the mark whose deal the map is flying to, opened again beside the mark once it lands
 const dealViews = new Map(); // the view a sight's pictures were dealt in, by subject
+const dealRects = new Map(); // and the part of the window they were dealt in (dealRect), so a drawer shut later moves none
+// On a phone, upright or turned, a sight's cards may take more of the clear part of the window, in up to three rows
+const sightLay = () => (handheld() ? { ...SIGHT_DEAL, fill: 0.55, rows: 3 } : SIGHT_DEAL);
 // where a sight's row is dealt under: the mark opened, else the middle of its marks
 function placeOfSight(s, f) {
   const spot = style.site != null && sightTiles().find(({ tile }) => tile.sight === s.id && tile.site === style.site);
@@ -2232,15 +2304,20 @@ function placeOfSight(s, f) {
 }
 // a sight's pictures for one of its marks (`site`), by index; null for all of them
 const siteSet = (s, site) => (site == null || !s.images.some((im) => im.site === site) ? null : s.images.flatMap((im, i) => (im.site === site ? [i] : [])));
-function dealSight(tile = null) {
+function dealSight(tile = null, aim = null) {
   const s = subject();
-  if (s?.kind !== 'sight') return;
-  if (dealViews.has(s.key)) { dealNow(s.key); return; }
+  if (s?.kind !== 'sight') { if (aim) { dealing = null; goTo(aim); } return; } // a place with no pictures: the flight alone
+  if (!aim && dealViews.has(s.key)) { dealNow(s.key); return; }
   const f = frameOfSubject(s), at = placeOfSight(s, f), sizes = picturesOf(s).map((i) => pictureSize(s, i)).filter(Boolean);
   const zoom = Math.min(SIGHT_ZOOM, viewContaining(f, { w: W, h: H }).zoom);
-  let to = view.zoom < zoom - FLY_WIDER ? { ...view, lon: at[0], lat: at[1], zoom } : view;
-  if (!sightDeal(sizes, windowRect(), viewProjection(to).project(...at)).clear) to = { ...to, lon: at[0], lat: at[1] };
+  let to = aim ? { ...aim } : view.zoom < zoom - FLY_WIDER ? { ...view, lon: at[0], lat: at[1], zoom } : view;
+  const rect = dealRect(), deal = sightDeal(sizes, rect, viewProjection(to).project(...at), sightLay());
+  if (!deal.clear) { // the place in the middle; on a phone, in the middle of what the deal leaves clear above its cards
+    to = { ...to, lon: at[0], lat: at[1] };
+    if (handheld()) to = panView({ ...to, projection: view.projection, bearing: view.bearing }, (rect.x0 + rect.x1 - W) / 2, (rect.y0 + deal.top - H) / 2);
+  }
   dealViews.set(s.key, clampView({ ...to, projection: view.projection, bearing: view.bearing }));
+  dealRects.set(s.key, rect);
   if (to === view) { dealNow(s.key); return; } // dealt here and now
   goTo(to, s.key); // dealt as the map arrives, and the mark's tile opened again there
   reopen = tile;
@@ -2248,11 +2325,13 @@ function dealSight(tile = null) {
 const mercOf = (lat) => (Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) * 180) / Math.PI;
 const latOfMerc = (m) => ((2 * Math.atan(Math.exp((m * Math.PI) / 180)) - Math.PI / 2) * 180) / Math.PI;
 // A sight's shown pictures on the map, from where sightDeal lays them in the view they were dealt in (the view now, for
-// a sight that came in by the link)
-function sightPlaces(s, f, sizes) {
+// a sight that came in by the link), under `at` [lon, lat]; on a phone a person's are laid so too, under their frame
+const sightPlaces = (s, f, sizes) => screenPlaces(s, placeOfSight(s, f), sizes);
+function screenPlaces(s, at, sizes) {
   if (!dealViews.has(s.key)) dealViews.set(s.key, view);
+  if (!dealRects.has(s.key)) dealRects.set(s.key, dealRect());
   const proj = viewProjection(dealViews.get(s.key));
-  return sightDeal(sizes, windowRect(), proj.project(...placeOfSight(s, f))).row.map(({ x, y, h }, k) => {
+  return sightDeal(sizes, dealRects.get(s.key), proj.project(...at), sightLay()).row.map(({ x, y, h }, k) => {
     const [lon] = proj.invert(x, y), m0 = mercOf(proj.invert(x, y + h / 2)[1]), m1 = mercOf(proj.invert(x, y - h / 2)[1]);
     return { lon, lat: latOfMerc((m0 + m1) / 2), scale: (m1 - m0) / sizes[k][1], turn: 0 };
   });
@@ -2260,64 +2339,112 @@ function sightPlaces(s, f, sizes) {
 const yearsOf = (p) => p.voyages.flatMap((id) => voyageYears(peopleData.voyages[id]?.when));
 const voyagesOf = (p) => p.voyages.map((id) => peopleData.voyages[id]).filter(Boolean);
 function fillPeople() {
-  return loadPeople().then(() => { if (!$('peopleList').childElementCount) drawPeople(); showPeople(); }, (e) => { $('peopleList').textContent = e.message; $('peopleStrip').textContent = e.message; });
+  return loadPeople().then(() => { if (!$('peopleList').childElementCount) drawPeople(); showPeople(); }, (e) => { $('peopleList').textContent = e.message; });
 }
-// where the person card waits while nobody is chosen: the drawer of the timeline on
-const cardHome = () => $(timeline === 'a' ? 'timelinePanel' : 'peoplePanel');
-// The People drawer's rows, earliest first by birth (else by their first voyage), an era's heading before the first row
-// in it; each row the name, the years and, for a people rather than a person, a chip
+// The People drawer: earliest first by birth (else by first voyage), under era headings that start shut and open on a
+// click, one level only: each row under the heading of its own era, and a family's records (familyOrder) in the
+// family's order where their years tie. Each heading carries the heading bar (lensBar), a lens on the one era open, its rows as ticks on it while
+// open; each row the name, the years, a chip for a people rather than a person, and its life bar on its era's scale.
+// `openHeads` holds the open headings, by era name.
+const openHeads = new Set();
+let revealed = null; // the person whose heading was last opened for them
 function drawPeople() {
   if (!peopleData) return;
-  const people = [...peopleData.people].map((p) => [p, firstYear(p, yearsOf(p))]).sort((a, b) => (Number.isFinite(a[1]) ? a[1] : Infinity) - (Number.isFinite(b[1]) ? b[1] : Infinity));
-  let era = null;
-  cardHome().append($('personCard')); // out of the lists before they are redrawn
-  drawStrip();
-  $('peopleList').innerHTML = people.map(([p, year]) => {
-    const e = eraOf(year), head = e && e !== era ? eraItem(era = e) : '', years = yearsText(p, voyagesOf(p)), bar = spanBar(e, lifeSpan(p, yearsOf(p)));
-    return `${head}<li data-row="${escapeHTML(p.id)}"><button type="button" class="life" data-person="${escapeHTML(p.id)}" aria-pressed="false" aria-expanded="false" title="${escapeHTML(p.name)}${years ? `, ${escapeHTML(years)}` : ''}">` +
+  const people = withRightBefore([...peopleData.people].map((p) => [p, firstYear(p, yearsOf(p))]).sort((a, b) => (Number.isFinite(a[1]) ? a[1] : Infinity) - (Number.isFinite(b[1]) ? b[1] : Infinity) || familyOrder(a[0], b[0])));
+  $('peoplePanel').append($('personCard')); // out of the lists before they are redrawn
+  const under = new Map(DRAWER_ERAS.map(([name]) => [name, []])), loose = [];
+  for (const [p, year] of people) (eraOf(year) ? under.get(eraOf(year)) : loose).push([p, year]);
+  const row = (p, year, era) => {
+    const years = yearsText(p, voyagesOf(p)), bar = spanBarOn(era && eraScale(era), lifeSpan(p, yearsOf(p)));
+    return `<li data-row="${escapeHTML(p.id)}" data-under="${escapeHTML(era)}"><button type="button" class="life" data-person="${escapeHTML(p.id)}" aria-pressed="false" aria-expanded="false" title="${escapeHTML(p.name)}${years ? `, ${escapeHTML(years)}` : ''}">` +
       `<span class="who">${escapeHTML(p.name)}</span>${years ? `<span class="when">${escapeHTML(years)}</span>` : ''}${p.group ? '<span class="chip">a people</span>' : ''}${bar}</button>` +
       '<div class="rows"><div inert></div></div></li>';
-  }).join('');
+  };
+  let html = '';
+  for (const [era, list] of under) {
+    if (!list.length) continue;
+    html += headItem({ name: era, ticks: list.map(([, y]) => y) });
+    html += list.map(([p, y]) => row(p, y, era)).join('');
+  }
+  $('peopleList').innerHTML = html + loose.map(([p, y]) => row(p, y, '')).join('');
+  showHeads();
 }
-// Timeline A's people's lane: one life bar per person on the shared year axis, so who overlapped whom shows; a bar fades
-// where the record leaves a birth or a death undated, and the name sits to the bar's right where there is room
-const spanOf = (p) => lifeSpan(p, yearsOf(p));
-const lifeText = (p) => `${p.born?.date ?? 'birth unknown'} – ${deathOf(p)?.date ?? 'death unknown'}`;
-function drawStrip() {
-  const people = [...peopleData.people].map((p) => [p, spanOf(p)]).sort((a, b) => a[1][0] - b[1][0]);
-  const rows = people.map(([p, [a, b, fromKnown, toKnown]]) => {
-    const x0 = timeAxis.x(a), x1 = timeAxis.x(b), right = x1 < 0.62;
-    const open = `${fromKnown ? '' : ' open-start'}${toKnown ? '' : ' open-end'}`;
-    return `<li><button type="button" class="life" data-person="${escapeHTML(p.id)}" aria-pressed="false" title="${escapeHTML(p.name)}, ${escapeHTML(lifeText(p))}">` +
-      `<span class="bar${open}" style="left:${pc(x0)};width:${pc(Math.max(0.008, x1 - x0))}"></span>` +
-      `<span class="who" style="${right ? `left:calc(${pc(x1)} + 5px)` : `right:calc(${pc(1 - x0)} + 5px)`}">${escapeHTML(p.name)}</span></button></li>`;
-  }).join('');
-  $('peopleStrip').innerHTML = `<ol class="lives lane">${rows}</ol>`;
+// A People heading: a button that opens and shuts its era, its name and years; under it the heading bar, every era a
+// pale band and this era's own stretch darker, the years of the rows under it (`ticks`) as ticks; and the ruler of the
+// era's scale, which its rows' life bars are drawn on.
+const headItem = ({ name, ticks }) => `<li class="era" data-era="${escapeHTML(name)}" data-ticks="${ticks.filter(Number.isFinite).join(' ')}">` +
+  `<button type="button" class="head" data-head="${escapeHTML(name)}" aria-expanded="false">${escapeHTML(name)}<small>${escapeHTML(eraYears(name))}</small></button>` +
+  `<span class="deep" aria-hidden="true">${lensBar(null, name, ticks)}</span><span class="insetwrap"></span>${rulerOf(name)}</li>`;
+// The heading bar's insides as a lens on the era open (`open`, lensBands): every era a pale band, `own` darker, the
+// years `ticks` as ticks and `red`, the chosen person's year, as a red one
+const lensBar = (open, own, ticks, red = null) => lensBands(open).map(([n, a, b]) => `<span class="band${n === own ? ' own' : ''}" style="left:${pc(a)};width:${pc(Math.max(0.004, b - a))}"></span>`).join('') +
+  ticks.filter(Number.isFinite).map((y) => `<span class="tick" style="left:${pc(lensX(y, open))}"></span>`).join('') +
+  (Number.isFinite(red) ? `<span class="tick red" style="left:${pc(lensX(red, open))}"></span>` : '');
+// Inset ruler's magnifier: under the heading bar, a dotted fan from the era's stretch of it out to a bar of the era alone,
+// on its own straight scale across the full width, with the years `ticks` as ticks and `red` as a red one
+function insetBar(era, ticks, red = null) {
+  const [, a, b] = deepBands().find(([n]) => n === era) ?? [null, 0, 1], s = eraScale(era);
+  return `<svg class="fan" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path d="M${(a * 100).toFixed(2)} 0L0 10M${(b * 100).toFixed(2)} 0L100 10" vector-effect="non-scaling-stroke"/></svg>` +
+    `<span class="deep inset" aria-hidden="true"><span class="band own" style="left:0;width:100%"></span>${ticks.filter(Number.isFinite).map((y) => `<span class="tick" style="left:${pc(s.x(y))}"></span>`).join('')}` +
+    `${Number.isFinite(red) ? `<span class="tick red" style="left:${pc(s.x(red))}"></span>` : ''}</span>`;
 }
-// The years after a name in timeline A's card, as an encyclopedia gives them: "(c. 1460s – 24 Dec 1524)", "(born c.
-// 350 BC)", "(died 1510)", nothing where neither is dated
-function lifeDates(p) {
-  const b = p.born?.date, d = deathOf(p)?.date;
-  return b && d ? `(${b} – ${d})` : b ? `(born ${b})` : d ? `(died ${d})` : '';
+// Lens or Inset ruler (peopleView), switched live from the settings' chips or the link; the drawer redrawn as it stands
+function setPeopleView(v, write = true) {
+  if (v === peopleView) return;
+  peopleView = v;
+  $('peopleView').value = v;
+  showHeads(); showPeople();
+  if (write) writeHash();
 }
-// an era's heading between the rows: its name and its years
+// the ruler of an era's own scale, which its rows' life bars are drawn on
+const rulerOf = (era) => { const r = eraScale(era); return r ? `<span class="ruler" aria-hidden="true">${r.ticks.map(([y, label]) => `<span style="left:${pc(r.x(y))}">${label}</span>`).join('')}</span>` : ''; };
+// The open era's stretch of the lens bar, as the CSS the ruler and the life bars under it sit in (--lens-l, --lens-w)
+const lensVars = (el, era) => { const [, a, b] = (peopleView === 'lens' && lensBands(era).find(([n]) => n === era)) || [null, 0, 1]; el.style.setProperty('--lens-l', a); el.style.setProperty('--lens-w', b - a); };
+// Shows the rows of the open headings and hides the rest
+function showHeads() {
+  const open = [...openHeads][0] ?? null; // one at a time
+  const chosen = personOf(style.person), year = chosen && firstYear(chosen, yearsOf(chosen)), red = chosen ? [eraOf(year), year] : null;
+  lensVars($('peopleList'), open);
+  for (const li of $('peopleList').children) {
+    if (li.dataset.ticks != null) {
+      const ticks = li.dataset.ticks.split(' ').map(Number), inset = peopleView === 'inset', mine = red?.[0] === li.dataset.era ? red[1] : null;
+      li.querySelector(':scope > .deep').innerHTML = lensBar(inset ? null : open, li.dataset.era, ticks, inset ? null : mine);
+      li.querySelector(':scope > .insetwrap').innerHTML = inset && li.dataset.era === open ? insetBar(open, ticks, mine) : '';
+    }
+    const key = li.dataset.under;
+    li.hidden = Boolean(key) && !openHeads.has(key);
+    const head = li.querySelector(':scope > .head');
+    if (head) { const on = openHeads.has(head.dataset.head); head.setAttribute('aria-expanded', String(on)); li.classList.toggle('expanded', on); }
+  }
+}
+// A chosen person's headings opened, once, so their row and tile are in sight
+function revealPerson(id) {
+  if (!id || id === revealed) { revealed = id ?? null; return; }
+  const li = $('peopleList').querySelector(`li[data-row="${CSS.escape(id)}"]`);
+  if (!li) return; // not drawn yet: opened when it is
+  revealed = id;
+  if (li.dataset.under) { openHeads.clear(); openHeads.add(li.dataset.under); }
+  showHeads();
+}
+// a Voyages heading between the rows: its name and its years
 // and under it the ruler of the era's own scale, which the life bars of its rows are drawn on
 const eraItem = (name) => `<li class="era" data-era="${escapeHTML(name)}">${escapeHTML(name)}<small>${escapeHTML(eraYears(name))}</small>` +
   `<span class="ruler" aria-hidden="true">${eraScale(name).ticks.map(([y, label]) => `<span style="left:${pc(eraScale(name).x(y))}">${label}</span>`).join('')}</span></li>`;
 const pc = (x) => `${(x * 100).toFixed(2)}%`;
-// A row's span, a life or a voyage, as a bar on its era's ruler: an end the record leaves open, or that runs past the
-// era, fades
-function spanBar(era, span) {
-  const b = barOn(era && eraScale(era), span);
+// A row's span, a life or a voyage, as a bar on its heading's scale (an era's, or a family's): an end the record leaves
+// open, or that runs past the scale, fades
+function spanBarOn(scale, span) {
+  const b = barOn(scale, span);
   if (!b) return '';
   const [x0, x1, o0, o1] = b;
-  return `<span class="span" aria-hidden="true"><span class="bar${o0 ? ' open-start' : ''}${o1 ? ' open-end' : ''}" style="left:${pc(x0)};width:${pc(Math.max(0.012, x1 - x0))}"></span></span>`;
+  return `<span class="span" aria-hidden="true"><span class="drop" style="left:${pc(x0)}"></span><span class="bar${o0 ? ' open-start' : ''}${o1 ? ' open-end' : ''}" style="left:${pc(x0)};width:${pc(Math.max(0.012, x1 - x0))}"></span></span>`;
 }
 // The chosen person's tile, slid open directly under their row and shut under everyone else's: the bio, the pictures as
 // thumbnails, then one row per voyage of theirs with its title and years, its summary and where to read more, and the
 // eye and play the Voyages drawer's rows have, so a voyage is shown, hidden or played from here
 function showPeople() {
   const card = $('personCard'), p = personOf(style.person);
+  revealPerson(p?.id);
   for (const b of document.querySelectorAll('#peopleList [data-person]')) {
     const on = b.dataset.person === style.person;
     b.setAttribute('aria-pressed', String(on));
@@ -2325,13 +2452,11 @@ function showPeople() {
     b.parentElement.classList.toggle('open', on && Boolean(p));
     b.parentElement.querySelector(':scope > .rows > div').inert = !(on && p);
   }
-  for (const b of document.querySelectorAll('#peopleStrip [data-person]')) b.setAttribute('aria-pressed', String(b.dataset.person === style.person));
   card.hidden = !p;
-  $('peopleStrip').querySelector('.cardrow')?.remove();
-  if (!p) { card.replaceChildren(); cardHome().append(card); return; }
-  if (timeline === 'a') { stripCard(card, p); return; }
+  showHeads(); // the chosen person's tick red on their era's bar
+  if (!p) { card.replaceChildren(); $('peoplePanel').append(card); return; }
   const row = $('peopleList').querySelector(`li[data-row="${CSS.escape(p.id)}"] > .rows > div`);
-  (row ?? $('peoplePanel')).append(card);
+  (row ?? $('peoplePanel')).append(card); // their tile under their row, the rest of the list as it was
   const voyages = p.voyages.map((id) => [id, peopleData.voyages[id]]).filter(([, v]) => v).map(([id, v]) => voyageItem(id, v, peopleData.sources, { name: false })).join('');
   const pics = picsHTML({ images: p.images, manifest: peopleData.pictures }, picturesOf(p));
   card.innerHTML = (p.bio ? `<p class="bio">${escapeHTML(p.bio)}</p>` : '') +
@@ -2339,45 +2464,33 @@ function showPeople() {
     (voyages ? `<ul class="pvoyages" role="group" aria-label="${escapeHTML(p.name)}'s voyages">${voyages}</ul>` : '');
   showVoyage(); // the tile's eyes and play buttons as the voyages stand
 }
-// Timeline A's card, under the chosen person's bar: the name and the years, the bio, each voyage with its summary
-// written out, and the pictures as thumbnails
-function stripCard(card, p) {
-  const life = $('peopleStrip').querySelector(`[data-person="${CSS.escape(p.id)}"]`);
-  if (life) life.parentElement.after(Object.assign(document.createElement('li'), { className: 'cardrow' }));
-  ($('peopleStrip').querySelector('.cardrow') ?? $('timelinePanel')).append(card);
-  const voyages = p.voyages.map((id) => peopleData.voyages[id]).filter(Boolean).map((v) => {
-    const link = voyageLink(v, peopleData.sources);
-    return `<li><b>${escapeHTML(v.title)}</b>${/\d/.test(v.title) ? '' : ` <span class="when">${escapeHTML(v.when)}</span>`}` +
-      `<p>${escapeHTML(v.summary ?? '')}${link ? ` <a href="${escapeHTML(link.url)}" target="_blank" rel="noopener">${escapeHTML(link.label)}</a>` : ''}</p></li>`;
-  }).join('');
-  const pics = picsHTML({ images: p.images, manifest: peopleData.pictures }, picturesOf(p));
-  const roles = (Array.isArray(p.role) ? p.role : p.role ? [p.role] : []).map((r) => `<span class="chip role">${escapeHTML(r)}</span>`).join(' ');
-  card.innerHTML = `<p class="pname"><b>${escapeHTML(p.name)}</b> ${escapeHTML(lifeDates(p))} ${roles}</p>` +
-    (p.bio ? `<p class="bio">${escapeHTML(p.bio)}</p>` : '') +
-    (voyages ? `<ul class="pvoyages">${voyages}</ul>` : '') +
-    (pics ? `<div class="pics" role="group" aria-label="Pictures, on the table or off it">${pics}</div>` : '');
-}
 // A subject's pictures as thumbnails, each a button that takes it off the table or puts it back (`shown` those on it)
 const picsHTML = (s, shown, only = null) => s.images.map((im, i) => { const m = s.manifest[im.file];
   return m && (!only || only.includes(i)) ? `<button type="button" class="pic" data-pic="${i}" aria-pressed="${shown.includes(i)}" title="${escapeHTML(pictureNote(im) ?? pictureCredit(im))}: on the table, or off it"><img src="packs/overlays/${escapeHTML(m.src)}" alt="" loading="lazy"></button>` : ''; }).join('');
-// a click in either timeline's people
+// a click in the People drawer's rows
 function peopleClick(e) {
   if (voyageControl(e)) return; // an eye or a play in the chosen person's tile
+  const head = e.target.closest('#peopleList .head');
+  if (head) { const k = head.dataset.head; if (!openHeads.delete(k)) { openHeads.clear(); openHeads.add(k); } showHeads(); return; } // one era open at a time
+  const name = e.target.closest('[data-voyage]');
+  if (name) { chooseVoyage(name.dataset.voyage, false); return; } // a voyage's name in the tile, as in the Voyages drawer, but where the map stands
   const pic = e.target.closest('[data-pic]'), chosen = personOf(style.person);
   if (pic && chosen) { setOnTable(Number(pic.dataset.pic), !picturesOf(chosen).includes(Number(pic.dataset.pic))); return; }
   const b = e.target.closest('[data-person]');
   if (!b) return;
-  const away = style.pictures?.length === 0; // every picture put away: the person is still chosen, and one click deals them back
+  const away = chosen && picturesOf(chosen).length < chosen.images.length; // a picture off the table: the person is still chosen, and one click deals them all back
   const id = b.dataset.person === style.person && !away ? null : b.dataset.person;
   clearTable(); // whatever lies on the table put away first, and a second click lets the person go
   choosePerson(id);
 }
-function choosePerson(id) {
+function choosePerson(id, aim = null) {
   if (id) { style = { ...style, person: id }; dealing = `person:${id}`; } // their cards dealt as the map arrives
+  const key = dealing;
+  startVoyagePulse(id ? (personOf(id)?.voyages ?? []).filter((v) => !isShown(v)) : [], () => dealing !== key); // their travels pulse as the cards are dealt, then fade
   showPeople(); showSightCard(); writeHash(); render();
-  if (id) flyToSubject();
+  if (id) flyToSubject(aim);
 }
-for (const l of [$('peopleList'), $('peopleStrip')]) l.addEventListener('click', peopleClick);
+$('peoplePanel').addEventListener('click', peopleClick); // the list, the pin and the tile under it
 // A picture onto the table (on top of the pile, as the last one touched) or off it, put away face up; choosing the
 // person again deals every picture back
 function setOnTable(i, on) {
@@ -2385,20 +2498,24 @@ function setOnTable(i, on) {
   if (!s) return;
   const shown = picturesOf(s).filter((k) => k !== i);
   style = { ...style, pictures: on ? [...shown, i].sort((a, b) => a - b) : shown };
-  if (on) raise(i); else { flips.delete(i); links.delete(i); raised = raised.filter((k) => k !== i); if (focusedPic === i) focusedPic = null; if (looking === i) looking = null; }
+  if (on) raise(i); else { flips.delete(i); links.delete(i); raised = raised.filter((k) => k !== i); if (focusedPic === i) focusedPic = null; if (looking === i) { looking = null; lookZoom = NO_ZOOM; cardPointers.clear(); } if (homing?.i === i) homing = null; }
   showPeople(); showSightCard(); writeHash();
   for (const b of tileEl.querySelectorAll('[data-pic]')) b.setAttribute('aria-pressed', String(picturesOf(s).includes(Number(b.dataset.pic)))); // the open tile's thumbnails
   repaint('a picture put away');
   preparePictures().then((fresh) => { if (fresh) repaint('a picture dealt'); }, () => {});
 }
-// The skull in the right margin, always there, a memento mori under it, is the one clear for the whole map
+// The skull in the right margin, always there, its memento mori in its hover text, is the one clear for the whole map
 // (docs/spec/design.md, "The skull is the one clear"): a click (or Enter, or Space) clears the table (clearTable), lifts
 // every chart's sheet back to its own place and takes every voyage off, and moves the line on to the next (MEMENTO, the
-// first at random). It leaves the settings (the rose, the projection, every style) and the view (place, zoom, bearing)
+// first, always). It leaves the settings (the rose, the projection, every style) and the view (place, zoom, bearing)
 // as they are: a lifted sheet does not turn the world back to north here, as lifting one by its eye does.
-let memento = Math.floor(Math.random() * MEMENTO.length);
-const showMemento = () => { $('mementoText').textContent = MEMENTO[memento]; $('sweep').title = `Clear the map: ${MEMENTO_EN[memento]}`; };
+let memento = 0;
+// the phrase is not shown beside the skull: it is the skull's hover text, the Latin over its English (design.md, "The skull's hover text")
+const showMemento = () => { const t = `Clear the Map: ${MEMENTO[memento]}\n${MEMENTO_EN[memento]}`; $('sweep').title = t; $('sweep').setAttribute('aria-label', t); };
 showMemento();
+// the English of the phrase read large, in the small info text at the foot
+const sayEnglish = (i) => { $('mementoEnglish').textContent = MEMENTO_EN[i]; };
+sayEnglish(memento);
 // In stages, each drawn before the next, so the clear's effect can tell what went: the cards, then the lines (a
 // person's back in their own inks), then the sheets; `snap(stage)` is called after each stage that changed the map
 async function clearMap(snap = () => {}) {
@@ -2414,17 +2531,40 @@ async function clearMap(snap = () => {}) {
 $('sweep').addEventListener('click', () => {
   const cards = cardsOnTable(), before = vanishFrom(), shots = { before };
   const done = clearMap((stage) => { if (before) shots[stage] = ctx.getImageData(0, 0, W, H); });
-  skullRise(); wordsRise(MEMENTO[memento]);
+  skullRise(); wordsRise(MEMENTO[memento]); sayEnglish(memento);
   memento = mementoNext(memento); showMemento();
   if (before) Promise.race([done, new Promise((ok) => setTimeout(ok, 4000))]).then(() => vanish(shots, cards), () => vanish(shots, cards));
 });
 // The open drawer stops above the skull (--memento-h, index.html), whether the compass shows over it
 new ResizeObserver(() => document.documentElement.style.setProperty('--memento-h', `${$('memento').offsetHeight}px`)).observe($('memento'));
 
-// The clear's timing, chosen on #367: what goes (the lines and the charts' sheets) fades over 4 s; the skull is 0.4 s at
-// 8% ink and grows to ×2.5; the phrase is 6 s, in at once and straight into a slow fade, and its size changes from
-// 5% to 100% of that time, to ×1.05
-const CLEAR_TUNE = { goneMs: 4000, skullMs: 400, wordsMs: 6000, ink: 8, skullGrow: 250, wordsGrow: 105, growFrom: 5, growTo: 100 };
+// The clear's timing, the user's picks on #404: what goes (the lines and the charts' sheets) fades over 1.2 s; the skull
+// is 0.5 s at 15% ink and grows to ×3; the phrase is 8 s, in at once and straight into a slow fade, and its size
+// changes from 5% to 100% of that time, to ×1.2
+const CLEAR_TUNE = { goneMs: 1200, skullMs: 500, wordsMs: 8000, ink: 15, skullGrow: 300, wordsGrow: 120, growFrom: 5, growTo: 100,
+  // a card's exit (Pulverum, and each card in the skull's clear): its time and the gap between cards; how far along the
+  // deal-off path it travels; when in its exit the dust begins; how much the crumbling runs from the trailing edge
+  // (0 scattered); a grain's size and drift, CSS px; the share of grains seen as dust; a grain's life, of the exit's time
+  cardMs: 450, cardGap: 110, travel: 75, dustFrom: 25, sweep: 100, grain: 4, drift: 25, dustKept: 100, dustLife: 200 };
+// A hidden tuning panel (#clearTune, top left) changes these, kept per browser. It shows only with `clear-tune` in the
+// query (`?clear-tune#...`), which the page's own hash rewrites leave alone; without it the defaults above hold and
+// any kept tuning is ignored. Never under a browser test, where it would sit over the page.
+if (new URLSearchParams(location.search).has('clear-tune') && !navigator.webdriver) {
+  const merged = { ...CLEAR_TUNE }, TUNE_KEY = 'portolani.clearTune.10';
+  try { Object.assign(CLEAR_TUNE, JSON.parse(localStorage.getItem(TUNE_KEY) ?? '{}')); } catch { /* none kept */ }
+  $('clearTune').hidden = false;
+  const keep = () => { try { localStorage.setItem(TUNE_KEY, JSON.stringify(CLEAR_TUNE)); } catch { /* not kept */ } };
+  const shows = [];
+  for (const [id, key, unit] of [['tuneSkull', 'skullMs', 's'], ['tuneInk', 'ink', '%'], ['tuneSkullGrow', 'skullGrow', 'x'], ['tuneGone', 'goneMs', 's'], ['tuneWords', 'wordsMs', 's'], ['tuneWordsGrow', 'wordsGrow', 'x'], ['tuneGrowFrom', 'growFrom', '%'], ['tuneGrowTo', 'growTo', '%'],
+    ['tuneCard', 'cardMs', 's'], ['tuneCardGap', 'cardGap', 's'], ['tuneTravel', 'travel', '%'], ['tuneDustFrom', 'dustFrom', '%'], ['tuneSweep', 'sweep', '%'],
+    ['tuneGrain', 'grain', 'px'], ['tuneDrift', 'drift', 'px'], ['tuneDustKept', 'dustKept', '%'], ['tuneDustLife', 'dustLife', '%']]) {
+    const input = $(id), out = input.nextElementSibling;
+    const show = () => { input.value = CLEAR_TUNE[key]; out.value = unit === 's' ? `${(CLEAR_TUNE[key] / 1000).toFixed(2)} s` : unit === 'x' ? `×${(CLEAR_TUNE[key] / 100).toFixed(2)}` : `${CLEAR_TUNE[key]}${unit === 'px' ? ' px' : '%'}`; };
+    show(); shows.push(show);
+    input.addEventListener('input', () => { CLEAR_TUNE[key] = Number(input.value); show(); keep(); });
+  }
+  $('tuneReset').addEventListener('click', () => { Object.assign(CLEAR_TUNE, merged); shows.forEach((f) => f()); keep(); });
+}
 const stillMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // the map's box on the window, cut to the window
 function mapBox() {
@@ -2443,7 +2583,8 @@ function skullRise() {
   el.animate([{ opacity: 0, transform: `scale(${1 - g * 0.2})` }, { opacity: ink, transform: 'scale(1)', offset: 0.3 }, { opacity: ink * 0.7, transform: `scale(${1 + g * 0.3})`, offset: 0.6 }, { opacity: 0, transform: `scale(${1 + g})` }],
     { duration: CLEAR_TUNE.skullMs, easing: 'cubic-bezier(.3,0,.6,1)' }).finished.then(() => { el.hidden = true; }, () => {});
 }
-// The phrase, on one line at the foot of the map, as large as fits it, grows and fades: slower than the skull, to be read
+// The phrase, on one line at the foot of the map, as large as fits it, grows and fades: slower than the skull, to be read.
+// Its foot stands above the skull and the compass (#memento), so neither covers any of it as it grows; it grows upward.
 function wordsRise(text) {
   const el = $('mementoBig');
   const { left, top, wide, tall } = mapBox();
@@ -2453,7 +2594,8 @@ function wordsRise(text) {
   el.style.fontSize = `${size}px`;
   const fit = (wide * 0.86) / el.scrollWidth;
   if (fit < 1) { size *= fit; el.style.fontSize = `${size}px`; }
-  Object.assign(el.style, { left: `${left + (wide - el.offsetWidth) / 2}px`, top: `${top + tall - el.offsetHeight - Math.max(56, tall * 0.12)}px` });
+  const foot = Math.min(top + tall - Math.max(56, tall * 0.12), $('memento').getBoundingClientRect().top - 8);
+  Object.assign(el.style, { left: `${left + (wide - el.offsetWidth) / 2}px`, top: `${Math.max(top, foot - el.offsetHeight)}px` });
   // In, then straight into the fade, all one smooth curve: the fade eases in, so there is no
   // corner at the top. The size is its own animation: it holds at 1 until `growFrom` percent of the phrase's
   // time, then eases to its end size by `growTo` percent of it.
@@ -2468,21 +2610,26 @@ function wordsRise(text) {
 // drawn again, whatever changed is kept from it and leaves by the chosen effect over the same time, whatever it was
 function vanishFrom() {
   if (stillMotion()) return null;
+  const o = vanishCanvas().getContext('2d');
+  o.drawImage(canvas, 0, 0);
+  return o.getImageData(0, 0, W, H);
+}
+// the clear's own canvas over the map, empty, shown, and whatever it was playing stopped
+function vanishCanvas() {
   const el = $('vanish'), { r } = mapBox();
   el.width = W; el.height = H;
   Object.assign(el.style, { left: `${r.left}px`, top: `${r.top}px`, width: `${r.width}px`, height: `${r.height}px` });
-  const o = el.getContext('2d');
-  o.clearRect(0, 0, W, H); o.drawImage(canvas, 0, 0);
+  el.getContext('2d').clearRect(0, 0, W, H);
   el.hidden = false;
   cancelAnimationFrame(vanishFrame);
-  return o.getImageData(0, 0, W, H);
+  return el;
 }
 let vanishFrame = 0;
 // The cards on the table as they lie, bottom of the pile first, for their exit
 function cardsOnTable() {
   if (stillMotion() || !onTable) return [];
   const proj = viewProjection(view);
-  return shownPictures().map((pic) => ({ img: pic.o.img, k: pic.k ?? 0, b: pictureBox(pic, proj) })).filter((c) => c.b);
+  return shownPictures().map((pic) => ({ i: pic.i, b: pictureBox(pic, proj) })).filter((c) => c.b).map((c) => ({ ...c, dust: cardDust(c.b) }));
 }
 // What changed between two shots of the map, kept from the first, and the box round it; null when nothing did
 function goneBetween(before, after) {
@@ -2500,23 +2647,72 @@ function goneBetween(before, after) {
   src.getContext('2d').putImageData(gone, 0, 0);
   return { src, gone, box: { x0, x1, y0, y1 } };
 }
-// Each card leaves as it was dealt, mirrored and at the deal's own pace (DEAL_MS, DEAL_GAP): off to the top left,
-// shrinking and turning, one after another; `ms` since the exit began
-const cardsLeft = (cards) => (cards.length ? DEAL_MS + (cards.length - 1) * DEAL_GAP : 0);
+// Each card leaves as it was dealt, mirrored: off to the top left, shrinking and turning, one after another, and
+// turns to fine dust as it goes, to nothing (docs/spec/design.md, "The skull's clear is shown"); Pulverum takes one
+// card the same way. The dust is the card as it is drawn, cut into grains that crumble from its trailing edge and
+// drift off. Its timings are CLEAR_TUNE's card keys.
+const cardTotal = () => CLEAR_TUNE.cardMs * (1 + CLEAR_TUNE.dustLife / 100);
+const cardsLeft = (cards) => (cards.length ? cardTotal() + (cards.length - 1) * CLEAR_TUNE.cardGap : 0);
 // a thing at box `b` dealt off to the top left, `e` 0 where it lies to 1 gone: x, y, scale and its turn
 const dealtOff = (b, e) => [b.x + (-b.w * 0.25 - b.x) * e, b.y * (1 - e), 1 - 0.65 * e, -e * 0.6];
+// a card at box `b` as the map draws it now, copied off the canvas and cut into grains, each with the moment it crumbles
+function cardDust(b) {
+  const w = Math.ceil(b.w + 2 * MOUNT), h = Math.ceil(b.h + 2 * MOUNT), body = Object.assign(document.createElement('canvas'), { width: w, height: h });
+  const s = body.getContext('2d', { willReadFrequently: true });
+  s.translate(w / 2, h / 2); s.rotate(-b.a); s.translate(-b.x, -b.y); s.drawImage(canvas, 0, 0); s.setTransform(1, 0, 0, 1, 0, 0);
+  const px = s.getImageData(0, 0, w, h).data, g = Math.max(1, Math.round(cssPx(CLEAR_TUNE.grain))), sweep = CLEAR_TUNE.sweep / 100;
+  const drift = cssPx(CLEAR_TUNE.drift), kept = CLEAR_TUNE.dustKept / 100, grains = [];
+  for (let y = 0; y < h; y += g) for (let x = 0; x < w; x += g) {
+    const p = (Math.min(h - 1, y + (g >> 1)) * w + Math.min(w - 1, x + (g >> 1))) * 4;
+    const th = Math.min(0.999, Math.max(0, sweep * (1 - x / w) + (1 - sweep) * Math.random() + (Math.random() - 0.5) * 0.12 * sweep));
+    const show = px[p + 3] > 0 && Math.random() < kept, ang = -Math.PI / 2 + (Math.random() - 0.3) * 1.6, d = drift * (0.3 + 0.7 * Math.random());
+    grains.push({ x, y, th, show, fill: show ? `rgb(${px[p]},${px[p + 1]},${px[p + 2]})` : '', dx: Math.cos(ang) * d, dy: Math.sin(ang) * d, gone: false, ox: 0, oy: 0 });
+  }
+  grains.sort((a, c) => a.th - c.th);
+  return { body, s, g, w, h, grains, next: 0 };
+}
 function drawCardsLeaving(o, cards, ms) {
-  const m = 5;
-  cards.forEach(({ img, b }, k) => {
-    const u = Math.max(0, Math.min(1, (ms - k * DEAL_GAP) / DEAL_MS)), e = u ** 3; // ease in, the deal's ease out mirrored
-    if (u >= 1) return;
-    const [x, y, s, turn] = dealtOff(b, e);
-    o.save(); o.translate(x, y); o.rotate(b.a + turn); o.scale(s, s);
-    o.save(); o.shadowColor = 'rgba(59,42,26,0.35)'; o.shadowBlur = 8; o.shadowOffsetY = 2; o.fillStyle = style.parchment; o.fillRect(-b.w / 2 - m, -b.h / 2 - m, b.w + 2 * m, b.h + 2 * m); o.restore();
-    o.drawImage(img, -b.w / 2, -b.h / 2, b.w, b.h);
-    o.strokeStyle = style.ink; o.globalAlpha = 0.7; o.lineWidth = 1; o.strokeRect(-b.w / 2 - m, -b.h / 2 - m, b.w + 2 * m, b.h + 2 * m);
-    o.restore();
+  const { cardMs, cardGap, travel, dustFrom, dustLife } = CLEAR_TUNE, from = dustFrom / 100, life = (dustLife / 100) * cardMs;
+  cards.forEach(({ b, dust }, k) => {
+    const t = ms - k * cardGap, u = Math.max(0, Math.min(1, t / cardMs));
+    if (t < 0 || t > cardTotal()) return;
+    const at = (v) => { const [x, y, s, turn] = dealtOff(b, (v ** 2) * (travel / 100)), a = b.a + turn; return { x, y, s, c: Math.cos(a) * s, n: Math.sin(a) * s, a }; };
+    const T = at(u), d = (u - from) / Math.max(0.001, 1 - from);
+    for (; dust.next < dust.grains.length && dust.grains[dust.next].th <= d; dust.next++) { // crumbled this frame: off the body, into the air
+      const gr = dust.grains[dust.next], lx = gr.x + dust.g / 2 - dust.w / 2, ly = gr.y + dust.g / 2 - dust.h / 2;
+      dust.s.clearRect(gr.x, gr.y, dust.g, dust.g);
+      gr.gone = t; gr.ox = T.x + T.c * lx - T.n * ly; gr.oy = T.y + T.n * lx + T.c * ly;
+    }
+    if (dust.next < dust.grains.length) {
+      o.save(); o.translate(T.x, T.y); o.rotate(T.a); o.scale(T.s, T.s);
+      o.shadowColor = 'rgba(59,42,26,0.35)'; o.shadowBlur = 8; o.shadowOffsetY = 2;
+      o.drawImage(dust.body, -dust.w / 2, -dust.h / 2); o.restore();
+    }
+    const size = dust.g * T.s;
+    for (let j = 0; j < dust.next; j++) {
+      const gr = dust.grains[j];
+      if (!gr.show) continue;
+      const age = (t - gr.gone) / life;
+      if (age >= 1) continue;
+      const e = 1 - (1 - age) ** 2;
+      o.globalAlpha = (1 - age) ** 1.5; o.fillStyle = gr.fill;
+      o.fillRect(gr.ox + gr.dx * e, gr.oy + gr.dy * e, size, size);
+    }
+    o.globalAlpha = 1;
   });
+}
+// Pulverum: one card off the table, as the skull's clear takes a card
+function pulverum(i) {
+  const cards = cardsOnTable().filter((c) => c.i === i);
+  setOnTable(i, false);
+  if (!cards.length) return;
+  const el = vanishCanvas(), o = el.getContext('2d'), t0 = performance.now();
+  const tick = (now) => {
+    const ms = now - t0;
+    o.clearRect(0, 0, W, H); drawCardsLeaving(o, cards, ms);
+    if (ms < cardsLeft(cards)) vanishFrame = requestAnimationFrame(tick); else el.hidden = true;
+  };
+  vanishFrame = requestAnimationFrame(tick);
 }
 // What goes, over one time: the sheets by the chosen effect, the lines fading over them, the cards leaving over both
 function vanish(shots, cards) {
@@ -2560,7 +2756,8 @@ function frameOfSubject(s) {
     if (s.kind === 'sight') frames.set(s.key, sightFrame(sightTiles().filter(({ tile }) => tile.sight === s.id).map(({ lon, lat }) => [lon, lat])));
     else {
       const p = s.person, vs = p.voyages.map((id) => peopleData.voyages[id]);
-      const pts = [p.born && [p.born.lon, p.born.lat], deathOf(p) && [deathOf(p).lon, deathOf(p).lat], ...vs.flatMap((v) => (v?.legs ?? []).flatMap((l) => l.points))].filter(Boolean);
+      const pts = [p.born && [p.born.lon, p.born.lat], deathOf(p) && [deathOf(p).lon, deathOf(p).lat], ...vs.flatMap((v) => (v?.legs ?? []).flatMap((l) => l.points)),
+        ...vs.flatMap((v) => (v?.events ?? []).filter((e) => e.kind === 'waypoint').map((e) => [e.lon, e.lat]))].filter(Boolean);
       frames.set(s.key, frameOf(pts.map(([lon, lat]) => [((((lon + 180) % 360) + 360) % 360) - 180, lat])));
     }
   }
@@ -2571,7 +2768,11 @@ const pictureSize = (s, i) => { const m = s.manifest[s.images[i]?.file]; return 
 const picturesOf = (s) => style.pictures ?? (s.kind === 'sight' ? siteSet(s, style.site) : null) ?? s.images.map((_, i) => i);
 // Where a subject's shown pictures lie by default: a person's under their frame, sized from it (picturePlaces); a
 // sight's along the foot of the view they were dealt in (sightPlaces)
-const placesOf = (s, f, sizes) => (s.kind === 'sight' ? sightPlaces(s, f, sizes) : picturePlaces(f, sizes, ...pictureLay()));
+// On a phone, upright or turned, a person's are dealt as a sight's are, in the part of the window clear of the drawer and
+// the buttons (dealRect), under the frame: a frame laid in lon/lat is often far wider than an upright window
+const placesOf = (s, f, sizes) => (s.kind === 'sight' ? sightPlaces(s, f, sizes)
+  : handheld() || dealRects.has(s.key) ? screenPlaces(s, middleOf(f), sizes) : picturePlaces(f, sizes, ...pictureLay()));
+const middleOf = (f) => [(f.lonMin + f.lonMax) / 2, latOfMerc((mercOf(Math.max(-80, f.latMin)) + mercOf(Math.min(80, f.latMax))) / 2)];
 // Each picture lies a little askew, as if dealt onto a chart table: degrees by its place in the record, and a nudge
 // off the row's line as a share of its height
 const ASKEW = [-4, 3, -2, 5, -3, 2], NUDGE = [0.06, -0.05, 0.08, -0.03, 0.04, -0.07];
@@ -2588,7 +2789,7 @@ const raise = (i) => { const was = raised.at(-1); raised = [...raised.filter((k)
 // piece (overlays.mjs) and `sheet` where it lies: where it was dragged, else its own place under the person's frame
 // (placesOf)
 function shownPictures() {
-  if (pileFor !== subjectKey()) { pileFor = subjectKey(); raised = []; looking = null; flips.clear(); links.clear(); } // another subject, by any road
+  if (pileFor !== subjectKey()) { pileFor = subjectKey(); raised = []; looking = null; homing = null; flips.clear(); links.clear(); } // another subject, by any road
   if (dealing && dealing === subjectKey()) return []; // not dealt until the map is there
   const s = subject(), f = s && frames.get(s.key);
   if (!f) { looking = null; return []; }
@@ -2619,42 +2820,182 @@ async function preparePictures() {
   return fresh && key === subjectKey();
 }
 // The map flies to frame a person and their pictures, wherever they are
-async function flyToSubject() {
+// `aim`, a person's preset view (people.json `view`, Random person): flown to as it is, its zoom kept, rather than the frame.
+async function flyToSubject(aim = null) {
   const key = subjectKey(), s = await loadSubject().catch(() => null), f = s && frameOfSubject(s);
   if (key !== subjectKey()) return;
-  if (!f) { dealNow(key); return; }
+  if (!f && !aim) { dealNow(key); return; }
   const shown = picturesOf(s).filter((i) => pictureSize(s, i)), sizes = shown.map((i) => pictureSize(s, i));
-  goTo(viewContaining(withPictures(f, placesOf(s, f, sizes), sizes), { w: W, h: H }), key); // their cards dealt as it arrives
+  dealViews.delete(s.key); dealRects.delete(s.key);
+  if (!handheld()) { goTo(aim ?? viewContaining(withPictures(f, placesOf(s, f, sizes), sizes), { w: W, h: H }), key); return; } // their cards dealt as it arrives
+  // a phone: the frame fitted above the cards, in the clear part of the window, and the cards dealt under it there
+  const rect = dealRect(), top = sightDeal(sizes, rect, [(rect.x0 + rect.x1) / 2, rect.y0], sightLay()).top ?? rect.y1, above = { ...rect, y1: Math.max(rect.y0 + 40, top - cssPx(8)) };
+  const v = aim ?? viewContaining(f, { w: above.x1 - above.x0, h: above.y1 - above.y0 });
+  const to = clampView(panView({ ...v, projection: view.projection, bearing: view.bearing }, (above.x0 + above.x1 - W) / 2, (above.y0 + above.y1 - H) / 2));
+  dealViews.set(s.key, to); dealRects.set(s.key, rect);
+  goTo(to, key);
 }
-// A picture on the canvas: its centre, its turn in radians and its size in canvas px, before any deal or flip. The one
-// looked at lies upright in the middle of the part of the canvas in the window, as large as LOOK_FILL of that allows
-// and never larger than its own pixels shown one to a CSS px.
-const LOOK_FILL = 0.85;
+// A picture on the canvas: its centre, its turn in radians and its size in canvas px, before any deal or flip. On the
+// table it lies where it was dealt or last dragged (tableBox); looked at, it stands upright in the middle of the window
+// (lookBox), and it flies between the two in LOOK_MS, the map dimming behind it by LOOK_DIM
+// (docs/spec/design.md, "A card on the table: a click looks, three buttons, Pulverum").
+const LOOK_W = 0.75, LOOK_H = 0.85, LOOK_FLOOR = 400, LOOK_MS = 320, LOOK_DIM = 0.45, MOUNT = 5; // MOUNT: the parchment margin round a picture, canvas px
 // The part of the canvas the window shows, in canvas px: a phone crops the canvas to the window.
 function windowRect() {
   const r = canvas.getBoundingClientRect(), kx = W / r.width, ky = H / r.height;
   return { x0: Math.max(0, -r.left) * kx, x1: (Math.min(innerWidth, r.right) - r.left) * kx, y0: Math.max(0, -r.top) * ky, y1: (Math.min(innerHeight, r.bottom) - r.top) * ky };
 }
+// The part of the window cards are dealt in, in canvas px. On a phone, upright or turned, the window less the row of
+// instruments, the drawer open (a bottom sheet upright, docked at the left turned) and the compass and the skull, so
+// every card is dealt in sight and none under a drawer or a button; on a wide screen the window.
+function dealRect() {
+  const r = windowRect();
+  if (!handheld()) return r;
+  const c = canvas.getBoundingClientRect(), kx = W / c.width, ky = H / c.height, gap = 8, toX = (x) => (x - c.left) * kx, toY = (y) => (y - c.top) * ky;
+  let { x0, x1, y0, y1 } = r;
+  const row = document.querySelector('#where .row')?.getBoundingClientRect();
+  if (row) y0 = Math.max(y0, toY(row.bottom + gap));
+  const d = openDrawer()?.getBoundingClientRect?.();
+  if (d && d.width >= innerWidth * 0.9) y1 = Math.min(y1, toY(d.top - gap));
+  else if (d && d.left < innerWidth / 2) x0 = Math.max(x0, toX(d.right + gap));
+  else if (d) x1 = Math.min(x1, toX(d.left - gap));
+  const m = $('memento').getBoundingClientRect(), cutY = toY(m.top - gap), cutX = toX(m.left - gap); // the compass and the skull: off the foot of a tall part, the side of a wide one
+  if (cutY > y0 && cutY < y1 && cutX > x0 && cutX < x1) { if (y1 - y0 > x1 - x0) y1 = cutY; else x1 = cutX; }
+  return x1 - x0 > 40 && y1 - y0 > 40 ? { x0, x1, y0, y1 } : r;
+}
 let looking = null; // the picture looked at, by its index
-function pictureBox(pic, proj) {
-  if (pic.i === looking) {
-    const { x0, x1, y0, y1 } = windowRect();
-    const k = Math.min(((x1 - x0) * LOOK_FILL) / pic.o.width, ((y1 - y0) * LOOK_FILL) / pic.o.height, cssPx(1));
-    return { x: (x0 + x1) / 2, y: (y0 + y1) / 2, a: 0, w: pic.o.width * k, h: pic.o.height * k };
-  }
+let lookFrom = 0; // when it set off from the table
+let homing = null; // { i, start }: the picture put away, flying back to its place on the table
+const NO_ZOOM = { z: 1, x: 0, y: 0 };
+let lookZoom = NO_ZOOM; // the picture looked at zoomed (z, over its look size) and panned (x, y, canvas px off its middle)
+function tableBox(pic, proj) {
   const c = sheetCorners(pic.o, proj, pic.sheet);
   if (!c) return null;
   return { x: (c[0][0] + c[2][0]) / 2, y: (c[0][1] + c[2][1]) / 2, a: (ASKEW[pic.i % 6] * Math.PI) / 180, w: c[1][0] - c[0][0], h: c[3][1] - c[0][1] };
 }
-// The round buttons on a picture's lower edge, in its own frame, from its right corner leftward: on the table Look and
-// its Commons link; looked at face up, Put away, Turn over and the link; looked at face down, Turn over (the back
-// carries its own link and Put away). Each glyph is one constant.
-const FOOT_R = 13; // CSS px, a button's radius
-const LOOK_GLYPH = '👁\uFE0E', FLIP_GLYPH = '⟳', AWAY_GLYPH = '✘'; // put away: an X for buried treasure (☠ the alternative)
+// On a phone, upright or turned, the card is the picture fitted whole between the row of instruments and the skull,
+// its buttons kept off it (feetOf); the map undimmed round it (the corner cards step aside while it is looked at). On a
+// wide screen it fits LOOK_W of the window's width and LOOK_H of its height, whichever binds, with room at its right for
+// the buttons and their names; a picture whose long side is under LOOK_FLOOR px grows to no more than twice its pixels.
+const FOOT_ROOM = () => MOUNT + cssPx(FOOT_R) * 2.7 + cssPx(110); // the buttons and their names right of a wide screen's card, canvas px
+function lookBox(pic) {
+  const { x0, x1, y0, y1 } = windowRect(), x = (x0 + x1) / 2, y = (y0 + y1) / 2;
+  if (handheld()) { // in the part of the window clear of the instruments, an open drawer, the compass and the skull
+    const c = dealRect(), m = MOUNT + cssPx(4), k = Math.min((c.x1 - c.x0 - 2 * m) / pic.o.width, (c.y1 - c.y0 - 2 * m) / pic.o.height), h = pic.o.height * k;
+    const feet = cssPx(FOOT_R) * 7 + m + cssPx(4); // the buttons' column above the compass: the card rises clear of it where there is room
+    return { x: (c.x0 + c.x1) / 2, y: Math.max(c.y0 + m + h / 2, Math.min((c.y0 + c.y1) / 2, c.y1 - feet - h / 2)), a: 0, w: pic.o.width * k, h };
+  }
+  const wide = Math.min(LOOK_W * (x1 - x0), x1 - x0 - 2 * FOOT_ROOM()), cap = Math.max(pic.o.width, pic.o.height) >= LOOK_FLOOR ? Infinity : 2 * cssPx(1);
+  const k = Math.min(wide / pic.o.width, (LOOK_H * (y1 - y0)) / pic.o.height, cap);
+  return { x, y, a: 0, w: pic.o.width * k, h: pic.o.height * k };
+}
+// how far a picture is off the table, 0 lying there to 1 looked at
+const lookT = (i, now = performance.now()) => {
+  const go = (t0) => (stillMotion() ? 1 : ease(Math.min(1, (now - t0) / LOOK_MS)));
+  return i === looking ? go(lookFrom) : homing?.i === i ? 1 - go(homing.start) : 0;
+};
+// The card looked at zooms and pans with the map, as one (lookZoom: its size over its look size, and how far its middle
+// has moved)
+function lookedBox(pic) {
+  const b = lookBox(pic);
+  const { z, x, y } = pic.i === looking ? lookZoom : pic.i === homing?.i ? homing.zoom ?? NO_ZOOM : NO_ZOOM; // put away, it flies home from where it stood
+  return { ...b, x: b.x + x, y: b.y + y, w: b.w * z, h: b.h * z };
+}
+function pictureBox(pic, proj) {
+  const t = lookT(pic.i), on = tableBox(pic, proj);
+  if (t <= 0) return on;
+  const at = lookedBox(pic);
+  if (t >= 1 || !on) return at;
+  const mix = (a, b) => a + (b - a) * t;
+  return { x: mix(on.x, at.x), y: mix(on.y, at.y), a: mix(on.a, 0), w: mix(on.w, at.w), h: mix(on.h, at.h) };
+}
+// where the picture is drawn inside its card `b`, in the card's own frame: fitted whole, always filling its frame
+function imageRect(pic, b) {
+  const k = Math.min(b.w / pic.o.width, b.h / pic.o.height), w = pic.o.width * k, h = pic.o.height * k;
+  return { x: -w / 2, y: -h / 2, w, h };
+}
+// The card looked at and the map zoom and pan together, face up or down, as a card lying on the chart would: the whole
+// card grows, frame and all, never the picture inside its frame, up to its picture's full resolution (one of its pixels
+// to a CSS px; on a wide screen at least twice its look size) and never below its look size.
+const lookedPicture = () => (looking == null ? null : shownPictures().find((pic) => pic.i === looking) ?? null);
+const fullZoom = (pic, b) => Math.max(handheld() ? 1 : 2, cssPx(1) / Math.min(b.w / pic.o.width, b.h / pic.o.height));
+function zoomLook(f, x, y) {
+  const pic = lookedPicture();
+  if (!pic) return;
+  const b = lookBox(pic), z0 = lookZoom.z, z = Math.min(fullZoom(pic, b), Math.max(1, z0 * f));
+  // the map by the same factor about the same point, and the card with it as the map allows
+  const next = zoomView(view, z / z0, x, y), k = 2 ** (next.zoom - view.zoom), cx = b.x + lookZoom.x, cy = b.y + lookZoom.y;
+  lookZoom = { z: z0 * k, x: x + (cx - x) * k - b.x, y: y + (cy - y) * k - b.y };
+  moved(next); stopped(300);
+  repaint('a picture zoomed');
+}
+function panLook(dx, dy) {
+  if (!lookedPicture()) return;
+  lookZoom = { ...lookZoom, x: lookZoom.x + dx, y: lookZoom.y + dy }; moved(panView(view, dx, dy)); stopped(300); repaint('a picture panned');
+}
+// The pointers on the card looked at: one drags it and the map, two pinch both, a click or tap that moves nothing turns
+// it over. A press on the map round it puts it away, and only that; a press on one of its buttons acts on the release.
+const cardPointers = new Map(); // pointerId -> [x, y] canvas px
+const DOUBLE_MS = 320;
+let cardTap = null; // a lone press on it until it moves
+function lookDown(e) {
+  if (performance.now() - lookFrom < DOUBLE_MS) return; // a double click on a dealt card is one look: its second press does nothing
+  const p = toCanvas(e.clientX, e.clientY), hit = pictureHit(p);
+  if (cardPointers.size || holding) { if (hit?.kind === 'held' && !holding) { canvas.setPointerCapture(e.pointerId); cardPointers.set(e.pointerId, p); cardTap = null; } return; }
+  if (!hit) { endLook(); return; }
+  canvas.setPointerCapture(e.pointerId);
+  if (hit.kind !== 'held') { holdPicture(hit, p); return; }
+  cardPointers.set(e.pointerId, p);
+  cardTap = p;
+  canvas.style.cursor = 'grabbing';
+}
+function lookMove(e) {
+  const p = toCanvas(e.clientX, e.clientY);
+  if (cardTap && Math.hypot(p[0] - cardTap[0], p[1] - cardTap[1]) > cssPx(TAP_SLOP)) cardTap = null;
+  if (cardPointers.size === 2) {
+    const before = pinch(cardPointers);
+    cardPointers.set(e.pointerId, p);
+    const after = pinch(cardPointers);
+    panLook(after.x - before.x, after.y - before.y);
+    zoomLook(after.d / before.d, after.x, after.y);
+    return;
+  }
+  const [x, y] = cardPointers.get(e.pointerId);
+  cardPointers.set(e.pointerId, p);
+  panLook(p[0] - x, p[1] - y);
+}
+function lookUp(e) {
+  cardPointers.delete(e.pointerId);
+  if (cardPointers.size) return;
+  const at = cardTap;
+  cardTap = null;
+  canvas.style.cursor = 'grab';
+  if (at && e.type === 'pointerup' && looking != null) turnOver(looking);
+}
+// The round buttons of the picture looked at, in its own frame, top to bottom Read more, Turn over and Pulverum (a red
+// chi), the same on both faces and never on the card. On a wide screen they stand in a column just outside its right
+// edge, low, each button's name to its right, kept in the window. On a phone they stand in the right gutter above the
+// compass and the skull, where they fit clear of the card at its look size, else not at all. Each glyph is one constant.
+const FOOT_R = 15; // CSS px, a button's radius
+const FLIP_GLYPH = '⟳', DUST_GLYPH = 'Χ'; // Greek capital chi
+const FOOT_SAYS = { link: 'Read more', flip: 'Turn over', dust: 'Pulverum' }, LOOK_SAYS = 'Look';
+const LINK_SAYS = 'Its page on Wikimedia Commons';
 const SYMBOLS = "'IM Fell English', Georgia, 'Segoe UI Symbol', 'Apple Symbols', 'Noto Sans Symbols 2', 'Noto Sans Symbols', 'DejaVu Sans', serif";
+const FEET = ['link', 'flip', 'dust'];
 function feetOf(pic, b) {
-  const kinds = pic.i !== looking ? ['look', 'link'] : flips.get(pic.i)?.back ? ['flip'] : ['away', 'flip', 'link'], r = cssPx(FOOT_R);
-  return kinds.map((kind, n) => ({ kind, at: [b.w / 2 - r * 0.4 - n * r * 2.4, b.h / 2] }));
+  if (pic.i !== looking) return [];
+  const r = cssPx(FOOT_R), step = r * 2.5, win = windowRect();
+  let x, y; // the lowest button's middle, canvas px
+  if (handheld()) { // they stay put while the card zooms with the map
+    const c = canvas.getBoundingClientRect(), m = $('memento').getBoundingClientRect(), at = lookBox(pic), pad = MOUNT + cssPx(4);
+    x = (m.left + m.width / 2 - c.left) * (W / c.width); y = (m.top - c.top) * (H / c.height) - cssPx(8) - r;
+    const top = y - 2 * step - r, clear = x - r > at.x + at.w / 2 + pad || x + r < at.x - at.w / 2 - pad || top > at.y + at.h / 2 + pad || y + r < at.y - at.h / 2 - pad;
+    if (!clear || top < win.y0 || x + r > win.x1) return [];
+  } else {
+    x = Math.max(win.x0 + r, Math.min(win.x1 - FOOT_ROOM() + MOUNT + r * 1.4, b.x + b.w / 2 + MOUNT + r * 1.4));
+    y = Math.max(win.y0 + 2 * step + r, Math.min(win.y1 - r, b.y + b.h / 2 - r * 1.5));
+  }
+  return FEET.map((kind, n) => ({ kind, at: [x - b.x, y - b.y - (2 - n) * step] }));
 }
 // ⧉ (in no font of the page's stack, so drawn): two joined squares in the link's red, in an em box of `size` at x, y
 function linkGlyph(g, x, y, size) {
@@ -2663,76 +3004,88 @@ function linkGlyph(g, x, y, size) {
   g.strokeRect(x, y + size * 0.42, q, q); g.strokeRect(x + size * 0.3, y + size * 0.12, q, q);
   g.restore();
 }
-// The back of a picture, in its own frame: what it is, when, by whom, under what licence and its note, in type sized in
-// CSS px so it reads at any zoom (the largest of BACK_TYPE that fits the card, else the smallest, clipped above the
-// foot), then a glyph that opens its Commons page, and at its foot the labelled button that puts it away. Returns, in
-// the same frame, where a tap opens the page and where one puts it away.
+// Where Read more goes: the subject's own article, as the drawer's tile has it (a person's first source), never the
+// picture's page on Commons; a sight's article by its name
+const wiki = (name) => `https://en.wikipedia.org/wiki/${encodeURIComponent(String(name).replace(/ /g, '_'))}`;
+function readMoreOf(s = subject()) {
+  if (!s) return null;
+  return s.kind === 'person' ? voyageLink(s.person, peopleData?.sources)?.url ?? wiki(s.person.name) : wiki(s.id);
+}
+// The other links worth following from a picture's back, each [what it is called, where it goes]: its page on Commons,
+// then its licence's text where the licence asks for it (licenceText), then a person's other sources
+function backLinks(im, s = subject()) {
+  const more = readMoreOf(s), list = [[LINK_SAYS, pageOf(im)]];
+  if (licenceText(im)) list.push(licenceText(im));
+  for (const id of s?.kind === 'person' ? s.person.sources ?? [] : []) {
+    const src = peopleData?.sources?.[id];
+    if (src?.url && src.url !== more && !list.some(([, u]) => u === src.url)) list.push([src.title ?? src.url, src.url]);
+  }
+  return list.slice(0, 4);
+}
+// The back of a picture, in its own frame: what it is, when, by whom, under what licence and its note, then its other
+// links as plain text links, each named for where it goes, in type sized in CSS px so it reads at any zoom (the largest
+// of BACK_TYPE that fits the card, else the smallest, clipped above the foot). Returns, in the same frame, where each
+// link takes a tap: { links: [[x, y, w, h, url]] }.
 const BACK_TYPE = [20, 18, 16, 15, 14, 13, 12]; // CSS px; the People drawer's own card text is 13 px
-const LINK_GLYPH = '⧉', LINK_SAYS = 'Its page on Wikimedia Commons', AWAY_SAYS = 'Put away', LOOK_SAYS = 'Look', FLIP_SAYS = 'Turn over';
 const pageOf = (im) => subject()?.manifest[im.file]?.page ?? commonsPage(im.file);
-function drawBack(g, im, w, h) {
+function drawBack(g, im, extra, w, h) {
   const pad = Math.max(cssPx(8), w * 0.06), family = getComputedStyle(document.body).getPropertyValue('--serif') || 'serif';
+  const room = w - 2 * pad;
   let size = 0, lines = [];
   for (const css of BACK_TYPE) {
     size = cssPx(css); g.font = `italic ${size}px ${family}`; lines = [];
-    const wrap = (text) => {
+    const wrap = (text, url = null) => {
       let line = '';
       for (const word of String(text).split(/\s+/)) {
         const next = line ? `${line} ${word}` : word;
-        if (g.measureText(next).width > w - 2 * pad && line) { lines.push(line); line = word; } else line = next;
+        if (g.measureText(next).width > room && line) { lines.push([line, url]); line = word; } else line = next;
       }
-      if (line) lines.push(line);
+      if (line) lines.push([line, url]);
     };
     wrap(pictureCredit(im));
-    if (pictureNote(im)) { lines.push(''); wrap(pictureNote(im)); }
-    if (2 * pad + (lines.length + 1) * size * 1.3 + size * 1.8 <= h) break; // the words, the glyph's line and the foot fit
+    if (pictureNote(im)) { lines.push(['', null]); wrap(pictureNote(im)); }
+    if (extra.length) lines.push(['', null]);
+    for (const [label, url] of extra) wrap(label, url);
+    if (2 * pad + lines.length * size * 1.3 <= h) break; // the words fit
   }
-  const left = -w / 2 + pad, lead = size * 1.3, bh = size * 1.6, by = h / 2 - pad - bh;
-  g.save(); g.beginPath(); g.rect(-w / 2, -h / 2, w, by - size * 0.2 + h / 2); g.clip();
-  g.fillStyle = style.ink; g.textBaseline = 'top';
-  lines.forEach((l, n) => g.fillText(l, left, -h / 2 + pad + n * lead));
-  // the glyph after the last word where it fits on that line, else on the next
-  const last = lines.at(-1) ?? '', gap = g.measureText(' ').width * 1.6, gw = size * 0.85;
-  const inline = left + g.measureText(last).width + gap + gw <= w / 2 - pad;
-  let gx = inline ? left + g.measureText(last).width + gap : left, gy = -h / 2 + pad + (inline ? lines.length - 1 : lines.length) * lead;
-  const fits = gy + size <= by - size * 0.2;
-  if (fits) linkGlyph(g, gx, gy, size);
+  const left = -w / 2 + pad, lead = size * 1.3, foot = h / 2 - pad;
+  const links = [];
+  g.save(); g.beginPath(); g.rect(-w / 2, -h / 2, w, foot + h / 2); g.clip();
+  g.textBaseline = 'top';
+  lines.forEach(([l, url], n) => {
+    const y = -h / 2 + pad + n * lead;
+    g.fillStyle = url ? PERSON_LINK : style.ink; g.fillText(l, left, y);
+    if (!url) return;
+    const lw = g.measureText(l).width;
+    g.fillRect(left, y + size * 1.02, lw, Math.max(1, size * 0.06)); // underlined, as a link
+    if (y + size <= foot) links.push([left - size * 0.2, y - size * 0.15, lw + size * 0.4, lead, url]);
+  });
   g.restore();
-  // the button at the foot: the put-away glyph, and its word where the card leaves room left of Turn over (and of the
-  // link, when the words leave it no room above)
-  g.font = `${size}px ${family}`;
-  const icon = size * 1.1, tw = g.measureText(AWAY_SAYS).width, room = w / 2 - cssPx(FOOT_R) * 1.6 - pad - left - (fits ? 0 : gw + size * 0.6);
-  const bw = size * 0.5 + icon + (size * 0.4 + tw <= room - size * 1.4 - icon ? size * 0.4 + tw : 0) + size * 0.5;
-  if (!fits) { gx = left + bw + size * 0.6; gy = by + (bh - size) / 2; linkGlyph(g, gx, gy, size); }
-  const link = [gx - size * 0.35, gy - size * 0.35, gw + size * 0.7, size * 1.7]; // a tap a little off the glyph still opens it
-  g.save(); g.lineWidth = Math.max(1, cssPx(1)); g.strokeStyle = style.ink; g.fillStyle = style.parchment;
-  g.beginPath(); g.roundRect(left, by, bw, bh, bh / 2); g.fill(); g.globalAlpha = 0.7; g.stroke(); g.globalAlpha = 1;
-  g.fillStyle = style.ink; g.textBaseline = 'middle'; g.textAlign = 'center';
-  g.font = `${icon}px ${SYMBOLS}`; g.fillText(AWAY_GLYPH, left + size * 0.5 + icon / 2, by + bh / 2);
-  g.textAlign = 'left'; g.font = `${size}px ${family}`;
-  if (bw > size * 1.5 + icon) g.fillText(AWAY_SAYS, left + size * 0.9 + icon, by + bh / 2);
-  g.restore();
-  return { link, away: [left, by, bw, bh] };
+  return { links };
 }
 const PERSON_LINK = '#8c2f1e';
-const links = new Map(); // a turned picture's link and put-away button ({ link, away }), in its own frame, by its index
+const links = new Map(); // a turned picture's links ({ links }), in its own frame, by its index
 let focusedPic = null; // the picture whose item in the canvas's fallback has the keyboard's focus, ringed
 // The pictures over everything on the map: each on a parchment mount with a soft shadow and an ink rule, a little
-// askew, dealt in one after another when a subject is chosen, the one looked at upright and large over the rest; on
-// each one's lower edge its round buttons (feetOf).
+// askew, dealt in one after another when a subject is chosen, carrying no controls; the one looked at upright and large
+// over the rest, the map dimmed behind it, its round buttons at its lower right (feetOf).
 function drawPictures(g) {
   const list = shownPictures();
   mirrorPictures(list);
   onTable = list.length;
-  if (!list.length) { dealt = null; return; }
-  const now = performance.now(), proj = viewProjection(view), m = 5;
+  document.documentElement.classList.toggle('looking', looking != null);
+  if (!list.length) { dealt = null; homing = null; return; }
+  const now = performance.now(), proj = viewProjection(view), m = MOUNT;
   if (dealt?.key !== subjectKey()) dealt = { key: subjectKey(), start: now };
-  let moving = false;
-  // in layers: the table, then the picture looked at; each layer's buttons over its pictures, so none hides another's
-  const layers = looking == null ? [list] : [list.filter((pic) => pic.i !== looking), list.filter((pic) => pic.i === looking)];
-  const r = cssPx(FOOT_R), GLYPHS = { look: LOOK_GLYPH, flip: FLIP_GLYPH, away: AWAY_GLYPH };
+  if (homing && lookT(homing.i, now) <= 0) homing = null;
+  const top = looking ?? homing?.i ?? null, lift = top == null ? 0 : lookT(top, now);
+  let moving = lift > 0 && lift < 1;
+  // in layers: the table, then the picture looked at (or flying home) over the dimmed map
+  const layers = top == null ? [list] : [list.filter((pic) => pic.i !== top), list.filter((pic) => pic.i === top)];
+  const r = cssPx(FOOT_R), GLYPHS = { flip: FLIP_GLYPH, dust: DUST_GLYPH };
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
-  for (const layer of layers) {
+  for (const [n, layer] of layers.entries()) {
+    if (n === 1 && lift > 0 && !handheld()) { g.fillStyle = `rgba(29, 25, 19, ${LOOK_DIM * lift})`; g.fillRect(0, 0, W, H); } // a phone's map stays undimmed
     const feet = [];
     for (const pic of layer) {
       const b = pictureBox(pic, proj);
@@ -2746,20 +3099,28 @@ function drawPictures(g) {
       const x = W + (b.x - W) * t, y = b.y * t, s = 0.35 + 0.65 * t;
       g.save(); g.translate(x, y); g.rotate(b.a + (1 - t) * 0.6); g.scale(s * Math.max(0.02, squash), s);
       g.save(); g.shadowColor = 'rgba(59,42,26,0.35)'; g.shadowBlur = 8; g.shadowOffsetY = 2; g.fillStyle = style.parchment; g.fillRect(-b.w / 2 - m, -b.h / 2 - m, b.w + 2 * m, b.h + 2 * m); g.restore();
-      if (back) links.set(pic.i, drawBack(g, pic.im, b.w, b.h));
-      else { links.delete(pic.i); g.drawImage(pic.o.img, -b.w / 2, -b.h / 2, b.w, b.h); }
+      if (back) links.set(pic.i, drawBack(g, pic.im, backLinks(pic.im), b.w, b.h));
+      else {
+        links.delete(pic.i);
+        const ir = imageRect(pic, b);
+        g.save(); g.beginPath(); g.rect(-b.w / 2, -b.h / 2, b.w, b.h); g.clip(); g.drawImage(pic.o.img, ir.x, ir.y, ir.w, ir.h); g.restore();
+      }
       g.save(); g.strokeStyle = style.ink; g.globalAlpha = 0.7; g.lineWidth = 1; g.strokeRect(-b.w / 2 - m, -b.h / 2 - m, b.w + 2 * m, b.h + 2 * m); g.restore();
       if (focusedPic === pic.i) { const f = m + cssPx(3); g.save(); g.strokeStyle = PERSON_LINK; g.lineWidth = cssPx(2.5); g.strokeRect(-b.w / 2 - f, -b.h / 2 - f, b.w + 2 * f, b.h + 2 * f); g.restore(); }
-      if (t === 1 && ft === 1) feet.push([pic, b, x, y]);
+      if (t === 1 && pic.i === looking && lift >= 1) feet.push([pic, b]); // through a turn too, so they never move
       g.restore();
     }
-    for (const [pic, b, x, y] of feet) {
-      g.save(); g.translate(x, y); g.rotate(b.a);
-      g.lineWidth = Math.max(1, cssPx(1.2)); g.strokeStyle = style.ink; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `${r * 1.15}px ${SYMBOLS}`;
+    for (const [pic, b] of feet) {
+      g.save(); g.translate(b.x, b.y);
+      g.lineWidth = Math.max(1, cssPx(1.2)); g.strokeStyle = style.ink; g.textBaseline = 'middle';
       for (const { kind, at: [fx, fy] } of feetOf(pic, b)) {
         g.fillStyle = style.parchment; g.beginPath(); g.arc(fx, fy, r, 0, 2 * Math.PI); g.fill(); g.stroke();
+        g.textAlign = 'center'; g.font = `${r * 1.2}px ${SYMBOLS}`;
         if (kind === 'link') linkGlyph(g, fx - r * 0.42, fy - r * 0.55, r * 1.1);
-        else { g.fillStyle = style.ink; g.fillText(GLYPHS[kind], fx, fy + r * 0.05); }
+        else { g.fillStyle = kind === 'dust' ? PERSON_LINK : style.ink; g.fillText(GLYPHS[kind], fx, fy + r * 0.05); }
+        if (handheld()) continue; // a phone's names are the buttons' accessible names (#pictureKeys)
+        g.save(); g.textAlign = 'left'; g.font = `italic ${cssPx(14)}px ${SYMBOLS}`; g.fillStyle = '#efe3c6'; g.shadowColor = 'rgba(0, 0, 0, 0.8)'; g.shadowBlur = cssPx(3);
+        g.fillText(FOOT_SAYS[kind], fx + r * 1.45, fy); g.restore();
       }
       g.restore();
     }
@@ -2768,30 +3129,29 @@ function drawPictures(g) {
   if (moving && !dealFrame) dealFrame = requestAnimationFrame(() => { dealFrame = 0; if (ground) paintFrame('pictures dealt'); });
 }
 let dealFrame = 0;
-// The picture under canvas px p, the top one first: by a button on its edge (feetOf), by its link or its put-away
-// button when it lies face down, anywhere else on it to move it (or, the one looked at, to hold it where it is)
+// The picture under canvas px p, the top one first. On the table: its frame (the mount's margin, and a finger's reach
+// about the picture's edge) grabs it, its body looks at it. Looked at, only that one: a button (or, on a wide screen,
+// its name), a link on its back, else its body, held to drag or zoom it with the map, or clicked to turn it over.
+const FRAME_OUT = () => cssPx(phone.matches ? 14 : 8), FRAME_IN = () => cssPx(phone.matches ? 12 : 6); // the frame's hit band, out and in from the picture's edge
 function pictureHit([x, y]) {
   const list = shownPictures();
   if (!list.length) return null;
-  const proj = viewProjection(view), reach = cssPx(FOOT_R + 3);
-  const local = list.reverse().map((pic) => {
+  const proj = viewProjection(view), reach = cssPx(FOOT_R + 3), on = (u, v, r) => r && u >= r[0] && u <= r[0] + r[2] && v >= r[1] && v <= r[1] + r[3];
+  for (const pic of list.reverse()) {
+    if (looking != null && pic.i !== looking) continue;
     const b = pictureBox(pic, proj);
-    if (!b) return null;
-    const dx = x - b.x, dy = y - b.y, c = Math.cos(-b.a), s = Math.sin(-b.a);
-    return { pic, b, u: dx * c - dy * s, v: dx * s + dy * c };
-  }).filter(Boolean);
-  // the layers as drawn (drawPictures), the picture looked at first; in each, the buttons lie over every picture
-  for (const layer of looking == null ? [local] : [local.filter(({ pic }) => pic.i === looking), local.filter(({ pic }) => pic.i !== looking)]) {
-    for (const { pic, b, u, v } of layer) {
-      const foot = feetOf(pic, b).find(({ at }) => Math.hypot(u - at[0], v - at[1]) <= reach);
+    if (!b) continue;
+    const dx = x - b.x, dy = y - b.y, c = Math.cos(-b.a), s = Math.sin(-b.a), u = dx * c - dy * s, v = dx * s + dy * c;
+    if (pic.i === looking) {
+      const foot = feetOf(pic, b).find(({ at }) => Math.hypot(u - at[0], v - at[1]) <= reach || (!handheld() && on(u, v, [at[0], at[1] - reach, cssPx(110), 2 * reach])));
       if (foot) return { kind: foot.kind, ...pic, proj };
+      const back = links.get(pic.i), out = back?.links.find((l) => on(u, v, l));
+      if (out) return { kind: 'out', url: out[4], ...pic, proj };
+      return Math.abs(u) <= b.w / 2 + MOUNT && Math.abs(v) <= b.h / 2 + MOUNT ? { kind: 'held', ...pic, proj } : null;
     }
-    for (const { pic, b, u, v } of layer) {
-      const back = links.get(pic.i), on = (r) => r && u >= r[0] && u <= r[0] + r[2] && v >= r[1] && v <= r[1] + r[3];
-      if (on(back?.away)) return { kind: 'away', ...pic, proj };
-      if (on(back?.link)) return { kind: 'link', ...pic, proj };
-      if (Math.abs(u) <= b.w / 2 + 5 && Math.abs(v) <= b.h / 2 + 5) return { kind: pic.i === looking ? 'held' : 'move', ...pic, proj };
-    }
+    if (Math.abs(u) > b.w / 2 + MOUNT + FRAME_OUT() || Math.abs(v) > b.h / 2 + MOUNT + FRAME_OUT()) continue;
+    const body = Math.abs(u) <= b.w / 2 - FRAME_IN() && Math.abs(v) <= b.h / 2 - FRAME_IN();
+    return { kind: body ? 'body' : 'move', ...pic, proj };
   }
   return null;
 }
@@ -2809,28 +3169,36 @@ function dragPicture(p) {
   if (!sheetFrameId) sheetFrameId = requestAnimationFrame(() => { sheetFrameId = 0; paintFrame('a picture held'); });
 }
 function dropPicture(e) {
-  const { kind, i, im } = holding;
+  const { kind, i, url } = holding;
   holding = null;
   cancelAnimationFrame(sheetFrameId); sheetFrameId = 0;
   if (kind !== 'move') { // a button acts on a release over it, as a page's button does, and not on a cancel or a drag off it
     const hit = e.type === 'pointerup' ? pictureHit(toCanvas(e.clientX, e.clientY)) : null;
-    if (hit?.kind !== kind || hit.i !== i) return;
+    if (hit?.kind !== kind || hit.i !== i || hit.url !== url) return;
   }
   if (kind === 'flip') { turnOver(i); return; }
-  if (kind === 'link') { window.open(pageOf(im), '_blank', 'noopener'); return; }
-  if (kind === 'away') { setOnTable(i, false); return; }
-  if (kind === 'look') { lookAt(i); return; }
+  if (kind === 'link') { const to = readMoreOf(); if (to) window.open(to, '_blank', 'noopener'); return; }
+  if (kind === 'out') { window.open(url, '_blank', 'noopener'); return; }
+  if (kind === 'dust') { pulverum(i); return; }
   if (kind === 'held') return;
   writeHash(); render();
 }
 const repaint = (doing) => { if (ground) paintFrame(doing); };
-// Look: the picture upright and large in the middle of the window, over the rest; a press off it, or Esc, lays it back
-// on the table face up
-function lookAt(i) { looking = i; raise(i); hideTile(); repaint('a picture looked at'); }
+// Look: the picture flies from its place on the table to the middle of the window, face up, over the dimmed map. Put
+// away (Esc, or a press on the map off the card) flies it back face up to where it lies, at its dealt size: it
+// stays dealt.
+function lookAt(i) {
+  if (looking === i) return;
+  looking = i; lookFrom = performance.now(); lookZoom = NO_ZOOM;
+  if (homing?.i === i) homing = null;
+  raise(i); hideTile(); repaint('a picture looked at');
+}
 function endLook() {
   if (looking == null) return;
-  flips.delete(looking); links.delete(looking); looking = null;
-  repaint('a picture laid back');
+  flips.delete(looking); links.delete(looking);
+  homing = { i: looking, start: performance.now(), zoom: lookZoom };
+  looking = null; lookZoom = NO_ZOOM; cardPointers.clear(); cardTap = null;
+  repaint('a picture put away');
 }
 function turnOver(i) {
   if (looking !== i) lookAt(i); // only a picture looked at turns over
@@ -2839,22 +3207,27 @@ function turnOver(i) {
 }
 addEventListener('keydown', (e) => { if (e.key === 'Escape' && looking != null) { endLook(); e.stopImmediatePropagation(); } }, true); // first, and only that: the open drawer stays
 // The pictures on the map again inside the canvas, as its fallback content: what a screen reader reads and the keyboard
-// reaches, one item per picture in the record's order with its back's words, the glyph link to its Commons page
-// (labelled in full) and its Look, Turn over and Put away buttons. `data-z` is its place in the pile, the top one
-// highest. Focus on an item lifts its picture to the top and rings it.
+// reaches, one item per picture in the record's order with its back's words and links, Read more, and its Look, Turn
+// over and Pulverum buttons, the canvas's own. `data-z` is its place in the pile, the top one highest. Focus
+// on an item lifts its picture to the top and rings it.
 const keys = $('pictureKeys');
 let keysFor = '', focusNext = null;
+const KEY_SAYS = { look: LOOK_SAYS, link: FOOT_SAYS.link, flip: FOOT_SAYS.flip, dust: FOOT_SAYS.dust };
 function mirrorPictures(list) {
   const now = `${subjectKey()}|${list.map((pic) => pic.i).sort((a, b) => a - b)}`;
   if (now !== keysFor) {
     keysFor = now;
     const at = document.activeElement, li = keys.contains(at) && at.closest('[data-pic]'); // the focus, kept across the rebuild
-    const was = li && (at.tagName === 'A' ? `[data-pic="${li.dataset.pic}"] a` : `[data-${Object.keys(at.dataset)[0]}="${li.dataset.pic}"]`);
-    keys.innerHTML = [...list].sort((a, b) => a.i - b.i).map(({ i, im }) => `<li data-pic="${i}"><span>${escapeHTML(pictureCredit(im))}${pictureNote(im) ? `. ${escapeHTML(pictureNote(im))}` : ''}</span> ` +
-      `<a href="${escapeHTML(pageOf(im))}" target="_blank" rel="noopener" title="${LINK_SAYS}" aria-label="${LINK_SAYS}">${LINK_GLYPH}</a> ` +
-      ['look', 'flip', 'away'].map((k) => { const says = { look: LOOK_SAYS, flip: FLIP_SAYS, away: AWAY_SAYS }[k];
-        return `<button type="button" data-${k}="${i}"${k === 'look' ? ' aria-pressed="false"' : ''} aria-label="${says}: ${escapeHTML(pictureCredit(im))}">${says}</button>`; }).join(' ') + '</li>').join('');
-    if (focusNext != null) { keys.querySelector(`[data-away="${focusNext}"]`)?.focus(); focusNext = null; } else if (was) keys.querySelector(was)?.focus();
+    const was = li && (at.tagName === 'A' ? `[data-pic="${li.dataset.pic}"] a[href="${CSS.escape(at.getAttribute('href'))}"]` : `[data-${Object.keys(at.dataset)[0]}="${li.dataset.pic}"]`);
+    const s = subject(), more = readMoreOf(s), named = s?.kind === 'person' ? s.person.name : s?.id ?? '';
+    const a = (href, says) => `<a href="${escapeHTML(href)}" target="_blank" rel="noopener">${escapeHTML(says)}</a>`;
+    keys.innerHTML = [...list].sort((p, q) => p.i - q.i).map(({ i, im }) => `<li data-pic="${i}"><span>${escapeHTML(pictureCredit(im))}${pictureNote(im) ? `. ${escapeHTML(pictureNote(im))}` : ''}</span> ` +
+      backLinks(im, s).map(([says, href]) => a(href, says)).join(' ') + ' ' +
+      ['look', 'link', 'flip', 'dust'].map((k) => {
+        if (k === 'link') return more ? `<a href="${escapeHTML(more)}" target="_blank" rel="noopener" data-link="${i}" aria-label="${FOOT_SAYS.link}: ${escapeHTML(named)}" title="Read more: ${escapeHTML(named)}">${FOOT_SAYS.link}</a>` : '';
+        return `<button type="button" data-${k}="${i}"${k === 'look' ? ' aria-pressed="false"' : ''} aria-label="${KEY_SAYS[k]}: ${escapeHTML(pictureCredit(im))}" title="${KEY_SAYS[k]}">${KEY_SAYS[k]}</button>`;
+      }).join(' ') + '</li>').join('');
+    if (focusNext != null) { keys.querySelector(`[data-dust="${focusNext}"]`)?.focus(); focusNext = null; } else if (was) keys.querySelector(was)?.focus();
   }
   list.forEach((pic, n) => {
     const li = keys.querySelector(`[data-pic="${pic.i}"]`);
@@ -2873,90 +3246,17 @@ keys.addEventListener('focusout', (e) => {
   focusedPic = null; repaint('a picture let go');
 });
 keys.addEventListener('click', (e) => {
-  const look = e.target.closest('[data-look]'), flip = e.target.closest('[data-flip]');
-  if (look) { if (looking === Number(look.dataset.look)) endLook(); else lookAt(Number(look.dataset.look)); return; }
-  if (flip) { turnOver(Number(flip.dataset.flip)); return; }
-  const b = e.target.closest('[data-away]');
+  const b = e.target.closest('button');
   if (!b) return;
+  const [k, v] = Object.entries(b.dataset)[0] ?? [], i = Number(v);
+  if (k === 'look') { if (looking === i) endLook(); else lookAt(i); return; }
+  if (k === 'flip') { turnOver(i); return; }
+  if (k !== 'dust') return;
   const li = b.closest('li'), next = li.nextElementSibling ?? li.previousElementSibling; // the focus goes on to a neighbour
   focusNext = next ? Number(next.dataset.pic) : null;
-  setOnTable(Number(b.dataset.away), false);
+  pulverum(i);
 });
 if (style.person) loadPeople().then(showPeople, () => {}); // a link that names a person shows their card when the drawer opens
-
-// ---------------------------------------------------------------- timeline A
-
-// Timeline A: the one drawer the Voyages and People buttons share, one timeline on one linear year axis
-// (scripts/people.mjs laneAxis), people above the axis and voyages below it, from the Lapita voyages to this year at
-// true scale throughout, so a stretch with nobody in it reads as empty rather than cut out. Behind both lanes, the eras
-// of the points of interest as faint colour bands, each named once at the top. The voyages' controls head their lane.
-// Each button opens it at its own lane: People at the top, Voyages scrolled to the axis, its lane's name lit. The
-// Earlier tab at the left end adds the long stretch before Lapita, back to 50,000 BC, at its own scale, with the windows
-// of the peopling of Sahul, Beringia and the Americas marked on it and nothing yet placed there. A phone scrolls the
-// timeline sideways, and opens it at its right end, where most of it is.
-function drawAxis() {
-  const tick = ([y, label]) => { const x = timeAxis.x(y); return `<span class="tick${x < 0.01 ? ' edge' : ''}" style="left:${pc(x)}">${label}</span>`; };
-  $('timeAxis').innerHTML = timeAxis.ticks.map(tick).join('');
-  const bands = eraBands(timeAxis).map(([name, a, b], i, all) => `<div class="band${i === all.length - 1 ? ' last' : ''}" data-era="${escapeHTML(name)}" style="left:${pc(timeAxis.x(a))};width:${pc(timeAxis.x(b) - timeAxis.x(a))}"><b>${escapeHTML(name)}</b></div>`);
-  const earlier = timeAxis.stretches.length > 1;
-  const marks = earlier ? EARLIER_MARKS.map(([label, y, title]) => { const x = timeAxis.x(y);
-    return `<div class="mark${x < 0.01 ? ' edge' : ''}" data-mark="${escapeHTML(label)}" title="${escapeHTML(title)}" style="left:${pc(x)}"><b>${escapeHTML(label)}</b></div>`; }) : [];
-  const brk = earlier ? `<span class="brk" style="left:${pc(timeAxis.stretches[1][2])}"></span>` : '';
-  $('eras').innerHTML = bands.join('') + marks.join('') + brk;
-  $('track').style.setProperty('--w', String(timeAxis.width));
-}
-function drawTimeline() { drawAxis(); drawVoyages(); if (peopleData) drawPeople(); showPeople(); }
-// The timeline at a lane: opened (`fresh`), both lanes load, then the drawer scrolls to the lane asked for; already
-// open (the other button), it only scrolls there
-function fillTimeline(lane, fresh) {
-  timeLane = lane;
-  $('peopleCap').classList.toggle('lit', lane === 'people');
-  $('voyagesCap').classList.toggle('lit', lane === 'voyages');
-  if (!$('timeAxis').childElementCount) drawAxis();
-  const atEnd = () => { if (fresh && timeAxis.width === 1) $('timeScroll').scrollLeft = $('timeScroll').scrollWidth; }; // a phone: most entries are after AD 1000
-  if (fresh) Promise.allSettled([fillVoyages(), fillPeople()]).then(() => { atEnd(); toLane(timeLane); }); // the lane asked for last, as the lanes now stand
-  atEnd(); toLane(lane);
-}
-function toLane(lane) {
-  const panel = $('timelinePanel'), to = lane === 'voyages' ? $('timeAxis') : null;
-  panel.scrollTop = to ? panel.scrollTop + to.getBoundingClientRect().top - panel.getBoundingClientRect().top - 8 : 0;
-}
-$('earlier').addEventListener('click', () => {
-  const on = $('earlier').getAttribute('aria-pressed') !== 'true';
-  $('earlier').setAttribute('aria-pressed', String(on));
-  $('earlier').title = on ? 'Back to Lapita: the timeline from 1500 BC' : 'Earlier history: the timeline back to 50,000 BC';
-  $('earlier').querySelector('.chev').textContent = on ? '◂' : '▸'; // the tab is turned half round: these read as left, then right
-  timeAxis = laneAxis({ earlier: on });
-  drawTimeline();
-  $('timeScroll').scrollLeft = 0; // the earlier stretch is the one asked to see
-});
-
-// ---------------------------------------------------------------- the timeline switch
-
-// Which timeline the medallion and the dividers open, A or B, from the settings' chips or the link (`timeline=`),
-// switched live: a timeline drawer open shuts, the two buttons point at the chosen one's drawers, the voyages' controls
-// move to its head, and the person chosen and the voyages lit show in it as they stand.
-function placeTimeline() {
-  const a = timeline === 'a';
-  for (const entry of drawers) {
-    if (entry[0] === $('voyages')) entry[1] = $(a ? 'timelinePanel' : 'voyagesPanel');
-    else if (entry[0] === $('people')) entry[1] = $(a ? 'timelinePanel' : 'peoplePanel');
-    else continue;
-    entry[0].setAttribute('aria-controls', entry[1].id);
-  }
-  const tools = [$('voyageWidth').closest('.vtools'), $('voyageDraw').closest('.vdraw')];
-  if (a) $('laneTools').append(...tools); else $('voyagesPanel').prepend(...tools);
-  $('timelineVariant').value = timeline;
-}
-function setTimeline(v, write = true) {
-  if (v === timeline) return;
-  if (['timelinePanel', 'voyagesPanel', 'peoplePanel'].includes(openDrawer().id)) setDrawer(false);
-  timeline = v;
-  placeTimeline(); showPeople(); showVoyage();
-  if (write) writeHash();
-}
-placeTimeline();
-$('timelineVariant').addEventListener('input', () => setTimeline(timelineVariant($('timelineVariant').value)));
 
 // The cartouche names the place flown to (its title, else the button's name), not whatever scores highest in the frame.
 const caption = (text) => `<span class="notes">${text ?? CAPTION}</span>`;
@@ -2973,13 +3273,15 @@ const SIGHT_NAMES = new Set(SIGHTS.flatMap(([, items]) => items.map(([name]) => 
     const b = e.target.closest('[data-place]');
     if (!b) return;
     const { name, view: to } = places[b.dataset.place];
-    clearSheetFor(to); goTo(to);
+    clearSheetFor(to);
+    if (handheld()) hideTile(); // a phone shows the one card, the drawer's, under the row: no tile on the map over the sheet
+    if (SIGHT_NAMES.has(name)) chooseSight(name, DEFAULTS.pictures, null, null, to); else goTo(to); // a place with pictures deals them as the map arrives
     if (placeInfo.has(name)) { placeShown = name; showSightCard(); $('sightCard').scrollIntoView({ block: 'nearest' }); }
   });
 }
 // The Points of interest drawer's details of the place last clicked in it, at the drawer's foot, as the person card shows
 // a person: its name and date, its tile's text, and its pictures as thumbnails, each putting its picture on the table or
-// taking it off. Choosing it in the drawer flies there and deals nothing; its mark on the map deals the pictures.
+// taking it off. Choosing it in the drawer flies there and deals its pictures as the map arrives, as its mark on the map does.
 let placeShown = null;
 function showSightCard() {
   const card = $('sightCard'), info = placeShown && placeInfo.get(placeShown);
@@ -2987,7 +3289,11 @@ function showSightCard() {
     if (info && places[b.dataset.place].name === placeShown) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
   }
   card.hidden = !info;
-  if (!info) { card.replaceChildren(); return; }
+  if (!info) { card.replaceChildren(); $('sightsPanel').append(card); return; }
+  // on a phone the card sits under the chosen row, in the list's flow, so the rows round it stay in sight and in reach;
+  // on a wide screen at the drawer's foot
+  const row = handheld() && $('sightsList').querySelector('[data-place][aria-current]')?.closest('li');
+  if (row) row.append(card); else if (card.parentElement !== $('sightsPanel')) $('sightsPanel').append(card);
   if (!sightData) loadSights().then(showSightCard, () => {});
   const images = sightData?.images[placeShown], s = subject(), on = s?.kind === 'sight' && s.id === placeShown ? picturesOf(s) : [];
   const pics = images ? picsHTML({ images, manifest: sightData.pictures }, on) : '';
@@ -3059,6 +3365,8 @@ document.addEventListener('click', (e) => {
 const showHover = () => { $('hoverOpen').value = hoverOpen ? 'on' : 'off'; };
 showHover();
 $('hoverOpen').addEventListener('input', () => { hoverOpen = $('hoverOpen').value === 'on'; writeHash(); });
+$('peopleView').value = peopleView;
+$('peopleView').addEventListener('input', () => setPeopleView($('peopleView').value));
 
 // Each chart a row: its scan as a thumbnail (the drawer's chart glyph, greyed, until it has one) and its name, either
 // of which shows that chart's sheet alone, at its own placement, and flies to frame it; the eye beside the name shows or
@@ -3222,6 +3530,11 @@ $('coords').addEventListener('submit', async (e) => {
   e.preventDefault();
   const text = $('coordsText').value, p = parseLatLon(text), miss = $('goMiss');
   const target = p ? { ...p, zoom: Math.max(view.zoom, LOCATE_ZOOM) } : await findPlace(text);
+  if (!target && fold(text)) { // a person's name, as Random person puts it in the box: chosen, as Random person does
+    await loadPeople().catch(() => {});
+    const who = peopleData?.people.find((q) => [q.name, ...(q.aka ?? [])].some((n) => fold(n) === fold(text)));
+    if (who) { goPerson(who); return; }
+  }
   if (!target) { miss.textContent = text.trim() ? `No place called “${text.trim()}”` : 'Type a place, or latitude, longitude: 36.28, -76'; miss.hidden = false; return; } // the text before the unhide, so a reader announces it
   miss.hidden = true;
   if (phone.matches) $('coordsText').blur(); // the drawer stays up; a phone's keyboard goes, so the map shows
@@ -3251,8 +3564,17 @@ $('randomPerson').addEventListener('click', async () => {
   const id = nextInCycle(ids, lastRolled('portolani.randomPerson'));
   if (!id) return;
   lastRolled('portolani.randomPerson', id);
-  clearTable(); choosePerson(id);
+  $('coordsText').value = personOf(id).name;
+  goPerson(personOf(id));
 });
+// A person from Find (Random person, or their name in the Go box): chosen, flown to their preset view (people.json
+// `view`), and the People drawer opened on them (docs/spec/going-somewhere.md, "Random person")
+function goPerson(p) {
+  $('goMiss').hidden = true;
+  clearTable(); choosePerson(p.id, p.view ? { ...p.view, title: p.name } : null);
+  setDrawer($('peoplePanel'), false, $('people'));
+  fillPeople().then(() => $('peopleList').querySelector(`li[data-row="${CSS.escape(p.id)}"]`)?.scrollIntoView({ block: 'nearest' }));
+}
 
 // A sheet in the way: taken off (its eye shows it hidden) if it would cover the place a fly lands on, or with `frame`
 // any of the frame it lands on; a fly that lands clear of the sheet leaves it shown (docs/spec/design.md, "A laid sheet
@@ -3271,9 +3593,10 @@ function clearSheetFor(target, frame = false) {
 let flight = 0, flightTo = null; // the view a flight is bound for, while it flies
 let turningTo = null; // the bearing a turn is bound for, while it turns, so a second quarter turn adds to the first
 let lastFlight = null; // { from, target } of the last flight, for Fly again under the hood
-// Every fly first clears the table (clearTable); one that carries a subject (`deal`, its key) deals its cards as it
-// nears the target: once the zoom, having been further, comes within DEAL_NEAR levels of the target's, else on landing.
-const DEAL_NEAR = 1;
+// Every fly first clears the table (clearTable); one that carries a subject (`deal`, its key) deals its cards once the
+// map is there: the middle of the window within DEAL_AT of the target's place, the zoom still settling or not, else on
+// landing.
+const DEAL_AT = 2; // CSS px
 function goTo(target, deal = null) {
   if (deal == null) clearTable();
   cancelAnimationFrame(flight); turningTo = null;
@@ -3284,11 +3607,11 @@ function goTo(target, deal = null) {
   const plan = planFlight(from, to, { w: W, h: H, minZoom: ZOOM.min, ...fly });
   const ms = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : plan.ms, t0 = performance.now();
   $('flyOut').textContent = `${plan.arc ? 'arc' : 'near'}, top z${plan.top.toFixed(2)}, ${(plan.ms / 1000).toFixed(1)} s`;
-  let far = false;
+  const there = (at) => { const proj = viewProjection(at), a = proj.project(to.lon, to.lat), c = proj.project(at.lon, at.lat); return a && c && Math.hypot(a[0] - c[0], a[1] - c[1]) <= cssPx(DEAL_AT); };
   const step = (now) => {
     const u = ms ? Math.min(1, (now - t0) / ms) : 1, e = flyEase(u, fly.ease), at = u < 1 ? clampView({ ...plan.at(e), projection: to.projection, bearing: to.bearing }) : to;
     moved(at, true);
-    if (deal) { if (Math.abs(at.zoom - to.zoom) > DEAL_NEAR) far = true; else if (far) dealNow(deal); }
+    if (deal && there(at)) dealNow(deal);
     if (u < 1) flight = requestAnimationFrame(step); else { flightTo = null; pinTitle = target.title ?? null; placed = null; if (deal) dealNow(deal); stopped(); }
   };
   step(t0);
@@ -3318,8 +3641,9 @@ const compass = $('compass');
 function showCompass() {
   const b = view.bearing ?? 0;
   compass.querySelector('svg').style.transform = `rotate(${-b}deg)`;
-  compass.setAttribute('aria-label', b ? `North is ${Math.round(b)}° from the top: click for north up, or drag round to turn the world` : 'North up: drag round to turn the world and the chart with it');
-  compass.title = b ? 'North up (drag round to turn)' : 'Drag round to turn the world';
+  const turn = handheld() ? 'drag round, or twist two fingers on the map,' : 'drag round', how = handheld() ? 'tap' : 'click';
+  compass.setAttribute('aria-label', b ? `North is ${Math.round(b)}° from the top: ${how} for north up, or ${turn} to turn the world` : `North up: ${turn} to turn the world and the chart with it`);
+  compass.title = b ? `North up (${turn.replace(/,$/, '')} to turn)` : `${turn[0].toUpperCase()}${turn.slice(1)} to turn the world`;
 }
 compassTurn(compass, { // the arrow keys turn it by 15°, as the drag does
   bearing: () => view.bearing ?? 0,
@@ -3427,11 +3751,11 @@ $('compareLine').addEventListener('pointerdown', (e) => {
 });
 let typing = 0; // a typed title is placed when the typing pauses, not on every key: a placement takes up to a few hundred ms
 $('title').addEventListener('input', () => { clearTimeout(typing); typing = setTimeout(readControls, 400); });
-addEventListener('hashchange', () => { dealing = null; hoverOpen = hoverFromHash(); showHover(); setTimeline(timelineFromHash(), false); view = viewFromHash(); style = styleFromHash(); selection = selectionFromHash(); showStyle(); showPlacement(); showVoyage(); showPeople(); render(); });
+addEventListener('hashchange', () => { dealing = null; hoverOpen = hoverFromHash(); showHover(); setPeopleView(peopleViewFromHash(), false); view = viewFromHash(); style = styleFromHash(); selection = selectionFromHash(); showStyle(); showPlacement(); showVoyage(); showPeople(); render(); });
 showPlacement();
 render();
 
-// the bottom-right corner: the commit this site was built from, its subject, and the build's time
+// the Configuration drawer's foot: the commit this site was built from, its subject, and the build's time
 // (build.json, from build-preview.mjs; the dev server's has no build time, so it says so)
 const ago = (t) => {
   const m = Math.round((Date.now() - Date.parse(t)) / 60000);
@@ -3445,5 +3769,4 @@ fetch('build.json').then((r) => (r.ok ? r.json() : null)).then((b) => {
   el.append(link, ` · ${built} · ${b.subject}`);
   el.title = `${b.sha}\ncommitted ${b.committed}\n${b.built ? `built ${b.built}` : 'served live by the dev server'}\n${b.subject}`;
   el.hidden = false;
-  document.documentElement.classList.add('built');
 }).catch(() => {});

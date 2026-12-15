@@ -1,0 +1,316 @@
+{
+  "id": "trans-saharan-dyula",
+  "kind": "migration",
+  "title": "Trans-Saharan caravans and the Dyula, c. 700–1600",
+  "short": "Saharan caravans and the Dyula",
+  "who": [
+    "dyula"
+  ],
+  "when": "c. 700–1600",
+  "summary": "Gold, kola, ivory and slaves went north across the Sahara and salt, cowries and goods came south, on camel caravans guided by Berbers. When the camel came is argued: the earliest evidence for it in the region is of the 3rd century, but regular routes grew only with the conversion of West Africa to Islam in the 7th and 8th, and the peak ran to the early 17th. The western roads ran from Sijilmasa by the Taghaza salt to the Niger bend and by Oualata to the Senegal; the central ones from Gao by Ghadames to Tripoli and from Lake Chad by Bilma and Murzuk. From the 14th century Mande merchants, the Dyula, carried the trade south from the Niger towns to the forest edge, reaching the coast of modern Ghana by the 16th. Morocco's invasion of Songhai in 1591 and the Atlantic trade cut it down. The roads are drawn both ways, as the usual lines, not dated tracks.",
+  "sources": [
+    "trans-saharan-trade",
+    "dyula-people"
+  ],
+  "legs": [
+    {
+      "from": "Sijilmasa",
+      "to": "Timbuktu",
+      "dates": "c. 700–1600",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Trans-Saharan trade (Wikipedia): the Taghaza trail, from the Niger past the salt mines of Taghaza north to Sijilmasa",
+      "reach": [
+        0,
+        0.6
+      ],
+      "heads": "both",
+      "points": [
+        [
+          -4.27,
+          31.28
+        ],
+        [
+          -4.6,
+          27.0
+        ],
+        [
+          -4.97,
+          23.6
+        ],
+        [
+          -4.0,
+          19.5
+        ],
+        [
+          -3.0,
+          16.77
+        ]
+      ]
+    },
+    {
+      "from": "the Senegal",
+      "to": "Taghaza",
+      "dates": "c. 700–1600",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Trans-Saharan trade (Wikipedia): the Walata road, past Oualata from the Senegal river, joined here to the Taghaza trail",
+      "reach": [
+        0.1,
+        0.55
+      ],
+      "heads": "both",
+      "points": [
+        [
+          -12.5,
+          15.2
+        ],
+        [
+          -10.4,
+          17.4
+        ],
+        [
+          -7.03,
+          17.3
+        ],
+        [
+          -6.0,
+          20.5
+        ],
+        [
+          -4.97,
+          23.6
+        ]
+      ]
+    },
+    {
+      "from": "Gao",
+      "to": "Tripoli",
+      "dates": "c. 700–1600",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Trans-Saharan trade (Wikipedia): the Ghadames road, from the Niger at Gao north to Ghat and Ghadames and on to Tripoli",
+      "reach": [
+        0,
+        0.6
+      ],
+      "heads": "both",
+      "points": [
+        [
+          -0.04,
+          16.27
+        ],
+        [
+          3.0,
+          19.5
+        ],
+        [
+          7.0,
+          22.5
+        ],
+        [
+          10.18,
+          24.96
+        ],
+        [
+          9.5,
+          30.13
+        ],
+        [
+          13.19,
+          32.89
+        ]
+      ]
+    },
+    {
+      "from": "Lake Chad",
+      "to": "Tripoli",
+      "dates": "c. 700–1600",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Trans-Saharan trade (Wikipedia): the Garamantean road or Bilma trail, by Murzuk, Kawar and the Bilma dunes to the savanna north of Lake Chad",
+      "reach": [
+        0,
+        0.6
+      ],
+      "heads": "both",
+      "points": [
+        [
+          14.0,
+          13.5
+        ],
+        [
+          13.3,
+          15.5
+        ],
+        [
+          12.92,
+          18.69
+        ],
+        [
+          13.3,
+          22.0
+        ],
+        [
+          13.9,
+          25.9
+        ],
+        [
+          14.0,
+          29.5
+        ],
+        [
+          13.19,
+          32.89
+        ]
+      ]
+    },
+    {
+      "from": "Djenné",
+      "to": "the Gold Coast",
+      "dates": "14th – 16th century",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Dyula people (Wikipedia): Dyula caravan roads and trading posts from the Niger towns south to the kola country and, by the 16th century, the coast of modern Ghana; the line is the usual picture, by Begho and Bono Manso",
+      "reach": [
+        0.55,
+        0.85
+      ],
+      "heads": "end",
+      "points": [
+        [
+          -4.55,
+          13.9
+        ],
+        [
+          -4.0,
+          11.5
+        ],
+        [
+          -2.5,
+          7.95
+        ],
+        [
+          -1.75,
+          7.93
+        ],
+        [
+          -1.35,
+          5.2
+        ]
+      ]
+    },
+    {
+      "from": "Begho",
+      "to": "Bondoukou",
+      "dates": "17th century",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Dyula people (Wikipedia): after a 17th-century war at Begho the Dyula withdrew west beyond the Banda hills and founded Bonduku",
+      "reach": [
+        0.85,
+        1
+      ],
+      "heads": "end",
+      "points": [
+        [
+          -2.5,
+          7.95
+        ],
+        [
+          -2.65,
+          8.0
+        ],
+        [
+          -2.8,
+          8.04
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": -4.27,
+      "lat": 31.28,
+      "date": "3rd century; 7th–8th century",
+      "label": "Sijilmasa, and the argument about the camel",
+      "source": "Trans-Saharan trade (Wikipedia)",
+      "cite": "trans-saharan-trade",
+      "text": "The earliest evidence for domesticated camels in the region is of the 3rd century; regular trade routes developed only with the conversion of West Africa to Islam in the 7th and 8th. Sijilmasa was the great northern market of the western roads.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -4.97,
+      "lat": 23.6,
+      "date": "11th–14th century",
+      "label": "Taghaza, the salt mines",
+      "source": "Trans-Saharan trade (Wikipedia)",
+      "cite": "trans-saharan-trade",
+      "text": "Slaves cut slabs of rock salt at Taghaza, a town Ibn Battuta saw built of salt; it rose under the Almoravids, and salt went south for gold.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -10.4,
+      "lat": 17.4,
+      "date": "c. 1050",
+      "label": "Aoudaghost, lost to the Almoravids",
+      "source": "Trans-Saharan trade (Wikipedia)",
+      "cite": "trans-saharan-trade",
+      "text": "The southern end of a western road, Aoudaghost was Ghana's until about 1050, when the Almoravids took it; new gold mines at Bure then drew trade to the Malinke.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -3.0,
+      "lat": 16.77,
+      "date": "14th century",
+      "label": "Timbuktu, under Mali",
+      "source": "Dyula people (Wikipedia)",
+      "cite": "dyula-people",
+      "text": "Under Mali the Niger cities, Gao, Djenné and Timbuktu, prospered, Timbuktu known across Europe for its wealth; Mali also set its merchants, the Dyula, near the gold fields.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -2.5,
+      "lat": 7.95,
+      "date": "15th–17th century",
+      "label": "Begho, at the forest edge",
+      "source": "Dyula people (Wikipedia)",
+      "cite": "dyula-people",
+      "text": "Trade towns grew where the forest meets the savanna, Begho and Bono Manso among them; in the 17th century a war between Muslims and the local people at Begho ended the town.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -1.5,
+      "lat": 9.0,
+      "date": "by 1675",
+      "label": "Gonja, a Dyula kingdom",
+      "source": "Dyula people (Wikipedia)",
+      "cite": "dyula-people",
+      "text": "Squeezed by Bono, Dagomba and Hausa traders, the Dyula made a kingdom of their own in Gonja, on the road to the Akan forest; by 1675 it had a paramount chief, the Yagbongwura.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -0.03,
+      "lat": 16.6,
+      "date": "1591–1592",
+      "label": "Tondibi, the blow to the trade",
+      "source": "Trans-Saharan trade (Wikipedia)",
+      "cite": "trans-saharan-trade",
+      "text": "Morocco's army under Ahmad al-Mansur crossed the Sahara and broke Songhai at Tondibi; with the Portuguese trading on the coast since 1445, the desert crossing lost its weight.",
+      "confidence": "inferred"
+    }
+  ]
+}

@@ -1,0 +1,858 @@
+{
+  "id": "sidi-ali-reis",
+  "title": "Sidi Ali Reis from Basra to Gujarat, and overland home to Constantinople, 1553–57",
+  "short": "Sidi Ali Reis",
+  "who": [
+    "sidi-ali-reis"
+  ],
+  "when": "1553–1557",
+  "summary": "An Ottoman admiral sent in 1553 to bring the fifteen galleys left at Basra round Arabia to Suez. Twice the Portuguese fought him off the Arabian coast, and a storm, the 'elephant typhoon', drove what was left of the fleet to Daman in Gujarat. His ships sold and most of his men gone into Gujarati service, he went home overland with about fifty: through Sind to Multan, Lahore and Delhi, where Humayun received him and died, over the Khyber to Kabul, Samarkand and Bukhara, to Khiva and up into the Kipchak steppe until news of Astrakhan's fall turned him back, then through Persia by Mashhad and Qazvin to Baghdad and Constantinople. His Mirror of Countries, written in 1557, names a stage every few days. The dates are the Hijri months of his book, given here in the Julian calendar.",
+  "sources": [
+    "seydi-ali-reis",
+    "vambery-sidi-ali-reis"
+  ],
+  "legs": [
+    {
+      "from": "Aleppo",
+      "to": "Basra",
+      "dates": "7 Dec 1553 – Feb 1554",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Seydi Ali Reis (Wikipedia): he left Aleppo on 7 December 1553 and reached Basra towards the beginning of February 1554; Vambéry, Sidi Ali Reis (1899): by Baghdad and by ship down to Basra",
+      "points": [
+        [
+          37.16,
+          36.2
+        ],
+        [
+          38.7,
+          35.95
+        ],
+        [
+          40.1,
+          35.0
+        ],
+        [
+          41.9,
+          34.4
+        ],
+        [
+          43.8,
+          33.4
+        ],
+        [
+          44.37,
+          33.31
+        ],
+        [
+          45.8,
+          32.3
+        ],
+        [
+          47.0,
+          31.0
+        ],
+        [
+          47.8,
+          30.5
+        ]
+      ],
+      "start": "1553-12-07"
+    },
+    {
+      "from": "Basra",
+      "to": "Muscat",
+      "dates": "late Jun – Aug 1554",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Seydi Ali Reis (Wikipedia): from Basra by Bahrain, Qatif and Kish through the Strait of Hormuz; on 10 Ramadan, 40 days out, the first fight with 25 Portuguese ships, then Khorfakkan, Sohar, and Muscat seventeen days later",
+      "points": [
+        [
+          48.75,
+          29.8
+        ],
+        [
+          49.9,
+          28.6
+        ],
+        [
+          50.9,
+          27.0
+        ],
+        [
+          52.4,
+          26.6
+        ],
+        [
+          54.0,
+          26.4
+        ],
+        [
+          55.4,
+          26.3
+        ],
+        [
+          56.2,
+          26.6
+        ],
+        [
+          56.6,
+          26.35
+        ],
+        [
+          56.5,
+          25.4
+        ],
+        [
+          56.95,
+          24.55
+        ],
+        [
+          57.8,
+          24.0
+        ],
+        [
+          58.7,
+          23.72
+        ]
+      ]
+    },
+    {
+      "from": "Muscat",
+      "to": "Gwadar",
+      "dates": "Aug 1554",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Seydi Ali Reis (Wikipedia): after the second fight off Muscat, dragged east, turned away from the Bay of Oman, then the coast of Djash in Kerman and Kish-i Mehran, and into the harbour of Gwadar",
+      "points": [
+        [
+          58.7,
+          23.8
+        ],
+        [
+          59.3,
+          24.7
+        ],
+        [
+          58.3,
+          25.4
+        ],
+        [
+          59.6,
+          25.25
+        ],
+        [
+          61.0,
+          25.1
+        ],
+        [
+          62.35,
+          25.05
+        ]
+      ]
+    },
+    {
+      "from": "Gwadar",
+      "to": "Daman",
+      "dates": "Aug – Sep 1554",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Seydi Ali Reis (Wikipedia): steering for Yemen, 'nearly opposite to Zofar and Shar', the elephant typhoon drove them back for ten days past Somnath and Diu to Daman; the course is reckoned from the storm",
+      "points": [
+        [
+          62.35,
+          24.95
+        ],
+        [
+          60.0,
+          21.5
+        ],
+        [
+          58.0,
+          18.6
+        ],
+        [
+          61.0,
+          19.2
+        ],
+        [
+          65.5,
+          20.3
+        ],
+        [
+          69.5,
+          20.7
+        ],
+        [
+          70.4,
+          20.8
+        ],
+        [
+          71.0,
+          20.6
+        ],
+        [
+          72.0,
+          20.55
+        ],
+        [
+          72.78,
+          20.4
+        ]
+      ]
+    },
+    {
+      "from": "Daman",
+      "to": "Surat",
+      "dates": "autumn 1554",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Seydi Ali Reis (Wikipedia): 'Seydi Ali Reis sailed to Surat with the few loyal crewmen who remained on board of his ship'",
+      "points": [
+        [
+          72.78,
+          20.42
+        ],
+        [
+          72.65,
+          20.8
+        ],
+        [
+          72.6,
+          21.1
+        ]
+      ]
+    },
+    {
+      "from": "Surat",
+      "to": "Ahmedabad",
+      "dates": "late Nov 1554 – Jan 1555",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Seydi Ali Reis (Wikipedia): in the end of November 1554 from Burudj to Belodra, then Champanir and Mahmudabad, and after a journey of 50 days Ahmedabad",
+      "points": [
+        [
+          72.83,
+          21.17
+        ],
+        [
+          72.98,
+          21.7
+        ],
+        [
+          73.18,
+          22.3
+        ],
+        [
+          73.53,
+          22.49
+        ],
+        [
+          72.75,
+          22.82
+        ],
+        [
+          72.58,
+          23.02
+        ]
+      ]
+    },
+    {
+      "from": "Ahmedabad",
+      "to": "Multan",
+      "dates": "Jan – Jul 1555",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Vambéry, Sidi Ali Reis (1899): from Ahmedabad in the middle of Safar by Patna (Patan) and Radhanpur, ten days of desert to Wanga, the frontier town of Sind, then Sehwan, Bukkur and Uch to Multan in Ramadan; where Wanga stood is not known",
+      "points": [
+        [
+          72.58,
+          23.02
+        ],
+        [
+          72.12,
+          23.85
+        ],
+        [
+          71.6,
+          23.83
+        ],
+        [
+          70.0,
+          24.6
+        ],
+        [
+          68.6,
+          25.4
+        ],
+        [
+          67.86,
+          26.43
+        ],
+        [
+          68.9,
+          27.7
+        ],
+        [
+          71.07,
+          29.24
+        ],
+        [
+          71.47,
+          30.2
+        ]
+      ]
+    },
+    {
+      "from": "Multan",
+      "to": "Delhi",
+      "dates": "Aug – autumn 1555",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Vambéry, Sidi Ali Reis (1899): from Multan by Sadkere to Lahore in the first days of Shawwal, then on orders to Delhi; the road to Delhi is the one he came back by",
+      "points": [
+        [
+          71.47,
+          30.2
+        ],
+        [
+          72.9,
+          31.0
+        ],
+        [
+          74.34,
+          31.55
+        ],
+        [
+          75.6,
+          30.9
+        ],
+        [
+          76.19,
+          30.15
+        ],
+        [
+          76.83,
+          29.97
+        ],
+        [
+          76.98,
+          29.69
+        ],
+        [
+          76.97,
+          29.39
+        ],
+        [
+          77.02,
+          28.99
+        ],
+        [
+          77.21,
+          28.65
+        ]
+      ]
+    },
+    {
+      "from": "Delhi",
+      "to": "Lahore",
+      "dates": "Jan 1556",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Vambéry, Sidi Ali Reis (1899): with the news of the Emperor's recovery, by Sonpat, Panipat, Karnal and Thanesar to Samana, and Lahore about the middle of Rebiul Ewel",
+      "points": [
+        [
+          77.21,
+          28.65
+        ],
+        [
+          77.02,
+          28.99
+        ],
+        [
+          76.97,
+          29.39
+        ],
+        [
+          76.98,
+          29.69
+        ],
+        [
+          76.83,
+          29.97
+        ],
+        [
+          76.19,
+          30.15
+        ],
+        [
+          75.6,
+          30.9
+        ],
+        [
+          74.34,
+          31.55
+        ]
+      ]
+    },
+    {
+      "from": "Lahore",
+      "to": "Kabul",
+      "dates": "Feb – Apr 1556",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Vambéry, Sidi Ali Reis (1899): in the beginning of Djemaziul-Evvel from the river Nilab towards Kabul, by Peshawar, the Khyber Pass and Laghman",
+      "points": [
+        [
+          74.34,
+          31.55
+        ],
+        [
+          73.1,
+          32.6
+        ],
+        [
+          72.24,
+          33.9
+        ],
+        [
+          71.57,
+          34.01
+        ],
+        [
+          71.1,
+          34.08
+        ],
+        [
+          70.45,
+          34.42
+        ],
+        [
+          70.2,
+          34.65
+        ],
+        [
+          69.18,
+          34.53
+        ]
+      ]
+    },
+    {
+      "from": "Kabul",
+      "to": "Samarkand",
+      "dates": "Apr – Jun 1556",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Vambéry, Sidi Ali Reis (1899): early in Redjeb to Andarab, through Badakhshan to Talikan, past the little town of Mazar, and in the beginning of Shaaban to Samarkand",
+      "points": [
+        [
+          69.18,
+          34.53
+        ],
+        [
+          69.4,
+          35.2
+        ],
+        [
+          69.4,
+          35.65
+        ],
+        [
+          69.53,
+          36.73
+        ],
+        [
+          68.8,
+          37.0
+        ],
+        [
+          67.1,
+          36.7
+        ],
+        [
+          67.25,
+          37.25
+        ],
+        [
+          67.0,
+          38.6
+        ],
+        [
+          66.97,
+          39.65
+        ]
+      ]
+    },
+    {
+      "from": "Samarkand",
+      "to": "Khiva",
+      "dates": "Jun – Aug 1556",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Vambéry, Sidi Ali Reis (1899): to Bukhara, then Karakol and Farab, across the Oxus, Chardjui early in Shawwal, ten days of wilderness to Hazarasp and five more to Khiva",
+      "points": [
+        [
+          66.97,
+          39.65
+        ],
+        [
+          65.6,
+          39.9
+        ],
+        [
+          64.42,
+          39.77
+        ],
+        [
+          63.85,
+          39.53
+        ],
+        [
+          63.57,
+          39.08
+        ],
+        [
+          62.4,
+          40.3
+        ],
+        [
+          61.07,
+          41.32
+        ],
+        [
+          60.36,
+          41.38
+        ]
+      ]
+    },
+    {
+      "from": "Khiva",
+      "to": "Saraychik",
+      "dates": "Aug – Oct 1556",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Vambéry, Sidi Ali Reis (1899): from Khiva five days to Kharezm, then in Zilkaada more than a month in the Kipchak steppe to Sham and Saraidjik, where Hajjis told him Astrakhan was taken by the Russians and the way blocked; the course over the steppe is not given",
+      "points": [
+        [
+          60.36,
+          41.38
+        ],
+        [
+          59.15,
+          42.32
+        ],
+        [
+          57.5,
+          43.8
+        ],
+        [
+          55.0,
+          45.5
+        ],
+        [
+          52.8,
+          46.8
+        ],
+        [
+          51.53,
+          47.48
+        ]
+      ]
+    },
+    {
+      "from": "Saraychik",
+      "to": "Kharezm",
+      "dates": "Oct 1556",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Vambéry, Sidi Ali Reis (1899): 'I reluctantly retraced my steps to Kharezm'; the course is not given",
+      "points": [
+        [
+          51.53,
+          47.48
+        ],
+        [
+          52.8,
+          46.8
+        ],
+        [
+          55.0,
+          45.5
+        ],
+        [
+          57.5,
+          43.8
+        ],
+        [
+          59.15,
+          42.32
+        ]
+      ]
+    },
+    {
+      "from": "Kharezm",
+      "to": "Mashhad",
+      "dates": "Oct – Nov 1556",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Vambéry, Sidi Ali Reis (1899): in the beginning of Zilhidje across the Oxus, then Dorum, Bagwai, Nesa, Abiverd and Tus, and Mashhad on the first of Muharram 964; Dorum and Bagwai are not placed",
+      "points": [
+        [
+          59.15,
+          42.32
+        ],
+        [
+          59.0,
+          40.5
+        ],
+        [
+          58.4,
+          38.6
+        ],
+        [
+          58.2,
+          38.0
+        ],
+        [
+          59.4,
+          37.3
+        ],
+        [
+          59.5,
+          36.5
+        ],
+        [
+          59.6,
+          36.3
+        ]
+      ]
+    },
+    {
+      "from": "Mashhad",
+      "to": "Qazvin",
+      "dates": "Nov – Dec 1556",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Vambéry, Sidi Ali Reis (1899): by Nishapur and Sabzevar, along the Demavend range by Bestam and Damghan to Rey, and to Qazvin by the end of Safar",
+      "points": [
+        [
+          59.6,
+          36.3
+        ],
+        [
+          58.8,
+          36.21
+        ],
+        [
+          57.68,
+          36.21
+        ],
+        [
+          56.0,
+          36.3
+        ],
+        [
+          54.98,
+          36.48
+        ],
+        [
+          54.34,
+          36.17
+        ],
+        [
+          52.5,
+          35.6
+        ],
+        [
+          51.43,
+          35.59
+        ],
+        [
+          50.0,
+          36.27
+        ]
+      ]
+    },
+    {
+      "from": "Qazvin",
+      "to": "Baghdad",
+      "dates": "Jan – Feb 1557",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Vambéry, Sidi Ali Reis (1899): in Rebiul Evvel from Qazvin by Derghezin and Hamadan to Zendjir, and Baghdad towards the end of Rebiul Sani",
+      "points": [
+        [
+          50.0,
+          36.27
+        ],
+        [
+          49.4,
+          35.7
+        ],
+        [
+          49.07,
+          35.35
+        ],
+        [
+          48.51,
+          34.8
+        ],
+        [
+          47.0,
+          34.3
+        ],
+        [
+          45.6,
+          33.9
+        ],
+        [
+          44.37,
+          33.31
+        ]
+      ]
+    },
+    {
+      "from": "Baghdad",
+      "to": "Constantinople",
+      "dates": "Mar – spring 1557",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Vambéry, Sidi Ali Reis (1899): across the Tigris in Djemazi-ul Ewel, by Tikrit, Mosul, Jazira, Nisibin, Mardin and Amed, Kharput, Malatia and Sivas, Hadji Bektash, Kirshehr, Angora, Boli and Iznikmid, over the Bosphorus at Scutari to Constantinople",
+      "points": [
+        [
+          44.37,
+          33.31
+        ],
+        [
+          43.68,
+          34.6
+        ],
+        [
+          43.13,
+          36.34
+        ],
+        [
+          42.19,
+          37.33
+        ],
+        [
+          41.21,
+          37.07
+        ],
+        [
+          40.73,
+          37.31
+        ],
+        [
+          40.23,
+          37.91
+        ],
+        [
+          39.25,
+          38.7
+        ],
+        [
+          38.31,
+          38.35
+        ],
+        [
+          37.02,
+          39.75
+        ],
+        [
+          34.56,
+          38.94
+        ],
+        [
+          34.16,
+          39.15
+        ],
+        [
+          32.86,
+          39.93
+        ],
+        [
+          31.6,
+          40.73
+        ],
+        [
+          29.92,
+          40.77
+        ],
+        [
+          29.02,
+          41.02
+        ],
+        [
+          28.97,
+          41.01
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 58.75,
+      "lat": 23.75,
+      "date": "Aug 1554",
+      "label": "Second fight off Muscat, 1554",
+      "source": "Seydi Ali Reis (Wikipedia)",
+      "cite": "seydi-ali-reis",
+      "text": "Off Muscat a Portuguese fleet of 34 ships came out against him; each side lost five vessels, and currents and wind dragged both fleets east into the Gulf of Oman.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 72.78,
+      "lat": 20.42,
+      "date": "Sep 1554",
+      "label": "Driven ashore at Daman, 1554",
+      "source": "Seydi Ali Reis (Wikipedia)",
+      "cite": "seydi-ali-reis",
+      "text": "After ten days of the 'elephant typhoon' the galleys reached Daman in Gujarat, some waterlogged off the shore; three lay on their sides, and the whole crew got to land.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 77.21,
+      "lat": 28.65,
+      "date": "late 1555",
+      "label": "With Humayun at Delhi, 1555–56",
+      "source": "Vambéry, Sidi Ali Reis (1899)",
+      "cite": "vambery-sidi-ali-reis",
+      "text": "Humayun, newly back on the throne of Hindustan, received him at Delhi and offered him service, which he refused. When the emperor died, Sidi Ali left with the news of his 'recovery' and reached Lahore in the middle of Rebiul Ewel.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 28.97,
+      "lat": 41.01,
+      "date": "1557",
+      "label": "Back in Constantinople, 1557",
+      "source": "Seydi Ali Reis (Wikipedia)",
+      "cite": "seydi-ali-reis",
+      "text": "He reached Constantinople two years and three months after leaving Surat, went on to Edirne, and gave Suleiman letters from the 18 rulers whose lands he had crossed. He wrote the Mirror of Countries in 1557.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

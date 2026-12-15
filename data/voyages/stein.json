@@ -1,0 +1,138 @@
+{
+  "id": "stein",
+  "title": "Aurel Stein to Dunhuang and the Library Cave, 1906–07",
+  "short": "Stein 1906",
+  "who": ["aurel-stein", "jiang-xiaowan", "wang-yuanlu"],
+  "when": "1906–1907",
+  "summary": "The Hungarian-born British archaeologist Aurel Stein's second Central Asian expedition, for the Government of India. He left Srinagar in April 1906, crossed by Swat, Chitral and the Darkot Pass into the Wakhan and reached Kashgar in June; from there he dug his way east along the southern Silk Road, at Khotan, the Niya site, Endere, Loulan in the Lop desert and Miran, and crossed the desert by Marco Polo's road to Dunhuang in March 1907. At the Mogao caves the Daoist priest Wang Yuanlu, had found a walled-up library of tens of thousands of manuscripts in 1900 and was restoring the caves on alms. Stein's Chinese secretary, Jiang Xiaowan, won Wang round, and by night carried the bundles to Stein's tent. Stein left with twenty-four cases of manuscripts, among them the Diamond Sutra printed in 868, the world's oldest dated printed text, and more of paintings and textiles. He called the price a bargain and was knighted; in China he and Pelliot, who followed him, are remembered as robbers. The rest of the expedition, by the Nan-shan, the Taklamakan and the Kunlun, where frostbite cost him toes, is not drawn.",
+  "sources": ["aurel-stein", "stein-1912", "stein-1912-2", "mogao-caves", "dunhuang-manuscripts", "wang-yuanlu", "jiang-xiaowan"],
+  "legs": [
+    {
+      "from": "Srinagar",
+      "to": "Kashgar",
+      "dates": "2 Apr – 8 Jun 1906",
+      "start": "1906-04-02",
+      "end": "1906-06-08",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Stein 1912: 'my departure from Srinagar early on April 2, 1906'; 'all the heavy baggage in charge of the two Ram Singhs had been started ahead to Fort Chakdara'; chapters 'Through Swat and Dir', 'Across the Lowarai', 'In Chitral', 'Through Mastuj', 'On the Darkot Pass', 'In Afghan Wakhan', 'From Sarikol to Kashgar'; 'I set out early on June 8th for the final ride to Kashgar'",
+      "note": "The stages are drawn by hand through the places the chapters name.",
+      "points": [[74.8, 34.08], [74.34, 34.2], [73.21, 34.15], [72.03, 34.65], [71.88, 35.2], [71.8, 35.4], [71.79, 35.85], [72.52, 36.28], [73.35, 36.75], [73.47, 37.0], [74.4, 37.1], [75.23, 37.77], [75.6, 38.6], [75.99, 39.47]]
+    },
+    {
+      "from": "Kashgar",
+      "to": "Khotan",
+      "dates": "23 Jun – Sep 1906",
+      "start": "1906-06-23",
+      "end": "1906-09",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Stein 1912: 'Early in the afternoon of the same day, June 23rd'; chapters 'To Yarkand and Karghalik', 'Stay at Kok-yar', 'Along the foot of the Kun-lun', 'My return to Khotan'",
+      "note": "His survey into the Kunlun glaciers from Khotan is not drawn.",
+      "points": [[75.99, 39.47], [76.6, 38.9], [77.24, 38.42], [77.42, 37.88], [77.2, 37.4], [78.4, 37.1], [79.93, 37.11]]
+    },
+    {
+      "from": "Khotan",
+      "to": "the Niya site",
+      "dates": "15 Sep – Oct 1906",
+      "start": "1906-09-15",
+      "end": "1906-10",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Stein 1912: 'On the morning of September 15th I set out from Khotan'; chapters 'The shrines of Khadalik', 'Sites around Domoko', 'To Keriya and the Niya River'; 'On the morning of October 20th we left behind the last abode of the living, and also the present end of the Niya River'",
+      "points": [[79.93, 37.11], [81.1, 37.0], [81.7, 36.85], [82.7, 37.07], [82.72, 37.6], [82.72, 37.98]]
+    },
+    {
+      "from": "the Niya site",
+      "to": "Charklik",
+      "dates": "Nov 1906",
+      "start": "1906-11",
+      "end": "1906-11~",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Stein 1912: chapters 'To the Endere River', 'From the Endere ruins to Charchan', 'Along the Charchan River', 'At Vash-shahri and Charklik'; 'when on the evening of November 2nd we arrived by the dying course of the Yar-tungaz River'",
+      "points": [[82.72, 37.98], [83.2, 37.8], [83.65, 37.65], [84.6, 37.9], [85.55, 38.14], [86.4, 38.3], [87.2, 38.55], [88.17, 39.02]]
+    },
+    {
+      "from": "Charklik",
+      "to": "Loulan (the Lop-nor Site)",
+      "dates": "6 – 17 Dec 1906",
+      "start": "1906-12-06",
+      "end": "1906-12-17",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Stein 1912: 'On the morning of December 6th, 1906, I set out from Charklik'; 'the bed we had crossed when approaching the ruined area on December 17th'; chapter 'First excavations at the Lop-nor Site'",
+      "points": [[88.17, 39.02], [88.6, 39.3], [88.97, 39.6], [89.4, 40.0], [89.7, 40.3], [89.92, 40.52]]
+    },
+    {
+      "from": "Loulan",
+      "to": "Miran",
+      "dates": "late Dec 1906 – 23 Jan 1907",
+      "start": "1906-12~",
+      "end": "1907-01-23",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Stein 1912: chapters 'Across the desert to the Tarim', 'By the Tarim and Charchan Darya'; 'On approaching Miran late in the evening of January 23rd'",
+      "note": "Back south-west across the desert to the Tarim and round by Abdal; drawn by hand.",
+      "points": [[89.92, 40.52], [89.4, 40.3], [88.8, 39.95], [88.5, 39.55], [88.6, 39.3], [88.97, 39.22]]
+    },
+    {
+      "from": "Miran",
+      "to": "Dunhuang",
+      "dates": "21 Feb – 12 Mar 1907",
+      "start": "1907-02-21",
+      "end": "1907-03-12",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Stein 1912: 'At last on February 21st I was able to set out with my caravan for the long desert journey'; 'the track which Marco Polo, like early Chinese pilgrims before him, had followed on his journey to Cathay'; 'On the morning of March 12th, 1907, we were prepared to make our entry into Tun-huang town'",
+      "note": "Along the old road north of the Altyn Tagh and the Kum-tagh dunes; drawn by hand. The ancient wall west of Dunhuang he found on the way is not drawn.",
+      "points": [[88.97, 39.22], [89.8, 39.6], [90.8, 39.9], [92.0, 40.2], [93.2, 40.35], [94.1, 40.25], [94.66, 40.14]]
+    },
+    {
+      "from": "Dunhuang",
+      "to": "the Mogao caves",
+      "dates": "21 May 1907",
+      "start": "1907-05-21",
+      "end": "1907-05-21",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "attested",
+      "source": "Stein 1912: 'So it came about that when on May 21st I marched off to the sacred caves'",
+      "note": "He had made a first visit in March; between March and May he dug along the Han wall north and west of Dunhuang, not drawn.",
+      "points": [[94.66, 40.14], [94.75, 40.08], [94.8, 40.04]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 94.8,
+      "lat": 40.04,
+      "date": "May – Jun 1907",
+      "label": "The Library Cave: the priest, the secretary and the sale",
+      "source": "Ruins of Desert Cathay (Stein, 1912); Dunhuang manuscripts (Wikipedia); Wang Yuanlu (Wikipedia)",
+      "cite": "stein-1912-2",
+      "text": "Stein won Wang over by their shared devotion to the pilgrim Xuanzang, and Jiang Xiaowan brought the first rolls by night. Wang, Stein wrote, feared that his patrons, who had paid for the restoration by 'publicly recorded subscriptions', would notice what was gone and that 'his life-task' would be 'destroyed'; once he shifted the bundles back overnight. In the end he let fifty bundles of Chinese rolls and five of Tibetan go for 'four horse-shoes of silver, equal to about Rs.500', which Stein called 'a bargain'. Arthur Waley wrote that 'The Chinese regard Stein and Pelliot as robbers', and asked how the English would feel if a Chinese scholar bribed the custodian of a ruined English monastery and carried its manuscripts off to Peking. Wang is 'both revered and reviled'.",
+      "doubt": "What Stein paid is given differently: the Dunhuang manuscripts article says £130 for some 7,000 manuscripts and 6,000 fragments; the Wang Yuanlu article says £220 in 1907; Stein's own narrative gives four horse-shoes of silver, about 500 rupees, for this one lot.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 89.92,
+      "lat": 40.52,
+      "date": "Dec 1906",
+      "label": "Loulan, after Hedin",
+      "source": "Ruins of Desert Cathay (Stein, 1912)",
+      "cite": "stein-1912",
+      "text": "Stein dug at the Lop-nor Site in the second half of December, including 'the Buddhist shrine which one of Hedin's men had accidentally discovered in 1900, and from which he himself had brought away in the following year a number of fine wood-carvings'.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

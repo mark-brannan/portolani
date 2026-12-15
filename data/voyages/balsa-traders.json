@@ -1,0 +1,221 @@
+{
+  "id": "balsa-traders",
+  "title": "The balsa traders: sailing rafts of Ecuador and Chincha, c. 100 BC – 1500s",
+  "short": "Balsa traders",
+  "kind": "migration",
+  "who": [
+    "manteno",
+    "chincha"
+  ],
+  "when": "c. 100 BC – 16th century",
+  "summary": "A trade by sea along the Pacific coast of South America, from southern Colombia to northern Chile, was running by about 100 BC, on rafts of balsa logs with cotton sails, steered by boards let down between the logs. Its two centres were the north coast of Ecuador, where the Manteño dived for the Spondylus shell, and Chincha in Peru. Rafts likely reached Mexico too, and archaeologists credit them with bringing metalworking there about AD 800. In 1526 the Spanish pilot Bartolomé Ruiz took one off Ecuador, carrying silver to trade for shells. Rafts carried the coast's trade into the late 19th century. None of the old rafts survive, so the roads drawn are the usual ones.",
+  "sources": [
+    "pre-columbian-rafts",
+    "chincha-culture",
+    "manteno-huancavilca"
+  ],
+  "legs": [
+    {
+      "from": "the coast of Manabí, Ecuador",
+      "to": "the Pacific coast of Mexico",
+      "dates": "c. 800–1500",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "reach": [
+        0,
+        1
+      ],
+      "heads": "both",
+      "points": [
+        [
+          -80.9,
+          -1
+        ],
+        [
+          -82,
+          3
+        ],
+        [
+          -86,
+          8
+        ],
+        [
+          -93,
+          12.5
+        ],
+        [
+          -100,
+          16
+        ],
+        [
+          -104.4,
+          19
+        ]
+      ],
+      "source": "Wikipedia, Pre-Columbian rafts",
+      "note": "The articles say only that the rafts reached Mexico; the head stands on its Pacific coast"
+    },
+    {
+      "from": "the coast of Manabí, Ecuador",
+      "to": "Chincha",
+      "dates": "c. 100 BC – 16th century",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "reach": [
+        0,
+        0.55
+      ],
+      "heads": "both",
+      "points": [
+        [
+          -80.9,
+          -1
+        ],
+        [
+          -81.4,
+          -4
+        ],
+        [
+          -80.3,
+          -7.5
+        ],
+        [
+          -78.6,
+          -10.5
+        ],
+        [
+          -76.8,
+          -12.6
+        ],
+        [
+          -76.2,
+          -13.45
+        ]
+      ],
+      "source": "Wikipedia, Pre-Columbian rafts"
+    },
+    {
+      "from": "Chincha",
+      "to": "northern Chile",
+      "dates": "c. 100 BC – 16th century",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "reach": [
+        0.55,
+        0.8
+      ],
+      "heads": "both",
+      "points": [
+        [
+          -76.2,
+          -13.45
+        ],
+        [
+          -73.5,
+          -16
+        ],
+        [
+          -71.2,
+          -17.8
+        ],
+        [
+          -70.3,
+          -19.5
+        ]
+      ],
+      "source": "Wikipedia, Chincha culture"
+    },
+    {
+      "from": "the coast of Manabí, Ecuador",
+      "to": "southern Colombia",
+      "dates": "c. 100 BC – 16th century",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "reach": [
+        0,
+        0.3
+      ],
+      "heads": "both",
+      "points": [
+        [
+          -80.9,
+          -1
+        ],
+        [
+          -80.4,
+          0.6
+        ],
+        [
+          -79.3,
+          1.5
+        ],
+        [
+          -78.6,
+          2.4
+        ]
+      ],
+      "source": "Wikipedia, Pre-Columbian rafts"
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": -80.7,
+      "lat": -1,
+      "date": "c. 850–1600",
+      "label": "Manta: the Manteño coast",
+      "source": "Wikipedia, Manteño-Huancavilca culture",
+      "cite": "manteno-huancavilca",
+      "text": "The Manteño-Huancavilca held the coast of Manabí and the Gulf of Guayaquil from about 850 until the Spanish came. They dived for the Spondylus, whose purple and orange shell was money, traded as far north as Mexico. A colonial chronicle compares their towns to a trading league rather than a kingdom.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -79.9,
+      "lat": -1.8,
+      "date": "c. 100 BC – 19th century",
+      "label": "The Guayas valley: the balsa logs",
+      "source": "Wikipedia, Pre-Columbian rafts",
+      "cite": "pre-columbian-rafts",
+      "text": "The balsa tree does not grow on the dry coast of Peru and southern Ecuador; the logs came from the valley of the Guayas, north of Guayaquil, still the main source of balsa wood. A raft was an odd number of logs, three to eleven, the longest in the middle, with a deck of cane above the wash.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -81.2,
+      "lat": -0.3,
+      "date": "1526",
+      "label": "Off Ecuador: Ruiz takes a raft",
+      "source": "Wikipedia, Pre-Columbian rafts",
+      "cite": "pre-columbian-rafts",
+      "text": "Bartolomé Ruiz, Pizarro's pilot, took a raft of about 20 men off the coast of Ecuador, the first meeting of the Spanish and the Inca's vassals. It had cotton sails, a deck of cane over balsa logs and stone anchors, and carried silver objects, crowns, tweezers and bells to trade for shells. Eleven of the crew jumped into the sea; three were kept as interpreters.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -76.2,
+      "lat": -13.45,
+      "date": "c. 1470",
+      "label": "Chincha: the raft lords",
+      "source": "Wikipedia, Chincha culture",
+      "cite": "chincha-culture",
+      "text": "Chincha was famous for its sea trade; Atahualpa claimed its ruler had 100,000 rafts, which is surely too many. After the Inca took the Chimú about 1470 they gave the trade to Chincha. The balsa and the shells came from Ecuador, 1,400 km north.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "waypoint",
+      "lon": -104.4,
+      "lat": 19,
+      "date": "c. 800",
+      "label": "Mexico: metalworking arrives",
+      "source": "Wikipedia, Pre-Columbian rafts",
+      "cite": "pre-columbian-rafts",
+      "text": "Metallurgy appears suddenly in Mexico about 800, and archaeologists think rafts brought it from Ecuador, where it was centuries old. A run north is reckoned at six to eight weeks, leaving Ecuador in early December; a Spanish account of 1525 tells of traders from islands to the south who stayed five or six months for the weather.",
+      "confidence": "inferred"
+    }
+  ]
+}
