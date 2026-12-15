@@ -40,18 +40,23 @@ const VIEWS = {
 };
 
 const meets = (a, b) => a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1;
+// an axis-aligned box against one of the scene's oriented boxes (scene.mjs obb), by scene.mjs obbOverlap's separating axes
+const meetsObb = ({ x0, y0, x1, y1 }, o) => {
+  const a = { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, ux: 1, uy: 0, hw: (x1 - x0) / 2, hh: (y1 - y0) / 2 }, dx = o.cx - a.cx, dy = o.cy - a.cy;
+  return [[1, 0], [0, 1], [o.ux, o.uy], [-o.uy, o.ux]].every(([ax, ay]) => Math.abs(dx * ax + dy * ay)
+    <= a.hw * Math.abs(ax) + a.hh * Math.abs(ay) + o.hw * Math.abs(o.ux * ax + o.uy * ay) + o.hh * Math.abs(-o.uy * ax + o.ux * ay));
+};
 
 // Stand each peak as `cand`'s sprite, highest first, at `peakHeight` of its elevation: centred on the summit or moved
-// to the nearest clear spot (scene.mjs placePeaks's PEAK_SPOTS and PEAK_SHIFTS), clear of the towns, the names, the
-// cartouche and the peaks already stood, its foot on land; failing that at 80% and then 60% of its size, as #353 tried the sprite
-// smaller. A peak that finds no spot stands in the candidate's ink form where today's ink peak stands.
-// The hill sprites under a peak give way to it.
+// to the nearest clear spot (scene.mjs placePeaks's PEAK_SPOTS and PEAK_SHIFTS), clear of everything placePeaks keeps
+// clear of (the scene's boxes: cartouche, roses, monsters, ships, cities, towns, names; today's peaks left out) and of
+// the peaks already stood, its foot on land; failing that at 80% and then 60% of its size, as #353 tried the sprite
+// smaller. A peak that finds no spot stands in the candidate's ink form where today's ink peak stands, its box the ink
+// form's own size. The hill sprites under a peak give way to it.
 function standPeaks(scene, cand) {
   const peaks = scene.mountains.filter((m) => m.peak), hills = scene.mountains.filter((m) => !m.peak);
-  const towns = scene.towns.filter((t) => !t.city).map((t) => ({ x0: t.x - t.h * 0.4, x1: t.x + t.h * 0.4, y0: t.y - t.h, y1: t.y }));
-  const words = scene.names.map((n) => n.box && { x0: n.box.cx - n.box.hw, x1: n.box.cx + n.box.hw, y0: n.box.cy - n.box.hh, y1: n.box.cy + n.box.hh }).filter(Boolean);
-  const { x: cx, y: cy, w: cw, h: ch } = scene.cartouche, frame = { x0: cx - 8, y0: cy - 8, x1: cx + cw + 8, y1: cy + ch + 8 };
-  const taken = [...towns, ...words, frame], out = [];
+  const todays = (b) => peaks.some((p) => b.cx === p.x && b.cy === p.y && b.hw === p.size / 2 && b.hh === p.h / 2);
+  const taken = scene.boxes.filter((b) => !todays(b)), out = [];
   for (const p of [...peaks].sort((a, b) => b.peak.elevation - a.peak.elevation)) {
     const [sx, sy] = [p.x, p.y]; // today's ink mark, which placePeaks put on the summit or beside its town
     let stood = null;
@@ -60,10 +65,12 @@ function standPeaks(scene, cand) {
       const x = sx + dx * shift * w, y = sy + dy * shift * h, box = { x0: x - w / 2, y0: y - h / 2, x1: x + w / 2, y1: y + h / 2 };
       if (box.x0 < 8 || box.y0 < 8 || box.x1 > W - 8 || box.y1 > H - 8) continue;
       if (![[-0.35, 0.45], [0.35, 0.45], [0, 0.45]].every(([fx, fy]) => scene.field.isLand(x + fx * w, y + fy * h))) continue;
-      if (taken.some((b) => meets(box, b)) || out.some((o) => meets(box, o.box))) continue;
+      if (taken.some((b) => meetsObb(box, b)) || out.some((o) => meets(box, o.box))) continue;
       stood = { x, y, w, h, box }; break placing;
     }
-    out.push(stood ? { ...stood, peak: p.peak, sprite: true } : { x: p.x, y: p.y, w: p.size, h: p.h, box: { x0: p.x - p.size / 2, x1: p.x + p.size / 2, y0: p.y - p.h / 2, y1: p.y + p.h / 2 }, peak: p.peak, ink: true });
+    if (stood) { out.push({ ...stood, peak: p.peak, sprite: true }); continue; }
+    const img = cand.ink(p.h), w = img.width / (img.scale ?? 1), h = img.height / (img.scale ?? 1);
+    out.push({ x: p.x, y: p.y, w, h, img, box: { x0: p.x - w / 2, x1: p.x + w / 2, y0: p.y - h / 2, y1: p.y + h / 2 }, peak: p.peak, ink: true });
   }
   const pad = (b, k) => ({ x0: b.x0 - k, x1: b.x1 + k, y0: b.y0 - k, y1: b.y1 + k });
   const kept = hills.filter((m) => { const r = m.size / 2; return !out.some((o) => meets(pad(o.box, 4), { x0: m.x - r, x1: m.x + r, y0: m.y - r * 0.5, y1: m.y + r * 0.5 })); });
@@ -79,7 +86,7 @@ function drawWith(g, one, cand) {
   const { peaks, hills } = standPeaks(scene, cand);
   const own = new Set(), mountains = [...hills];
   for (const p of peaks) {
-    const img = p.ink ? cand.ink(p.h) : cand.sprite(p.w, p.h, p.peak);
+    const img = p.img ?? cand.sprite(p.w, p.h, p.peak);
     own.add(img);
     mountains.push({ sprite: { img, tinted: img, anchor: [0.5, 0.5] }, x: p.x, y: p.y, size: img.width / (img.scale ?? 1), peak: p.peak });
   }
