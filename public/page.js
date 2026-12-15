@@ -113,14 +113,23 @@ function viewFromHash() {
 }
 const zoomOf = (v, dflt) => (v !== '' && Number.isFinite(Number(v)) ? Math.max(0, Math.min(MAX_ZOOM, Math.round(Number(v)))) : dflt);
 const hex = (v, fallback) => (/^[0-9a-f]{3}$|^[0-9a-f]{6}$/i.test(v ?? '') ? `#${v.length === 3 ? [...v].map((c) => c + c).join('') : v}`.toLowerCase() : fallback);
-// The ochre wash over the mountains: `mountainwash=0` takes it off. Older links had no key for it: there colour
-// (`mountains=colour`, or `marina` in `relief`) washed the hatched style, and `mountains=ink` or `engraved` drew it
-// in ink alone; a link written since never names `mountains=ink`, the default.
-function mountainWashFromHash(q) {
-  if (q.has('mountainwash')) return q.get('mountainwash') !== '0';
-  if (q.get('mountains') === 'ink') return false;
-  if (!q.has('mountains') && q.has('relief')) return q.get('relief').split(',').includes('marina');
-  return DEFAULTS.mountainWash;
+// The mountains of a link, style and wash from one reading. `mountainwash=0|1` is the wash; older links had no key for it:
+// there `mountains=colour` (or `marina` in `relief`) washed the hatched style, `mountains=ink` or `engraved` drew it in ink
+// alone, and the pen styles shadow, me1937 and me1954 had no colour at all. A link written now names `mountainwash` for
+// those pen styles (their wash is the new thing), and for the hatched style only when it is off.
+const PEN_MOUNTAINS = ['shadow', 'me1937', 'me1954'];
+function mountainsFromHash(q) {
+  const m = q.get('mountains');
+  let style = DEFAULTS.mountains, wash = DEFAULTS.mountainWash;
+  if (m === 'colour') style = 'ink';
+  else if (m === 'ink') [style, wash] = ['ink', false];
+  else if (m === 'off') style = 'off';
+  else if (PEN_MOUNTAINS.includes(m)) [style, wash] = [m, false];
+  else if (q.has('relief')) { // an older link: `relief` named the drawn styles, colour winning where listed
+    const relief = q.get('relief');
+    [style, wash] = [/\b(marina|engraved)\b/.test(relief) ? 'ink' : 'off', relief.split(',').includes('marina')];
+  }
+  return { mountains: style, mountainWash: q.has('mountainwash') ? q.get('mountainwash') !== '0' : wash };
 }
 function styleFromHash() {
   const q = hashParams(), density = Number(q.get('density') ?? DEFAULTS.density);
@@ -140,10 +149,7 @@ function styleFromHash() {
     land: LANDS.includes(q.get('land')) && q.get('land') !== 'islands' ? q.get('land') : DEFAULTS.land,
     islands: q.has('islands') ? q.get('islands') === '1' : q.get('land') === 'islands', // older: land=islands was the coloured islands
     ...Object.fromEntries(Object.entries(ENUMS).map(([k, [key, of]]) => [k, of.includes(q.get(key)) ? q.get(key) : DEFAULTS[k]])),
-    // older links: `mountains=colour` was the hatched style washed, and `relief` named the drawn styles, colour winning where listed
-    mountains: ['off', 'ink', 'shadow', 'me1937', 'me1954'].includes(q.get('mountains')) ? q.get('mountains') : q.get('mountains') === 'colour' ? 'ink'
-      : q.has('relief') ? (/\b(marina|engraved)\b/.test(q.get('relief')) ? 'ink' : 'off') : DEFAULTS.mountains,
-    mountainWash: mountainWashFromHash(q),
+    ...mountainsFromHash(q),
     seaTint: q.get('seas') === '1' || q.get('redsea') === '1',
     scale: q.get('scale') === 'off' || SCALE_NAMES.includes(q.get('scale')) ? q.get('scale') : DEFAULTS.scale,
     cartouchePos: CORNERS.includes(q.get('cartouche')) ? q.get('cartouche') : DEFAULTS.cartouchePos, // dragged to a corner of the map
@@ -223,7 +229,7 @@ function writeHash() {
   if (st.playas !== DEFAULTS.playas) q.set('playas', st.playas);
   if (st.peaks !== DEFAULTS.peaks) q.set('peaks', st.peaks);
   if (st.mountains !== DEFAULTS.mountains) q.set('mountains', st.mountains);
-  if (st.mountainWash !== DEFAULTS.mountainWash) q.set('mountainwash', st.mountainWash ? '1' : '0');
+  if (st.mountainWash !== DEFAULTS.mountainWash || PEN_MOUNTAINS.includes(st.mountains)) q.set('mountainwash', st.mountainWash ? '1' : '0');
   if (st.trees !== DEFAULTS.trees) q.set('trees', st.trees);
   if (st.placement) q.set('placement', st.placement);
   if (st.overlap !== DEFAULTS.overlap) q.set('overlap', st.overlap);

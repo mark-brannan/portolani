@@ -366,7 +366,8 @@ scenario('person: moving a settings control keeps person= in the hash', 'map=6.1
 // and the older `relief` named the drawn styles. Each older link opens the look it drew, and is written back in the new form.
 for (const [old, mountains, wash, written] of [
   ['mountains=colour', 'ink', 'on', {}], ['relief=marina,engraved', 'ink', 'on', {}], ['relief=engraved', 'ink', 'off', { mountainwash: '0' }],
-  ['mountains=ink', 'ink', 'off', { mountainwash: '0' }], ['mountains=shadow', 'shadow', 'on', { mountains: 'shadow' }], ['mountains=me1937&mountainwash=0', 'me1937', 'off', { mountains: 'me1937', mountainwash: '0' }],
+  ['mountains=ink', 'ink', 'off', { mountainwash: '0' }], ['mountains=shadow', 'shadow', 'off', { mountains: 'shadow', mountainwash: '0' }], ['mountains=me1937&mountainwash=0', 'me1937', 'off', { mountains: 'me1937', mountainwash: '0' }],
+  ['mountains=me1954&mountainwash=1', 'me1954', 'on', { mountains: 'me1954', mountainwash: '1' }], ['mountains=bogus&relief=engraved', 'ink', 'off', { mountainwash: '0' }],
 ]) {
   scenario(`mountains: ${old} opens ${mountains} with the wash ${wash}`, `map=6.50/46.300/9.500&${old}`, async (page) => {
     assert.equal(await value(page, 'mountains'), mountains);
