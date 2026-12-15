@@ -1320,7 +1320,7 @@ const CARD_CLICK = 6; // client px a press on a card may move and still be a cli
 // The cartouche or the scale bar as a mark: its whole card the place to click, its tile the ornament's (scene.mjs figureTile)
 function cardMark(key) {
   const r = key === 'scalePos' ? scaleRect() : ground.cards.cartouche;
-  return { x: r.x + r.w / 2, y: r.y + r.h / 2, h: r.h, hit: [[r.x, r.y], [r.x + r.w, r.y], [r.x + r.w, r.y + r.h], [r.x, r.y + r.h]], area: r.w * r.h, tile: figureTile({}, key === 'scalePos' ? 'scale' : 'cartouche') };
+  return { x: r.x + r.w / 2, y: r.y + r.h / 2, h: r.h, hit: [[r.x, r.y], [r.x + r.w, r.y], [r.x + r.w, r.y + r.h], [r.x, r.y + r.h]], area: r.w * r.h, tile: figureTile((key === 'scalePos' ? ground.cards.scaleSprite : ground.cards.cartouche.sprite) ?? {}, key === 'scalePos' ? 'scale' : 'cartouche') };
 }
 let carried = null; // { key: 'cartouchePos' | 'scalePos', w, h, corner } while one is being dragged
 const cardAt = ([x, y]) => {
