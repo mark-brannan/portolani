@@ -11,7 +11,7 @@ Nothing was fixed or regenerated.
 |---|---|---|
 | 1 | `#map=3.17/-18.526/-111.901` | still wrong: lines run one general way, no node or rose in view |
 | 2 | `#map=4.33/39.525/-26.502` | reads right: no seam; a rose at the fan's hub and one near the Canaries; the sea monsters of 11-05 are gone |
-| 3 | `#map=4.33/36.013/-0.489` | partly right: one rose, in the Atlantic; none over the Mediterranean, whose lines are long and sparse (11-05 had roses at the nodes) |
+| 3 | `#map=4.33/36.013/-0.489` | partly right: one rose, in the Atlantic; none over the Mediterranean (11-05: roses at the nodes) |
 | 4 | `#map=6.14/40.474/7.400` | one hub rose, as on 11-05; still wrong as a Carte Pisane: no hand-lettered coast names, lines modern-clean |
 | 5 | `#map=1.00/4.215/10.000` | still wrong: whole world, dense fans at the centre, grey scan tiles over Asia and Africa |
 | 6 | `#map=2.00/40.899/173.403` | still wrong: sparse lines across the Pacific, no rose; grey scan tiles over south Asia |
