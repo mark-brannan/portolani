@@ -84,8 +84,8 @@ const KITAB_PAPER = '#c6c1b0'; // the paper of the Kitab-ı Bahriye Adriatic fol
 const PLANCIUS_PAPER = '#d5cdb2'; // the paper of the Plancius 1609 plate inside its rose's ring: the mean of the 80th to 90th percentile of its pixels by brightness; the ship shares it
 const COSA_PAPER = '#d0d5b2'; // the vellum of the de la Cosa India detail (Museo Galileo's facsimile): the mean of the 80th to 90th percentile of its pixels by brightness; every de la Cosa ship shares it
 // the vellum of Catalan Atlas sheets 9, 11 and 12, each round its figure's crop: the mean of the 80th to 90th percentile of its pixels by brightness
-const DULCERT_PAPER = '#d7d4d0'; // the skin of Dulcert's 1339 chart in the plain of Africa between Sijilmasa and Mali, (4350, 10150)-(4750, 10450): the mean of the 80th to 90th percentile of its pixels by brightness; every Dulcert figure shares it
 const CATALAN_PAPER = { 9: '#c4beb1', 11: '#b4ac9b', 12: '#beb3a0' };
+const DULCERT_PAPER = '#d7d4d0'; // the skin of Dulcert's 1339 chart in the plain of Africa between Sijilmasa and Mali, (4350, 10150)-(4750, 10450): the mean of the 80th to 90th percentile of its pixels by brightness; every Dulcert figure shares it
 const PARCHMENT = '#e9d8b4'; // the renderer's default paper, for the kept `.cut.png`
 const argv = process.argv.slice(2), keepAt = argv.indexOf('--keep'), onlyAt = argv.indexOf('--only');
 const keep = keepAt >= 0 ? join(ROOT, argv[keepAt + 1]) : null;

@@ -52,3 +52,18 @@ test('with the figure kind off, none is drawn', async () => {
   const { scene } = await createScene(env, { view: DEFAULT_VIEW, scale: 'off', kinds: KINDS.filter((k) => k !== 'figure') });
   assert.equal((scene.figures ?? []).length, 0);
 });
+
+test('at density 0 no land figure is drawn', async () => {
+  const { scene } = await createScene(env, { view: DEFAULT_VIEW, scale: 'off', kinds: KINDS, density: 0 });
+  assert.equal((scene.figures ?? []).length, 0);
+});
+
+test("a figure's tap box grows with the view as its sprite does", async () => {
+  const { scene, data } = await createScene(env, { view: DEFAULT_VIEW, scale: 'off', kinds: KINDS });
+  const anchored = anchorScene(scene, data), rect = { x0: -1e6, y0: -1e6, x1: 1e6, y1: 1e6 };
+  const width = (view) => figureHits(anchored, viewProjection(view), rect, DEFAULT_VIEW.zoom).filter((m) => /Dulcert/.test(m.tile.text ?? '')).map((m) => m.hit[1][0] - m.hit[0][0]);
+  const near = { ...DEFAULT_VIEW, zoom: DEFAULT_VIEW.zoom + 1 }, at = width(DEFAULT_VIEW), grown = width(near);
+  assert.ok(at.length && at.length === grown.length);
+  const k = viewProjection(near).k / viewProjection(DEFAULT_VIEW).k;
+  for (const [i, w] of at.entries()) assert.ok(Math.abs(grown[i] / w - k ** 0.5) < 1e-6, `grown by ${grown[i] / w}, not ${k ** 0.5}`);
+});

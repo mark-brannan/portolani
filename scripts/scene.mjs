@@ -1572,8 +1572,8 @@ function placeSheetBeasts(data, world, sprites, roseDraws, held) {
 }
 // One sheet's own land figures (kings, banners, a city, a range: Dulcert's; ornaments.md), each where its chart draws it.
 // Only a figure cut from the chart is drawn: a land figure has no stand-in, and it is outside the sheet's allotment, which
-// paces the beasts at sea.
-const ownLandFigures = (sh, chosen) => ownFigures(sh, 'figure').flatMap((f) => {
+// paces the beasts at sea. Density 0 draws no ornament, so no land figure either.
+const ownLandFigures = (sh, chosen) => TUNE.budget <= 0 ? [] : ownFigures(sh, 'figure').flatMap((f) => {
   const sprite = f.sprite && chosen.find((s) => s.id === f.sprite);
   return sprite ? [{ sprite, lon: f.lon, lat: f.lat, size: sprite.sizePx, flip: false, sheet: sh.name, band: sh.inked, name: f.name }] : [];
 });
@@ -3187,12 +3187,12 @@ export function figureTile(s, name) {
   return { title: name ?? (s.kind === 'ship' ? 'A ship' : s.kind === 'figure' ? 'A figure of the chart' : 'A sea monster'), text, ...(s.source?.page && { cited: { url: s.source.page, title: 'The scan' } }) };
 }
 // The chart's own land figures, ships and sea monsters a placed scene drew (anchorScene's), as pickMark marks in `proj`'s px: the sprite's box,
-// at the size it was placed, is the place to click. A figure the frame at `zoom` does not ink (bandInk) is no mark.
+// at the size it is drawn in `proj` (grown as drawAnchored grows it), is the place to click. A figure the frame at `zoom` does not ink (bandInk) is no mark.
 export function figureHits(anchored, proj, rect, zoom) {
-  const show = anchored?.show?.kinds, inkOf = bandInk(anchored?.bands, zoom, anchored?.turn);
+  const show = anchored?.show?.kinds, inkOf = bandInk(anchored?.bands, zoom, anchored?.turn), grow = anchored?.k && proj.k ? proj.k / anchored.k : 1;
   return [['figure', anchored?.figures, 0.5], ['monster', anchored?.monsters, 0.5], ['ship', anchored?.ships, 0.6]].flatMap(([kind, list, up]) => (show?.has(kind) ? list ?? [] : []).flatMap(({ o, at }) => {
     if (inkOf(o.band) <= 0 || (proj.visible && !proj.visible(...at))) return [];
-    const [x, y] = proj.toPx(at), w = o.size, h = o.sprite.img ? (w * o.sprite.img.height) / o.sprite.img.width : w;
+    const [x, y] = proj.toPx(at), w = o.size * grow ** STYLE.sizeFactor[kind], h = o.sprite.img ? (w * o.sprite.img.height) / o.sprite.img.width : w;
     const x0 = x - w / 2, x1 = x + w / 2, y0 = y - h * up, y1 = y + h * (1 - up);
     if (x1 < rect.x0 || x0 > rect.x1 || y1 < rect.y0 || y0 > rect.y1) return [];
     return [{ x, y: (y0 + y1) / 2, h, hit: [[x0, y0], [x1, y0], [x1, y1], [x0, y1]], area: w * h, tile: figureTile(o.sprite, o.name) }];
