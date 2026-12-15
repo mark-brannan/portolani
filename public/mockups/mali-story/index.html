@@ -58,9 +58,13 @@ body.plates .king, body:not(.plates) .plates-only { display: none; }
 .chip.on { background: var(--accent); color: var(--tile); }
 .chip .dot { font-size: 13px; line-height: 1; }
 
+/* a closed panel is hidden once it has slid or faded out, so the keyboard never tabs into it */
+.tile, #road, #compare { visibility: hidden; }
+.tile.open, #road.open, #compare.open { visibility: visible; transition-delay: 0s; }
+
 /* the tile: from the right on a wide screen, from the bottom on a phone */
 .tile { position: fixed; z-index: 10; background: var(--tile); color: var(--ink); border-left: 1px solid var(--edge); box-shadow: -6px 0 18px #0005;
-  right: 0; top: 0; bottom: 0; width: 380px; padding: 22px 20px; overflow-y: auto; transform: translateX(105%); transition: transform 450ms ease; font-size: 16px; line-height: 1.4; }
+  right: 0; top: 0; bottom: 0; width: 380px; padding: 22px 20px; overflow-y: auto; transform: translateX(105%); transition: transform 450ms ease, visibility 0s 450ms; font-size: 16px; line-height: 1.4; }
 .tile.open { transform: none; }
 .tile h2 { font-size: 24px; font-weight: 400; margin-bottom: 8px; }
 .tile .x { position: absolute; right: 10px; top: 8px; border: 0; background: none; font: 22px var(--sans); color: var(--edge); cursor: pointer; }
@@ -84,7 +88,7 @@ table.claims { border-collapse: collapse; width: 100%; font-size: 15px; }
 
 /* the comparison of the two plates */
 #compare { position: fixed; inset: 0; z-index: 12; background: #e9dcc0f2; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 60px 24px 24px;
-  opacity: 0; pointer-events: none; transition: opacity 450ms; }
+  opacity: 0; pointer-events: none; transition: opacity 450ms, visibility 0s 450ms; }
 #compare.open { opacity: 1; pointer-events: auto; }
 #compare .pair { display: flex; gap: 22px; align-items: flex-start; justify-content: center; flex-wrap: wrap; }
 #compare figure { background: #f6efdc; padding: 8px; box-shadow: 0 6px 18px #0005; transform: translateX(var(--from)); transition: transform 500ms ease; }
@@ -96,7 +100,7 @@ table.claims { border-collapse: collapse; width: 100%; font-size: 15px; }
 #compare .x { position: absolute; right: 16px; top: 52px; border: 0; background: none; font: 24px var(--sans); color: var(--edge); cursor: pointer; }
 
 /* the road: a strip of stops along the foot of the map */
-#road { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9; background: linear-gradient(#f3e8cf00, #f3e8cfee 30%); padding: 26px 12px 12px; transform: translateY(110%); transition: transform 450ms ease; }
+#road { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9; background: linear-gradient(#f3e8cf00, #f3e8cfee 30%); padding: 26px 12px 12px; transform: translateY(110%); transition: transform 450ms ease, visibility 0s 450ms; }
 #road.open { transform: none; }
 #road .strip { display: flex; gap: 2px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
 #road .strip .chip { margin: 0; flex: none; }
@@ -268,14 +272,17 @@ function light(at) { const l = $('lit'); if (!at) return l.classList.add('hide')
 // ---- the tile and its chips
 const chip = (label, go, on) => `<button type="button" class="chip${on ? ' on' : ''}" data-go="${go}">${label}</button>`;
 const tileChips = (on) => `<div class="chips">${chip('The king', 'king', on === 'king')}${chip('Rex Melly, 1339', 'compare')}${chip('The road', 'road')}${chip('Fact or Fiction?', 'claims', on === 'claims')}</div>`;
+let swapTimer = 0; // the pending cross-fade, cancelled by a newer open or a close so a late swap never lands
 function openTile(html) {
+  clearTimeout(swapTimer);
   const swap = tile.classList.contains('open');
-  if (swap) { body.classList.add('fade'); setTimeout(() => { body.innerHTML = html; body.classList.remove('fade'); }, 250); }
-  else body.innerHTML = html;
+  if (swap) { body.classList.add('fade'); swapTimer = setTimeout(() => { body.innerHTML = html; body.classList.remove('fade'); }, 250); }
+  else { body.classList.remove('fade'); body.innerHTML = html; }
   tile.classList.add('open');
 }
 function closeAll() {
-  tile.classList.remove('open'); $('compare').classList.remove('open'); $('road').classList.remove('open'); document.body.classList.remove('dim', 'road-open'); light(null); drawRoad(0);
+  clearTimeout(swapTimer);
+  tile.classList.remove('open'); $('compare').classList.remove('open'); $('road').classList.remove('open'); document.body.classList.remove('dim'); light(null); drawRoad(0);
 }
 const KING = `<h2>The richest lord of all the land</h2>
 <figure><img src="musa.jpg" alt="Musse Melly on the Catalan Atlas"><figcaption>The Catalan Atlas, c. 1375: the raw crop at map size</figcaption></figure>
@@ -290,10 +297,10 @@ function claimsHtml(hi = -1) {
 }
 
 const go = {
-  king() { $('compare').classList.remove('open'); $('road').classList.remove('open'); document.body.classList.remove('dim', 'road-open'); light(null); drawRoad(0); openTile(KING); requestAnimationFrame(() => flyTo(MALI, 2.6)); },
+  king() { $('compare').classList.remove('open'); $('road').classList.remove('open'); document.body.classList.remove('dim'); light(null); drawRoad(0); openTile(KING); requestAnimationFrame(() => flyTo(MALI, 2.6)); },
   compare() { $('road').classList.remove('open'); tile.classList.remove('open'); light(null); flyTo(MALI, 1.6); setTimeout(() => $('compare').classList.add('open'), 350); },
-  claims() { $('compare').classList.remove('open'); $('road').classList.remove('open'); document.body.classList.remove('road-open'); drawRoad(0); light(null); openTile(claimsHtml()); document.body.classList.add('dim'); },
-  road() { $('compare').classList.remove('open'); tile.classList.remove('open'); document.body.classList.remove('dim'); document.body.classList.add('road-open'); $('road').classList.add('open'); stop(0); },
+  claims() { $('compare').classList.remove('open'); $('road').classList.remove('open'); drawRoad(0); light(null); openTile(claimsHtml()); document.body.classList.add('dim'); },
+  road() { $('compare').classList.remove('open'); tile.classList.remove('open'); document.body.classList.remove('dim'); $('road').classList.add('open'); stop(0); },
 };
 function stop(i) {
   const s = STOPS[i];
