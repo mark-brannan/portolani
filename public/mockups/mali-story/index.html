@@ -280,9 +280,11 @@ function openTile(html) {
   else { body.classList.remove('fade'); body.innerHTML = html; }
   tile.classList.add('open');
 }
+let compareTimer = 0; // the comparison's delayed open, cancelled by anything that closes it
+function closeCompare() { clearTimeout(compareTimer); $('compare').classList.remove('open'); }
 function closeAll() {
   clearTimeout(swapTimer);
-  tile.classList.remove('open'); $('compare').classList.remove('open'); $('road').classList.remove('open'); document.body.classList.remove('dim'); light(null); drawRoad(0);
+  tile.classList.remove('open'); closeCompare(); $('road').classList.remove('open'); document.body.classList.remove('dim'); light(null); drawRoad(0);
 }
 const KING = `<h2>The richest lord of all the land</h2>
 <figure><img src="musa.jpg" alt="Musse Melly on the Catalan Atlas"><figcaption>The Catalan Atlas, c. 1375: the raw crop at map size</figcaption></figure>
@@ -297,10 +299,10 @@ function claimsHtml(hi = -1) {
 }
 
 const go = {
-  king() { $('compare').classList.remove('open'); $('road').classList.remove('open'); document.body.classList.remove('dim'); light(null); drawRoad(0); openTile(KING); requestAnimationFrame(() => flyTo(MALI, 2.6)); },
-  compare() { $('road').classList.remove('open'); tile.classList.remove('open'); light(null); flyTo(MALI, 1.6); setTimeout(() => $('compare').classList.add('open'), 350); },
-  claims() { $('compare').classList.remove('open'); $('road').classList.remove('open'); drawRoad(0); light(null); openTile(claimsHtml()); document.body.classList.add('dim'); },
-  road() { $('compare').classList.remove('open'); tile.classList.remove('open'); document.body.classList.remove('dim'); $('road').classList.add('open'); stop(0); },
+  king() { closeCompare(); $('road').classList.remove('open'); document.body.classList.remove('dim'); light(null); drawRoad(0); openTile(KING); requestAnimationFrame(() => flyTo(MALI, 2.6)); },
+  compare() { $('road').classList.remove('open'); tile.classList.remove('open'); light(null); flyTo(MALI, 1.6); clearTimeout(compareTimer); compareTimer = setTimeout(() => $('compare').classList.add('open'), 350); },
+  claims() { closeCompare(); $('road').classList.remove('open'); drawRoad(0); light(null); openTile(claimsHtml()); document.body.classList.add('dim'); },
+  road() { closeCompare(); tile.classList.remove('open'); document.body.classList.remove('dim'); $('road').classList.add('open'); stop(0); },
 };
 function stop(i) {
   const s = STOPS[i];
