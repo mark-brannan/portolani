@@ -1086,6 +1086,8 @@ if (UI === 'presets') {
     const strip = document.createElement('span');
     strip.className = 'sample';
     for (const kind of c.kinds) { const s = c.keys.map((k) => BY_KEY.get(k)).find((x) => x.kind === kind); if (s) strip.append(...sampleOf(s).children); }
+    const { parchment, ink } = c.set(); // the paper and the ink: the one effect every preset has, and the Genoese's only picture
+    strip.append(Object.assign(document.createElement('span'), { style: `display:inline-block;width:20px;height:26px;border-radius:3px;background:${parchment};box-shadow:inset 0 0 0 3px ${ink}` }));
     const b = chipButton('radio', strip, Object.assign(document.createElement('b'), { textContent: c.label }), Object.assign(document.createElement('small'), { textContent: c.note }));
     b.classList.add('preset'); b.title = `${c.label}: ${c.note}`;
     b.addEventListener('click', () => {
