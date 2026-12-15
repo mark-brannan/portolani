@@ -1051,6 +1051,55 @@ for (const m of MOODS) {
   moods.append(b);
 }
 showMoods = () => { MOODS.forEach((m, i) => moods.children[i].setAttribute('aria-checked', String(m.is()))); };
+
+// Draw it as… (#106 piece 4, a mockup behind ?ui=presets only): a look after a named chart, its figures cut from
+// that chart's own scan where the packs have them and its paper and ink sampled from the scan
+// (docs/mockups/presets/sample-colours.mjs). The cartouche stays as chosen; everything else is the chart's.
+if (UI === 'presets') {
+  const CHART_STYLES = [...MOOD_STYLES, 'density', 'placement', 'regionSet', 'regionStyle', 'scale'];
+  const chartLook = (label, note, kinds, figures, styles) => {
+    const look = { ...Object.fromEntries(CHART_STYLES.map((k) => [k, DEFAULTS[k]])), placement: '', ...styles };
+    const keys = figures.map(decodeKey).filter((k) => BY_KEY.has(k)), cartouches = () => CARTOUCHES.filter((k) => selection.has(k));
+    return { label, note, kinds, keys,
+      set: () => ({ ...look, selection: new Set([...keys, ...(cartouches().length ? cartouches() : CARTOUCHES.filter((k) => DEFAULT_SET.has(k)))]) }),
+      is: () => Object.entries(look).every(([k, v]) => style[k] === v) && sameSet(new Set([...selection].filter((k) => !CARTOUCHES.includes(k))), new Set(keys)) };
+  };
+  const CHARTS = [
+    chartLook('Carta Marina, 1539', 'Olaus Magnus’s woodcut: a crowded sea of monsters and ships, coloured hills and woods, hatched lakes', ['monster', 'ship'],
+      ['s:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:ship-a', 's:ship-b', 'p:rose', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
+      { density: 1.5, placement: 'seeded', land: 'off', islands: true, rivers: 'marina', lakes: 'marina', playas: 'ruled', mountains: 'colour', trees: 'marina', ink: '#313428', parchment: '#b3a787' }),
+    chartLook('Catalan Atlas, 1375', 'Cresques’s gilt roses, coloured islands and a red Red Sea, the realms it names in red and blue', ['rose', 'ship', 'monster'],
+      ['s:rose-catalan', 's:rose-catalan-small', 's:catalan-ship', 's:catalan-junk', 's:catalan-siren', ...HILLS, 'p:tower', 'p:tower-dome', 'p:tent'],
+      { density: 0.5, placement: 'seeded', land: 'off', islands: true, seaTint: true, rivers: 'plain', lakes: 'plain', mountains: 'off', trees: 'off', regionSet: 'catalan-1375', regionStyle: 'combination', ink: '#6a5b53', parchment: '#ccc4b5' }),
+    chartLook('Aguiar, 1492', 'the oldest dated Portuguese chart: its roses and walled towns, wiggled rivers, lakes as lozenges, no creatures', ['rose', 'town'],
+      ['s:rose-aguiar', 's:rose-aguiar-b', ...AGUIAR_SCAN, ...AGUIAR_DRAWN, ...HILLS],
+      { density: 0.5, land: 'off', seaTint: true, rivers: 'aguiar', lakes: 'aguiar', mountains: 'off', trees: 'off', ink: '#596456', parchment: '#eae9db' }),
+    chartLook('Genoese, c. 1320–50', 'the working chart: coasts, names, coloured islets and the rhumb web, no roses and nothing on the sea', ['rose'],
+      [], { density: 0, land: 'off', islands: true, rivers: 'off', lakes: 'off', mountains: 'off', trees: 'off', peaks: 'off', scale: 'chevron', ink: '#716751', parchment: '#c1b6a6' }),
+    chartLook('Plain', 'no chart’s hand: the rose, towers and lines drawn in code, no washes or relief', ['rose', 'town'],
+      ['p:rose', ...SPRITES.filter((s) => s.pack === 'plain' && s.kind === 'town').map((s) => encodeKey(s.key))],
+      { land: 'off', rivers: 'plain', lakes: 'plain', mountains: 'off', trees: 'off', peaks: 'off' }),
+  ];
+  const row = Object.assign(document.createElement('div'), { className: 'presets charts' });
+  row.setAttribute('role', 'radiogroup'); row.setAttribute('aria-label', 'Draw it as');
+  for (const c of CHARTS) {
+    const strip = document.createElement('span');
+    strip.className = 'sample';
+    for (const kind of c.kinds) { const s = c.keys.map((k) => BY_KEY.get(k)).find((x) => x.kind === kind); if (s) strip.append(...sampleOf(s).children); }
+    const b = chipButton('radio', strip, Object.assign(document.createElement('b'), { textContent: c.label }), Object.assign(document.createElement('small'), { textContent: c.note }));
+    b.classList.add('preset'); b.title = `${c.label}: ${c.note}`;
+    b.addEventListener('click', () => {
+      const { selection: next, ...look } = c.set();
+      style = { ...style, ...look };
+      selection = next;
+      showPlacement(); changed();
+    });
+    row.append(b);
+  }
+  $('ui-body').prepend(Object.assign(document.createElement('h3'), { textContent: 'Draw it as…' }), row);
+  const prev = showMoods;
+  showMoods = () => { prev(); CHARTS.forEach((c, i) => row.children[i].setAttribute('aria-checked', String(c.is()))); };
+}
 let tab = 0;
 function buildDrawer() {
   const box = $('layoutGroups'), tabs = document.createElement('div');
