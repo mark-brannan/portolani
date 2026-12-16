@@ -8,6 +8,8 @@ a smooth curve the way the winds and currents would have taken a ship, and it sa
 The ancient voyages are told at second hand; every identification of a place on them is one scholarly
 guess among several.
 
+The aim: first meetings told from both sides, in one tile, where the other side's account survives.
+
 | Confidence | Stroke | Means |
 |---|---|---|
 | `attested` | solid | the course is recorded: a log, a journal, a pilot's roteiro, a named landfall every few days |
