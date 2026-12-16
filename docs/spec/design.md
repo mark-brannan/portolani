@@ -966,3 +966,23 @@ Feature: A rose sits where rhumb lines meet  (scene.mjs `placeSheetRoses`, `latt
   Scenario: a rose lent to a chart that has none takes one of that chart's meeting points
     Given a chart that draws no rose of its own, lent another chart's
     Then the lent rose stands at the chart's hub or on a node of its ring, and the chart's lines are not moved to suit it
+
+Feature: Every ornament opens a tile  (scene.mjs `figureHits`, `figureTile`, `FIGURE_COPY`; page.js `cardMark`)
+  Source: the user, 2026-12-09: "I want to add info text when someone clicks on sea monsters, ships or other decorations (at least where we do not run into conflicts with cities or other POIs)"; "people naturally want to click on those things and will wonder about them."
+  Tested by: `test/rose-sheets.test.mjs`, for the first page's roses, hills, ships and monsters; the cartouche and the scale bar are not yet under test.
+  Scenario: a click on an ornament says what such a figure is
+    Given a sea monster, a ship, a compass rose, a hill drawing, the cartouche or the scale bar drawn on the map
+    When the user clicks or taps it, anywhere in its box
+    Then a tile opens with a paragraph on what such a figure is on a chart, the work it was cut from and its scan where the pack records them, and a link to the Learn page that says more
+    And the paragraph is placeholder copy until the figure has its own
+  Scenario: a place or a point of interest under an ornament wins
+    Given an ornament whose box holds a city, a sight, a voyage's event, a named peak or a smaller note
+    When the user clicks that mark
+    Then the mark's own tile opens, not the ornament's (notes.mjs `pickMark`: a drawn mark in reach first, else the smallest box)
+  Scenario: a town's glyph is its place
+    Given a town drawn as a tower or a small view
+    Then it takes no ornament tile
+  Scenario: a corner card is still carried
+    Given the cartouche or the scale bar on a desktop window
+    When the user presses it and moves to another corner
+    Then it is carried there as before and no tile opens; a press that does not move opens its tile

@@ -3159,25 +3159,42 @@ export function sightHits(spots, drawn, proj, rect) {
   });
 }
 
-// A drawn ship's or sea monster's tile: what it is and, where the pack records it, the work it was cut from and its scan.
-// Placeholder copy: every figure that could take a note has one (docs/decisions.md, 2026-10-29).
+// A drawn ornament's tile: what such a figure is on a chart, then, where the pack records it, the work it was cut from and
+// its scan, and the Learn page that says more. Placeholder copy, in the Learn pages' words where they have them
+// (docs/learn): every figure that could take a note has one (docs/decisions.md, 2026-10-29).
 const FIGURE_FROM = { 'carta-marina': 'Olaus Magnus, Carta Marina, 1539', catalan: 'the Catalan Atlas, 1375', 'de-la-cosa': 'Juan de la Cosa, 1500',
   plancius: 'Petrus Plancius, Tabula geographica, 1609', pare: 'Ambroise Paré, Des monstres', debry: 'Theodor de Bry after John White, 1590' };
-export function figureTile(s) {
-  const from = s.id.startsWith('ship-w-') ? 'Master W with the Key, about 1475 to 1490' : FIGURE_FROM[s.style];
-  const text = !from ? null : s.pack === 'vivid' ? `Redrawn after ${from}.` : `Cut from ${from}.`;
-  return { title: s.kind === 'ship' ? 'A ship' : 'A sea monster', text, ...(s.source?.page && { cited: { url: s.source.page, title: 'The scan' } }) };
+const LEARN = { monsters: { url: 'learn/sea-monsters-and-ships.html', title: 'Sea monsters and ships' }, roses: { url: 'learn/rhumb-lines.html', title: 'Rhumb lines and wind roses' },
+  charts: { url: 'learn/portolan-charts.html', title: 'What a portolan chart was' }, makers: { url: 'learn/charts-and-makers.html', title: 'The charts and makers behind the ornaments' } };
+export const FIGURE_COPY = {
+  monster: { title: 'A sea monster', learn: LEARN.monsters,
+    text: 'Sea monsters are beings from folklore, imagined at great size, often shown threatening ships or spouting water. Some may rest on real animals, such as whales and giant squid. Chartmakers drew them in open water as ornament.' },
+  ship: { title: 'A ship', learn: LEARN.monsters, text: 'Chartmakers drew the ships of their own day in open water, as ornament: a sign that the sea is sailed.' },
+  rose: { title: 'A compass rose', learn: LEARN.roses,
+    text: 'A rose stands where the chart\'s lines meet and names their directions: the 16 winds of the mariner\'s compass, 32 from about 1450. The Catalan Atlas of 1375 was the first chart to draw one.' },
+  mountain: { title: 'Hills', learn: LEARN.charts, text: 'A portolan chart is about the coast and leaves the inland nearly blank. Where its maker drew hills they say that high ground is there, and are no survey of it.' },
+  cartouche: { title: 'The cartouche', learn: LEARN.makers, text: 'A cartouche is a decorated frame for a chart\'s title. This one holds the map\'s title.' },
+  scale: { title: 'The scale bar', learn: LEARN.charts, text: 'A portolan chart carries a linear scale bar, on the old charts marked in portolan miles. This one measures the view in the unit written beside it.' },
+};
+export function figureTile(s, kind = s.kind) {
+  const from = s.id?.startsWith('ship-w-') ? 'Master W with the Key, about 1475 to 1490' : FIGURE_FROM[s.style];
+  const about = !from ? null : s.pack === 'vivid' ? `Redrawn after ${from}.` : `Cut from ${from}.`;
+  return { ...(FIGURE_COPY[kind] ?? { title: 'An ornament' }), about, ...(s.source?.page && { cited: { url: s.source.page, title: 'The scan' } }) };
 }
-// The ships and sea monsters a placed scene drew (anchorScene's), as pickMark marks in `proj`'s px: the sprite's box,
-// at the size it was placed, is the place to click. A figure the frame at `zoom` does not ink (bandInk) is no mark.
+// The ornaments a placed scene drew (anchorScene's roses, hills, sea monsters and ships), as pickMark marks in `proj`'s px:
+// the figure's box, at the size it was placed, is the place to click. A figure the frame at `zoom` does not ink
+// (bandInk) is no mark; a hill that is a named peak has its own tile (peakHits). A town's glyph is its place, not an
+// ornament, and takes none here.
 export function figureHits(anchored, proj, rect, zoom) {
   const show = anchored?.show?.kinds, inkOf = bandInk(anchored?.bands, zoom, anchored?.turn);
-  return [['monster', anchored?.monsters, 0.5], ['ship', anchored?.ships, 0.6]].flatMap(([kind, list, up]) => (show?.has(kind) ? list ?? [] : []).flatMap(({ o, at }) => {
+  const kinds = [['rose', anchored?.roses, 0.5], ['mountain', (anchored?.mountains ?? []).filter(({ o }) => !o.peak), 0.5], ['monster', anchored?.monsters, 0.5], ['ship', anchored?.ships, 0.6]];
+  return kinds.flatMap(([kind, list, up]) => (show?.has(kind) ? list ?? [] : []).flatMap(({ o, at }) => {
     if (inkOf(o.band) <= 0 || (proj.visible && !proj.visible(...at))) return [];
-    const [x, y] = proj.toPx(at), w = o.size, h = o.sprite.img ? (w * o.sprite.img.height) / o.sprite.img.width : w;
+    const img = o.sprite?.img, [x, y] = proj.toPx(at), w = o.size, h = o.ink ? o.h : img ? (w * img.height) / img.width : w;
+    if (!(w > 0 && h > 0)) return [];
     const x0 = x - w / 2, x1 = x + w / 2, y0 = y - h * up, y1 = y + h * (1 - up);
     if (x1 < rect.x0 || x0 > rect.x1 || y1 < rect.y0 || y0 > rect.y1) return [];
-    return [{ x, y: (y0 + y1) / 2, h, hit: [[x0, y0], [x1, y0], [x1, y1], [x0, y1]], area: w * h, tile: figureTile(o.sprite) }];
+    return [{ x, y: (y0 + y1) / 2, h, hit: [[x0, y0], [x1, y0], [x1, y1], [x0, y1]], area: w * h, tile: figureTile(o.sprite ?? {}, kind) }];
   }));
 }
 

@@ -5,7 +5,8 @@ import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas';
-import { createScene, anchorScene, bandInk, placedSheets, tuneOf, viewProjection, panView, zoomView, BUDGET, DEFAULT_VIEW, figureHits, W, H } from '../scripts/scene.mjs';
+import { createScene, anchorScene, bandInk, placedSheets, tuneOf, viewProjection, panView, zoomView, BUDGET, DEFAULT_VIEW, figureHits, FIGURE_COPY, W, H } from '../scripts/scene.mjs';
+import { existsSync } from 'node:fs';
 import { territory, BANDS, bandsAt, WORLD_BAND, ROSE } from '../scripts/atlas.mjs';
 import { coastNames, joinNames } from '../scripts/names.mjs';
 
@@ -248,4 +249,10 @@ test('the first page holds the Catalan Atlas rose where its lines meet, and its 
   assert.ok(onCanvas.length > 0, 'the first page has a ship or a monster');
   for (const f of onCanvas) assert.ok(figures.some((m) => Math.abs(m.x - f.x) < 1e-6), `the ${f.sprite.id} at ${f.x}, ${f.y} is a mark`);
   for (const f of figures) assert.ok(f.tile.title && f.hit.length === 4, `${f.tile.title} at ${f.x}, ${f.y}`);
+  // every ornament drawn opens a tile that says something: the roses and the hills that are no named peak too
+  const more = [...scene.roseDraws, ...(scene.mountains ?? []).filter((m) => !m.peak)].filter((f) => f.x >= 0 && f.x <= W && f.y >= 0 && f.y <= H);
+  assert.ok(figures.some((m) => m.tile.title === FIGURE_COPY.rose.title && Math.abs(m.x - rose.x) < 1e-6), 'the rose is a mark');
+  for (const f of more) assert.ok(figures.some((m) => Math.abs(m.x - f.x) < 1e-6), `the ornament at ${f.x}, ${f.y} is a mark`);
+  for (const f of figures) assert.ok(f.tile.text && f.tile.learn?.url.startsWith('learn/'), `${f.tile.title} has its paragraph and its Learn page`);
+  for (const copy of Object.values(FIGURE_COPY)) assert.ok(existsSync(new URL(`../docs/${copy.learn.url.replace('.html', '.md')}`, import.meta.url)), `${copy.learn.url} has a page`);
 });
