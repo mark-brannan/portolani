@@ -309,6 +309,27 @@ Olaus's roses and lines were decoration. It is in the list because its ornaments
 chart's (the `scanned` pack), and a reader who zooms to the Baltic should meet them where he put
 them.
 
+#### Candidates outside the Latin portolan tradition
+
+Candidate charts from other traditions ([#107](https://github.com/mark-brannan/portolani/issues/107)),
+not yet in the sheets table or placed on the earth. Extents are in words, as the holder gives them;
+degrees come only from reading a scan. *echo?* asks whether the chart's construction echoes the
+rose-and-rhumb network. A holding read only at second hand is listed under Unverified in
+[Sources](#sources).
+
+| chart | made | held, shelfmark | copy | extent | echo? |
+|---|---|---|---|---|---|
+| al-Idrisi, *Nuzhat al-mushtaq*, Pococke copy | text 1152; copy 1553 | Bodleian, MS. Pococke 375 | [Bodleian](https://digital.bodleian.ox.ac.uk/objects/ced0d8bd-1019-4af2-9086-e411115f1507/) | the known world, south at the top | no; seven latitude climates |
+| Piri Reis, world map | 1513 | Topkapı Palace Library, H 1824 | [Commons](https://commons.wikimedia.org/wiki/File:Piri_reis_world_map_01.jpg) | the Atlantic and its coasts | yes: compass roses and bearing lines |
+| Piri Reis, *Kitab-i Bahriye*, Walters copy | text 1520s; copy c. 1700 | Walters, W.658 | [Walters](https://thedigitalwalters.org/Data/WaltersManuscripts/html/W658/) | some 240 maps and charts | not read |
+| Kangnido | 1402; Ryukoku copy c. 1470s | Ryukoku University, Kyoto; shelfmark not found | [Kyoto University, 1910 copy](https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00029670) | the Old World, Korea to Africa | no; states and distances |
+| Selden map of China | 1620 to 1629 | Bodleian, MS. Selden supra 105 | [Bodleian](https://iiif.bodleian.ox.ac.uk/iiif/viewer/58b9518f-d5ea-4cb3-aa15-f42640c50ef3/) | East and Southeast Asia | yes: bearings radiating from Quanzhou |
+| Mao Kun map, in *Wubei zhi* | c. 1621; LOC copy 1644 | Library of Congress, g7821rm.gct00058 | [Commons](https://commons.wikimedia.org/wiki/File:Wu_bei_zhi_LOC_2004633695-4.jpg) | Nanjing to East Africa, one strip | no; a 24-point compass strip |
+
+Indian Ocean rahmani charts and Marshall Islands stick charts are not covered.
+
+A chart that is not a sea chart (the Idrisi, the Kangnido) would sit in the world band only.
+
 ### The fallback grid
 
 Everywhere no curated sheet reaches, the atlas is a grid modelled on NOAA's reschemed electronic
@@ -493,7 +514,15 @@ references are to the printed chapter where given.
   <https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp1/CPB1_C01_WEB.pdf>.
 - - NOAA, *Sunset Plan for Raster Nautical Charts* (2019): the last traditional paper charts
   cancelled in December 2024: <https://nauticalcharts.noaa.gov/publications/docs/raster-sunset.pdf>.
+- Candidates outside the Latin tradition, consulted 2026-12-01: Bodleian Libraries, MS. Pococke 375
+  and MS. Selden supra 105 (Digital Bodleian and the Selden map site,
+  <https://seldenmap.bodleian.ox.ac.uk/>); the Digital Walters description of W.658; Kyoto
+  University Rare Materials Digital Archive, the 1910 Kangnido copy, call number 地理研:L1/755/貴重;
+  Wikimedia Commons file pages for the Piri Reis map and the Library of Congress *Wubei zhi*.
 
 Unverified, and so not claimed above: the geometry of the Juan de la Cosa chart's rhumb network;
-which leaf of the Catalan Atlas carries its rose (the BnF says folio 5v); and Pujades's own words on
-Vesconte's order of work, which were read only through Wikipedia.
+which leaf of the Catalan Atlas carries its rose (the BnF says folio 5v); Pujades's own words on
+Vesconte's order of work, which were read only through Wikipedia; the Piri Reis map's shelfmark,
+Topkapı H 1824, read only on Commons (other catalogues are said to give Revan 1633); the Library of
+Congress ID g7821rm.gct00058 for the *Wubei zhi*, read on Commons because the LOC answered 403; and
+the Ryukoku University shelfmark of the Kangnido, which was not found.
