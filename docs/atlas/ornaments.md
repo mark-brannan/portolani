@@ -11,10 +11,62 @@ A figure with no cropped sprite takes a **stand-in**: a sprite of the same kind 
 keeps its stand-in from any view. Where the style has none of that kind (the Carta Marina's roses) the stand-in
 is one of the page's chosen roses or ships.
 
-## Carte Pisane, Vesconte 1311, Dulcert 1339
+## Carte Pisane, Vesconte 1311
 
-None. The Pisane and Dulcert draw hubs only (Dulcert's flags, kings and towns stand on land); no rose of
-Vesconte's is known. Each has an empty set, so these sheets draw no roses, beasts or ships.
+None. The Pisane draws hubs only; no rose of Vesconte's is known. Each has an empty set, so these sheets draw no
+roses, beasts or ships.
+
+## Angelino Dulcert, 1339
+
+Dulcert's chart draws hubs, not roses, and no figure at sea. Its figures stand on land: kings, banners over cities,
+towns, beasts, and mountain ranges painted in colour, with the Red Sea painted red.
+
+### Figures on land
+
+Read off the Commons scan at full size (16368 x 12176, `dulcert-1339.jpg` in scripts/sources.json) on 2026-12-09,
+by eye on gridded crops at quarter size and full size; a figure's scan px is the middle of its box, about ±50 px, and
+its lon, lat is where the sheet's fit (the similarity in `scripts/build-overlays.mjs`, 0.0042 °/px, turned 10.0°) puts
+that. The sheet's extent is 25°W to 44°E, 18°N to 60°N. The figures cut are patches in
+[docs/dulcert-1339](../dulcert-1339/README.md). Islands, lakes and rivers are geography, not figures, and are left out.
+
+| | figure | scan px | lon, lat | sprite | on the map |
+|---|---|---|---|---|---|
+| F1 | the mountains walling Norway, the kingdom's black lion within | 3730, 1140 | 2.5, 55.5 | `dulcert-norway` | drawn (the lion and the range nearest it) |
+| F2 | the gilt ring of mountains round Bohemia, Prague within | 6855, 2548 | 14.4, 50.6 | `dulcert-bohemia` | drawn |
+| F3 | the Alps, a brown range forked like a Y | 5450, 4200 | 7.3, 46.8 | none | lettering of the Lombard towns runs between its arms; not cut |
+| F4 | a brown range north of the Black Sea | 11750, 1420 | 35.4, 51.3 | none | not cut |
+| F5 | a long brown range by the Caspian | 14300, 3600 | 44.4, 44.0 | none | off the sheet: east of its 44°E edge; not listed |
+| F6 | the gilt outline of Ararat, Noah's ark on it ("archa de Noe") | 14750, 5000 | 45.2, 39.4 | none | off the sheet: east of its 44°E edge; not listed |
+| F7 | a brown range in the Levant | 13450, 7450 | 38.1, 32.0 | none | not cut |
+| F8 | the gilt mountains of Barca ("mons de barca") | 9930, 8602 | 22.6, 30.1 | none | not cut |
+| F9 | a black roundel with a white bird, by Alexandria | 11800, 8620 | 30.4, 28.9 | none | not cut: about 200 px |
+| F10 | the Atlas range, painted blue, from the Atlantic to its fork by Barca ("mos athlans") | 6200, 9200 | 6.8, 30.3 | none | not cut: 8,800 px long, a band across the sheet |
+| F11 | Sijilmasa, a town in a round wall | 3420, 9530 | -5.0, 30.9 | none | not cut |
+| F12 | the Red Sea, painted red, its mouth dark | 13000, 9900 | 34.4, 23.3 | `dulcert-red-sea` | drawn |
+| F13 | the king of Mali, Rex Melly, enthroned with sceptre | 5520, 11095 | 2.6, 23.8 | `dulcert-musa` | drawn |
+| F14 | a man leading a camel, by Organa | 7570, 10152 | 11.7, 26.0 | `dulcert-camel` | drawn |
+| F15 | a man with a bird, in ink, uncoloured | 7050, 11250 | 8.8, 22.2 | none | not cut |
+| F16 | a palm | 6200, 10150 | 6.1, 26.9 | none | not cut |
+| F17 | the elephant with a castle on its back | 11585, 10075 | 28.4, 23.6 | `dulcert-elephant` | drawn |
+| F18 | the crescent banner of Nubia over its city | 9899, 10765 | 20.9, 22.1 | `dulcert-nubia` | drawn |
+| F19 | the queen of Sheba, Regina Sabba, enthroned in a domed frame | 15145, 9985 | 43.2, 21.5 | `dulcert-sheba` | drawn |
+| F20 | a gilt figure in a tent, by the east edge, faded and torn | 15650, 2000 | 51.2, 47.9 | none | off the sheet: east of its 44°E edge; not listed |
+| F21 | the banner of Portugal, five blue shields, by "Portogallo" | 2482, 6770 | -6.8, 40.7 | `dulcert-portugal` | drawn |
+| F22 | the banner of Castile and León, quartered | 2845, 7205 | -5.6, 39.1 | `dulcert-castile` | drawn |
+| F23 | the banner of Aragon, red pales on faded gold, by Valencia | 3722, 6578 | -1.6, 40.6 | `dulcert-aragon` | drawn |
+| F24 | Granada, its town and banner under the arc of the Sierra Nevada | 3245, 7342 | -4.1, 38.5 | `dulcert-granada` | drawn |
+| F25 | the banner of Genoa, a red cross, by "Ianua" | 6138, 4668 | 9.8, 45.1 | `dulcert-genoa` | drawn |
+| F26 | the lily of Florence, by "Florenza" | 6652, 4698 | 12.0, 44.7 | `dulcert-florence` | drawn |
+| F27 | the banner of Naples, Anjou's lilies under a red label | 7306, 5570 | 14.0, 41.8 | `dulcert-naples` | drawn |
+| F28 | the banner of Tunis, red with a white crescent | 6372, 7945 | 8.4, 34.6 | `dulcert-tunis` | drawn |
+
+Banners over cities stand all over the sheet, some forty, each 150 to 300 px; eight are read above (F21 to F28), the
+rest not one by one. Walled towns drawn as towers, and black hills, stand across Africa; none is cut. The names of
+Aragon and Tunis for their banners are read from where they stand and from their arms, not from lettering on them.
+
+The fit is laid by coasts from Finisterre to Jaffa, so the African interior, which the chart draws squeezed under
+the Atlas, lands far north of the real places: Mali at 24°N. The sheet's extent reaches south to 18°N and east to 44°E to take
+the kings and beasts in where the fit lays them.
 
 ## Catalan Atlas, sheet 5
 

@@ -82,7 +82,7 @@ const BY_KEY = new Map(SPRITES.map((s) => [s.key, s]));
 // the scene's default selection
 const DEFAULT_SELECTION = defaultSprites(SPRITES), DEFAULT_SET = new Set(DEFAULT_SELECTION);
 // the kinds a drawer lists, each with its heading; the mountain kind is the Catalan sprites, which stand on the hills, in the relief picker
-const KIND_UI = [['monster', 'Monsters'], ['ship', 'Ships'], ['rose', 'Roses'], ['town', 'Towns'], ['mountain', 'Hill drawings'], ['cartouche', 'Cartouche']];
+const KIND_UI = [['monster', 'Monsters'], ['ship', 'Ships'], ['rose', 'Roses'], ['town', 'Towns'], ['figure', 'Chart figures'], ['mountain', 'Hill drawings'], ['cartouche', 'Cartouche']];
 const FIGURE_KINDS = KIND_UI.map(([k]) => k).filter((k) => k !== 'cartouche');
 const pickerOf = (kind) => $(kind === 'mountain' ? 'pick-relief' : `pick-${kind}`);
 const sameSet = (a, b) => a.size === b.size && [...a].every((k) => b.has(k));
@@ -1533,7 +1533,7 @@ function regionMarks(proj, rect) {
     return [{ x, y, h: 2 * hh, hit, area: 4 * hw * hh, up: 0, tile: o.tile }];
   });
 }
-// The ships and sea monsters on the map (scene.mjs figureHits), less those a laid chart's sheet covers
+// The chart's own land figures, ships and sea monsters on the map (scene.mjs figureHits), less those a laid chart's sheet covers
 const figuresSeen = (proj) => figureHits(ground?.anchored, proj, FULL, placed.zoom)
   .filter((m) => !(ground?.overlays ?? []).some((u) => u.mode === 'sheet' && u.sheet && onSheet(u, proj, u.sheet, m.x, m.y)));
 // `group`: the marks within a tap's reach of each other (groupMarks) that the one found is among, when it is a drawn mark

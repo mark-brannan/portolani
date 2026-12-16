@@ -1,7 +1,7 @@
 {
   "name": "scanned",
-  "title": "Sprites cropped from scans: Olaus Magnus, Carta Marina 1539; Jorge de Aguiar 1492; Catalan Atlas 1375; Genoese chart c. 1320-1350; Frederik de Wit; Ambroise Paré, Des monstres; Master W with the Key, two ship engravings c. 1475-1490; a member of the Oliva family, portolan chart of the Mediterranean 1621-1665; Petrus Plancius, Tabula geographica (Acts and Epistles) 1609; Juan de la Cosa 1500",
-  "licence": "Public domain (PD-Art); scans via Wikimedia Commons (James Ford Bell Library; Beinecke Library, Yale; BnF Gallica btv1b55002481n; Library of Congress 2003630429; Royal Museums Greenwich). The pare-* sprites: Wellcome Collection, CC BY 4.0. Ships ship-w-*: Art Institute of Chicago 27881 (CC0) and Rijksmuseum RP-P-2014-30 (Public Domain Mark). The oliva sprites: Barry Lawrence Ruderman Antique Maps via Commons (PD-Art); the plancius sprites: National Library of Israel, Eran Laor Cartographic Collection (public domain); the cosa sprites: Museo Naval, Madrid, through the Museo Galileo facsimile (PD-Art)",
+  "title": "Sprites cropped from scans: Olaus Magnus, Carta Marina 1539; Jorge de Aguiar 1492; Catalan Atlas 1375; Genoese chart c. 1320-1350; Frederik de Wit; Ambroise Paré, Des monstres; Master W with the Key, two ship engravings c. 1475-1490; a member of the Oliva family, portolan chart of the Mediterranean 1621-1665; Petrus Plancius, Tabula geographica (Acts and Epistles) 1609; Juan de la Cosa 1500; Angelino Dulcert 1339",
+  "licence": "Public domain (PD-Art); scans via Wikimedia Commons (James Ford Bell Library; Beinecke Library, Yale; BnF Gallica btv1b55002481n; Library of Congress 2003630429; Royal Museums Greenwich). The pare-* sprites: Wellcome Collection, CC BY 4.0. Ships ship-w-*: Art Institute of Chicago 27881 (CC0) and Rijksmuseum RP-P-2014-30 (Public Domain Mark). The oliva sprites: Barry Lawrence Ruderman Antique Maps via Commons (PD-Art); the plancius sprites: National Library of Israel, Eran Laor Cartographic Collection (public domain); the cosa sprites: Museo Naval, Madrid, through the Museo Galileo facsimile (PD-Art); the dulcert sprites: BnF, Cartes et plans, GE B-696 (Gallica btv1b52503220z), public domain",
   "colour": "source",
   "ink": "#3b2a1a",
   "sprites": [
@@ -249,6 +249,230 @@
         "crop": [736, 501, 994, 899]
       },
       "heading": "right"
+    },
+    {
+      "id": "dulcert-musa",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-musa.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 200,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [4961, 10581, 6079, 11609]
+      }
+    },
+    {
+      "id": "dulcert-sheba",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-sheba.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 200,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [14771, 9471, 15519, 10499]
+      }
+    },
+    {
+      "id": "dulcert-camel",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-camel.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 200,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [7081, 9726, 8059, 10579]
+      }
+    },
+    {
+      "id": "dulcert-elephant",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-elephant.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 159,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [11291, 9761, 11879, 10389]
+      }
+    },
+    {
+      "id": "dulcert-nubia",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-nubia.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 151,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [9621, 10331, 10177, 11199]
+      }
+    },
+    {
+      "id": "dulcert-red-sea",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-red-sea.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 200,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [12521, 8471, 13519, 11329]
+      }
+    },
+    {
+      "id": "dulcert-norway",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-norway.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 188,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [3401, 761, 4094, 1639]
+      }
+    },
+    {
+      "id": "dulcert-bohemia",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-bohemia.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 200,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [6421, 2131, 7289, 2964]
+      }
+    },
+    {
+      "id": "dulcert-portugal",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-portugal.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 71,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [2351, 6651, 2611, 6889]
+      }
+    },
+    {
+      "id": "dulcert-castile",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-castile.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 78,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [2701, 7081, 2989, 7329]
+      }
+    },
+    {
+      "id": "dulcert-aragon",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-aragon.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 66,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [3601, 6416, 3844, 6719]
+      }
+    },
+    {
+      "id": "dulcert-granada",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-granada.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 138,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [2991, 7181, 3499, 7504]
+      }
+    },
+    {
+      "id": "dulcert-genoa",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-genoa.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 74,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [6001, 4566, 6274, 4769]
+      }
+    },
+    {
+      "id": "dulcert-florence",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-florence.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 55,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [6576, 4591, 6729, 4804]
+      }
+    },
+    {
+      "id": "dulcert-naples",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-naples.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 67,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [7183, 5486, 7429, 5654]
+      }
+    },
+    {
+      "id": "dulcert-tunis",
+      "kind": "figure",
+      "style": "dulcert",
+      "file": "dulcert-tunis.webp",
+      "anchor": [0.5, 0.5],
+      "sizePx": 93,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Carte_marine_de_la_mer_Baltique%2C_de_la_mer_du_Nord%2C_de_l%27oc%C3%A9an_Atlantique_Est%2C_de_la_mer_M%C3%A9diterran%C3%A9e%2C_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_%281_of_2%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_mer_Baltique,_de_la_mer_du_Nord,_de_l%27oc%C3%A9an_Atlantique_Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire_et_de_la_mer_Rouge_-_Hoc_opus_fecit_angelino_dulcert-_ano_M_CCC_XXX_VIIII_de_mense..._-_btv1b52503220z_(1_of_2).jpg",
+        "crop": [6201, 7821, 6544, 8069]
+      }
     },
     {
       "id": "rose-prunes",
