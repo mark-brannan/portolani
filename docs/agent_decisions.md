@@ -831,3 +831,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261213t003758z
 - #383's Northern Europe box ticked with portolani#468's link at opening Undo: edit the issue body back to unticked ([#468](https://github.com/mark-brannan/portolani/pull/468))
+
+### 20261218t220850z
+- Reverted the fixer's caller-level concurrency group; the shared workflow already serialises the fixer per PR Undo: revert 5fb2d95d ([#482](https://github.com/mark-brannan/portolani/pull/482#discussion_r4983880615)) ([#482](https://github.com/mark-brannan/portolani/pull/482))
