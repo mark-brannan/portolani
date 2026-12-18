@@ -23,12 +23,6 @@ on:
   issue_comment: # zizmor: ignore[dangerous-triggers] the job's if passes only a person the repository names; the shared workflow checks write access and refuses a fork's pull request before it acts
     types: [created]
 
-# One run at a time per pull request, with the review in its own group so a
-# comment event never cancels or queues behind it.
-concurrency:
-  group: claude-review-${{ github.event.pull_request.number || github.event.issue.number }}-${{ github.event_name == 'pull_request' && 'review' || 'fixer' }}
-  cancel-in-progress: false
-
 # The called workflow asks for exactly these; a caller may grant no less.
 permissions:
   contents: read
