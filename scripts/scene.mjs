@@ -3177,7 +3177,7 @@ export const FIGURE_COPY = {
   scale: { title: 'The scale bar', learn: LEARN.charts, text: 'A portolan chart carries a linear scale bar, on the old charts marked in portolan miles. This one measures the view in the unit written beside it.' },
 };
 export function figureTile(s, kind = s.kind) {
-  const from = s.id?.startsWith('ship-w-') ? 'Master W with the Key, about 1475 to 1490' : FIGURE_FROM[s.style];
+  const from = s.id?.startsWith('ship-w-') ? 'Master W with the Key, about 1475 to 1490' : s.id?.startsWith('mountains-') ? 'Jorge de Aguiar, 1492' : FIGURE_FROM[s.style];
   const about = !from ? null : s.pack === 'vivid' ? `Redrawn after ${from}.` : `Cut from ${from}.`;
   return { ...(FIGURE_COPY[kind] ?? { title: 'An ornament' }), about, ...(s.source?.page && { cited: { url: s.source.page, title: 'The scan' } }) };
 }
