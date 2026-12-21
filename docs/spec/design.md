@@ -969,7 +969,7 @@ Feature: A rose sits where rhumb lines meet  (scene.mjs `placeSheetRoses`, `latt
 
 Feature: Every ornament opens a tile  (scene.mjs `figureHits`, `figureTile`, `FIGURE_COPY`; page.js `cardMark`)
   Source: the user, 2026-12-09: "I want to add info text when someone clicks on sea monsters, ships or other decorations (at least where we do not run into conflicts with cities or other POIs)"; "people naturally want to click on those things and will wonder about them."
-  Tested by: `test/rose-sheets.test.mjs`, for the first page's roses, hills, ships and monsters; the cartouche and the scale bar are not yet under test.
+  Tested by: `test/rose-sheets.test.mjs`, for the first page's roses, hills, ships and monsters; `test/touch.test.mjs`, for the cartouche and the scale bar.
   Scenario: a click on an ornament says what such a figure is
     Given a sea monster, a ship, a compass rose, a hill drawing, the cartouche or the scale bar drawn on the map
     When the user clicks or taps it, anywhere in its box

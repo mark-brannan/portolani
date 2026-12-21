@@ -2621,6 +2621,13 @@ function drawCartouche(g, c, bgPart) {
   g.restore();
 }
 
+// Where the cards repaint the paper, so nothing of the map shows: the cartouche's lettered panel (`c` null when it is not
+// drawn), and the whole scale bar unless its border is transparent. [{ x, y, w, h }] in canvas px, for the page's clicks.
+function cardPapers(c) {
+  const [px0, py0, px1, py1] = c?.sprite.panel ?? [];
+  return [c && { x: c.x + px0 * c.w, y: c.y + py0 * c.h, w: (px1 - px0) * c.w, h: (py1 - py0) * c.h }, STYLE.scaleBorder !== 'transparent' && scaleHit].filter(Boolean);
+}
+
 // ---------------------------------------------------------------- voyages
 
 // A leg's dense path, made once per leg: a moving frame redraws the overlay every frame
@@ -3983,4 +3990,4 @@ export const TOWN_SIZES = ['area', 'population', 'rank'];
 export { RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, TREE_STYLES, RELIEF_STYLES, PEAK_STYLES, peakInkSvg };
 export const MAX_ZOOM = ZOOM.max;
 export { OVERLAP_RULES, DEFAULT_OVERLAP };
-export { paperSheet, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, anchorScene, drawAnchored, towerGlyph, SCALE_NAMES, readManifests, listStyles, listSprites, defaultSprites, selectSprites, chooseSprites, drawScene, drawGround, drawLate, LATE, IN_DRAG, covers, panView, zoomView, clampView, viewOfFrame, holdPoint, HOME_ROSE_PAD, DEFAULT_VIEW, ZOOM, DETAIL_ZOOM, W, H, DETAIL };
+export { paperSheet, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, cardPapers, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, anchorScene, drawAnchored, towerGlyph, SCALE_NAMES, readManifests, listStyles, listSprites, defaultSprites, selectSprites, chooseSprites, drawScene, drawGround, drawLate, LATE, IN_DRAG, covers, panView, zoomView, clampView, viewOfFrame, holdPoint, HOME_ROSE_PAD, DEFAULT_VIEW, ZOOM, DETAIL_ZOOM, W, H, DETAIL };

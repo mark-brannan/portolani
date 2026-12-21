@@ -14,7 +14,7 @@
 // selection those chose, and are written back in the new form.
 // For a while, `debug=sheets[,rings]` and `tune=name:value,...` carry the under-the-hood section
 // (docs/atlas/under-the-hood.md), off by default.
-import { createScene, towerGlyph, REGION_LANGS, REGION_SETS, REGION_STYLES, REGION_SAMPLES, drawScene, drawGround, anchorScene, drawAnchored, panView, zoomView, clampView, viewOfFrame, viewProjection, voyageMarks, doubtMarks, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, covers, DEFAULT_VIEW, RENDERINGS, KINDS, DEFAULT_KINDS, LANDS, SCALE_BORDERS, MAX_ZOOM, OVERLAP_RULES, DEFAULT_OVERLAP, RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, PEAK_STYLES, peakInkSvg, TREE_STYLES, TOWN_SIZES, readManifests, listSprites, defaultSprites, chooseSprites, PROJECTION_NAMES, SCALE_NAMES, parsePlacement, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, W, H, parseTune, parseDebug, TUNE_KNOBS, ROSE_SHARE, SHEET_ROSES, WIDE, VOYAGE_WIDTH, VOYAGE_WIDTHS, VOYAGE_DRAW, voyageDrawSeconds, VOYAGE_PLAY, voyagePlaySeconds, calendarOf, penOn, dayText, vaguer, voyageColours, settleInks, CONFIDENCE_PHRASES, isBroken, legPath, voyageView, CONTINENT_ZOOM_END, readVoyage, chronological, voyageLink, sightMarks, sightHits, figureHits, figureTile, drawnMarks, drawnPeaks, peakHits, SIGHT_TILES, noteMarks, pickMark, markClear, tileSpot, groupMarks, dateSpan, readDate, noteCount, drawNoteMark, drawNoteRing, notePulse, drawBadge, fitLineAt, fitLineMoving, drawFitLine, drawMarkGlyph, ZOOM } from './scene.mjs';
+import { createScene, towerGlyph, REGION_LANGS, REGION_SETS, REGION_STYLES, REGION_SAMPLES, drawScene, drawGround, anchorScene, drawAnchored, panView, zoomView, clampView, viewOfFrame, viewProjection, voyageMarks, doubtMarks, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, covers, DEFAULT_VIEW, RENDERINGS, KINDS, DEFAULT_KINDS, LANDS, SCALE_BORDERS, MAX_ZOOM, OVERLAP_RULES, DEFAULT_OVERLAP, RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, PEAK_STYLES, peakInkSvg, TREE_STYLES, TOWN_SIZES, readManifests, listSprites, defaultSprites, chooseSprites, PROJECTION_NAMES, SCALE_NAMES, parsePlacement, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, cardPapers, W, H, parseTune, parseDebug, TUNE_KNOBS, ROSE_SHARE, SHEET_ROSES, WIDE, VOYAGE_WIDTH, VOYAGE_WIDTHS, VOYAGE_DRAW, voyageDrawSeconds, VOYAGE_PLAY, voyagePlaySeconds, calendarOf, penOn, dayText, vaguer, voyageColours, settleInks, CONFIDENCE_PHRASES, isBroken, legPath, voyageView, CONTINENT_ZOOM_END, readVoyage, chronological, voyageLink, sightMarks, sightHits, figureHits, figureTile, drawnMarks, drawnPeaks, peakHits, SIGHT_TILES, noteMarks, pickMark, markClear, tileSpot, groupMarks, dateSpan, readDate, noteCount, drawNoteMark, drawNoteRing, notePulse, drawBadge, fitLineAt, fitLineMoving, drawFitLine, drawMarkGlyph, ZOOM } from './scene.mjs';
 import { playedOn, playDateText, playPace, isLong } from './scene.mjs'; // the play's band and pen (scripts/voyages.mjs)
 import { ORIGINS } from './atlas.mjs';
 import { OVERLAY_DEFAULTS, effectiveOpacity, sheetOpacity, overlayFromHash, overlayToHash, sheetCorners, onSheet, sheetView, sameSheet, drawSheet } from './overlays.mjs';
@@ -1192,7 +1192,7 @@ function showCornerIcon(hit) {
 canvas.addEventListener('pointerleave', () => showCornerIcon(null));
 canvas.addEventListener('dblclick', (e) => {
   if (looking != null) return; // a card looked at takes its own double click (lookUp)
-  const hit = sheetHit(toCanvas(e.clientX, e.clientY));
+  const p = toCanvas(e.clientX, e.clientY), hit = cardAt(p) ? null : sheetHit(p);
   if (hit?.kind !== 'turn') return;
   e.preventDefault();
   turnWorld(nearestQuarter(hit.o, view.bearing ?? 0));
@@ -1342,17 +1342,18 @@ canvas.addEventListener('pointerdown', (e) => {
   takeOver(); // a touch takes over from a flight
   if (looking != null) { lookDown(e); return; } // the map holds still under a card looked at
   if (!pointers.size && e.isPrimary && !held && !holding) {
-    const p = toCanvas(e.clientX, e.clientY), pic = pictureHit(p), hit = pic ? null : sheetHit(p);
+    // what is drawn on top takes the press: a picture, then a card, then a laid sheet
+    const p = toCanvas(e.clientX, e.clientY), pic = pictureHit(p), card = pic ? null : cardAt(p), hit = pic || card ? null : sheetHit(p);
     bodyTap = pic?.kind === 'body' ? pic.i : null;
     showCornerIcon(null);
     if (pic && pic.kind !== 'body') holdPicture(pic, p); else if (hit) { hideTile(); holdSheet(hit, p); sheetTap = p; }
     if ((pic && pic.kind !== 'body') || hit) { canvas.setPointerCapture(e.pointerId); canvas.style.cursor = 'grabbing'; return; }
-  }
-  if (!pointers.size && e.isPrimary && (carried = cardAt(toCanvas(e.clientX, e.clientY)))) {
-    carried.corner = style[carried.key]; carried.from = [e.clientX, e.clientY];
-    canvas.setPointerCapture(e.pointerId);
-    showSnap(carried.corner, carried.w, carried.h);
-    return;
+    if (card) {
+      carried = { ...card, corner: style[card.key], from: [e.clientX, e.clientY] };
+      canvas.setPointerCapture(e.pointerId);
+      showSnap(carried.corner, carried.w, carried.h);
+      return;
+    }
   }
   canvas.setPointerCapture(e.pointerId);
   pointers.set(e.pointerId, toCanvas(e.clientX, e.clientY));
@@ -1369,8 +1370,8 @@ canvas.addEventListener('pointermove', (e) => {
   if (!pointers.size) { // a picture over the marks under it, as a press finds it
     const p = toCanvas(e.clientX, e.clientY), pic = pictureHit(p)?.kind;
     if (looking != null) { canvas.style.cursor = pic ? (pic === 'held' ? 'grab' : 'pointer') : 'default'; return; } // off the card a click puts it away: no hand
-    const card = cardAt(p), mark = !card && !pic && markAt(p), hit = card || pic || mark ? null : sheetHit(p);
-    canvas.style.cursor = card ? 'grab' : pic ? ({ move: 'grab', body: 'zoom-in' }[pic] ?? '') : mark ? 'pointer' : { move: 'grab', turn: TURN_CURSOR }[hit?.kind] ?? '';
+    const card = pic ? null : cardAt(p), own = card && cardMark(card.key), mark = pic ? null : markAt(p, own), hit = card || pic || mark ? null : sheetHit(p);
+    canvas.style.cursor = pic ? ({ move: 'grab', body: 'zoom-in' }[pic] ?? '') : card && mark === own ? 'grab' : mark ? 'pointer' : { move: 'grab', turn: TURN_CURSOR }[hit?.kind] ?? '';
     showCornerIcon(hit?.kind === 'turn' ? hit : null);
     return;
   }
@@ -1403,7 +1404,7 @@ const lift = (e) => {
     const { key, corner, from } = carried;
     carried = null; snap.style.display = 'none';
     if (e.type === 'pointerup' && style[key] !== corner) { style = { ...style, [key]: corner }; writeHash(); render(); }
-    else if (e.type === 'pointerup' && Math.hypot(e.clientX - from[0], e.clientY - from[1]) <= CARD_CLICK) showTileAt(toCanvas(e.clientX, e.clientY), cardMark(key)); // a click, not a carry: the card's tile
+    else if (e.type === 'pointerup' && Math.hypot(e.clientX - from[0], e.clientY - from[1]) <= CARD_CLICK) showTileAt(toCanvas(e.clientX, e.clientY), cardMark(key)); // a click, not a carry: the card's tile, or that of a mark that shows through it
     return;
   }
   if (!pointers.delete(e.pointerId)) return;
@@ -1551,11 +1552,16 @@ const figuresSeen = (proj) => figureHits(ground?.anchored, proj, FULL, placed.zo
   .filter((m) => !(ground?.overlays ?? []).some((u) => u.mode === 'sheet' && u.sheet && onSheet(u, proj, u.sheet, m.x, m.y)));
 // `group`: the marks within a tap's reach of each other (groupMarks) that the one found is among, when it is a drawn mark
 const FULL = { x0: 0, y0: 0, x1: W, y1: H };
-function markAt(at) { return pickAt(at).best; }
-function pickAt(at) {
+// `card`: the corner card's mark (cardMark) when the point is on one. Where a card repaints the paper the card alone is
+// there; where the map shows through it, a mark that shows is taken before the card, and the card before another ornament.
+function markAt(at, card = null) { return pickAt(at, card).best; }
+function pickAt(at, card = null) {
+  const papers = card ? cardPapers(ground.cards.cartouche) : [], covered = ([x, y]) => papers.some((r) => x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h);
+  if (covered(at)) return { best: card, group: null };
   const proj = viewProjection(placed), reach = cssPx(TAP_REACH), points = pointMarks(proj, placed.zoom);
   const doubts = (ground?.voyages ?? []).filter((v) => !(v.reveal < 1)).flatMap((v) => doubtMarks(v, proj, FULL));
-  const best = pickMark([...regionMarks(proj, FULL), ...points, ...doubts, ...peakHits(ground?.peaks ?? [], proj, FULL), ...laidNotes(proj, FULL), ...figuresSeen(proj)], at, reach);
+  const marks = [...regionMarks(proj, FULL), ...points, ...doubts, ...peakHits(ground?.peaks ?? [], proj, FULL), ...laidNotes(proj, FULL), ...(card ? [card] : figuresSeen(proj))];
+  const best = pickMark(marks.filter((m) => m.hit || !covered([m.x, m.y])), at, reach); // a drawn mark under the paper is out of reach
   return { best, group: best && points.includes(best) ? groupMarks(points, reach).find((g) => g.marks.includes(best)) : null };
 }
 // The drawn marks a tap finds, which group and take a badge: the shown voyages' events, and the sights at POI_ZOOM and in
@@ -1567,14 +1573,14 @@ const sightsHit = (proj, rect) => sightHits(sightTiles(), ground?.marks ?? [], p
 const notesOf = (o, i, all, proj, rect = FULL) => noteMarks(o, proj, rect)
   .filter((m) => !all.slice(i + 1).some((u) => u.mode === 'sheet' && u.sheet && onSheet(u, proj, u.sheet, m.x, m.y)));
 const laidNotes = (proj, rect) => (ground?.overlays ?? []).flatMap((o, i, all) => notesOf(o, i, all, proj, rect));
-function showTileAt(at, only = null) { // `only`: a mark given, not looked for (a corner card's)
-  const { best, group } = only ? { best: only, group: null } : pickAt(at);
+function showTileAt(at, card = null) { // `card`: the corner card's mark, when the click was on one (pickAt)
+  const { best, group } = pickAt(at, card);
   if (!best) return;
   tileShown = best.tile;
   const many = group?.marks.length > 1 ? group.marks : null; // a group of one is the mark's own tile
   if (!many && best.tile.sight) { // the sight becomes the subject: its pictures onto the table, and into the tile once their records are read
     chooseSight(best.tile.sight, DEFAULTS.pictures, best.tile.site ?? null, best.tile);
-    if (!sightData) loadSights().then(() => { if (tileShown === best.tile && !tileEl.hidden) showTileAt(at); }, () => {});
+    if (!sightData) loadSights().then(() => { if (tileShown === best.tile && !tileEl.hidden) showTileAt(at, card); }, () => {});
   }
   if (many) fillGroup(many); else fillTile(best.tile);
   // beside the hit area of the mark, or of every mark of its group (what a tap on it would hit, markClear) and a margin clear

@@ -24,6 +24,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { DEFAULT_VIEW, panView, viewProjection, W, H } from '../scripts/scene.mjs';
 
 const site = fileURLToPath(new URL('../_site/', import.meta.url));
 const required = process.env.TOUCH_REQUIRED === '1';
@@ -1004,6 +1005,82 @@ test('charts: the walk-around buttons step through the chart\'s quarter turns, W
     await cosa.locator('.eye').click();
     await page.waitForFunction(() => /[#&]overlay=de-la-cosa(&|$)/.test(location.hash), null, { timeout: 30000 });
     assert.equal(await view(), before, 'the eye showed the sheet and moved the view');
+    assert.deepEqual(errors, []);
+  } finally {
+    await browser.close();
+    server.close();
+  }
+});
+
+// docs/spec/design.md, "Every ornament opens a tile": what is drawn on top takes the click, and a card gives way only where the map shows through it
+test('corner cards: a click opens the card\'s tile; an event showing through the card wins, one under its paper stays hidden; a card is taken before the sheet under it, a picture before the card', { skip, timeout: 240000 }, async () => {
+  const server = serve();
+  const browser = await chromium.launch();
+  try {
+    const ctx = await browser.newContext({ viewport: { width: 1600, height: 1000 } });
+    const errors = [];
+    const LANDFALL = { lon: -59.8, lat: 46, zoom: 5 }; // Cabot's one event (data/voyages/cabot-1497.json)
+    // a fresh page at `view`, and what a click, or a pointer at rest, at canvas px (x, y) finds
+    const open = async (view, rest) => {
+      const page = await ctx.newPage();
+      page.on('pageerror', (e) => errors.push(e.message));
+      await page.goto(`http://localhost:${server.address().port}/#map=${view.zoom}/${view.lat}/${view.lon}&${rest}`);
+      await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+      const c = await page.locator('#map').boundingBox(), px = ([x, y]) => [c.x + (x * c.width) / W, c.y + (y * c.height) / H];
+      return {
+        page,
+        bar: () => page.evaluate(async () => (await import('./scene.mjs')).scaleRect()),
+        cursor: (at) => cursorAt(page, ...px(at)),
+        click: async (at) => {
+          await page.keyboard.press('Escape');
+          await page.mouse.click(...px(at));
+          return page.evaluate(() => (document.getElementById('tile').hidden ? null : document.querySelector('#tile .tile-title').textContent));
+        },
+      };
+    };
+    // the view that puts the landfall at canvas px (x, y)
+    const landfallAt = ([x, y]) => panView({ ...DEFAULT_VIEW, ...LANDFALL, bearing: 0 }, x - W / 2, y - H / 2);
+
+    // the cartouche, held top left, clear of the row of instruments: 340 px wide, its panel the lower part of its box (packs/vivid/pack.json, cartouche-frame)
+    const above = [200, 50], panel = [200, 150];
+    const shows = await open(landfallAt(above), 'voyages=cabot-1497&cartouche=tl');
+    assert.equal(await shows.cursor(above), 'pointer', 'no pointer over an event that shows through the cartouche');
+    assert.match(await shows.click(above), /landfall/, 'the event that shows through the cartouche did not open');
+    assert.equal(await shows.click(panel), 'The cartouche');
+    assert.equal(await shows.cursor(panel), 'grab', 'no hand over the cartouche\'s panel');
+    await shows.page.close();
+    const under = await open(landfallAt([200, 108]), 'voyages=cabot-1497&cartouche=tl'); // just inside the panel, within a tap's reach of its edge
+    assert.equal(await under.click([200, 108]), 'The cartouche', 'an event under the cartouche\'s panel opened');
+    assert.equal(await under.click([200, 96]), 'The cartouche', 'an event under the cartouche\'s panel opened from beside it');
+    await under.page.close();
+
+    // the scale bar: the paper of the default card hides the map, a transparent one does not
+    const at = [120, 940];
+    for (const [border, want] of [['bordered', /^The scale bar$/], ['transparent', /landfall/]]) {
+      const p = await open(landfallAt(at), `voyages=cabot-1497&scaleborder=${border}`), r = await p.bar();
+      assert.ok(at[0] > r.x && at[0] < r.x + r.w && at[1] > r.y && at[1] < r.y + r.h, `the point is off the scale bar: ${JSON.stringify(r)}`);
+      assert.match(await p.click(at), want, `the ${border} scale bar`);
+      await p.page.close();
+    }
+
+    // a laid chart under the scale bar: the bar takes the press; with no bar the sheet is there to be held
+    const sea = { zoom: 4, lat: 30, lon: -20 };
+    const sheet = await open(sea, 'overlay=de-la-cosa&scale=off');
+    assert.equal(await sheet.cursor(at), 'grab', 'the chart does not lie under the scale bar here');
+    assert.equal(await sheet.click(at), null, 'a note of the chart is at the point tested');
+    await sheet.page.close();
+    const barred = await open(sea, 'overlay=de-la-cosa');
+    assert.equal(await barred.click(at), 'The scale bar', 'the sheet took the click on the scale bar');
+    await barred.page.close();
+
+    // a picture over the cartouche: its body is looked at, and the card under it opens nothing
+    const v = { zoom: 4, lat: -50, lon: -30 }, [lon, lat] = viewProjection({ ...DEFAULT_VIEW, ...v, bearing: 0 }).invert(...panel);
+    const dealt = await open(v, `cartouche=tl&person=christopher-columbus&pictures=0&pictureat=0:${lon},${lat},0.015`);
+    await dealt.page.waitForFunction(() => document.querySelectorAll('#pictureKeys li').length === 1, null, { timeout: 60000 });
+    await dealt.page.waitForTimeout(1200); // dealt in
+    assert.equal(await dealt.cursor(panel), 'zoom-in', 'the card under the picture has the pointer');
+    assert.equal(await dealt.click(panel), null, 'the covered cartouche opened its tile');
+    assert.equal(await dealt.page.$eval('#pictureKeys [data-look="0"]', (b) => b.getAttribute('aria-pressed')), 'true', 'the picture was not looked at');
     assert.deepEqual(errors, []);
   } finally {
     await browser.close();
