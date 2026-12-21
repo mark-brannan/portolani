@@ -1192,7 +1192,7 @@ function showCornerIcon(hit) {
 canvas.addEventListener('pointerleave', () => showCornerIcon(null));
 canvas.addEventListener('dblclick', (e) => {
   if (looking != null) return; // a card looked at takes its own double click (lookUp)
-  const p = toCanvas(e.clientX, e.clientY), hit = cardAt(p) ? null : sheetHit(p);
+  const p = toCanvas(e.clientX, e.clientY), hit = pictureHit(p) || cardAt(p) ? null : sheetHit(p);
   if (hit?.kind !== 'turn') return;
   e.preventDefault();
   turnWorld(nearestQuarter(hit.o, view.bearing ?? 0));
