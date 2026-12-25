@@ -20,6 +20,9 @@ the reading (decisions.md, 2026-11-25). The Pisane and Dulcert
 were read off their own scans in `packs/overlays` on 2026-11-16, by eye at a quarter size and in quadrants: their
 seas hold hubs, rhumbs, flags and lettering. The 1311 chart has no scan ([centres.md](centres.md)); the overlay read
 is the 1313 atlas's Tyrrhenian leaf, whose sea is bare and whose corner disc is quartered heraldry, no rose.
+So Vesconte's sheet is also marked `unscanned`, and its tiles say that none is known, not that he drew none. The tiles' line that no chart before the Catalan Atlas of 1375
+is known to carry a compass rose follows Wikipedia, [Catalan Atlas](https://en.wikipedia.org/wiki/Catalan_Atlas): "the
+first compass rose known to have been used on such a chart" (read 2026-12-25).
 [Each scan beside an empty-set render, kept as the reading's record](figure-sets-2026-11-16/).
 
 ## Catalan Atlas, sheet 5

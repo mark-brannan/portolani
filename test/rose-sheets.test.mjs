@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas';
-import { createScene, anchorScene, bandInk, placedSheets, tuneOf, viewProjection, panView, zoomView, BUDGET, DEFAULT_VIEW, figureHits, hubHits, pickMark, W, H } from '../scripts/scene.mjs';
+import { createScene, anchorScene, bandInk, placedSheets, tuneOf, viewProjection, panView, zoomView, BUDGET, DEFAULT_VIEW, figureHits, hubHits, figureTile, pickMark, W, H } from '../scripts/scene.mjs';
 import { territory, BANDS, bandsAt, WORLD_BAND, ROSE, DEFAULT_OVERLAP } from '../scripts/atlas.mjs';
 import { coastNames, joinNames } from '../scripts/names.mjs';
 
@@ -236,6 +236,7 @@ test('a bare chart keeps its seeded figures, lent and named so in their tiles; w
   for (const f of mine) assert.equal(f.lent, 'Dulcert (1339)', `${f.sprite.id} is lent`);
   const marks = figureHits(anchorScene(scene, data), viewProjection(view), { x0: 0, y0: 0, x1: W, y1: H }, view.zoom);
   assert.ok(marks.some((m) => /^Dulcert \(1339\) drew no (ships at sea|sea monsters); this one is lent\./.test(m.tile.text)), 'a lent figure\'s tile says so');
+  assert.match(figureTile({ id: 'x', kind: 'ship' }, { lent: 'Vesconte (1311)', unscanned: true }).text, /^No ships at sea are known on Vesconte \(1311\); this one is lent\.$/, 'a chart no scan of which was read');
   const off = (await createScene(env, { view, scale: 'off', historical: false })).scene;
   assert.ok([...off.monsters, ...off.ships].every((f) => !f.lent), 'nothing is lent with historical accuracy off');
 });
@@ -267,7 +268,9 @@ test('the hub of each bare chart is a point of interest saying it drew no rose; 
     assert.ok(hub, `${src}: the sheet's hub is a point of interest`);
     const [x, y] = data.proj.toPx([hub.lon, hub.lat]);
     const mark = hubHits(anchorScene(scene, data), data.proj, { x0: 0, y0: 0, x1: W, y1: H }, zoom).find((m) => Math.hypot(m.x - x, m.y - y) < 1);
-    assert.equal(mark?.tile.title, `${chart}: no rose`, `${src}: the hub carries the tile`);
+    const unscanned = src === 'Vesconte, 1311'; // read from a tracing of its lines alone (centres.md)
+    assert.equal(mark?.tile.title, `${chart}: no rose${unscanned ? ' known' : ''}`, `${src}: the hub carries the tile`);
+    assert.equal(/the chartmaker marked only/.test(mark.tile.real), !unscanned, `${src}: the tile says what the maker marked only where a scan was read`);
     seen.push(src);
     assert.ok(mark.tile.drawn && mark.tile.real, `${src}: the tile says what was drawn and what was there`);
     const roseThere = scene.roseDraws.some((r) => Math.abs(r.lon - hub.lon) < 1e-9 && Math.abs(r.lat - hub.lat) < 1e-9);
