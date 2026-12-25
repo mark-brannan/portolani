@@ -311,20 +311,21 @@ them.
 
 #### Candidates outside the Latin portolan tradition
 
-Candidate charts from other traditions ([#107](https://github.com/mark-brannan/portolani/issues/107)),
-not yet in the sheets table or placed on the earth. Extents are in words, as the holder gives them;
-degrees come only from reading a scan. *echo?* asks whether the chart's construction echoes the
-rose-and-rhumb network. A holding read only at second hand is listed under Unverified in
-[Sources](#sources).
+Charts from other traditions ([#107](https://github.com/mark-brannan/portolani/issues/107)), none yet
+in the sheets table. All six are in the catalogue, [world.json](../../data/charts/world.json), and
+one folio of the *Kitab-ı Bahriye* is already laid on the map as an [overlay](../overlay/README.md).
+Extents are in words; degrees come only from reading a scan. *echo?* asks whether the chart's
+construction echoes the rose-and-rhumb network. Each date and shelfmark was read at the page named in
+[Sources](#sources), which also says where the catalogue differs.
 
 | chart | made | held, shelfmark | copy | extent | echo? |
 |---|---|---|---|---|---|
-| al-Idrisi, *Nuzhat al-mushtaq*, Pococke copy | text 1152; copy 1553 | Bodleian, MS. Pococke 375 | [Bodleian](https://digital.bodleian.ox.ac.uk/objects/ced0d8bd-1019-4af2-9086-e411115f1507/) | the known world, south at the top | no; seven latitude climates |
-| Piri Reis, world map | 1513 | Topkapı Palace Library, H 1824 | [Commons](https://commons.wikimedia.org/wiki/File:Piri_reis_world_map_01.jpg) | the Atlantic and its coasts | yes: compass roses and bearing lines |
-| Piri Reis, *Kitab-i Bahriye*, Walters copy | text 1520s; copy c. 1700 | Walters, W.658 | [Walters](https://thedigitalwalters.org/Data/WaltersManuscripts/html/W658/) | some 240 maps and charts | not read |
-| Kangnido | 1402; Ryukoku copy c. 1470s | Ryukoku University, Kyoto; shelfmark not found | [Kyoto University, 1910 copy](https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00029670) | the Old World, Korea to Africa | no; states and distances |
+| al-Idrisi, *Nuzhat al-mushtaq*, Pococke copy | text 1154; copy 1553 | Bodleian, MS. Pococke 375 | [Bodleian](https://digital.bodleian.ox.ac.uk/objects/ced0d8bd-1019-4af2-9086-e411115f1507/) | the known world, south at the top | no; seven climates, ten sections each |
+| Piri Reis, world map | 1513 | Topkapı Palace Library, R. 1633 mük | [Commons](https://commons.wikimedia.org/wiki/File:Piri_reis_world_map_01.jpg) | the Atlantic and its coasts | yes: five compass roses on one large circle |
+| Piri Reis, *Kitab-ı Bahriye*, Walters copy | text 1521, enlarged 1526; copy c. 1700 | Walters, W.658 | [Walters](https://thedigitalwalters.org/Data/WaltersManuscripts/html/W658/) | Mediterranean and Black Sea, some 240 maps | yes on fol. 208a, the overlay: rose and rhumb lines |
+| Kangnido | 1402; Ryukoku copy c. 1470 | Ryukoku University Library, Kyoto; shelfmark not found | [Kyoto University, 1910 copy](https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00029670) | the Old World, Korea to Africa | not read |
 | Selden map of China | 1620 to 1629 | Bodleian, MS. Selden supra 105 | [Bodleian](https://iiif.bodleian.ox.ac.uk/iiif/viewer/58b9518f-d5ea-4cb3-aa15-f42640c50ef3/) | East and Southeast Asia | yes: bearings radiating from Quanzhou |
-| Mao Kun map, in *Wubei zhi* | c. 1621; LOC copy 1644 | Library of Congress, g7821rm.gct00058 | [Commons](https://commons.wikimedia.org/wiki/File:Wu_bei_zhi_LOC_2004633695-4.jpg) | Nanjing to East Africa, one strip | no; a 24-point compass strip |
+| Mao Kun map, in *Wubei zhi* | compiled c. 1621; this copy 1644 or later | Library of Congress, G2306.R5 M3 1644 | [Library of Congress](https://www.loc.gov/resource/g7821rm.gct00058/) | Nanjing to Hormuz and East Africa, one strip | no; routes with compass directions written along them |
 
 Indian Ocean rahmani charts and Marshall Islands stick charts are not covered.
 
@@ -514,15 +515,26 @@ references are to the printed chapter where given.
   <https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp1/CPB1_C01_WEB.pdf>.
 - - NOAA, *Sunset Plan for Raster Nautical Charts* (2019): the last traditional paper charts
   cancelled in December 2024: <https://nauticalcharts.noaa.gov/publications/docs/raster-sunset.pdf>.
-- Candidates outside the Latin tradition, consulted 2026-12-01: Bodleian Libraries, MS. Pococke 375
-  and MS. Selden supra 105 (Digital Bodleian and the Selden map site,
-  <https://seldenmap.bodleian.ox.ac.uk/>); the Digital Walters description of W.658; Kyoto
-  University Rare Materials Digital Archive, the 1910 Kangnido copy, call number 地理研:L1/755/貴重;
-  Wikimedia Commons file pages for the Piri Reis map and the Library of Congress *Wubei zhi*.
+- Candidates outside the Latin tradition, consulted 2026-12-24. The holders' own pages, linked in the
+  table: Bodleian for MS. Pococke 375 (copy dated 1553) and MS. Selden supra 105 (1620–1629; the
+  catalogue has c. 1619), with the Selden map site for its bearings,
+  <https://seldenmap.bodleian.ox.ac.uk/>; Digital Walters for W.658 (late 17th to early 18th
+  century); Kyoto University for the 1910 copy of the Ryukoku Kangnido, call number
+  地理研:L1/755/貴重; Library of Congress for the *Wubei zhi* (preface 1621, printed "not before 1644";
+  the catalogue has 1628), which also gives the call number E701.M32.1.
+- *The History of Cartography*, vol. 2 (Chicago, 1992–94), on the same charts. Book 1, ch. 7, S.
+  Maqbul Ahmad: al-Idrisi's text finished January 1154 (the Bodleian says 1152), the climates (p. 158),
+  south at the top (p. 160): <https://press.uchicago.edu/books/HOC/HOC_V2_B1/HOC_VOLUME2_Book1_chapter7.pdf>.
+  Book 1, ch. 14, Svat Soucek: the 1513 map's compass circles (p. 270), the two versions of the
+  *Kitab-ı Bahriye* (p. 272), and the shelfmarks (p. 288), where the 1513 map is R. 1633 mük and
+  H. 1824, which Commons and the catalogue give it, is Piri Reis's later map of the north Atlantic:
+  <https://press.uchicago.edu/books/HOC/HOC_V2_B1/HOC_VOLUME2_Book1_chapter14.pdf>. Book 2, ch. 3, Cordell
+  Yee: the *Wubei zhi* chart (pp. 52–53): <https://press.uchicago.edu/books/HOC/HOC_V2_B2/HOC_VOLUME2_Book2_chapter3.pdf>.
+  Book 2, ch. 10, Gari Ledyard: the Kangnido (pp. 244–48):
+  <https://press.uchicago.edu/books/HOC/HOC_V2_B2/HOC_VOLUME2_Book2_chapter10.pdf>.
 
 Unverified, and so not claimed above: the geometry of the Juan de la Cosa chart's rhumb network;
 which leaf of the Catalan Atlas carries its rose (the BnF says folio 5v); Pujades's own words on
-Vesconte's order of work, which were read only through Wikipedia; the Piri Reis map's shelfmark,
-Topkapı H 1824, read only on Commons (other catalogues are said to give Revan 1633); the Library of
-Congress ID g7821rm.gct00058 for the *Wubei zhi*, read on Commons because the LOC answered 403; and
-the Ryukoku University shelfmark of the Kangnido, which was not found.
+Vesconte's order of work, which were read only through Wikipedia; the 1628 printing of the *Wubei
+zhi*, also read only there; and the Ryukoku University shelfmark of the Kangnido, which was not
+found.
