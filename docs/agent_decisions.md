@@ -843,3 +843,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261225t040227z
 - the ochre wash ships on Shadow and both M.E. styles as drawn docs/spec left unedited by the worker, outside the card's scope Undo: revert the merge commit of the PR ([#457](https://github.com/mark-brannan/portolani/pull/457))
+
+### 20261225t041719z
+- Domagaya leads with the 1886 Commons print of the cross at Gaspé, not the Jefferys drawing Undo: add the Jefferys file to his record ([#477](https://github.com/mark-brannan/portolani/pull/477))
