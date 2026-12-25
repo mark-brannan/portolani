@@ -178,6 +178,8 @@ for (const width of [360, 412]) {
       // sheet shut: the map has the window; both cards are shown and clear of it
       assert.equal(await page.evaluate(() => getComputedStyle(document.getElementById('drawer')).visibility), 'hidden');
       assert.ok(await visible('cardCartouche') && await visible('cardScale'), 'the cartouche and scale cards are not shown');
+      const row = await box('#where .row'), title = await box('#cardCartouche');
+      assert.ok(row.x >= 0 && (title.y >= row.y + row.height || title.x + title.width <= row.x), `the row runs off the window or covers the title card: row ${JSON.stringify(row)}, card ${JSON.stringify(title)}`);
       let map = await box('#map');
       assert.ok(map.x <= 0 && map.y <= 0 && map.x + map.width >= width && map.y + map.height >= height, `the map does not fill the window: ${JSON.stringify(map)}`);
       await shot('closed');
@@ -222,6 +224,26 @@ for (const width of [360, 412]) {
       map = await box('#map');
       assert.ok(Math.abs(map.y + map.height / 2 - height / 2) <= 2, 'the map did not come back to the middle of the window');
       assert.ok(map.y <= 0 && map.y + map.height >= height, `the map does not fill the window again: ${JSON.stringify(map)}`);
+
+      // the timelines are full-width sheets too, and a long voyage name leaves its eye beside it
+      for (const [b, id] of [['#people', '#peoplePanel'], ['#voyages', '#voyagesPanel']]) {
+        await page.tap(b);
+        await page.waitForTimeout(400);
+        assert.ok(Math.abs((await box(id)).width - width) <= 1, `${id} is not the window's width`);
+      }
+      await page.waitForSelector('#voyageList li[data-row]', { timeout: 60000 });
+      const orphaned = await page.$$eval('#voyageList li[data-row]', (rows) => rows.filter((li) => li.querySelector('.eye').getBoundingClientRect().top >= li.querySelector('.vname').getBoundingClientRect().bottom - 1).map((li) => li.dataset.row));
+      assert.deepEqual(orphaned, []);
+
+      // turned to landscape, the drawers styled by id open on the window too, at the docked width
+      await page.tap('#voyages');
+      await page.setViewportSize({ width: height, height: width });
+      for (const [b, id] of [['#go', '#goPanel'], ['#voyages', '#voyagesPanel'], ['#people', '#peoplePanel']]) {
+        await page.tap(b);
+        await page.waitForTimeout(400);
+        const docked = await box(id);
+        assert.ok(docked.x >= 0 && Math.abs(docked.width - Math.min(420, height * 0.55)) <= 1, `${id} is not docked on the window: ${JSON.stringify(docked)}`);
+      }
       assert.deepEqual(errors, []);
     } finally {
       await browser.close();
@@ -252,7 +274,7 @@ test('mouse: the drawers open on a click, not a hover, one at a time below the r
 
     // each button opens its own drawer and shuts the one before; the row stays put and the drawer clear of it
     const row0 = await row();
-    for (const [b, d] of [['#open', 'drawer'], ['#go', 'goPanel'], ['#sights', 'sightsPanel'], ['#voyages', 'voyagesPanel'], ['#people', 'peoplePanel'], ['#charts', 'chartsDrawer']]) {
+    for (const [b, d] of [['#open', 'drawer'], ['#go', 'goPanel'], ['#sights', 'sightsPanel'], ['#voyages', 'voyagesPanel'], ['#people', 'peoplePanel'], ['#anchor', 'anchorPanel'], ['#charts', 'chartsDrawer']]) {
       await page.click(b);
       await page.waitForTimeout(400);
       assert.equal(await opened(d), true, `${b} did not open ${d}`);
@@ -262,6 +284,7 @@ test('mouse: the drawers open on a click, not a hover, one at a time below the r
       const box = await page.locator(`#${d}`).boundingBox();
       assert.ok(apart(box, row0), `${d} covers the row: ${JSON.stringify(box)}, row ${JSON.stringify(row0)}`);
     }
+    assert.ok(await page.locator('#anchorages [data-place]').count() > 0, 'the anchor\'s drawer is empty');
     assert.equal(await page.locator('.drawer .close, #close').count(), 0, 'a close button is back');
     // what can be tapped is 44 px: the row, the compass, the skull and the quarter turns
     for (const sel of ['#where .row button:not([hidden])', '#compass', '#sweep', '#walkLeft', '#walkRight']) {
