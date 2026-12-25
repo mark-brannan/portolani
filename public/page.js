@@ -1087,7 +1087,7 @@ if (UI === 'presets') {
   const CHARTS = [
     chartLook('Carta Marina, 1539', 'Olaus Magnus’s woodcut: a crowded sea of monsters and ships, coloured hills and woods, hatched lakes', ['monster', 'ship'],
       ['s:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:ship-a', 's:ship-b', 'p:rose', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
-      { density: 1.5, placement: 'seeded', land: 'off', islands: true, rivers: 'marina', lakes: 'marina', playas: 'ruled', mountains: 'colour', trees: 'marina', ink: '#313428', parchment: '#b3a787' }),
+      { density: 1.5, placement: 'seeded', land: 'off', islands: true, rivers: 'marina', lakes: 'marina', playas: 'ruled', mountains: 'ink', mountainWash: true, trees: 'marina', ink: '#313428', parchment: '#b3a787' }),
     chartLook('Catalan Atlas, 1375', 'Cresques’s gilt roses, coloured islands and a red Red Sea, the realms it names in red and blue', ['rose', 'ship', 'monster'],
       ['s:rose-catalan', 's:rose-catalan-small', 's:catalan-ship', 's:catalan-junk', 's:catalan-siren', ...HILLS, 'p:tower', 'p:tower-dome', 'p:tent'],
       { density: 0.5, placement: 'seeded', land: 'off', islands: true, seaTint: true, rivers: 'plain', lakes: 'plain', mountains: 'off', trees: 'off', regionSet: 'catalan-1375', regionStyle: 'combination', ink: '#6a5b53', parchment: '#ccc4b5' }),
