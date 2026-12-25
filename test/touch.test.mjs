@@ -252,7 +252,7 @@ test('mouse: the drawers open on a click, not a hover, one at a time below the r
 
     // each button opens its own drawer and shuts the one before; the row stays put and the drawer clear of it
     const row0 = await row();
-    for (const [b, d] of [['#open', 'drawer'], ['#go', 'goPanel'], ['#sights', 'sightsPanel'], ['#voyages', 'voyagesPanel'], ['#people', 'peoplePanel'], ['#charts', 'chartsDrawer']]) {
+    for (const [b, d] of [['#open', 'drawer'], ['#go', 'goPanel'], ['#sights', 'sightsPanel'], ['#voyages', 'voyagesPanel'], ['#people', 'peoplePanel'], ['#anchor', 'anchorPanel'], ['#charts', 'chartsDrawer']]) {
       await page.click(b);
       await page.waitForTimeout(400);
       assert.equal(await opened(d), true, `${b} did not open ${d}`);
@@ -262,6 +262,7 @@ test('mouse: the drawers open on a click, not a hover, one at a time below the r
       const box = await page.locator(`#${d}`).boundingBox();
       assert.ok(apart(box, row0), `${d} covers the row: ${JSON.stringify(box)}, row ${JSON.stringify(row0)}`);
     }
+    assert.ok(await page.locator('#anchorages [data-place]').count() > 0, 'the anchor\'s drawer is empty');
     assert.equal(await page.locator('.drawer .close, #close').count(), 0, 'a close button is back');
     // what can be tapped is 44 px: the row, the compass, the skull and the quarter turns
     for (const sel of ['#where .row button:not([hidden])', '#compass', '#sweep', '#walkLeft', '#walkRight']) {
