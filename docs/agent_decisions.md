@@ -846,3 +846,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261225t041719z
 - Domagaya leads with the 1886 Commons print of the cross at Gaspé, not the Jefferys drawing Undo: add the Jefferys file to his record ([#477](https://github.com/mark-brannan/portolani/pull/477))
+
+### 20261225t041733z
+- Edmund Kennedy shows the tablet in St James' Church, not Mahony's scene of his killing Undo: put the Mahony file back in his record ([#477](https://github.com/mark-brannan/portolani/pull/477))
