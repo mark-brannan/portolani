@@ -855,3 +855,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261225t044050z
 - The count badge still counts a mark hidden under a corner card; the tile lists only those in sight Undo: filter pointMarks by cardPapers in drawLayer (public/page.js) ([#438](https://github.com/mark-brannan/portolani/pull/438))
+
+### 20261225t044211z
+- Romani, Yandruwandha and Cimarron pictures replaced though not on the brief's list of three Frobisher's captives get two pictures Hokulea for the voyagers to Chile, the sweet potato for Polynesia-South America Yamnaya keep the grave photograph over a map Undo: put the old file back in the record ([#478](https://github.com/mark-brannan/portolani/pull/478))
