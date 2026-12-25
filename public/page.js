@@ -999,7 +999,7 @@ for (const c of PLACEMENT_CHIPS) c.addEventListener('click', () => {
 
 // Under the moods, the controls in three tabs by where the thing is drawn. Each control (a .ctl, with the lead
 // paragraph written for it) is one element, moved from index.html's own sections into its tab's pane.
-const LAND_GROUP = ['continents', 'regions', 'land', 'colour', 'rivers', 'lakes', 'reefs', 'playas', 'mountains', 'hills', 'peaks', 'trees', 'towns'];
+const LAND_GROUP = ['continents', 'regions', 'land', 'colour', 'rivers', 'lakes', 'reefs', 'playas', 'mountains', 'hills', 'peaks', 'trees', 'towns', 'figures'];
 const g = (d) => `<svg viewBox="0 0 34 22" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true">${d}</svg>`;
 const TABS = [
   { label: 'Sea', sub: 'figures in the water', ids: ['density', 'monsters', 'ships', 'placement'],

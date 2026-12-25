@@ -43,7 +43,7 @@ test("the first page draws Dulcert's own figures, keeps the lent ships and beast
   assert.ok(figures.length >= 3, `${figures.length} of Dulcert's figures on the first page`);
   assert.ok(scene.ships.length + scene.monsters.length > 0, 'a set of land figures leaves the sea its ships and beasts');
   const anchored = anchorScene(scene, data), proj = viewProjection(DEFAULT_VIEW);
-  const hits = figureHits(anchored, proj, { x0: 0, y0: 0, x1: W, y1: H }, DEFAULT_VIEW.zoom).filter((m) => /Dulcert/.test(m.tile.text ?? ''));
+  const hits = figureHits(anchored, proj, { x0: 0, y0: 0, x1: W, y1: H }, DEFAULT_VIEW.zoom).filter((m) => /^Cut from Angelino Dulcert/.test(m.tile.text ?? '')); // a lent beast names him too
   assert.ok(hits.length >= figures.length, 'every drawn figure is a mark');
   for (const m of hits) assert.ok(m.tile.title && m.tile.title !== 'A figure of the chart', 'its tile takes its own name');
 });
@@ -61,7 +61,7 @@ test('at density 0 no land figure is drawn', async () => {
 test("a figure's tap box grows with the view as its sprite does", async () => {
   const { scene, data } = await createScene(env, { view: DEFAULT_VIEW, scale: 'off', kinds: KINDS });
   const anchored = anchorScene(scene, data), rect = { x0: -1e6, y0: -1e6, x1: 1e6, y1: 1e6 };
-  const width = (view) => figureHits(anchored, viewProjection(view), rect, DEFAULT_VIEW.zoom).filter((m) => /Dulcert/.test(m.tile.text ?? '')).map((m) => m.hit[1][0] - m.hit[0][0]);
+  const width = (view) => figureHits(anchored, viewProjection(view), rect, DEFAULT_VIEW.zoom).filter((m) => /^Cut from Angelino Dulcert/.test(m.tile.text ?? '')).map((m) => m.hit[1][0] - m.hit[0][0]);
   const near = { ...DEFAULT_VIEW, zoom: DEFAULT_VIEW.zoom + 1 }, at = width(DEFAULT_VIEW), grown = width(near);
   assert.ok(at.length && at.length === grown.length);
   const k = viewProjection(near).k / viewProjection(DEFAULT_VIEW).k;
