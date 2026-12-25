@@ -840,3 +840,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261225t030506z
 - Vesconte's sheet is marked unscanned, so its tiles say no rose, ship or monster is known rather than none drawn Undo: drop unscanned from Vesconte's row in scripts/atlas.mjs ([#416](https://github.com/mark-brannan/portolani/pull/416))
+
+### 20261225t040227z
+- the ochre wash ships on Shadow and both M.E. styles as drawn docs/spec left unedited by the worker, outside the card's scope Undo: revert the merge commit of the PR ([#457](https://github.com/mark-brannan/portolani/pull/457))
