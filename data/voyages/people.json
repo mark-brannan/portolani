@@ -10,12 +10,12 @@
     "bio": "Hominins who crossed the sea from Bali or Java into the islands east of the Wallace Line between about a million and 700,000 years ago, and reached Flores, where their fossils lie at Mata Menge. They were probably descended from Homo erectus, grown small on the island, and probably ancestral to Homo floresiensis. Whether they crossed on purpose, on rafts, or were carried off by storms and floods, nobody knows.",
     "images": [
       {
-        "file": "Homo_Florensiensis-MGL_95216-P4150647-white.jpg",
-        "kind": "artefact",
-        "author": "Rama",
-        "date": "2017",
-        "licence": "CC BY-SA 3.0 fr",
-        "note": "A skull of Homo floresiensis, the small hominin of Flores, probably descended from the first crossers of Wallacea."
+        "file": "Mata_Menge.png",
+        "kind": "map",
+        "author": "Meagan J. Powley, Indra Sutisna, Katarina M. Mikac, Unggul Prasetyo Wibowo, Gerrit D. van den Bergh",
+        "date": "2021",
+        "licence": "CC BY 4.0",
+        "note": "Mata Menge on Flores, where stone tools and bones from close to their time lie. No picture of them exists."
       }
     ],
     "sources": [
@@ -39,7 +39,7 @@
         "author": "Rueparadis",
         "date": "2018",
         "licence": "CC BY-SA 4.0",
-        "note": "The dry Lake Mungo lunette in New South Wales, where some of the oldest human remains in Australia were found."
+        "note": "Part of the lunette, the old shore dune, at Lake Mungo in New South Wales. People lived by this lake more than 40,000 years ago."
       }
     ],
     "sources": [
@@ -1248,7 +1248,7 @@
         "author": "Zunkir",
         "date": "2026",
         "licence": "CC BY-SA 4.0",
-        "note": "An oxhide copper ingot of the kind carried by the Uluburun ship, in the Bodrum Museum of Underwater Archaeology."
+        "note": "A copper ingot from the wreck, cast in the shape called an oxhide, in the Bodrum Museum of Underwater Archaeology."
       }
     ],
     "sources": [
@@ -1267,7 +1267,7 @@
     "images": [
       {
         "file": "Minoan_fresco,_showing_a_fleet_and_settlement_Akrotiri.jpg",
-        "kind": "source",
+        "kind": "scene",
         "author": "Unknown Minoan painter",
         "date": "17th century BC",
         "licence": "Public domain",
@@ -1294,7 +1294,7 @@
         "author": "Sayenko Valeriy",
         "date": "2019",
         "licence": "CC BY 4.0",
-        "note": "A Yamnaya (Pit Grave) burial in Ukraine."
+        "note": "A Yamnaya grave at Zlatopillia in Ukraine, opened by archaeologists in 2019, with the bones of the person buried there."
       }
     ],
     "sources": [
@@ -1318,7 +1318,7 @@
         "author": "Theklan",
         "date": "2025",
         "licence": "CC BY-SA 4.0",
-        "note": "A Bell Beaker vessel from Sorginaren Txabola in the Basque Country."
+        "note": "A bell-shaped beaker from Sorginaren Txabola in the Basque Country, in the archaeology museum of Álava."
       }
     ],
     "sources": ["bell-beaker-culture"],
@@ -1330,12 +1330,12 @@
     "bio": "The coastal communities of Portugal, Galicia, Atlantic France, Cornwall, Ireland and Scotland, c. 1300–700 BC, linked by regular sea trade in bronze and the tin and copper it was made from. They built cliff castles and roundhouses and buried hoards of axes and swords in rivers, lakes and bogs. No name of theirs survives.",
     "images": [
       {
-        "file": "Dover_Bronze_Age_Boat_2011.jpg",
-        "kind": "artefact",
-        "author": "Hiyotchi",
-        "date": "2011",
-        "licence": "CC BY-SA 4.0",
-        "note": "The Dover Bronze Age boat, about 1550 BC, in Dover Museum, a sewn-plank boat of the Channel crossing."
+        "file": "Atlantic_Bronze_Age._Map_of_exchanged_items.jpg",
+        "kind": "map",
+        "author": "Sugaar",
+        "date": "2023",
+        "licence": "CC BY-SA 3.0",
+        "note": "Where the bronzes they traded along the Atlantic coast have been found. No picture of them survives."
       }
     ],
     "sources": ["atlantic-bronze-age", "tin-trade-antiquity"],
@@ -2541,11 +2541,11 @@
     "images": [
       {
         "file": "Borobudur_Ship_-_relief.JPG",
-        "kind": "source",
+        "kind": "scene",
         "author": "Andreas Sihono",
         "date": "2010",
         "licence": "CC BY-SA 3.0",
-        "note": "A ship with outriggers carved on the 8th-century Borobudur in Java, built by a people whose ancestors came from the Austronesian expansion."
+        "note": "A ship with an outrigger carved at Borobudur in Java, more than 3,000 years after the first voyagers left Taiwan. Its carvers’ language, too, was Austronesian."
       }
     ],
     "sources": [
@@ -2566,12 +2566,12 @@
     "bio": "The ancestors of the CHamoru, who crossed from the Philippines about 1500 BC to the Marianas, and the people of Island Melanesia who settled central and eastern Micronesia about 200 BC. No name of theirs survives.",
     "images": [
       {
-        "file": "Taga_Latte_Stone_Quarry,_Rota.jpg",
+        "file": "Latte1.jpg",
         "kind": "site",
-        "author": "CT Snow from Hsinchu, Taiwan",
+        "author": "Hajime NAKANO from Tokyo, Japan",
         "date": "2006",
         "licence": "CC BY 2.0",
-        "note": "The latte stone quarry at Taga on Rota in the Marianas; latte stones are the footings of the CHamoru houses."
+        "note": "Latte stones, the pillars of CHamoru houses, in Latte Stone Park, Hagåtña, Guam. They were raised long after the first settlers came."
       }
     ],
     "sources": [
@@ -2596,7 +2596,7 @@
         "author": "LoJallen",
         "date": "2018",
         "licence": "CC BY-SA 4.0",
-        "note": "Outrigger canoes fishing in the Mozambique Channel, a boat form the Austronesian settlers brought to Madagascar."
+        "note": "Outrigger canoes fishing in the Mozambique Channel in 2018. The outrigger is an Austronesian boat form."
       }
     ],
     "sources": [
@@ -3210,7 +3210,7 @@
         "author": "William Smyth (sketch), F. Finden (engraving)",
         "date": "1831",
         "licence": "Public domain",
-        "note": "A Ryukyuan junk leaving with tribute for Peking, engraved in 1831 after a sketch by William Smyth for Beechey's narrative."
+        "note": "A Ryukyu tribute ship ready to sail from Naha to China, engraved in 1831 after a sketch by William Smyth of Beechey’s voyage."
       }
     ],
     "sources": [
@@ -3407,11 +3407,11 @@
     "images": [
       {
         "file": "BezeklikSogdianMerchants.jpg",
-        "kind": "source",
+        "kind": "scene",
         "author": "Unknown painter",
         "date": "9th century",
         "licence": "Public domain",
-        "note": "Sogdian merchants painted in a 9th-century fresco in the Bezeklik caves near Turfan."
+        "note": "Two details of a 9th-century wall painting at Bezeklik, near Turfan. One scholar takes the bearded men on the right for Sogdians."
       }
     ],
     "sources": [
@@ -3940,10 +3940,10 @@
       {
         "file": "Thomas-cavendish-captures-the-spanish-mary-evans-picture-library.jpg",
         "kind": "imaginary",
-        "author": "Harper's Monthly'",
-        "date": "undated",
+        "author": "Alfred R. Waud, in Harper’s New Monthly Magazine",
+        "date": "1883",
         "licence": "Public domain",
-        "note": "A later engraving of Cavendish taking the Santa Ana in 1587; no picture of the two youths is known."
+        "note": "Cavendish taking the Santa Ana, the ship the two youths were on, as imagined in 1883. No picture of them is known."
       }
     ],
     "sources": [
@@ -4063,7 +4063,7 @@
         "author": "Daderot",
         "date": "2013",
         "licence": "CC0",
-        "note": "A flame-style Jōmon vessel from Niigata, 3500-2500 BC, in the Tokyo National Museum."
+        "note": "A flame-style Jōmon vessel, 3000–2000 BC, thought to be from Umataka in Niigata, in the Tokyo National Museum."
       }
     ],
     "sources": [
@@ -4081,9 +4081,9 @@
         "file": "Een_zeeslag_tussen_Japanse_zeerovers_en_Chinezen.jpg",
         "kind": "scene",
         "author": "Unknown painter",
-        "date": "18th century",
+        "date": "1700–1800",
         "licence": "Public domain",
-        "note": "A sea battle between Japanese pirates and Chinese, painted in Dutch East India Company days."
+        "note": "A sea fight painted in China in the 1700s, long after the wokou. The museum’s title calls the pirates Japanese; many wokou were Chinese."
       }
     ],
     "sources": ["wokou"]
@@ -4345,11 +4345,11 @@
     "images": [
       {
         "file": "The_Bansa,_or_residence_of_the_King_of_Kongo,_called_St._Salvador_(M'Banza_Kongo),_Astley_1745.jpg",
-        "kind": "scene",
+        "kind": "site",
         "author": "Thomas Astley",
         "date": "1745",
         "licence": "Public domain",
-        "note": "The Bansa, or royal town, of the King of Kongo at São Salvador (M'Banza Kongo), as engraved in 1745."
+        "note": "M’banza-Kongo, the king’s town, in an engraving of 1745, more than two centuries after the four men were taken. No picture of them is known."
       }
     ],
     "sources": [
@@ -4798,7 +4798,7 @@
         "author": "Noleander",
         "date": "2026",
         "licence": "CC0",
-        "note": "A map of the Bantu migrations across Africa against the vegetation, from Cameroon to the south and east."
+        "note": "One reading of the early spread: two routes from the homeland, and the places where the vegetation changed after it."
       }
     ],
     "sources": [
@@ -4824,7 +4824,7 @@
         "author": "Hp.Baumeler",
         "date": "2019",
         "licence": "CC BY-SA 4.0",
-        "note": "The Linyanti country of the Chobe floodplain, where the Kololo under Sebitwane made their capital."
+        "note": "Linyanti in Namibia, from the air in 2019. The Kololo had their capital in this country under Sebetwane."
       }
     ],
     "sources": [
@@ -4842,12 +4842,12 @@
     "bio": "The followers of Zwangendaba, an induna of the Ndwandwe who after Zwide's defeat by Shaka about 1819 led them in a migration of some thirty years north from Zululand, across the Zambezi in 1835 to the Ufipa plateau, where he died in the late 1840s. His son M'mbelwa led the largest part to Mzimba in Malawi about 1850.",
     "images": [
       {
-        "file": "Ngoni_warriors.jpg",
-        "kind": "modern",
-        "author": "National Archives of Malawi",
-        "date": "2014",
-        "licence": "CC BY-SA 4.0",
-        "note": "Ngoni warriors in a modern ceremony in Malawi."
+        "file": "Young_Ngoni_Warriors,_Livingstonia,_Malawi,_ca.1895,_cut.jpg",
+        "kind": "scene",
+        "author": "unknown",
+        "date": "c. 1895",
+        "licence": "Public domain",
+        "note": "Three young Ngoni men at Livingstonia in Malawi about 1895, some fifty years after Zwangendaba died. Nobody wrote down their names."
       }
     ],
     "sources": [
@@ -5375,12 +5375,20 @@
     "bio": "On Baffin Island in 1576 Frobisher's men seized an Inuk hunter in his kayak, and in 1577 they took three more: a man, Kalicho; a woman, Arnaq; and her small child, Nutaaq. They were shown at Bristol and in London, where they were drawn by John White, and they died of illness in England within weeks. They were among the first Inuit to visit England.",
     "images": [
       {
-        "file": "John_White_-_Arnaq_and_Nutaaq,_Inuit_from_Frobisher_Bay;_woman_in_sealskin_parka_with_baby_in_hood,_1906,0509.1.30.jpg",
+        "file": "Arnaq_and_Nutaaq_who_were_Inuit_who_went_to_Britain_with_Martin_Frobisher.jpg",
         "kind": "life",
         "author": "John White",
-        "date": "1577",
+        "date": "c. 1577",
         "licence": "Public domain",
-        "note": "Arnaq and her child Nutaaq, taken at Frobisher Bay in 1577, drawn from life by John White."
+        "note": "Arnaq with the child Nutaaq in her hood, drawn by John White after Frobisher’s men took them. Both died in England within weeks."
+      },
+      {
+        "file": "Kalicho.jpg",
+        "kind": "life",
+        "author": "John White",
+        "date": "c. 1577",
+        "licence": "Public domain",
+        "note": "Kalicho, taken in the same year and drawn by John White. He too died in England."
       }
     ],
     "sources": [
@@ -5520,7 +5528,7 @@
         "author": "Daderot",
         "date": "2013",
         "licence": "CC0",
-        "note": "A Clovis point of chert, 11,500-9000 BC, from Utah."
+        "note": "A Clovis point of chert from Utah, 11,500–9000 BC, made well after the first people came."
       }
     ],
     "sources": [
@@ -5546,7 +5554,7 @@
         "author": "Alan Sim",
         "date": "2009",
         "licence": "CC BY-SA 3.0",
-        "note": "Thule tent rings on the Arctic coast, stones that held down the skin tents."
+        "note": "Thule tent rings, the stones that held down skin tents, photographed in 2009."
       }
     ],
     "sources": [
@@ -5569,7 +5577,7 @@
         "author": "Rama",
         "date": "2017",
         "licence": "CC BY-SA 3.0 fr",
-        "note": "A Taíno sculpture in the Musée du quai Branly."
+        "note": "A Taíno sculpture in the Musée du quai Branly, Paris. The Taíno came thousands of years after the first settlers."
       }
     ],
     "sources": [
@@ -5592,9 +5600,9 @@
         "file": "Apache_Wickiup,_Edward_Curtis,_1903.jpg",
         "kind": "scene",
         "author": "Edward S. Curtis",
-        "date": "1903",
+        "date": "c. 1903",
         "licence": "Public domain",
-        "note": "An Apache wickiup, photographed by Edward S. Curtis in 1903."
+        "note": "An Apache wickiup, a house of poles and grass, photographed by Edward S. Curtis about 1903, centuries after the ancestors came."
       }
     ],
     "sources": [
@@ -5618,7 +5626,7 @@
         "author": "Vasilii P. Piadyshev",
         "date": "1826",
         "licence": "Public domain",
-        "note": "A Russian map of 1826 of the Yakutsk province along the Lena, the Yakut homeland."
+        "note": "A Russian army map of 1826 of Yakutsk province, the country along the Lena where the ancestors of the Sakha settled."
       }
     ],
     "sources": [
@@ -5957,12 +5965,12 @@
     "bio": "Africans who escaped Spanish enslavement in Panama in the 1500s and made free settlements in the forests of the isthmus, which the Spanish called cimarrón communities. They raided the mule trains on the road between Nombre de Dios and Panama, and in 1572–73 joined Francis Drake in his attacks on it, because the enemy of the Spanish was their friend. They were the guides who led him to see the Pacific.",
     "images": [
       {
-        "file": "Map_of_Portobelo_with_forts_c_1740.jpg",
-        "kind": "map",
-        "author": "F. Bowen",
-        "date": "1740",
+        "file": "Nombre_de_Dios-_(vue)_-_btv1b5970817m.jpg",
+        "kind": "site",
+        "author": "unknown",
+        "date": "17th or 18th century",
         "licence": "Public domain",
-        "note": "Portobelo and its forts about 1740, the port the silver trains from Panama and the Cimarrons' ambushes made famous."
+        "note": "Nombre de Dios, the Spanish port at the end of the road the Cimarrons raided, drawn a century or more later. No picture of the Cimarrons themselves was found."
       }
     ],
     "sources": [
@@ -6004,11 +6012,11 @@
     "images": [
       {
         "file": "Brazilian_ball_for_Henry_II_in_Rouen_October_1_1550.jpg",
-        "kind": "source",
+        "kind": "scene",
         "author": "Anonymous French painter",
         "date": "1550",
         "licence": "Public domain",
-        "note": "The Brazilian pageant at Rouen on 1 October 1550, when Tupinambá men and Norman sailors played at village life for Henri II."
+        "note": "Henri II’s entry into Rouen on 1 October 1550. At the left are the naked figures of the Brazilian show, some Tupinambá and most of them Norman sailors."
       }
     ],
     "sources": [
@@ -6027,12 +6035,12 @@
     "bio": "The ancestors of the Romani left north-west India, from the Punjab, Rajasthan or Sindh country, and moved west, probably in waves, through Persia and Armenia to the Byzantine lands and the Balkans, and on into the rest of Europe. Their language is Indo-Aryan with Persian, Armenian and Greek words borrowed on the way. The dates and the number of waves are argued: genetic studies put the leaving about 1,500 years ago, and the Balkans are reached by the 1300s at the latest.",
     "images": [
       {
-        "file": "Macedonian_Gypsies_from_1863.jpg",
+        "file": "Spiezer_Schilling_749.jpg",
         "kind": "scene",
-        "author": "Josef Székely",
-        "date": "1863",
+        "author": "Diebold Schilling the Elder",
+        "date": "1485",
         "licence": "Public domain",
-        "note": "Romani in Macedonia in 1863, by Josef Székely."
+        "note": "Romani families arriving at Bern, painted in a Swiss chronicle of 1485. Its heading calls them “black baptised heathens”: the chronicler’s words, not theirs."
       }
     ],
     "sources": [
@@ -6053,9 +6061,9 @@
         "file": "Tira-1.jpg",
         "kind": "source",
         "author": "Unknown Mexica painter",
-        "date": "1556",
+        "date": "16th century",
         "licence": "Public domain",
-        "note": "The Tira de la Peregrinación, a Mexica painted manuscript of about 1556 that tells the journey from Aztlán."
+        "note": "The first page of the Codex Boturini, a painted history of the Mexica: the leaving of Aztlán, the island at the left."
       }
     ],
     "sources": [
@@ -6534,7 +6542,7 @@
         "author": "Sandro Ruiz",
         "date": "2022",
         "licence": "CC BY-SA 4.0",
-        "note": "Huaca La Centinela, the great adobe pyramid of the Chincha kingdom."
+        "note": "Adobe walls at La Centinela, the great centre of the Chincha kingdom."
       }
     ],
     "sources": [
@@ -6553,11 +6561,11 @@
     "images": [
       {
         "file": "Kumara_(taputini,_ipomoea_batatas).jpg",
-        "kind": "scene",
+        "kind": "modern",
         "author": "Szilas",
         "date": "2016",
         "licence": "Public domain",
-        "note": "Kumara, the sweet potato, the South American crop Polynesians carried across the Pacific."
+        "note": "A model of kūmara, the sweet potato, in Rotorua Museum. The plant is South American and grew in Polynesia before Europeans came; how it crossed is argued."
       }
     ],
     "sources": [
@@ -8192,7 +8200,7 @@
     "images": [
       {
         "file": "Bugis-Makassan_prauw_William_Westall_1803.jpg",
-        "kind": "life",
+        "kind": "ship",
         "author": "William Westall",
         "date": "1803",
         "licence": "Public domain",
@@ -8239,12 +8247,12 @@
     "bio": "The merchants and shipmasters of Sumer, Dilmun, Magan and Meluhha, who carried copper, wood, pearls, carnelian and wool up and down the Persian Gulf more than four thousand years ago. Their names are mostly lost; the texts speak of them by their cities and their cargoes.",
     "images": [
       {
-        "file": "Dilmun_stamp_seal_with_hunters_and_goats,_rectangular_pen,_ca_early_2nd_millennium_BC.jpg",
+        "file": "Complaint_tablet_to_Ea-Nasir_2023.JPG",
         "kind": "artefact",
-        "author": "Metropolitan Museum of Art",
-        "date": "2019",
-        "licence": "CC0",
-        "note": "A Dilmun stamp seal of the early second millennium BC, in the Metropolitan Museum."
+        "author": "Geni",
+        "date": "2023",
+        "licence": "CC BY-SA 4.0",
+        "note": "The back of a letter in clay, about 1750 BC, in which Nanni complains to Ea-nāṣir, a merchant of Ur, about poor copper."
       }
     ],
     "sources": [
@@ -8267,9 +8275,9 @@
         "file": "Artefact_saqqaquien_baie_Disko_3.jpg",
         "kind": "artefact",
         "author": "Christian Pingel",
-        "date": "2018",
+        "date": "1843",
         "licence": "CC BY-SA 4.0",
-        "note": "A Saqqaq artefact from Disko Bay."
+        "note": "Stone tools of the early Arctic peoples from Disko Bay, published in 1843; Commons files them as Saqqaq."
       }
     ],
     "sources": [
@@ -8818,7 +8826,7 @@
         "author": "Unknown scribe",
         "date": "c. 150",
         "licence": "Public domain",
-        "note": "The Muziris papyrus, a 2nd-century loan contract on the cargo of the ship Hermapollon bound from Muziris."
+        "note": "The back of the Muziris papyrus, mid-2nd century: an account of the Indian cargo of the ship Hermapollon."
       }
     ],
     "sources": [
@@ -9781,12 +9789,12 @@
     "bio": "The people of Cooper Creek. In 1861 they fed Burke, Wills and King with fish, padlu and nardoo, and gave them shelter; King lived with one clan for about a month until he was found. Howitt gave three breastplates for the \"Humanity shewn to the Explorers\" to Tchukulow, Mungalee and Carrawaw.",
     "images": [
       {
-        "file": "XingCooperCreek.jpg",
-        "kind": "site",
-        "author": "Kdliss - Klaus-Dieter Liss",
-        "date": "2007",
-        "licence": "CC BY-SA 3.0",
-        "note": "The crossing of Cooper Creek on the Burke and Wills track, in Yandruwandha country."
+        "file": "Nma.img-ci20092275-001-ei-vs1.jpg",
+        "kind": "artefact",
+        "author": "Lannon Harley, National Museum of Australia",
+        "date": "1862",
+        "licence": "CC BY 3.0 au",
+        "note": "One of the three brass plates given to the Yandruwandha in 1862 for the help they gave Burke, Wills and King. The space for a name is empty."
       }
     ],
     "sources": ["burke-and-wills-expedition", "yandruwandha"],
@@ -10517,12 +10525,12 @@
     "bio": "Inuit of King William Island and the coasts around it, who hunted caribou on the tundra in summer and fished and hunted seal on the sea ice in winter, lighting and heating their igloos with seal fat. Amundsen's men spent much of nearly two years with them at Uqsuqtuuq, 'lots of fat', from 1903 to 1905, and learned to drive sled dogs and to dress in skins rather than wool. The articles name none of them. The harbour is now Gjoa Haven, where many Netsilik live.",
     "images": [
       {
-        "file": "Netsilik-inuit_på_fangst_-_A_Netsilik_Inuit_hunting_(15327131281).jpg",
-        "kind": "scene",
-        "author": "Nationalmuseet - National Museum of Denmark from Denmark",
-        "date": "1921",
-        "licence": "CC BY-SA 2.0",
-        "note": "Netsilik Inuit on the ice with their dogs, photographed in 1921."
+        "file": "Kabloka,_Netsilik-inuit_(7602228786).jpg",
+        "kind": "life",
+        "author": "Godfred Hansen, Nasjonalbiblioteket",
+        "date": "1903–1905",
+        "licence": "CC BY 2.0",
+        "note": "Kabloka, a Netsilik woman of seventeen, photographed by Godfred Hansen of Amundsen’s expedition."
       }
     ],
     "sources": [
@@ -10639,11 +10647,11 @@
     "images": [
       {
         "file": "Taeltstomme_vid_pitlekaj.jpg",
-        "kind": "life",
+        "kind": "artefact",
         "author": "Giacomo Bove (1852-1887)",
         "date": "1880",
         "licence": "Public domain",
-        "note": "The tent frame at Pitlekaj, drawn by Giacomo Bove of the Vega expedition in 1879-80."
+        "note": "A Chukchi tent frame near Pitlekaj, drawn by Giacomo Bove of the Vega."
       }
     ],
     "sources": [
@@ -11394,7 +11402,7 @@
         "author": "Robert Schwemmer, CINMS, NOS, NOAA.",
         "date": "2006",
         "licence": "Public domain",
-        "note": "The Chumash plank canoe Elye'wun, a tomol, crossing the Santa Barbara Channel."
+        "note": "Chumash paddlers in the tomol ʼElyeʼwun, launched in 1997, on a crossing to Santa Cruz Island in 2006."
       }
     ],
     "sources": [
@@ -11413,12 +11421,12 @@
     "bio": "The Polynesians who, by one reading of the bones from El Arenal, brought chickens to the Mapuche of south-central Chile between 1304 and 1424. Nobody named them, and whether they came at all is argued.",
     "images": [
       {
-        "file": "Araucana_hen_showing_ear_tufts.jpg",
-        "kind": "scene",
-        "author": "User:Anne Cushing",
-        "date": "2006",
-        "licence": "Public domain",
-        "note": "An Araucana hen, the Chilean breed whose pre-Columbian origin the El Arenal bones are said to show."
+        "file": "Hokule'aSailing2009.jpg",
+        "kind": "ship",
+        "author": "HongKongHuey",
+        "date": "2009",
+        "licence": "CC BY 2.0",
+        "note": "Hōkūleʻa, a modern Hawaiian voyaging canoe, off Honolulu. No picture of these voyagers exists, and whether they came is argued."
       }
     ],
     "sources": [
@@ -11441,7 +11449,7 @@
         "author": "Captain Edward Augustus Inglefield",
         "date": "1854",
         "licence": "Public domain",
-        "note": "An Inuk with a kayak, photographed in the 1850s: no picture survives of the visitors to Europe themselves."
+        "note": "An Inuk with a kayak, photographed by Edward Inglefield in 1854; nobody wrote down his name. No picture of the visitors to Europe is known."
       }
     ],
     "sources": [
@@ -11465,7 +11473,7 @@
         "author": "Unknown artist",
         "date": "1849",
         "licence": "Public domain",
-        "note": "A drawing of Otokichi in 1849, the castaway of 1832 whose ship, the Hōjun Maru, was carried across the Pacific to North America."
+        "note": "Otokichi in a drawing of 1849. He was one of the three men of the Hōjunmaru who reached Cape Alava in 1834."
       }
     ],
     "sources": [
@@ -12351,7 +12359,7 @@
         "author": "Phil Uhl",
         "date": "1976",
         "licence": "CC BY-SA 3.0",
-        "note": "Hōkūleʻa in 1976, the year of her first voyage to Tahiti."
+        "note": "Hōkūleʻa and her crew coming in to Honolulu from Tahiti in 1976."
       }
     ],
     "sources": [
@@ -12417,11 +12425,11 @@
     "images": [
       {
         "file": "Reception_of_the_Manila_Galleon_by_the_Chamorro_in_the_Ladrones_Islands,_ca._1590.jpg",
-        "kind": "source",
-        "author": "Boxer Codex (1590) - Unknown Spanish Author/Compiler with Likely Chinese Artist from Spani",
-        "date": "1590",
+        "kind": "scene",
+        "author": "unknown, in the Boxer Codex",
+        "date": "c. 1590",
         "licence": "Public domain",
-        "note": "A galleon received by the Chamorro in the Ladrones, drawn in the Boxer Codex of about 1590."
+        "note": "CHamoru canoes round a Manila galleon in the Marianas, about 1590, from the Boxer Codex. The crew, most of them Filipino, can hardly be made out."
       }
     ],
     "sources": [

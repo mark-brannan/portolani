@@ -1,11 +1,11 @@
 {
   "pictures": {
-    "Homo_Florensiensis-MGL_95216-P4150647-white.jpg": {
-      "src": "people/homo-florensiensis-mgl-95216-p4150647-white.jpg",
-      "width": 640,
+    "Mata_Menge.png": {
+      "src": "people/mata-menge.jpg",
+      "width": 628,
       "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Homo_Florensiensis-MGL_95216-P4150647-white.jpg",
-      "sha1": "f6b04adda25126cb39470bfb4eff27548bb94506"
+      "page": "https://commons.wikimedia.org/wiki/File:Mata_Menge.png",
+      "sha1": "21f62433c342194035989cbae38a43ff315e957c"
     },
     "Lake_Mungo_lunette.jpg": {
       "src": "people/lake-mungo-lunette.jpg",
@@ -609,12 +609,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Sorginaren_Txabolako_kanpai_formako_ontzia_-_1.jpg",
       "sha1": "d136cc5f22af46af90251ce2bdff71e1a6235485"
     },
-    "Dover_Bronze_Age_Boat_2011.jpg": {
-      "src": "people/dover-bronze-age-boat-2011.jpg",
-      "width": 640,
-      "height": 427,
-      "page": "https://commons.wikimedia.org/wiki/File:Dover_Bronze_Age_Boat_2011.jpg",
-      "sha1": "2d971a7bb428866147df3c03f7f4501c21b6f25b"
+    "Atlantic_Bronze_Age._Map_of_exchanged_items.jpg": {
+      "src": "people/atlantic-bronze-age-map-of-exchanged-items.jpg",
+      "width": 354,
+      "height": 440,
+      "page": "https://commons.wikimedia.org/wiki/File:Atlantic_Bronze_Age._Map_of_exchanged_items.jpg",
+      "sha1": "b507aafa7ca7adb2ad19ba79ea94624069f06e52"
     },
     "Himilco_Periplus_Map.svg": {
       "src": "people/himilco-periplus-map.jpg",
@@ -1148,12 +1148,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Borobudur_Ship_-_relief.JPG",
       "sha1": "b24ce25364d60bcfce55b238f1ded9ec00eb148c"
     },
-    "Taga_Latte_Stone_Quarry,_Rota.jpg": {
-      "src": "people/taga-latte-stone-quarry-rota.jpg",
-      "width": 640,
-      "height": 427,
-      "page": "https://commons.wikimedia.org/wiki/File:Taga_Latte_Stone_Quarry,_Rota.jpg",
-      "sha1": "07a4a1336c91d426cc62d3261d9f3deedd6d187f"
+    "Latte1.jpg": {
+      "src": "people/latte1.jpg",
+      "width": 480,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Latte1.jpg",
+      "sha1": "b23b19225d5ad53d6bbf8dee5975ac987d2a835c"
     },
     "Outrigger_canoes_fishing_in_the_Mozambique_Channel.jpg": {
       "src": "people/outrigger-canoes-fishing-in-the-mozambique-channel.jpg",
@@ -1617,12 +1617,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Linyanti_aerial_view_(2019).jpg",
       "sha1": "d93d4dd8a349df6ab77e42e5912d710152f777c6"
     },
-    "Ngoni_warriors.jpg": {
-      "src": "people/ngoni-warriors.jpg",
+    "Young_Ngoni_Warriors,_Livingstonia,_Malawi,_ca.1895,_cut.jpg": {
+      "src": "people/young-ngoni-warriors-livingstonia-malawi-ca-1895-cut.jpg",
       "width": 640,
-      "height": 508,
-      "page": "https://commons.wikimedia.org/wiki/File:Ngoni_warriors.jpg",
-      "sha1": "9c9e45ca976b2bf2e72c8a9f00a5c04ffc948446"
+      "height": 489,
+      "page": "https://commons.wikimedia.org/wiki/File:Young_Ngoni_Warriors,_Livingstonia,_Malawi,_ca.1895,_cut.jpg",
+      "sha1": "d01867e9c667712d9bfe4a5bf0cd5c8b2357fe9c"
     },
     "GiovanniVerrazano.jpg": {
       "src": "people/giovanniverrazano.jpg",
@@ -1736,12 +1736,19 @@
       "page": "https://commons.wikimedia.org/wiki/File:Kit_Carson_photograph_restored.jpg",
       "sha1": "03d06170c46181141f24d02bb67bd9da544b02cd"
     },
-    "John_White_-_Arnaq_and_Nutaaq,_Inuit_from_Frobisher_Bay;_woman_in_sealskin_parka_with_baby_in_hood,_1906,0509.1.30.jpg": {
-      "src": "people/john-white-arnaq-and-nutaaq-inuit-from-frobisher-bay-woman-in-sealskin-parka-wit.jpg",
-      "width": 561,
+    "Arnaq_and_Nutaaq_who_were_Inuit_who_went_to_Britain_with_Martin_Frobisher.jpg": {
+      "src": "people/arnaq-and-nutaaq-who-were-inuit-who-went-to-britain-with-martin-frobisher.jpg",
+      "width": 485,
       "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:John_White_-_Arnaq_and_Nutaaq,_Inuit_from_Frobisher_Bay;_woman_in_sealskin_parka_with_baby_in_hood,_1906,0509.1.30.jpg",
-      "sha1": "2a26e129b6d2501c6d6c9bfcaf5884af0aa68fe5"
+      "page": "https://commons.wikimedia.org/wiki/File:Arnaq_and_Nutaaq_who_were_Inuit_who_went_to_Britain_with_Martin_Frobisher.jpg",
+      "sha1": "e91e9fba00468526795fb3fe2ed975bc5dc48e52"
+    },
+    "Kalicho.jpg": {
+      "src": "people/kalicho.jpg",
+      "width": 471,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Kalicho.jpg",
+      "sha1": "5160eaabe80bb5e414cb3a9325bead306d81c4d9"
     },
     "Squantoteaching.png": {
       "src": "people/squantoteaching.jpg",
@@ -1883,12 +1890,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Americ,_Vespuce,_(BM_1879,1213.270).jpg",
       "sha1": "06725c6086314e4d1d08fcf5d358dfbc372e0a11"
     },
-    "Map_of_Portobelo_with_forts_c_1740.jpg": {
-      "src": "people/map-of-portobelo-with-forts-c-1740.jpg",
+    "Nombre_de_Dios-_(vue)_-_btv1b5970817m.jpg": {
+      "src": "people/nombre-de-dios-vue-btv1b5970817m.jpg",
       "width": 640,
-      "height": 347,
-      "page": "https://commons.wikimedia.org/wiki/File:Map_of_Portobelo_with_forts_c_1740.jpg",
-      "sha1": "e87d8383bafc5fa0f1afc8176a9437f8d2418ac8"
+      "height": 449,
+      "page": "https://commons.wikimedia.org/wiki/File:Nombre_de_Dios-_(vue)_-_btv1b5970817m.jpg",
+      "sha1": "002e9e7a026ca32db536714503c78e96a591062d"
     },
     "Morgan,Henry.jpg": {
       "src": "people/morgan-henry.jpg",
@@ -1904,12 +1911,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Brazilian_ball_for_Henry_II_in_Rouen_October_1_1550.jpg",
       "sha1": "f6368d5e6bc2607b75901487f5ab9ed89ffff47f"
     },
-    "Macedonian_Gypsies_from_1863.jpg": {
-      "src": "people/macedonian-gypsies-from-1863.jpg",
-      "width": 423,
-      "height": 500,
-      "page": "https://commons.wikimedia.org/wiki/File:Macedonian_Gypsies_from_1863.jpg",
-      "sha1": "296fbe7c33cc346056a37403cf52c5ec7dc06aa6"
+    "Spiezer_Schilling_749.jpg": {
+      "src": "people/spiezer-schilling-749.jpg",
+      "width": 527,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Spiezer_Schilling_749.jpg",
+      "sha1": "38c498e2bab3c5c37361a5a1695c3a5a9996e3fc"
     },
     "Tira-1.jpg": {
       "src": "people/tira-1.jpg",
@@ -2275,12 +2282,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Bugis-Makassan_prauw_William_Westall_1803.jpg",
       "sha1": "195534f187cd556ad9f303d9ed94077011071be2"
     },
-    "Dilmun_stamp_seal_with_hunters_and_goats,_rectangular_pen,_ca_early_2nd_millennium_BC.jpg": {
-      "src": "people/dilmun-stamp-seal-with-hunters-and-goats-rectangular-pen-ca-early-2nd-millennium.jpg",
-      "width": 640,
-      "height": 334,
-      "page": "https://commons.wikimedia.org/wiki/File:Dilmun_stamp_seal_with_hunters_and_goats,_rectangular_pen,_ca_early_2nd_millennium_BC.jpg",
-      "sha1": "560252857a574ff2027476c824e69fef90eadd9a"
+    "Complaint_tablet_to_Ea-Nasir_2023.JPG": {
+      "src": "people/complaint-tablet-to-ea-nasir-2023.jpg",
+      "width": 358,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Complaint_tablet_to_Ea-Nasir_2023.JPG",
+      "sha1": "2f5cf1afaaab180d99708701e9837673b8afdb78"
     },
     "Artefact_saqqaquien_baie_Disko_3.jpg": {
       "src": "people/artefact-saqqaquien-baie-disko-3.jpg",
@@ -2499,12 +2506,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:William_Darton_Kekwick,_c1860.jpg",
       "sha1": "c2c34325323a3b12c121938cb98ff075a54e2bf6"
     },
-    "XingCooperCreek.jpg": {
-      "src": "people/xingcoopercreek.jpg",
+    "Nma.img-ci20092275-001-ei-vs1.jpg": {
+      "src": "people/nma-img-ci20092275-001-ei-vs1.jpg",
       "width": 640,
-      "height": 283,
-      "page": "https://commons.wikimedia.org/wiki/File:XingCooperCreek.jpg",
-      "sha1": "71e4df6f1227dc6f03b1740ca047f2344296d74d"
+      "height": 347,
+      "page": "https://commons.wikimedia.org/wiki/File:Nma.img-ci20092275-001-ei-vs1.jpg",
+      "sha1": "deecb50c44375832ddb0b21130cd2abe003631d2"
     },
     "John_Franklin.jpg": {
       "src": "people/john-franklin.jpg",
@@ -2674,12 +2681,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Piloto_Pardo.jpeg",
       "sha1": "e6e2ceb3d212a8cb183057a68f15d6c43cfc3318"
     },
-    "Netsilik-inuit_på_fangst_-_A_Netsilik_Inuit_hunting_(15327131281).jpg": {
-      "src": "people/netsilik-inuit-pa-fangst-a-netsilik-inuit-hunting-15327131281.jpg",
-      "width": 640,
-      "height": 404,
-      "page": "https://commons.wikimedia.org/wiki/File:Netsilik-inuit_p%C3%A5_fangst_-_A_Netsilik_Inuit_hunting_(15327131281).jpg",
-      "sha1": "0aea4a31d3d7c42893675ce1e25116cfae07f4a4"
+    "Kabloka,_Netsilik-inuit_(7602228786).jpg": {
+      "src": "people/kabloka-netsilik-inuit-7602228786.jpg",
+      "width": 497,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Kabloka,_Netsilik-inuit_(7602228786).jpg",
+      "sha1": "f367b0f45df8f64c642dc4e95617ad84e1371592"
     },
     "Taeltstomme_vid_pitlekaj.jpg": {
       "src": "people/taeltstomme-vid-pitlekaj.jpg",
@@ -2786,12 +2793,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Chumash_Tomol_%27Elye%27wun_paddlers,_CINMS.jpg",
       "sha1": "7f76c2fabce522311aab85c395a61ef94cac72e3"
     },
-    "Araucana_hen_showing_ear_tufts.jpg": {
-      "src": "people/araucana-hen-showing-ear-tufts.jpg",
-      "width": 342,
-      "height": 360,
-      "page": "https://commons.wikimedia.org/wiki/File:Araucana_hen_showing_ear_tufts.jpg",
-      "sha1": "71ba82e44bd4b23af006c70f6a10d969577e26a8"
+    "Hokule'aSailing2009.jpg": {
+      "src": "people/hokule-asailing2009.jpg",
+      "width": 640,
+      "height": 480,
+      "page": "https://commons.wikimedia.org/wiki/File:Hokule%27aSailing2009.jpg",
+      "sha1": "93c30b6214d8bf0259c906b4290cff5693e25482"
     },
     "Unidentified_Inuit_man_with_a_kayak_RMG_G04267.tiff": {
       "src": "people/unidentified-inuit-man-with-a-kayak-rmg-g04267.jpg",
