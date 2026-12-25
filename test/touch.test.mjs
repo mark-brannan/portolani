@@ -178,6 +178,8 @@ for (const width of [360, 412]) {
       // sheet shut: the map has the window; both cards are shown and clear of it
       assert.equal(await page.evaluate(() => getComputedStyle(document.getElementById('drawer')).visibility), 'hidden');
       assert.ok(await visible('cardCartouche') && await visible('cardScale'), 'the cartouche and scale cards are not shown');
+      const row = await box('#where .row'), title = await box('#cardCartouche');
+      assert.ok(row.x >= 0 && (title.y >= row.y + row.height || title.x + title.width <= row.x), `the row runs off the window or covers the title card: row ${JSON.stringify(row)}, card ${JSON.stringify(title)}`);
       let map = await box('#map');
       assert.ok(map.x <= 0 && map.y <= 0 && map.x + map.width >= width && map.y + map.height >= height, `the map does not fill the window: ${JSON.stringify(map)}`);
       await shot('closed');
