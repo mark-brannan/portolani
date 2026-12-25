@@ -3156,7 +3156,7 @@ function boxHit(at, hw, hh, tile, proj, rect) {
 }
 // A bare hub's tile (a sheet whose chart has no rose, drawn with its lines meeting at a point): why there is no rose, and,
 // where a rose is drawn on it, that the rose is `lent`
-export const hubTile = (source, lent) => ({ note: true, title: `${chartName(source)}: no rose`, drawn: 'Only the point where the lines meet.', real: 'No chart before the Catalan Atlas of 1375 is known to carry a compass rose; the chartmaker marked only the point where the lines meet.' + (lent ? ' The rose drawn here is lent from a later chart.' : '') });
+export const hubTile = (source, lent) => ({ note: true, title: `${chartName(source)}: no rose`, drawn: 'Only the point where the lines meet.', real: (source === 'Vesconte, 1311' ? 'No rose of this chart is known; no scan of it has been read here.' : 'No earlier chart read here carries a compass rose; the chartmaker marked only the point where the lines meet.') + (lent ? ' The rose drawn here is lent from a later chart.' : '') });
 const HUB_HIT = 48; // half the side of a bare hub's hit box, canvas px: as big as a small rose
 // The bare hubs of a placed scene (anchorScene's), as pickMark marks in `proj`'s px: a box on the hub. As with figureHits, a
 // hub whose sheet the frame at `zoom` does not ink (bandInk) is no mark, and with the roses hidden no tile speaks of one.
