@@ -234,6 +234,16 @@ for (const width of [360, 412]) {
       await page.waitForSelector('#voyageList li[data-row]', { timeout: 60000 });
       const orphaned = await page.$$eval('#voyageList li[data-row]', (rows) => rows.filter((li) => li.querySelector('.eye').getBoundingClientRect().top >= li.querySelector('.vname').getBoundingClientRect().bottom - 1).map((li) => li.dataset.row));
       assert.deepEqual(orphaned, []);
+
+      // turned to landscape, the drawers styled by id open on the window too, at the docked width
+      await page.tap('#voyages');
+      await page.setViewportSize({ width: height, height: width });
+      for (const [b, id] of [['#go', '#goPanel'], ['#voyages', '#voyagesPanel'], ['#people', '#peoplePanel']]) {
+        await page.tap(b);
+        await page.waitForTimeout(400);
+        const docked = await box(id);
+        assert.ok(docked.x >= 0 && Math.abs(docked.width - Math.min(420, height * 0.55)) <= 1, `${id} is not docked on the window: ${JSON.stringify(docked)}`);
+      }
       assert.deepEqual(errors, []);
     } finally {
       await browser.close();
