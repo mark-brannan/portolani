@@ -849,3 +849,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261225t041733z
 - Edmund Kennedy shows the tablet in St James' Church, not Mahony's scene of his killing Undo: put the Mahony file back in his record ([#477](https://github.com/mark-brannan/portolani/pull/477))
+
+### 20261225t042518z
+- Atlas candidates table: al-Idrisi's text dated 1154 and the Kitab-i Bahriye 1521/1526, after The History of Cartography, with the Bodleian's 1152 noted in Sources Undo: revert the README rows ([#434](https://github.com/mark-brannan/portolani/pull/434))
