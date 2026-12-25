@@ -25,6 +25,7 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { DEFAULT_VIEW, panView, viewProjection, W, H } from '../scripts/scene.mjs';
+import { sheetCorners, sheetText } from '../scripts/overlays.mjs';
 
 const site = fileURLToPath(new URL('../_site/', import.meta.url));
 const required = process.env.TOUCH_REQUIRED === '1';
@@ -1012,7 +1013,7 @@ test('charts: the walk-around buttons step through the chart\'s quarter turns, W
   }
 });
 
-// docs/spec/design.md, "Every ornament opens a tile": what is drawn on top takes the click, and a card gives way only where the map shows through it
+// What is drawn on top takes the click, and a card gives way only where the map shows through it
 test('corner cards: a click opens the card\'s tile; an event showing through the card wins, one under its paper stays hidden; a card is taken before the sheet under it, a picture before the card', { skip, timeout: 240000 }, async () => {
   const server = serve();
   const browser = await chromium.launch();
@@ -1063,6 +1064,32 @@ test('corner cards: a click opens the card\'s tile; an event showing through the
       await p.page.close();
     }
 
+    // just outside the bar: an event under its paper stays hidden from beside it, and is not counted with a visible one
+    const [channel, malibu] = JSON.parse(readFileSync(new URL('../data/voyages/chumash-tomol.json', import.meta.url))).events.map((e) => [e.lon, e.lat]);
+    const beside = async (view, voyage, border, inside, outside) => { // `inside`, `outside`: lon/lat to stand either side of the bar's right edge
+      const near = (r) => Math.abs(r.x + r.w - mid[0]) < 3;
+      let v = { ...DEFAULT_VIEW, ...view, bearing: 0 }, mid = [-W, 0], p, r;
+      for (let i = 0; i < 5; i++) { // the bar's length follows the view, so the view is brought to it in steps
+        p = await open(v, `voyages=${voyage}&scaleborder=${border}`); r = await p.bar();
+        const q = viewProjection(v), a = q.toPx(inside), b = outside && q.toPx(outside);
+        mid = b ? [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2] : [a[0] + 4, a[1]];
+        if (near(r) && mid[1] > r.y && mid[1] < r.y + r.h) break;
+        await p.page.close();
+        v = panView(v, r.x + r.w - mid[0], r.y + r.h / 2 - mid[1]);
+      }
+      const seen = viewProjection(v), hidden = seen.toPx(inside), at = outside ? seen.toPx(outside) : [r.x + r.w + 6, hidden[1]];
+      assert.ok(hidden[0] < r.x + r.w && hidden[1] > r.y && at[0] > r.x + r.w && Math.hypot(at[0] - hidden[0], at[1] - hidden[1]) < 22, `not either side of the bar's edge within reach: ${hidden}, ${at}, ${JSON.stringify(r)}`);
+      const title = await p.click(at);
+      await p.page.close();
+      return title;
+    };
+    const cabot = [LANDFALL.lon, LANDFALL.lat];
+    assert.match(await beside(LANDFALL, 'cabot-1497', 'transparent', cabot) ?? '', /landfall/, 'an event beside the click, in plain sight, did not open');
+    assert.doesNotMatch(await beside(LANDFALL, 'cabot-1497', 'bordered', cabot) ?? '', /landfall/, 'an event under the scale bar opened from beside it');
+    const socal = { lon: malibu[0], lat: malibu[1], zoom: 3.5 };
+    assert.match(await beside(socal, 'chumash-tomol', 'transparent', channel, malibu) ?? '', /^2 here/, 'the two events are not one group in plain sight');
+    assert.match(await beside(socal, 'chumash-tomol', 'bordered', channel, malibu) ?? '', /^Malibu/, 'the event under the scale bar was listed with the visible one');
+
     // a laid chart under the scale bar: the bar takes the press; with no bar the sheet is there to be held
     const sea = { zoom: 4, lat: 30, lon: -20 };
     const sheet = await open(sea, 'overlay=de-la-cosa&scale=off');
@@ -1072,6 +1099,16 @@ test('corner cards: a click opens the card\'s tile; an event showing through the
     const barred = await open(sea, 'overlay=de-la-cosa');
     assert.equal(await barred.click(at), 'The scale bar', 'the sheet took the click on the scale bar');
     await barred.page.close();
+
+    // a chart laid over half a rose: the half in sight opens it, the half under the sheet does not
+    const ROSE = [230, 670], cosa = JSON.parse(readFileSync(new URL('../packs/overlays/overlays.json', import.meta.url))).overlays.find((o) => o.id === 'de-la-cosa');
+    const seaProj = viewProjection({ ...DEFAULT_VIEW, ...sea, bearing: 0 }), flat = { ...cosa.sheet, turn: 0 };
+    const [tl, tr] = sheetCorners(cosa, seaProj, flat), [slon, slat] = seaProj.invert(ROSE[0] + 8 + (tr[0] - tl[0]) / 2, ROSE[1]); // its left edge 8 px right of the rose's middle
+    const half = await open(sea, `overlay=de-la-cosa&sheet=${sheetText({ ...flat, lon: slon, lat: slat })}`);
+    assert.equal(await half.click([ROSE[0] - 16, ROSE[1]]), 'A compass rose', 'no rose beside the sheet here');
+    assert.notEqual(await half.click([ROSE[0] + 24, ROSE[1]]), 'A compass rose', 'the part of the rose under the sheet opened');
+    assert.equal(await half.cursor([ROSE[0] + 24, ROSE[1]]), 'grab', 'no hand over the sheet where a rose lies under it');
+    await half.page.close();
 
     // a picture over the cartouche: its body is looked at, and the card under it opens nothing
     const v = { zoom: 4, lat: -50, lon: -30 }, [lon, lat] = viewProjection({ ...DEFAULT_VIEW, ...v, bearing: 0 }).invert(...panel);

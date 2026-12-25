@@ -1567,21 +1567,25 @@ function regionMarks(proj, rect) {
     return [{ x, y, h: 2 * hh, hit, area: 4 * hw * hh, up: 0, tile: o.tile }];
   });
 }
-// The ships and sea monsters on the map (scene.mjs figureHits), less those a laid chart's sheet covers
-const figuresSeen = (proj) => figureHits(ground?.anchored, proj, FULL, placed.zoom)
-  .filter((m) => !(ground?.overlays ?? []).some((u) => u.mode === 'sheet' && u.sheet && onSheet(u, proj, u.sheet, m.x, m.y)));
+// The ornaments on the map a click at `at` can find (scene.mjs figureHits): none where a laid chart's sheet lies on the point,
+// nor one whose middle a sheet covers
+const figuresSeen = (proj, at) => {
+  const sheeted = (x, y) => sheetsShown().some((u) => onSheet(u, proj, u.sheet, x, y));
+  return sheeted(...at) ? [] : figureHits(ground?.anchored, proj, FULL, placed.zoom).filter((m) => !sheeted(m.x, m.y));
+};
 // `group`: the marks within a tap's reach of each other (groupMarks) that the one found is among, when it is a drawn mark
 const FULL = { x0: 0, y0: 0, x1: W, y1: H };
 // `card`: the corner card's mark (cardMark) when the point is on one. Where a card repaints the paper the card alone is
 // there; where the map shows through it, a mark that shows is taken before the card, and the card before another ornament.
 function markAt(at, card = null) { return pickAt(at, card).best; }
 function pickAt(at, card = null) {
-  const papers = card ? cardPapers(ground.cards.cartouche) : [], covered = ([x, y]) => papers.some((r) => x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h);
-  if (covered(at)) return { best: card, group: null };
-  const proj = viewProjection(placed), reach = cssPx(TAP_REACH), points = pointMarks(proj, placed.zoom);
+  const papers = phone.matches || !ground ? [] : cardPapers(ground.cards.cartouche), covered = ([x, y]) => papers.some((r) => x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h);
+  if (card && covered(at)) return { best: card, group: null };
+  const shows = (m) => m.hit || !covered([m.x, m.y]); // a drawn mark under a card's paper is out of reach, from beside the card too
+  const proj = viewProjection(placed), reach = cssPx(TAP_REACH), points = pointMarks(proj, placed.zoom).filter(shows);
   const doubts = (ground?.voyages ?? []).filter((v) => !(v.reveal < 1)).flatMap((v) => doubtMarks(v, proj, FULL));
-  const marks = [...regionMarks(proj, FULL), ...points, ...doubts, ...peakHits(ground?.peaks ?? [], proj, FULL), ...laidNotes(proj, FULL), ...(card ? [card] : figuresSeen(proj))];
-  const best = pickMark(marks.filter((m) => m.hit || !covered([m.x, m.y])), at, reach); // a drawn mark under the paper is out of reach
+  const marks = [...regionMarks(proj, FULL), ...points, ...doubts, ...peakHits(ground?.peaks ?? [], proj, FULL), ...laidNotes(proj, FULL), ...(card ? [card] : figuresSeen(proj, at))];
+  const best = pickMark(marks.filter(shows), at, reach);
   return { best, group: best && points.includes(best) ? groupMarks(points, reach).find((g) => g.marks.includes(best)) : null };
 }
 // The drawn marks a tap finds, which group and take a badge: the shown voyages' events, and the sights at POI_ZOOM and in
