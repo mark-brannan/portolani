@@ -144,8 +144,7 @@ its node, projected at every render, so on a plate carrée page they bow and on 
 The design keeps that and adds one rule: a sheet's lines reach to the edge of the sheet's extent
 plus a margin of about half a sheet, not to the edge of the window. Two adjacent sheets both cast
 lines into a view that straddles them, as two adjacent charts in a real atlas would; the margin is
-what keeps the crossing from reading as a tangle. The right margin is a thing to look at on screen,
-not to decide here.
+what keeps the crossing from reading as a tangle. The right margin is open ("Not decided here").
 
 ### Zoom bands
 
@@ -257,9 +256,8 @@ The charts:
 | Olaus Magnus, Carta Marina | Venice, 1539; a woodcut from nine blocks, 125 by 170 cm | Bayerische Staatsbibliothek, Munich; Uppsala University Library |
 | Juan de la Cosa's chart of 1500 | El Puerto de Santa María; about 93 to 96 by 183 cm, two skins joined, the New World drawn at a larger scale than the Old | Museo Naval, Madrid |
 
-The Carte Pisane's date is argued: Campbell holds c.1290, revised in 2021 to c.1270; Pujades once
-put it in the later 14th century or even the 1420s or 30s, and by 2023 allowed the 1280s or 90s. The
-doc says "late 13th century" and leaves the argument to them.
+The Carte Pisane's date is argued; this doc says "late 13th century" and leaves the argument to
+the sources at the end.
 
 The sheets:
 
@@ -441,7 +439,8 @@ wait on it.
   of the pole for the same reason.
 - **Magnetic tilt.** The originals' networks are turned about 8° to 10° anticlockwise from north.
   Drawing the curated circles with that tilt would be more faithful and would confuse the modern
-  reader who expects north up. Left open; the sheet record has room for an `orientation` field.
+  reader who expects north up. Open ("Not decided here"); the sheet record has room for an
+  `orientation` field.
 - **Cost per frame.** Projecting every anchor each frame replaces today's ground-only frame with one
   that also draws the ornaments. The mechanism stays open until it is measured; the measurement that
   settles it: a scratch page driving sixty 4 px pans and sixty 1.02x zooms at zooms 5, 9 and 12 over
@@ -467,6 +466,10 @@ wait on it.
   parent with their centres off its nodes, so it would be approximate; nice if it works, not
   required.
 - The size factors' values, and whether a pack may override them.
+- The sheet reach margin (about half a sheet, "Lines"), to be looked at on screen, at a band
+  boundary and at a sheet corner, before the design is trusted.
+- Whether the curated circles are drawn with the originals' magnetic tilt ("Risks and the
+  measurement").
 
 ## Sources
 
@@ -480,7 +483,9 @@ references are to the printed chapter where given.
   <https://press.uchicago.edu/books/HOC/HOC_V1/HOC_VOLUME1_chapter19.pdf>.
 - Tony Campbell, *The Carte Pisane* essay and updates (c.1290, revised to c.1270 in 2021), and the
   Pujades debate: <https://www.maphistory.info/CartePisaneTEXT.html>,
-  <https://www.maphistory.info/CartePisaneConclusions.html>.
+  <https://www.maphistory.info/CartePisaneConclusions.html>. The date is argued: Campbell holds
+  c.1290, revised in 2021 to c.1270; Pujades once put it in the later 14th century or even the 1420s
+  or 30s, and by 2023 allowed the 1280s or 90s.
 - Ramon J. Pujades i Bataller, *Les cartes portolanes: la representació medieval d'una mar
   solcada* (Barcelona, 2007); cited for Vesconte's working order via the Wikipedia article below.
 - Joaquim Alves Gaspar, "Dead reckoning and magnetic declination: unveiling the mystery of portolan
