@@ -861,3 +861,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261225t053429z
 - On phones the title card sits under the button row, so seven 44 px buttons fit Undo: delete the #cardCartouche top rule ([#485](https://github.com/mark-brannan/portolani/pull/485))
+
+### 20261225t060507z
+- phone layout: the eye fix applies at every width, not only on a phone phone layout: before/after pictures committed under docs/phone/ ([#486](https://github.com/mark-brannan/portolani/pull/486))
