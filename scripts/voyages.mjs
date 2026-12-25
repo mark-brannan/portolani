@@ -357,7 +357,7 @@ export function checkPerson(id, p, { sources } = {}) {
       need(str(q.file) && !/^[a-z][a-z0-9+.-]*:/i.test(q.file) && !q.file.includes('/'), `${at}: file, a bare Commons file name`);
       need(IMAGE_KINDS.includes(q.kind), `${at}: kind one of ${IMAGE_KINDS}`);
       for (const k of ['author', 'date', 'licence', 'note']) if (q[k] !== undefined) need(str(q[k]), `${at}: ${k}, a string`);
-      if (q.crop !== undefined) need(Array.isArray(q.crop) && q.crop.length === 4 && q.crop.every((v) => v >= 0 && v <= 1) && q.crop[0] < q.crop[2] && q.crop[1] < q.crop[3], `${at}: crop, [left, top, right, bottom] from 0 to 1`);
+      if (q.crop !== undefined) need(Array.isArray(q.crop) && q.crop.length === 4 && q.crop.every((v) => typeof v === 'number' && v >= 0 && v <= 1) && q.crop[0] < q.crop[2] && q.crop[1] < q.crop[3], `${at}: crop, [left, top, right, bottom] from 0 to 1`);
       if (q.turn !== undefined) need([90, 180, 270].includes(q.turn), `${at}: turn, 90, 180 or 270`);
     }
   }
