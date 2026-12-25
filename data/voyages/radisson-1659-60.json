@@ -1,0 +1,109 @@
+{
+  "id": "radisson-1659-60",
+  "title": "Radisson and Des Groseilliers to Lake Superior, 1659–60",
+  "short": "Radisson",
+  "who": [
+    "pierre-esprit-radisson",
+    "medard-des-groseilliers"
+  ],
+  "when": "1659–1660",
+  "summary": "In August 1659 Radisson and his brother-in-law Des Groseilliers left without the governor’s leave to trade for furs at the far end of Lake Superior. They wintered at Lac Courte Oreilles in what is now Wisconsin, among Huron, Ottawa, Ojibwa and Dakota, and heard of a salt sea to the north rich in furs: Hudson Bay. They came back to Québec on 24 August 1660 with a great load of furs, and the governor fined them most of the profit. That fine sent them to the English, and to the founding of the Hudson’s Bay Company.",
+  "sources": [
+    "wp-radisson",
+    "wp-groseilliers"
+  ],
+  "legs": [
+    {
+      "from": "Trois-Rivières",
+      "to": "Sault Ste. Marie",
+      "dates": "Aug 1659",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Médard des Groseilliers (Wikipedia): left in August 1659; by Radisson’s account they fought off an attack on the Ottawa River",
+      "note": "drawn by the Ottawa River, Lake Nipissing and Georgian Bay, the usual canoe road west; the article names only the Ottawa",
+      "points": [
+        [-72.55, 46.35],
+        [-73.6, 45.45],
+        [-75.7, 45.42],
+        [-76.9, 45.85],
+        [-78.7, 46.32],
+        [-79.5, 46.25],
+        [-80.6, 45.95],
+        [-82, 46.1],
+        [-83.4, 46.2],
+        [-84.35, 46.5]
+      ]
+    },
+    {
+      "from": "Sault Ste. Marie",
+      "to": "Lac Courte Oreilles",
+      "dates": "autumn 1659",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Médard des Groseilliers (Wikipedia): to the far end of Lake Superior, wintering at Lac Courte Oreilles",
+      "note": "drawn along the south shore of the lake and inland from its western end; the article gives only where they wintered",
+      "points": [
+        [-84.35, 46.5],
+        [-85.5, 46.7],
+        [-87.4, 46.6],
+        [-89, 46.95],
+        [-90.8, 46.7],
+        [-91.2, 46.3],
+        [-91.4, 45.9]
+      ]
+    },
+    {
+      "from": "Lac Courte Oreilles",
+      "to": "Québec",
+      "dates": "spring – 24 Aug 1660",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pierre-Esprit Radisson (Wikipedia): back at Québec on 24 August 1660 with many furs",
+      "note": "the way back is drawn by the way out",
+      "points": [
+        [-91.4, 45.9],
+        [-91.2, 46.3],
+        [-90.8, 46.72],
+        [-89, 46.97],
+        [-87.4, 46.62],
+        [-85.5, 46.72],
+        [-84.35, 46.5],
+        [-83.4, 46.2],
+        [-82, 46.1],
+        [-80.6, 45.95],
+        [-79.5, 46.25],
+        [-78.7, 46.32],
+        [-76.9, 45.85],
+        [-75.7, 45.42],
+        [-73.6, 45.45],
+        [-72.55, 46.35],
+        [-71.21, 46.81]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -91.4,
+      "lat": 45.9,
+      "date": "winter 1659–60",
+      "label": "Lac Courte Oreilles: the winter and the salt sea",
+      "source": "Pierre-Esprit Radisson (Wikipedia)",
+      "cite": "wp-radisson",
+      "text": "They wintered south of Lake Superior among Huron, Ottawa, Ojibwa and Dakota. All that year they heard of a salt sea rich in furs, and took it to be Hudson Bay."
+    },
+    {
+      "kind": "event",
+      "lon": -71.21,
+      "lat": 46.81,
+      "date": "24 Aug 1660",
+      "label": "Québec: the furs, and the fine",
+      "source": "Médard des Groseilliers (Wikipedia)",
+      "cite": "wp-groseilliers",
+      "text": "The merchants were delighted with the furs; the governor fined the two most of their profit for going without his leave. It turned them toward Hudson Bay, and the English."
+    }
+  ]
+}

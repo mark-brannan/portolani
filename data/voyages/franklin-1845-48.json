@@ -1,0 +1,400 @@
+{
+  "id": "franklin-1845-48",
+  "title": "Franklin's lost expedition, 1845–48, and what the Inuit told",
+  "short": "Franklin's lost expedition",
+  "who": [
+    "john-franklin",
+    "francis-crozier",
+    "james-fitzjames"
+  ],
+  "when": "1845–1848",
+  "summary": "HMS Erebus and HMS Terror sailed from Greenhithe on 19 May 1845, 129 men under Sir John Franklin, to find the last unknown stretch of the Northwest Passage. Whalers saw them in Baffin Bay in late July, waiting to cross to Lancaster Sound, and no European saw them again. They went up the Wellington Channel to 77°N, wintered at Beechey Island, where three men died, and in 1846 went down Peel Sound until the ice held them off King William Island on 12 September. Franklin died there on 11 June 1847. On 22 April 1848 the 105 left alive walked off the ships under Crozier and Fitzjames, for the Back River; none came home. Almost all that is known after that came from the Inuit: what a man at Pelly Bay told John Rae in 1854, the stories Hall took down with Ipirvik and Taqulittuq in the 1860s, and the oral histories that led searchers to Erebus in 2014.",
+  "sources": [
+    "franklin-lost-expedition",
+    "john-franklin",
+    "francis-crozier",
+    "hms-erebus-1826"
+  ],
+  "legs": [
+    {
+      "from": "Greenhithe",
+      "to": "the Whalefish Islands, Disko Bay",
+      "dates": "19 May – Jul 1845",
+      "start": "1845-05-19",
+      "end": "1845-07",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          1.6,
+          51.55
+        ],
+        [
+          2.2,
+          53.0
+        ],
+        [
+          1.0,
+          56.0
+        ],
+        [
+          -1.6,
+          58.4
+        ],
+        [
+          -2.6,
+          59.1
+        ],
+        [
+          -10.0,
+          59.5
+        ],
+        [
+          -30.0,
+          58.6
+        ],
+        [
+          -44.0,
+          58.6
+        ],
+        [
+          -50.0,
+          61.0
+        ],
+        [
+          -54.0,
+          65.0
+        ],
+        [
+          -54.3,
+          68.0
+        ],
+        [
+          -53.6,
+          68.9
+        ]
+      ],
+      "source": "Franklin's lost expedition (Wikipedia): \"The expedition set sail from Greenhithe, Kent, on the morning of 19 May 1845\"; \"The ships stopped briefly to take aboard fresh water in Stromness, Orkney Islands\"; \"the passage to Greenland took 30 days\"; \"At the Whalefish Islands in Disko Bay, on the west coast of Greenland, ten oxen carried on Barretto Junior were slaughtered\"",
+      "note": "the ends and Stromness are the record's; the way round Cape Farewell is the usual track"
+    },
+    {
+      "from": "Disko Bay",
+      "to": "Baffin Bay, the last sighting",
+      "dates": "Jul 1845",
+      "start": "1845-07",
+      "end": "1845-07",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -53.6,
+          68.9
+        ],
+        [
+          -56.5,
+          70.5
+        ],
+        [
+          -60.0,
+          73.0
+        ],
+        [
+          -66.0,
+          74.5
+        ]
+      ],
+      "source": "Franklin's lost expedition (Wikipedia): \"In late July 1845 the whalers Prince of Wales (Captain Dannett) and Enterprise (Captain Robert Martin) encountered Terror and Erebus in Baffin Bay, where they were waiting for good conditions to cross to Lancaster Sound. The expedition was never seen again by Europeans.\"",
+      "note": "the article gives no position for the sighting; it is drawn in Baffin Bay on the way to Lancaster Sound"
+    },
+    {
+      "from": "Baffin Bay",
+      "to": "Beechey Island, by the Wellington Channel",
+      "dates": "Aug – Sep 1845",
+      "start": "1845-08",
+      "end": "1845-09",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -66.0,
+          74.5
+        ],
+        [
+          -75.0,
+          74.3
+        ],
+        [
+          -82.0,
+          74.3
+        ],
+        [
+          -88.0,
+          74.4
+        ],
+        [
+          -92.0,
+          74.55
+        ],
+        [
+          -93.2,
+          75.0
+        ],
+        [
+          -93.2,
+          75.6
+        ],
+        [
+          -93.2,
+          76.1
+        ],
+        [
+          -95.0,
+          76.25
+        ],
+        [
+          -97.0,
+          76.4
+        ],
+        [
+          -97.5,
+          76.8
+        ],
+        [
+          -97.5,
+          77.0
+        ],
+        [
+          -97.2,
+          76.6
+        ],
+        [
+          -97.1,
+          76.0
+        ],
+        [
+          -97.3,
+          75.5
+        ],
+        [
+          -97.3,
+          75.0
+        ],
+        [
+          -96.8,
+          74.6
+        ],
+        [
+          -94.0,
+          74.45
+        ],
+        [
+          -91.85,
+          74.65
+        ]
+      ],
+      "source": "Franklin's lost expedition (Wikipedia), the 1847 note: \"Having wintered in 1846-7 at Beechey Island in Lat 74°43'28\"N Long 91°39'15\"W After having ascended Wellington Channel to Lat 77° and returned by the West side of Cornwallis Island\"",
+      "note": "the note's \"1846-7\" is its own mistake for 1845–46 (the article: \"both documents contain the same factual errors – namely the wrong date of the wintering on Beechey Island\"); the channels are drawn by hand"
+    },
+    {
+      "from": "Beechey Island",
+      "to": "beset off King William Island",
+      "dates": "summer 1846 – 12 Sep 1846",
+      "start": "1846-06",
+      "end": "1846-09-12",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -91.85,
+          74.65
+        ],
+        [
+          -94.5,
+          74.3
+        ],
+        [
+          -96.0,
+          74.0
+        ],
+        [
+          -96.3,
+          73.6
+        ],
+        [
+          -96.1,
+          73.0
+        ],
+        [
+          -96.0,
+          72.6
+        ],
+        [
+          -96.0,
+          72.0
+        ],
+        [
+          -96.6,
+          71.5
+        ],
+        [
+          -97.4,
+          70.9
+        ],
+        [
+          -98.38,
+          70.08
+        ]
+      ],
+      "source": "Franklin's lost expedition (Wikipedia): \"After travelling down Peel Sound through the summer of 1846, Terror and Erebus became trapped in ice off King William Island in September 1846\"; the 1848 note: \"having been beset since 12th Sept 1846\"; the 1847 note: \"Wintered in the Ice in Lat. 70°5'N Long. 98°23'W\"",
+      "note": "down Peel Sound and Franklin Strait, drawn by hand; the end is the note's own position"
+    },
+    {
+      "from": "beset in the ice",
+      "to": "deserted, 5 leagues NNW of Victory Point",
+      "dates": "12 Sep 1846 – 22 Apr 1848",
+      "start": "1846-09-12",
+      "end": "1848-04-22",
+      "mode": "sea",
+      "line": "rhumb",
+      "confidence": "attested",
+      "points": [
+        [
+          -98.38,
+          70.08
+        ],
+        [
+          -98.85,
+          69.86
+        ]
+      ],
+      "source": "Franklin's lost expedition (Wikipedia), the 1848 note: \"HMShips Terror and Erebus were deserted on the 22nd April 5 leagues NNW of this having been beset since 12th Sept 1846\"; \"landed here—in Lat. 69°37'42\" Long. 98°41'\"",
+      "note": "two winters in the drifting pack; the end is reckoned from the note's 5 leagues NNW of its landing place"
+    },
+    {
+      "from": "Victory Point",
+      "to": "Starvation Cove, toward the Back River",
+      "dates": "26 Apr 1848 – ?",
+      "start": "1848-04-26",
+      "end": "1848",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -98.85,
+          69.86
+        ],
+        [
+          -98.68,
+          69.63
+        ],
+        [
+          -98.9,
+          69.3
+        ],
+        [
+          -98.6,
+          69.0
+        ],
+        [
+          -98.0,
+          68.75
+        ],
+        [
+          -97.5,
+          68.5
+        ],
+        [
+          -97.0,
+          68.25
+        ]
+      ],
+      "source": "Franklin's lost expedition (Wikipedia): \"And start on tomorrow 26th for Backs Fish River\"; \"From archaeological finds it is believed that all of the remaining crew died on the subsequent 400 km (250 mi) long march to Back River, most on the island\"; \"The Schwatka expedition found no remnants of the Franklin expedition south of a place now known as Starvation Cove on the Adelaide Peninsula\"",
+      "note": "down the west and south coasts of King William Island and over the Simpson Strait, drawn by hand; Starvation Cove is placed by hand",
+      "doubt": "From Inuit testimony Hall gathered, David Woodman argued that most of the 105 lived past 1848, re-manned at least one ship and sailed it down the coast, some surviving as late as 1851."
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -91.85,
+      "lat": 74.72,
+      "date": "1845–46",
+      "label": "Beechey Island: the first winter, three graves",
+      "source": "Franklin's lost expedition (Wikipedia)",
+      "cite": "franklin-lost-expedition",
+      "confidence": "attested",
+      "text": "Searchers in 1850 found the winter camp and the graves of John Torrington, John Hartnell and William Braine. No message was left there."
+    },
+    {
+      "kind": "event",
+      "lon": -98.68,
+      "lat": 69.63,
+      "date": "25 Apr 1848",
+      "label": "Victory Point: the last note",
+      "source": "Franklin's lost expedition (Wikipedia)",
+      "cite": "franklin-lost-expedition",
+      "confidence": "attested",
+      "text": "Written round the margins of a form left in a cairn the year before: Franklin dead on 11 June 1847, 9 officers and 15 men dead, the ships deserted on 22 April, and 105 souls to start next day for Back's Fish River. Hobson's party found it in May 1859."
+    },
+    {
+      "kind": "event",
+      "lon": -89.83,
+      "lat": 68.53,
+      "date": "21 Apr 1854",
+      "label": "Pelly Bay: an Inuk tells John Rae",
+      "source": "Franklin's lost expedition (Wikipedia)",
+      "cite": "franklin-lost-expedition",
+      "confidence": "attested",
+      "text": "A man met near Pelly Bay, today's Kugaaruk, told Rae of 35 to 40 white men who had starved near the mouth of the Back River; others confirmed it, and told of cannibalism among the dying. Rae bought silver forks and spoons that had been Franklin's, Crozier's and their officers'."
+    },
+    {
+      "kind": "event",
+      "lon": -96.08,
+      "lat": 67.82,
+      "date": "Jul – Aug 1855",
+      "label": "Montreal Island: \"Erebus\" on a piece of wood",
+      "source": "Franklin's lost expedition (Wikipedia)",
+      "cite": "franklin-lost-expedition",
+      "confidence": "attested",
+      "text": "Inuit told Anderson and Stewart of qallunaat who had starved along the coast; on Montreal Island, where the Back River meets the sea, they found wood marked \"Erebus\" and \"Mr. Stanley\"."
+    },
+    {
+      "kind": "event",
+      "lon": -97.8,
+      "lat": 68.95,
+      "date": "1864–69",
+      "label": "King William Island: the testimony Hall gathered",
+      "source": "Franklin's lost expedition (Wikipedia)",
+      "cite": "franklin-lost-expedition",
+      "confidence": "inferred",
+      "text": "With his guides Ipirvik and Taqulittuq, Hall took down hundreds of pages of Inuit testimony: visits to the ships, and a meeting with a party of white men near Washington Bay. Local Inuit took him to a grave in 1869. The mark stands on the island's south-west coast, placed by hand."
+    },
+    {
+      "kind": "event",
+      "lon": -98.94,
+      "lat": 68.9,
+      "date": "12 Sep 2016",
+      "label": "Terror Bay: the wreck of Terror",
+      "source": "Franklin's lost expedition (Wikipedia)",
+      "cite": "franklin-lost-expedition",
+      "confidence": "attested",
+      "text": "Found by the Arctic Research Foundation in 24 m of water at 68°54′13″N 98°56′18″W, in \"pristine\" condition; its anchor cables were secured, so it had not been left at anchor."
+    },
+    {
+      "kind": "event",
+      "lon": -98.9,
+      "lat": 68.25,
+      "date": "7 Sep 2014",
+      "label": "Wilmot and Crampton Bay: the wreck of Erebus",
+      "source": "HMS Erebus (Wikipedia)",
+      "cite": "hms-erebus-1826",
+      "confidence": "attested",
+      "text": "Parks Canada's searches drew on Inuit oral histories, gathered by the Inuk historian Louie Kamookak among others. Erebus lies in about 11 m of water in the eastern Queen Maud Gulf, west of O'Reilly Island; the mark is placed by hand. The wrecks are owned by Canada and the Inuit."
+    }
+  ]
+}

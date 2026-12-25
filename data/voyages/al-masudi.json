@@ -1,0 +1,158 @@
+{
+  "id": "al-masudi",
+  "title": "Al-Masudi in Sind, Gujarat and the Zanj sea, c. 912–917",
+  "short": "Al-Masudi",
+  "who": [
+    "al-masudi"
+  ],
+  "when": "c. 912–917",
+  "summary": "A historian and geographer of Baghdad whose travels filled most of his life: Persia, Armenia and the Caspian, Arabia, Syria and Egypt, the Indus valley and India's west coast, and more than one voyage to East Africa, all gathered into The Meadows of Gold. Only a few of the journeys carry a year in his own words, and only those are drawn: Multan and al-Mansura on the Indus some time after AH 300 (912–13), Cambay in AH 303 (915–16), and a voyage from Qanbalu, on the Zanj coast, to Oman in AH 304 (916–17). An earlier voyage on the same sea, from Sohar with Sirafi shipowners, has no year and is not drawn; nor is the way between the Indus and Cambay, which he does not give.",
+  "sources": [
+    "al-masudi",
+    "sprenger-meadows-of-gold",
+    "ras-mkumbuu"
+  ],
+  "legs": [
+    {
+      "from": "Multan",
+      "to": "al-Mansura",
+      "dates": "after 912",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Al-Masudi, Meadows of Gold (Sprenger): he visited Multan 'after 300 A. H.' and al-Mansura 'at the same time'; the way between them, down the Indus valley, is not given",
+      "points": [
+        [
+          71.47,
+          30.2
+        ],
+        [
+          70.7,
+          29.2
+        ],
+        [
+          69.7,
+          28.0
+        ],
+        [
+          68.9,
+          26.9
+        ],
+        [
+          68.78,
+          25.87
+        ]
+      ]
+    },
+    {
+      "from": "Qanbalu",
+      "to": "Oman",
+      "dates": "916–17",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Al-Masudi, Meadows of Gold (Sprenger): 'in 304 A.H., I made a voyage from the island of Kanbalu to 'Oman'; the course up the coast and across the Arabian Sea is not given, and the landfall in Oman is drawn at Sohar, its capital",
+      "points": [
+        [
+          39.55,
+          -5.2
+        ],
+        [
+          39.45,
+          -4.9
+        ],
+        [
+          39.85,
+          -4.5
+        ],
+        [
+          40.7,
+          -3.0
+        ],
+        [
+          43.2,
+          -1.0
+        ],
+        [
+          46.5,
+          1.5
+        ],
+        [
+          49.5,
+          5.0
+        ],
+        [
+          51.5,
+          8.5
+        ],
+        [
+          52.3,
+          11.5
+        ],
+        [
+          53.0,
+          13.2
+        ],
+        [
+          55.5,
+          15.2
+        ],
+        [
+          58.3,
+          19.4
+        ],
+        [
+          60.2,
+          22.7
+        ],
+        [
+          59.0,
+          24.0
+        ],
+        [
+          56.85,
+          24.4
+        ]
+      ],
+      "start": "0916",
+      "end": "0917",
+      "doubt": "Qanbalu is drawn at Ras Mkumbuu on Pemba, where James Kirkman looked for it; he found nothing there older than the 13th century, and the identification is still argued."
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 71.47,
+      "lat": 30.2,
+      "date": "after 912",
+      "label": "At Multan, after 912",
+      "source": "Al-Masudi, Meadows of Gold (Sprenger)",
+      "cite": "sprenger-meadows-of-gold",
+      "text": "He visited Multan some time after AH 300 (912–13), under a king of the Quraysh, and describes its celebrated idol, which the rulers threatened to break whenever a Hindu army came against the town.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 68.78,
+      "lat": 25.87,
+      "date": "after 912",
+      "label": "At al-Mansura, after 912",
+      "source": "Al-Masudi, Meadows of Gold (Sprenger)",
+      "cite": "sprenger-meadows-of-gold",
+      "text": "At the same time he visited al-Mansura, the Arab capital of Sind on the Indus, and knew its king Abu'l-Mundhir Umar ibn Abdullah and his vizier Riyah.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 72.62,
+      "lat": 22.31,
+      "date": "915–16",
+      "label": "At Cambay, 915–16",
+      "source": "Al-Masudi, Meadows of Gold (Sprenger)",
+      "cite": "sprenger-meadows-of-gold",
+      "text": "He was at Cambay in AH 303 (915–16), under the Brahman governor Babina, and watched the tide of its estuary come in 'like a mountain' and drown a dog that ran for the shore.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

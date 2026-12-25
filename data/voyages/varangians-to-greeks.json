@@ -1,0 +1,424 @@
+{
+  "id": "varangians-to-greeks",
+  "kind": "migration",
+  "title": "The route from the Varangians to the Greeks, the Baltic to Constantinople, c. 800–1100",
+  "short": "Varangians to the Greeks",
+  "who": [
+    "rus-merchants"
+  ],
+  "when": "c. 800–1100",
+  "summary": "The river road of the Rus from Scandinavia to Constantinople: across the Baltic and the Gulf of Finland, up the Neva into Lake Ladoga, up the Volkhov past Staraya Ladoga and Novgorod, across Lake Ilmen and up the Lovat, over portages to the Western Dvina and the Dnieper, then down the Dnieper by Smolensk and Kiev, round its rapids, and along the west shore of the Black Sea to the city the Norse called Miklagarðr. It was probably opened in the late 8th and early 9th centuries, mattered most from the 10th century to the first third of the 11th, and faded once the Crusades opened other roads east. The Primary Chronicle names it; the emperor Constantine VII describes the Rus boats gathering at Kiev each June. Fur, honey, wax, slaves and Baltic amber went south; wine, spices, glass, fine cloth, icons and books came north. The Volga route shares its northern end.",
+  "sources": [
+    "varangians-to-greeks",
+    "volga-trade-route"
+  ],
+  "legs": [
+    {
+      "id": "birka-neva",
+      "from": "Birka",
+      "to": "the mouth of the Neva",
+      "dates": "c. 800–1100",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Route from the Varangians to the Greeks (Wikipedia): from Scandinavian trading centres such as Birka, across the Baltic and into the Gulf of Finland; the usual drawing, not one recorded course",
+      "reach": [
+        0,
+        0.2
+      ],
+      "heads": "both",
+      "points": [
+        [
+          17.54,
+          59.34
+        ],
+        [
+          18.3,
+          59.4
+        ],
+        [
+          19.5,
+          59.6
+        ],
+        [
+          21,
+          59.75
+        ],
+        [
+          23.5,
+          59.8
+        ],
+        [
+          26.5,
+          59.95
+        ],
+        [
+          28.8,
+          60
+        ],
+        [
+          30.2,
+          59.93
+        ]
+      ]
+    },
+    {
+      "id": "neva-ladoga",
+      "from": "the mouth of the Neva",
+      "to": "Staraya Ladoga",
+      "dates": "c. 800–1100",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Route from the Varangians to the Greeks (Wikipedia): up the Neva into Lake Ladoga, then up the Volkhov to Staraya Ladoga",
+      "reach": [
+        0.2,
+        0.24
+      ],
+      "heads": "both",
+      "points": [
+        [
+          30.2,
+          59.93
+        ],
+        [
+          30.6,
+          59.85
+        ],
+        [
+          31.03,
+          59.95
+        ],
+        [
+          31.7,
+          60.1
+        ],
+        [
+          32.3,
+          60.13
+        ],
+        [
+          32.3,
+          60
+        ]
+      ]
+    },
+    {
+      "id": "ladoga-ilmen",
+      "from": "Staraya Ladoga",
+      "to": "Lake Ilmen",
+      "dates": "c. 800–1100",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Route from the Varangians to the Greeks (Wikipedia): up the Volkhov past Staraya Ladoga and Novgorod, and across Lake Ilmen",
+      "reach": [
+        0.24,
+        0.3
+      ],
+      "heads": "both",
+      "points": [
+        [
+          32.3,
+          60
+        ],
+        [
+          32.33,
+          59.92
+        ],
+        [
+          32.02,
+          59.45
+        ],
+        [
+          31.68,
+          59.13
+        ],
+        [
+          31.27,
+          58.52
+        ],
+        [
+          31.3,
+          58.3
+        ],
+        [
+          31.4,
+          58.05
+        ]
+      ]
+    },
+    {
+      "from": "Lake Ilmen",
+      "to": "Gnezdovo, by Smolensk",
+      "dates": "c. 800–1100",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Route from the Varangians to the Greeks (Wikipedia): up the Lovat and the Kunya, a portage to the Toropa and down to the Western Dvina, up the Kasplya and a second portage to the Dnieper near Katyn; the rivers are named, the line between them is the usual drawing",
+      "reach": [
+        0.3,
+        0.42
+      ],
+      "heads": "both",
+      "points": [
+        [
+          31.4,
+          58.05
+        ],
+        [
+          31.12,
+          57.15
+        ],
+        [
+          31.4,
+          56.8
+        ],
+        [
+          31.63,
+          56.5
+        ],
+        [
+          31.2,
+          55.9
+        ],
+        [
+          31.2,
+          55.6
+        ],
+        [
+          30.73,
+          55.42
+        ],
+        [
+          31.3,
+          55.1
+        ],
+        [
+          31.88,
+          54.78
+        ]
+      ]
+    },
+    {
+      "from": "Gnezdovo, by Smolensk",
+      "to": "Kiev",
+      "dates": "c. 800–1100",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Route from the Varangians to the Greeks (Wikipedia): down the Dnieper by Smolensk, Liubech and Vyshhorod to Kiev, the towns Constantine VII names",
+      "reach": [
+        0.42,
+        0.58
+      ],
+      "heads": "both",
+      "points": [
+        [
+          31.88,
+          54.78
+        ],
+        [
+          30.42,
+          54.5
+        ],
+        [
+          30.33,
+          53.9
+        ],
+        [
+          30.4,
+          52.36
+        ],
+        [
+          30.65,
+          51.7
+        ],
+        [
+          30.48,
+          50.58
+        ],
+        [
+          30.52,
+          50.45
+        ]
+      ]
+    },
+    {
+      "from": "Kiev",
+      "to": "the Dnieper estuary",
+      "dates": "c. 800–1100",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Route from the Varangians to the Greeks (Wikipedia): down the Dnieper past its seven rapids and the Ford of Vrar, to St. George Island and the estuary",
+      "reach": [
+        0.58,
+        0.8
+      ],
+      "heads": "both",
+      "points": [
+        [
+          30.52,
+          50.45
+        ],
+        [
+          30.73,
+          50.13
+        ],
+        [
+          31.46,
+          49.75
+        ],
+        [
+          33.42,
+          49.07
+        ],
+        [
+          35.04,
+          48.46
+        ],
+        [
+          35.1,
+          47.85
+        ],
+        [
+          34.4,
+          47.57
+        ],
+        [
+          32.6,
+          46.63
+        ],
+        [
+          31.4,
+          46.55
+        ]
+      ]
+    },
+    {
+      "from": "the Dnieper estuary",
+      "to": "Constantinople",
+      "dates": "c. 800–1100",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Route from the Varangians to the Greeks (Wikipedia): along the west shore of the Black Sea, by the Danube delta at Sulina and by Constantia, to Constantinople",
+      "reach": [
+        0.8,
+        1
+      ],
+      "heads": "both",
+      "points": [
+        [
+          31.4,
+          46.55
+        ],
+        [
+          30.9,
+          46
+        ],
+        [
+          29.9,
+          45.15
+        ],
+        [
+          29,
+          44.17
+        ],
+        [
+          28.5,
+          43.2
+        ],
+        [
+          28.5,
+          42.2
+        ],
+        [
+          29,
+          41.6
+        ],
+        [
+          29.12,
+          41.23
+        ],
+        [
+          28.98,
+          41.01
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": 17.54,
+      "lat": 59.34,
+      "date": "from the late 8th century",
+      "label": "Birka, where the road begins",
+      "source": "Route from the Varangians to the Greeks (Wikipedia)",
+      "cite": "varangians-to-greeks",
+      "text": "A trading town on Lake Mälaren. Birka, Hedeby and Gotland were the Scandinavian markets the road started from; the article puts its opening in the late 8th or early 9th century, when Varangians went east for plunder, slaves and goods to sell."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 31.27,
+      "lat": 58.52,
+      "date": "10th–11th century",
+      "label": "Novgorod, Hólmgarðr",
+      "source": "Route from the Varangians to the Greeks (Wikipedia)",
+      "cite": "varangians-to-greeks",
+      "text": "On the Volkhov above Lake Ilmen, where this road met the Volga route and which grew into a great market. Constantine VII calls it Nemogarda; to the Norse it was Hólmgarðr."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 30.52,
+      "lat": 50.45,
+      "date": "10th–11th century",
+      "label": "Kiev, where the boats gathered",
+      "source": "Route from the Varangians to the Greeks (Wikipedia)",
+      "cite": "varangians-to-greeks",
+      "text": "Constantine VII writes that the Rus came down the Dnieper from Novgorod, Smolensk, Liubech, Chernigov and Vyshgorod and gathered at Kiev before sailing on to the Black Sea in June. Tribes subject to Kiev brought dugout boats for thirty or forty people down the river, and sold them here to the Varangians, who refitted and loaded them."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 35.1,
+      "lat": 47.85,
+      "date": "10th–11th century",
+      "label": "The Dnieper rapids",
+      "source": "Route from the Varangians to the Greeks (Wikipedia)",
+      "cite": "varangians-to-greeks",
+      "text": "Seven rapids below the bend at today's Dnipro, a fall of 50 metres in 66 km, round which the boats were carried while the crews watched for Pecheneg nomads. Below them was the narrow, rocky Ford of Vrar, where the Pechenegs often attacked. The rapids have been under a reservoir since the dam of 1932."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 31.4,
+      "lat": 46.55,
+      "date": "10th–11th century",
+      "label": "St. George Island and the estuary",
+      "source": "Route from the Varangians to the Greeks (Wikipedia)",
+      "cite": "varangians-to-greeks",
+      "text": "The Varangians stopped at St. George Island, then rigged sails in the Dnieper estuary for the run along the west shore of the Black Sea."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 28.41,
+      "lat": 44.17,
+      "date": "10th–11th century",
+      "label": "Murfatlar, runes in a rock church",
+      "source": "Route from the Varangians to the Greeks (Wikipedia)",
+      "cite": "varangians-to-greeks",
+      "text": "Constantine VII names stops along this shore at Sulina, Conopa and Constantia. In the rock churches of Murfatlar near Constantia (Constanța) there are runic inscriptions and a scratched picture of a Viking fleet."
+    },
+    {
+      "kind": "waypoint",
+      "lon": 28.98,
+      "lat": 41.01,
+      "date": "10th–11th century",
+      "label": "Constantinople, Miklagarðr",
+      "source": "Route from the Varangians to the Greeks (Wikipedia)",
+      "cite": "varangians-to-greeks",
+      "text": "The end of the road, Tsargrad to the Slavs and Miklagarðr to the Norse. Wine, spices, jewellery, glass, fine cloth, icons and books went north from here; timber, fur, honey and wax came down from northern Rus', and amber from the Baltic peoples."
+    }
+  ]
+}

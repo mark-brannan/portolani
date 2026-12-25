@@ -1,0 +1,87 @@
+{
+  "id": "periplus-africa-route",
+  "title": "The Periplus of the Erythraean Sea: Berenice to Rhapta, c. AD 40–70",
+  "short": "Periplus, Africa",
+  "who": ["periplus-merchants"],
+  "when": "c. AD 40–70",
+  "summary": "The African run of the first-century Greek merchant's guide from the Roman Egyptian ports of the Red Sea. Down the Red Sea to Adulis, the port of Zoscales's Aksum, where the ivory came down; out through the strait to Malao (Berbera) and the other market-towns of the Somali coast; round the Horn to Opone (Ras Hafun), known for its cinnamon and tortoiseshell; and down the coast of Azania to Rhapta, 'the very last port of trade', named for its sewn boats and run by Arab skippers under a governor of the Himyarite king. Where Rhapta stood is not known. The India run is its own record.",
+  "sources": ["periplus-erythraean-sea", "wp-opone", "wp-rhapta"],
+  "legs": [
+    { "sameAs": "periplus-india-route/berenice-adulis", "dates": "c. AD 40–70" },
+    {
+      "from": "Adulis",
+      "to": "Malao",
+      "dates": "c. AD 40–70",
+      "start": "40~",
+      "end": "70~",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Periplus of the Erythraean Sea (Wikipedia): after Avalites, 'another market-town, better than this, called Malao, distant a sail of about eight hundred stadia'; Malao is present-day Berbera",
+      "note": "The guide gives the stops and the stadia, not the course; the line keeps to the coast through the strait.",
+      "points": [[40.6,16.4], [41.4,15.2], [42.2,14.4], [42.6,13.6], [43,13], [43.45,12.6], [44.2,11.6], [45.05,10.6]]
+    },
+    {
+      "from": "Malao",
+      "to": "Opone",
+      "dates": "c. AD 40–70",
+      "start": "40~",
+      "end": "70~",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Periplus of the Erythraean Sea (Wikipedia): 'after sailing four hundred stadia along a promontory, toward which place the current also draws you, there is another market-town called Opone'; Ras Hafun is believed to be Opone",
+      "points": [[45.05,10.6], [45.5,10.92], [46.2,11.08], [47,11.15], [49,11.5], [50.8,12.0], [51.5,11.9], [51.6,11.0], [51.5,10.4]]
+    },
+    {
+      "from": "Opone",
+      "to": "Rhapta",
+      "dates": "c. AD 40–70",
+      "start": "40~",
+      "end": "70~",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Periplus of the Erythraean Sea (Wikipedia): two runs beyond the island of Menuthias 'comes the very last port of trade on the coast of Azania, called Rhapta'",
+      "doubt": "The article counts at least five places that match Rhapta, from Tanga to south of the Rufiji delta; the line ends at the Rufiji, opposite Mafia, where Chami found Roman trade goods.",
+      "points": [[51.5,10.4], [51.0,8], [49.6,5], [47.5,2], [45,-0.5], [42.5,-2.5], [41,-3.5], [40.2,-4.8], [39.95,-5.6], [39.8,-6.4], [39.6,-7.2], [39.45,-7.75]]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 39.66,
+      "lat": 15.26,
+      "date": "c. AD 40–70",
+      "label": "Adulis: the ivory of Aksum",
+      "source": "Periplus of the Erythraean Sea (Wikipedia)",
+      "cite": "periplus-erythraean-sea",
+      "text": "All the ivory came down to Adulis from the country beyond the Nile by way of the Aksumites' city, five days inland. Both ports were ruled by Zoscales, 'miserly in his ways and always striving for more, but otherwise upright, and acquainted with Greek literature'.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 51.27,
+      "lat": 10.43,
+      "date": "c. AD 40–70",
+      "label": "Opone: cinnamon and tortoiseshell",
+      "source": "Opone (Wikipedia)",
+      "cite": "wp-opone",
+      "text": "The guide says Opone produced the greatest quantity of cinnamon and tortoiseshell better than anywhere else. Egyptian, Roman and Persian Gulf pottery has been found at Hafun, which the remains identify with it.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "landfall",
+      "lon": 39.35,
+      "lat": -7.85,
+      "date": "c. AD 40–70",
+      "label": "Rhapta, the last port of Azania",
+      "source": "Periplus of the Erythraean Sea (Wikipedia)",
+      "cite": "periplus-erythraean-sea",
+      "text": "Named for the sewn boats used there, Rhapta sold ivory and tortoiseshell. It was held for the Himyarite king by a governor, and its trade was run by 'merchant craft that they staff mostly with Arab skippers and agents' who had married into the coast and knew its language.",
+      "confidence": "speculative",
+      "doubt": "Nobody knows where Rhapta stood; Huntingford lists five candidates, and Peters put it as far south as Quelimane."
+    }
+  ],
+  "kind": "voyage"
+}

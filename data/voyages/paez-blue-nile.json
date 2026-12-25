@@ -1,0 +1,238 @@
+{
+  "id": "paez-blue-nile",
+  "title": "Pedro Páez to Ethiopia and the source of the Blue Nile, 1589–1622",
+  "short": "Pedro Páez",
+  "who": [
+    "pedro-paez"
+  ],
+  "when": "1589–1622",
+  "summary": "A Spanish Jesuit sent from Goa with Antonio de Montserrat in 1589 to reach the Jesuits in Ethiopia. Betrayed on landing in Yemen, the two were held for nearly seven years, 1590 to 1596, and taken through the Hadramaut and the Rub' al Khali; Páez tasted coffee at Mokha. Ransomed, he set out again and landed at Massawa in 1603, met the chief of the Portuguese at Debarwa on 11 May and reached Fremona four days later. He became the friend of the emperor Susenyos, built a church at Gorgora on Lake Tana, and on 21 April 1618 reached the source of the Blue Nile, the first European to see and describe it, a century and a half before Bruce. He died on 20 May 1622. Where he landed in Yemen and his roads inland are not given.",
+  "sources": [
+    "pedro-paez",
+    "james-bruce"
+  ],
+  "legs": [
+    {
+      "from": "Goa",
+      "to": "the coast of Yemen",
+      "dates": "1589",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pedro Páez (Wikipedia): Páez and Montserrat set out for Ethiopia and were betrayed on arrival in Yemen; the landing place is not named",
+      "doubt": "The article names Yemen and not the port; the line ends on the Hadramaut coast.",
+      "points": [
+        [
+          73.6,
+          15.4
+        ],
+        [
+          68.0,
+          14.6
+        ],
+        [
+          60.0,
+          14.2
+        ],
+        [
+          53.0,
+          14.6
+        ],
+        [
+          49.1,
+          14.4
+        ]
+      ]
+    },
+    {
+      "from": "Goa",
+      "to": "Massawa",
+      "dates": "1603",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pedro Páez (Wikipedia): he set out again from Goa and arrived at Massawa in 1603",
+      "points": [
+        [
+          73.6,
+          15.4
+        ],
+        [
+          68.0,
+          14.0
+        ],
+        [
+          60.0,
+          13.6
+        ],
+        [
+          54.0,
+          13.1
+        ],
+        [
+          48.0,
+          12.6
+        ],
+        [
+          45.03,
+          12.6
+        ],
+        [
+          44.5,
+          12.4
+        ],
+        [
+          43.7,
+          12.5
+        ],
+        [
+          43.3,
+          12.75
+        ],
+        [
+          43.15,
+          12.95
+        ],
+        [
+          42.9,
+          13.3
+        ],
+        [
+          41.6,
+          14.6
+        ],
+        [
+          41.0,
+          15.3
+        ],
+        [
+          40.8,
+          16.0
+        ],
+        [
+          40.2,
+          16.3
+        ],
+        [
+          39.7,
+          15.85
+        ],
+        [
+          39.5,
+          15.65
+        ]
+      ]
+    },
+    {
+      "from": "Massawa",
+      "to": "Fremona",
+      "dates": "May 1603",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "inferred",
+      "source": "Pedro Páez (Wikipedia): from Massawa to Debarwa, where he met John Gabriel on 11 May, and four days later to Fremona",
+      "end": "1603-05-15",
+      "points": [
+        [
+          39.45,
+          15.6
+        ],
+        [
+          38.83,
+          15.1
+        ],
+        [
+          38.9,
+          14.17
+        ]
+      ]
+    },
+    {
+      "from": "Fremona",
+      "to": "Gorgora",
+      "dates": "after 1607",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pedro Páez (Wikipedia): Susenyos, emperor from 1607, invited him to court and granted him land at Gorgora on Lake Tana; the road is not given",
+      "points": [
+        [
+          38.9,
+          14.17
+        ],
+        [
+          38.0,
+          13.4
+        ],
+        [
+          37.3,
+          12.24
+        ]
+      ]
+    },
+    {
+      "from": "Gorgora",
+      "to": "Gish Abay",
+      "dates": "21 April 1618",
+      "mode": "land",
+      "line": "spline",
+      "confidence": "conventional",
+      "source": "Pedro Páez (Wikipedia): he reached the source of the Blue Nile on 21 April 1618; the road there is not given",
+      "end": "1618-04-21",
+      "points": [
+        [
+          37.3,
+          12.24
+        ],
+        [
+          37.0,
+          11.8
+        ],
+        [
+          37.1,
+          11.3
+        ],
+        [
+          37.03,
+          10.98
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": 43.25,
+      "lat": 13.32,
+      "date": "1590–1596",
+      "label": "Mokha, held captive, and coffee",
+      "source": "Pedro Páez (Wikipedia)",
+      "cite": "pedro-paez",
+      "text": "Handed from one chieftain to another for nearly seven years, he learned Arabic, crossed the Hadramaut and the Rub' al Khali, and tasted coffee at Mokha. The mark stands at Mokha; his roads as a captive are not drawn.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "landfall",
+      "lon": 37.03,
+      "lat": 10.98,
+      "date": "21 April 1618",
+      "label": "Gish Abay, the source of the Blue Nile",
+      "source": "Pedro Páez (Wikipedia)",
+      "cite": "pedro-paez",
+      "text": "Páez is credited as the first European to see and describe the source of the Blue Nile. Bruce, reaching it in 1770, disputed the visit and called the passage a forgery by Athanasius Kircher.",
+      "confidence": "attested"
+    },
+    {
+      "kind": "event",
+      "lon": 37.3,
+      "lat": 12.24,
+      "date": "16 January 1621",
+      "label": "Gorgora, a stone church on Lake Tana",
+      "source": "Pedro Páez (Wikipedia)",
+      "cite": "pedro-paez",
+      "text": "On land Susenyos gave him on the north shore of Lake Tana he built a Jesuit centre, beginning with a stone church dedicated on 16 January 1621. His churches shaped Ethiopian building for the rest of the century.",
+      "confidence": "attested"
+    }
+  ],
+  "kind": "voyage"
+}

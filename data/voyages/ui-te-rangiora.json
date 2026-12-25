@@ -1,0 +1,62 @@
+{
+  "id": "ui-te-rangiora",
+  "title": "Ui-te-Rangiora and the sea foaming like arrowroot: a Rarotongan legend",
+  "short": "Ui-te-Rangiora",
+  "who": [
+    "ui-te-rangiora"
+  ],
+  "when": "c. 600–650, by legend",
+  "summary": "A Rarotongan legend, as Stephenson Percy Smith read it in the 19th century, tells that Ui-te-Rangiora sailed south in the Te Ivi o Atea to Tai-uka-a-pia, \"sea foaming like arrowroot\", a foggy, dark place the sun never saw, where rocks grew out of the sea. Smith took it for pack ice and icebergs, and others for the first sight of Antarctica, early in the seventh century. The reading is questioned on many counts, and a raft of pumice has also been suggested. It is drawn as a doubted line to a ring at the ice, never a landfall.",
+  "sources": [
+    "ui-te-rangiora"
+  ],
+  "legs": [
+    {
+      "from": "Rarotonga",
+      "to": "the Southern Ocean ice",
+      "dates": "early 7th century",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "speculative",
+      "points": [
+        [
+          -159.83,
+          -21.31
+        ],
+        [
+          -160.5,
+          -33
+        ],
+        [
+          -162,
+          -46
+        ],
+        [
+          -164,
+          -56
+        ],
+        [
+          -165,
+          -63
+        ]
+      ],
+      "source": "Wikipedia, Ui-te-Rangiora: the landfalls and dates; the line between them is drawn by hand",
+      "note": "Where the voyage went, if anywhere, nobody knows; the line runs due south from Rarotonga to the edge of the pack ice",
+      "doubt": "The voyage south is not in the original legend, Rarotonga was not settled until the tenth century, and Tai-uka-a-pia may only mean a sea covered with foam like arrowroot."
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -165,
+      "lat": -63,
+      "date": "early 7th century, by legend",
+      "label": "Tai-uka-a-pia, the sea foaming like arrowroot",
+      "source": "Wikipedia, Ui-te-Rangiora",
+      "cite": "ui-te-rangiora",
+      "text": "Smith read the white sea, \"a foggy, misty, and dark place not seen by the sun\" where rocks grow out of the sea, as floes and icebergs, the floes like Polynesian arrowroot powder. The old Cook Islands language had no word for ice or frozen. A field of floating pumice has been suggested instead: one of 25,000 km² was seen near the Kermadecs in 2012. Ngāi Tahu hold the legend a mythic origin story, not a voyaging narrative.",
+      "confidence": "speculative",
+      "doubt": "Anderson et al. find no Antarctic voyage in the original legend, and Te Rangi Hīroa judged it to hold too much post-European information to be ancient."
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "mendana-1595",
+  "title": "Mendaña and Isabel Barreto: the Marquesas and Santa Cruz, 1595–96",
+  "short": "Mendaña 1595",
+  "who": [
+    "mendana",
+    "isabel-barreto",
+    "quiros"
+  ],
+  "when": "1595–1596",
+  "summary": "Four ships and 378 men, women and children left Callao to settle the Solomon Islands, under Mendaña, with his wife Isabel Barreto and her brothers aboard and Pedro Fernández de Quirós as chief pilot. They found the Marquesas, where some 200 islanders were killed, and missed the Solomons, reaching Nendö in the Santa Cruz Islands instead. The colony at Graciosa Bay fell apart in sickness and killing; Mendaña died there, leaving Isabel Barreto governor, one of the first women to hold the office of admiral. She and Quirós brought the San Gerónimo to Manila, where about a hundred came ashore.",
+  "sources": [
+    "alvaro-de-mendana",
+    "isabel-barreto"
+  ],
+  "legs": [
+    {
+      "from": "Callao",
+      "to": "Paita",
+      "dates": "9 Apr – 16 Jun 1595",
+      "start": "1595-04-09",
+      "end": "1595-06-16",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -77.25,
+          -12.05
+        ],
+        [
+          -79.5,
+          -9.5
+        ],
+        [
+          -81.3,
+          -6
+        ],
+        [
+          -81.22,
+          -5
+        ]
+      ],
+      "source": "Wikipedia, Álvaro de Mendaña de Neira: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Paita",
+      "to": "the Marquesas",
+      "dates": "Jun – 21 Jul 1595",
+      "start": "1595-06",
+      "end": "1595-07-21",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -81.22,
+          -5
+        ],
+        [
+          -90,
+          -7
+        ],
+        [
+          -110,
+          -9
+        ],
+        [
+          -130,
+          -10
+        ],
+        [
+          -138.5,
+          -10.3
+        ],
+        [
+          -139.2,
+          -9.93
+        ]
+      ],
+      "source": "Wikipedia, Álvaro de Mendaña de Neira: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "the Marquesas",
+      "to": "Pukapuka",
+      "dates": "5 – 20 Aug 1595",
+      "start": "1595-08-05",
+      "end": "1595-08-20",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -139.2,
+          -9.93
+        ],
+        [
+          -150,
+          -10.4
+        ],
+        [
+          -160,
+          -10.8
+        ],
+        [
+          -165.8,
+          -10.85
+        ]
+      ],
+      "source": "Wikipedia, Isabel Barreto: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Pukapuka",
+      "to": "Niulakita",
+      "dates": "20 – 29 Aug 1595",
+      "start": "1595-08-20",
+      "end": "1595-08-29",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          -165.8,
+          -10.85
+        ],
+        [
+          -175,
+          -10.8
+        ],
+        [
+          179.5,
+          -10.75
+        ]
+      ],
+      "source": "Wikipedia, Isabel Barreto: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Niulakita",
+      "to": "Graciosa Bay, Nendö",
+      "dates": "29 Aug – 8 Sep 1595",
+      "start": "1595-08-29",
+      "end": "1595-09-08",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          179.5,
+          -10.75
+        ],
+        [
+          172,
+          -10.4
+        ],
+        [
+          166.3,
+          -10.25
+        ],
+        [
+          165.8,
+          -10.6
+        ],
+        [
+          165.79,
+          -10.66
+        ]
+      ],
+      "source": "Wikipedia, Isabel Barreto: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Graciosa Bay, Nendö",
+      "to": "Guam",
+      "dates": "18 Nov 1595 – 1 Jan 1596",
+      "start": "1595-11-18",
+      "end": "1596-01-01",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          165.79,
+          -10.66
+        ],
+        [
+          163.5,
+          -6
+        ],
+        [
+          158,
+          2
+        ],
+        [
+          151.78,
+          7.35
+        ],
+        [
+          150,
+          9
+        ],
+        [
+          144.58,
+          13.27
+        ],
+        [
+          144.58,
+          13.45
+        ]
+      ],
+      "source": "Wikipedia, Álvaro de Mendaña de Neira: the landfalls and dates; the line between them is drawn by hand"
+    },
+    {
+      "from": "Guam",
+      "to": "Manila",
+      "dates": "Jan – 11 Feb 1596",
+      "start": "1596-01",
+      "end": "1596-02-11",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "inferred",
+      "points": [
+        [
+          144.58,
+          13.45
+        ],
+        [
+          135,
+          13
+        ],
+        [
+          126,
+          12.7
+        ],
+        [
+          124.45,
+          12.62
+        ],
+        [
+          123.87,
+          12.57
+        ],
+        [
+          123.35,
+          12.96
+        ],
+        [
+          122.4,
+          12.85
+        ],
+        [
+          121.6,
+          13.3
+        ],
+        [
+          120.9,
+          13.6
+        ],
+        [
+          120.55,
+          13.99
+        ],
+        [
+          120.75,
+          14.5
+        ]
+      ],
+      "source": "Wikipedia, Álvaro de Mendaña de Neira: the landfalls and dates; the line between them is drawn by hand",
+      "note": "Quirós brought the ship into the Philippines without charts; the way through the islands is drawn by the usual strait"
+    }
+  ],
+  "events": [
+    {
+      "kind": "landfall",
+      "lon": -139.1,
+      "lat": -9.9,
+      "date": "21 Jul – 5 Aug 1595",
+      "label": "The Marquesas: named for the viceroy's wife",
+      "source": "Wikipedia, Álvaro de Mendaña de Neira",
+      "cite": "alvaro-de-mendana",
+      "text": "Some four hundred islanders came out in canoes. The Spanish admired them, but relations turned, and when the ships left two weeks later Quirós reckoned 200 Marquesans had been killed. Mendaña named the islands for the wife of the viceroy of Peru, the Marquis of Cañete.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "landfall",
+      "lon": 165.75,
+      "lat": -10.72,
+      "date": "8 Sep – 18 Nov 1595",
+      "label": "Graciosa Bay: the colony fails",
+      "source": "Wikipedia, Álvaro de Mendaña de Neira",
+      "cite": "alvaro-de-mendana",
+      "text": "The Almiranta, Santa Ysabel, had already been lost. At Graciosa Bay the chief Malope gave food and helped build, but sickness spread, Mendaña had his camp master murdered, soldiers killed Malope, and Mendaña himself died on 18 October. Forty-seven people died in one month; the colony was abandoned on 30 October.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "event",
+      "lon": 125.6,
+      "lat": 6,
+      "date": "Feb 1596",
+      "label": "Mindanao: the San Felipe",
+      "source": "Wikipedia, Álvaro de Mendaña de Neira",
+      "cite": "alvaro-de-mendana",
+      "text": "The galiot San Felipe reached the southern end of Mindanao a few days after the San Gerónimo reached Manila. The frigate, carrying Mendaña's body, was lost on the way.",
+      "confidence": "inferred"
+    },
+    {
+      "kind": "landfall",
+      "lon": 120.75,
+      "lat": 14.55,
+      "date": "11 Feb 1596",
+      "label": "Manila: about a hundred left",
+      "source": "Wikipedia, Álvaro de Mendaña de Neira",
+      "cite": "alvaro-de-mendana",
+      "text": "Of the 378 who sailed from Peru about a hundred survived, and ten more died soon after. Over fifty had died on the twelve weeks from Santa Cruz, in part, it was alleged, because Isabel Barreto would not share her own store of food and water. She was honoured in Manila and Quirós commended.",
+      "confidence": "inferred"
+    }
+  ]
+}
