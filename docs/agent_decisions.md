@@ -867,3 +867,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261225t063105z
 - phone layout: the Go drawer's landscape open rule fixed in the same PR, same line as Voyages and People ([#486](https://github.com/mark-brannan/portolani/pull/486))
+
+### 20261225t064223z
+- Preset mockup pictures not retaken after merging main; only the toolbar differs Undo: run docs/mockups/presets/render.mjs and commit the pictures ([#476](https://github.com/mark-brannan/portolani/pull/476))
