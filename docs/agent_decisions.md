@@ -864,3 +864,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261225t060507z
 - phone layout: the eye fix applies at every width, not only on a phone phone layout: before/after pictures committed under docs/phone/ ([#486](https://github.com/mark-brannan/portolani/pull/486))
+
+### 20261225t063105z
+- phone layout: the Go drawer's landscape open rule fixed in the same PR, same line as Voyages and People ([#486](https://github.com/mark-brannan/portolani/pull/486))
