@@ -870,3 +870,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261225t064223z
 - Preset mockup pictures not retaken after merging main; only the toolbar differs Undo: run docs/mockups/presets/render.mjs and commit the pictures ([#476](https://github.com/mark-brannan/portolani/pull/476))
+
+### 20261225t070320z
+- an older link with a sprites= list opens without Dulcert's figures, as written Undo: revert the PR; or add the figure keys in selectionFromHash ([#437](https://github.com/mark-brannan/portolani/pull/437))
