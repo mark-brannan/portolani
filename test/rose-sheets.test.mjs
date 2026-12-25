@@ -5,8 +5,8 @@ import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas';
-import { createScene, anchorScene, bandInk, placedSheets, tuneOf, viewProjection, panView, zoomView, BUDGET, DEFAULT_VIEW, figureHits, W, H } from '../scripts/scene.mjs';
-import { territory, BANDS, bandsAt, WORLD_BAND, ROSE } from '../scripts/atlas.mjs';
+import { createScene, anchorScene, bandInk, placedSheets, tuneOf, viewProjection, panView, zoomView, BUDGET, DEFAULT_VIEW, figureHits, hubHits, figureTile, pickMark, W, H } from '../scripts/scene.mjs';
+import { territory, BANDS, bandsAt, WORLD_BAND, ROSE, DEFAULT_OVERLAP } from '../scripts/atlas.mjs';
 import { coastNames, joinNames } from '../scripts/names.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -224,6 +224,23 @@ test('inside a page turn both bands are placed, a pan re-places nothing, and the
   assert.deepEqual((await at(view, { turn: 0 })).scene.bands, [8]);
 });
 
+test('a bare chart keeps its seeded figures, lent and named so in their tiles; with historical accuracy off nothing is lent', async () => {
+  // Dulcert's sheet over the central Mediterranean (ornaments.md): it drew no rose, beast or ship at sea, and the page
+  // is never plainer for that reading (decisions.md, 2026-11-25)
+  const view = { lon: 17.5, lat: 38.5, zoom: 5.2 };
+  const { scene, data } = await createScene(env, { view, scale: 'off' });
+  const n = scene.sheets.find((s) => s.source === 'Dulcert, 1339')?.name;
+  assert.ok(n, 'the Dulcert sheet is drawn');
+  const mine = [...scene.monsters, ...scene.ships].filter((d) => d.sheet === n);
+  assert.ok(mine.length > 0, 'the sheet keeps its seeded ships and monsters');
+  for (const f of mine) assert.equal(f.lent, 'Dulcert (1339)', `${f.sprite.id} is lent`);
+  const marks = figureHits(anchorScene(scene, data), viewProjection(view), { x0: 0, y0: 0, x1: W, y1: H }, view.zoom);
+  assert.ok(marks.some((m) => /^Dulcert \(1339\) drew no (ships at sea|sea monsters); this one is lent\./.test(m.tile.text)), 'a lent figure\'s tile says so');
+  assert.match(figureTile({ id: 'x', kind: 'ship' }, { lent: 'Vesconte (1311)', unscanned: true }).text, /^No ships at sea are known on Vesconte \(1311\); this one is lent\.$/, 'a chart no scan of which was read');
+  const off = (await createScene(env, { view, scale: 'off', historical: false })).scene;
+  assert.ok([...off.monsters, ...off.ships].every((f) => !f.lent), 'nothing is lent with historical accuracy off');
+});
+
 test('a chart whose own set lists no rose keeps roses where its drawn lines meet', async () => {
   // de la Cosa's roses wait on the ring reading (ornaments.md); its sheet still draws the roses of the ring it draws
   const { scene } = await createScene(env, { view: { lon: -20, lat: -2, zoom: 3.5 }, scale: 'off' });
@@ -233,6 +250,61 @@ test('a chart whose own set lists no rose keeps roses where its drawn lines meet
   assert.ok(roses.length > 0, 'the sheet draws a rose');
   const sites = [sheet.circle, ...sheet.circle.nodes];
   for (const r of roses) assert.ok(sites.some((q) => Math.abs(q.lon - r.lon) < 1e-9 && Math.abs(q.lat - r.lat) < 1e-9), `${r.sprite.id} at ${r.lon}, ${r.lat} sits at the ring's hub or a node`);
+});
+
+test('the hub of each bare chart is a point of interest saying it drew no rose; it is not there with historical accuracy off', async () => {
+  const hubs = [['Carte Pisane, western circle', 7.4, 40.0, 'Carte Pisane'], ['Carte Pisane, eastern circle', 27.4, 36.8, 'Carte Pisane'], ['Vesconte, 1311', 25.2, 37.5, 'Vesconte (1311)'], ['Dulcert, 1339', 14.5, 40.0, 'Dulcert (1339)']];
+  const seen = [];
+  for (const [src, lon, lat, chart] of hubs) {
+    // the zoom at which the chart's own sheet is placed over the hub (a smaller sheet takes over as the view closes; the
+    // Carte Pisane's eastern circle is placed only at the turn at 4), found from the placed sheets, then one scene there
+    const knobs = tuneOf();
+    const zoom = [3.5, 4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5].find((z) => placedSheets({ lon, lat, zoom: z }, bandsAt(z, knobs.turn), knobs, DEFAULT_OVERLAP).some((s) => s.source === src));
+    assert.ok(zoom, `${src} is placed at some zoom`);
+    const view = { lon, lat, zoom };
+    const { scene, data } = await createScene(env, { view, scale: 'off' });
+    assert.ok(scene.sheets.some((s) => s.source === src), `${src} is drawn at ${view.zoom}`);
+    const hub = scene.bareHubs.find((h) => h.source === src);
+    assert.ok(hub, `${src}: the sheet's hub is a point of interest`);
+    const [x, y] = data.proj.toPx([hub.lon, hub.lat]);
+    const mark = hubHits(anchorScene(scene, data), data.proj, { x0: 0, y0: 0, x1: W, y1: H }, zoom).find((m) => Math.hypot(m.x - x, m.y - y) < 1);
+    const unscanned = src === 'Vesconte, 1311'; // read from a tracing of its lines alone (centres.md)
+    assert.equal(mark?.tile.title, `${chart}: no rose${unscanned ? ' known' : ''}`, `${src}: the hub carries the tile`);
+    assert.equal(/the chartmaker marked only/.test(mark.tile.real), !unscanned, `${src}: the tile says what the maker marked only where a scan was read`);
+    seen.push(src);
+    assert.ok(mark.tile.drawn && mark.tile.real, `${src}: the tile says what was drawn and what was there`);
+    const roseThere = scene.roseDraws.some((r) => Math.abs(r.lon - hub.lon) < 1e-9 && Math.abs(r.lat - hub.lat) < 1e-9);
+    assert.equal(/lent from a later chart/.test(mark.tile.real), roseThere, `${src}: the tile speaks of a lent rose only where one stands`);
+    assert.equal(pickMark([mark], [x + 20, y - 20], 10), mark, 'a click on the hub opens it');
+    const off = (await createScene(env, { view, scale: 'off', historical: false })).scene;
+    assert.equal(off.bareHubs.length, 0, `${src}: no bare hub with historical accuracy off`);
+  }
+  assert.equal(seen.length, 4);
+});
+
+test('a hidden bare hub takes no click: none at zero ink in a page turn, and no word of a lent rose with the roses hidden', async () => {
+  // the turn at 4 places two bands' sheets; the Carte Pisane's eastern circle stands in one of them (the test above)
+  const view = { lon: 27.4, lat: 36.8, zoom: 4 }, rect = { x0: 0, y0: 0, x1: W, y1: H };
+  const { scene, data } = await createScene(env, { view, scale: 'off' });
+  const a = anchorScene(scene, data), hub = a.hubs.find((h) => h.source === 'Carte Pisane, eastern circle');
+  assert.equal(a.bands.length, 2, 'both bands are placed');
+  assert.ok(a.bands.includes(hub?.band), 'the hub takes its sheet\'s ink');
+  // the view zoomed past the span either way, before the stop places it anew: one band is whole, the other at no ink
+  const clickAt = (zoom) => { const proj = viewProjection({ ...view, zoom }); return pickMark(hubHits(a, proj, rect, zoom), proj.toPx([hub.lon, hub.lat]), 10); };
+  const shown = [3.5, 4.5].filter((zoom) => bandInk(a.bands, zoom, a.turn)(hub.band) > 0);
+  assert.equal(shown.length, 1, 'the sheet is inked on one side of the turn only');
+  for (const zoom of [3.5, 4.5]) assert.equal(clickAt(zoom)?.tile.title, shown.includes(zoom) ? 'Carte Pisane: no rose' : undefined, `a click on the hub at ${zoom}`);
+
+  // each bare hub with the rose chip off: it still answers, and says nothing of a rose drawn there
+  let lent = 0;
+  for (const [lon, lat, zoom] of [[7.4, 40, 5], [27.4, 36.8, 4], [25.2, 37.5, 7], [14.5, 40, 5]]) {
+    const at = { view: { lon, lat, zoom }, scale: 'off' }, tiles = async (o) => { const s = await createScene(env, { ...at, ...o }); return hubHits(anchorScene(s.scene, s.data), s.data.proj, rect, zoom).map((m) => m.tile); };
+    const on = await tiles({}), off = await tiles({ kinds: ['monster', 'ship'] });
+    lent += on.filter((t) => /lent/.test(t.real)).length;
+    assert.equal(off.length, on.length, 'the hub is there with the roses hidden');
+    assert.ok(off.every((t) => !/lent/.test(t.real)), 'no tile speaks of a rose that is hidden');
+  }
+  assert.ok(lent > 0, 'a rose is lent at one of the hubs with the roses shown');
 });
 
 test('the first page holds the Catalan Atlas rose where its lines meet, and its ships and monsters open a tile', async () => {
