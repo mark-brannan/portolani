@@ -1479,7 +1479,7 @@ function ruinAt(p, [x0, y0], top, hw, boxes, cityBoxes, k, towns = []) {
 const sheetSeed = (sh, world) => seedOf(sheetPlace(sh)) ^ (world.salt | 0);
 const SHEET_SEA_SITES = 4, SHEET_NODE_ORDER = [0, 4, 8, 12, 2, 6, 10, 14, 1, 3, 5, 7, 9, 11, 13, 15];
 function placeSheetRoses(data, world, { bigSizePx, smallSize, roses }) {
-  const roseDraws = [], held = {}, at = (n) => { const [x, y] = data.proj.project(n.lon, n.lat); return { x, y }; };
+  const roseDraws = [], held = {}, bareHubs = [], at = (n) => { const [x, y] = data.proj.project(n.lon, n.lat); return { x, y }; };
   for (const sh of world.sheets) {
     const fp = sheetFrame(sh), seed = sheetSeed(sh, world);
     // `onLand`: a sheet with no clear sea to hold its big rose lets its roses stand on land, clear of the places
@@ -1512,7 +1512,11 @@ function placeSheetRoses(data, world, { bigSizePx, smallSize, roses }) {
     // a smaller kept sheet's ground is its own: no rose of this sheet is placed there
     const clear2 = (lon, lat, size, land) => !inShadow(sh, lon, lat) && clear(lon, lat, size, land);
     const quota = roseQuota(sh);
-    if (quota > 0 && clear2(c.lon, c.lat, big.sizePx, onLand)) put(big, c);
+    const lent = quota > 0 && clear2(c.lon, c.lat, big.sizePx, onLand);
+    if (lent) put(big, c);
+    // a bare chart (atlas.mjs) drew only the point where its lines meet: the hub is a point of interest saying so, rose
+    // or none, and where a rose stands on it its tile says the rose is lent from a later chart
+    if (sh.bare && world.historical !== false && !inShadow(sh, c.lon, c.lat)) bareHubs.push({ lon: c.lon, lat: c.lat, source: sh.source, unscanned: sh.unscanned, lent, band: sh.inked });
     let n = 0;
     for (const i of SHEET_NODE_ORDER) {
       const node = c.nodes[i], sprite = ring[n % ring.length];
@@ -1534,7 +1538,7 @@ function placeSheetRoses(data, world, { bigSizePx, smallSize, roses }) {
     roseDraws.push({ sprite: { ...own, sizePx: Math.min(own.sizePx, ROSE_CAP.big * W) }, ...at(pin), lon: pin.lon, lat: pin.lat, size: Math.min(own.sizePx, ROSE_CAP.big * W), sheet: null, pinned: true });
   }
   const pts = world.sheets.flatMap((sh) => [sh.circle, ...sh.circle.nodes]).map(at);
-  return { roseDraws, held, centre: pts[0], nodes: pts.slice(1) };
+  return { roseDraws, held, bareHubs, centre: pts[0], nodes: pts.slice(1) };
 }
 
 // Where a sheet is placed: Mercator at its band's first zoom, centred on the sheet, whatever the page's
@@ -1568,6 +1572,9 @@ function placeSheetBeasts(data, world, sprites, roseDraws, held) {
 // chart's own figures (docs/atlas/ornaments.md) in place of the seeded ones, each where the chart puts it,
 // on the sheet's own ground: inside its extent, out of a smaller sheet's shadow. A sheet with an empty set
 // draws none.
+// A seeded figure on a bare chart's sheet (atlas.mjs) is lent: { lent: the chart, unscanned }, which its tile names
+const lentBy = (sh, world) => (sh.bare && world.historical !== false ? { lent: chartName(sh.source), unscanned: sh.unscanned } : {});
+const chartName = (source) => source.replace(/, (\d{4})$/, ' ($1)').replace(/, \w+ circle$/, '');
 const ownSet = (world, sh) => world.historical !== false && !!sh.ornaments;
 const ownFigures = (sh, kind) => sh.ornaments.filter((f) => f.kind === kind && f.lon >= sh.extent.west && f.lon <= sh.extent.east && f.lat >= sh.extent.south && f.lat <= sh.extent.north && !inShadow(sh, f.lon, f.lat));
 // A figure's own sprite where the chosen sprites hold it; with none cropped (or not chosen), a stand-in of
@@ -1631,7 +1638,7 @@ function placeBeastsOf(sh, world, sprites, avoid, roses) {
       const size = Math.min(sprite.sizePx, s.c * 2 * 0.85);
       if (size < sprite.sizePx * 0.65) break;
       if (!free(s.x, s.y, size * 0.5) || !ringClear(s.x, s.y, size * 0.46, size * 0.46, size * aspect * 0.46)) continue;
-      monsters.push({ sprite, lon: s.lon, lat: s.lat, size, flip: mine.length % 2 === 1, sheet: sh.name, band: sh.inked }); mine.push(s);
+      monsters.push({ sprite, lon: s.lon, lat: s.lat, size, flip: mine.length % 2 === 1, sheet: sh.name, band: sh.inked, ...lentBy(sh, world) }); mine.push(s);
       taken.push({ x: s.x, y: s.y, r: size * 0.5 }); sites.splice(sites.indexOf(s), 1);
       break;
     }
@@ -1653,7 +1660,7 @@ function placeBeastsOf(sh, world, sprites, avoid, roses) {
     const back = tx < 0;
     if (back) { tx = -tx; ty = -ty; }
     const flip = back !== (sprite.heading === 'left');
-    ships.push({ sprite, lon: s.lon, lat: s.lat, size: sprite.sizePx, flip, tilt: Math.max(-0.26, Math.min(0.26, Math.atan2(ty, tx))), sheet: sh.name, band: sh.inked });
+    ships.push({ sprite, lon: s.lon, lat: s.lat, size: sprite.sizePx, flip, tilt: Math.max(-0.26, Math.min(0.26, Math.atan2(ty, tx))), sheet: sh.name, band: sh.inked, ...lentBy(sh, world) });
     taken.push({ x: s.x, y: s.y, r: half }); sites.splice(sites.indexOf(s), 1); shipsHere++;
   }
   return { monsters, ships };
@@ -1695,7 +1702,7 @@ function buildScene(data, sprites, ctx, world = {}) {
     : { x: cartoucheCorner[1] === 'l' ? m : W - m - cw, y: cartoucheCorner[0] === 't' ? m : H - m - ch, w: cw, h: ch };
   if (world.pinned !== false) occupied.push({ x: cartouche.x + cw / 2, y: cartouche.y + ch / 2, r: Math.hypot(cw, ch) / 2 });
 
-  let centre, nodes, roseDraws;
+  let centre, nodes, roseDraws, bareHubs = [];
   // Lattice centre: the clearest open-sea cell in the middle of the frame; the big rose sits on it.
   if (!sheetRoses) {
     const central = field.cells.filter((c) => c.x > W * 0.25 && c.x < W * 0.75 && c.y > H * 0.25 && c.y < H * 0.8);
@@ -1712,7 +1719,7 @@ function buildScene(data, sprites, ctx, world = {}) {
   for (const { xy: [x, y] } of data.lesser.filter((l) => l.poi && !l.mark)) occupied.push({ x, y, r: POI_ROOM });
   if (landOk && urban.length) built = distanceTo(data, urban.map((u) => u.poly));
   if (sheetRoses) {
-    ({ centre, nodes, roseDraws } = sheetRoses);
+    ({ centre, nodes, roseDraws, bareHubs } = sheetRoses);
     for (const r of roseDraws) occupied.push({ x: r.x, y: r.y, r: r.size / 2 + (r.size > 200 ? 0 : 10) });
   } else {
     const central = field.cells.filter((c) => c.x > W * 0.25 && c.x < W * 0.75 && c.y > H * 0.25 && c.y < H * 0.8);
@@ -1915,7 +1922,7 @@ function buildScene(data, sprites, ctx, world = {}) {
 
   // automatic, the typed title stands in where the view has no name in it
   const title = world.pinTitle?.toUpperCase() || (world.autoTitle && viewTitle(data, towns.filter((t) => names.some((n) => n.text === t.name)), world.regions === 'english' ? 1 : 0, lesser.filter((l) => l.poi), world.regionNames).toUpperCase()) || world.title || 'PORTOLANI';
-  return { field, boxes, occupied, centre, nodes, sheets: world.sheets, roseDraws, towns, lesser, names, peakNames, worldNames, monsters, ships, mountains, relief, cartouche: { ...cartouche, sprite: cartoucheSprite, title }, cartouchePos: cartoucheCorner };
+  return { field, boxes, occupied, centre, nodes, sheets: world.sheets, roseDraws, bareHubs, towns, lesser, names, peakNames, worldNames, monsters, ships, mountains, relief, cartouche: { ...cartouche, sprite: cartoucheSprite, title }, cartouchePos: cartoucheCorner };
 }
 
 // ---------------------------------------------------------------- drawing
@@ -3139,13 +3146,26 @@ export const drawnPeaks = (scene, data) => (scene.mountains ?? []).filter((m) =>
   .map((m) => ({ at: data.proj.invert(m.x, m.y), w: m.size, h: m.h, tile: peakTile(m.peak) }));
 // The peaks' marks to hit in `proj`'s px: the whole drawn sprite and MARK_MARGIN round it (`hit`, a box, so a tap
 // anywhere on the drawing takes it), as a pickMark mark { x, y, h, hit, area, tile }
-export function peakHits(drawn, proj, rect) {
-  return drawn.flatMap(({ at, w, h, tile }) => {
-    if (proj.visible && !proj.visible(...at)) return [];
-    const [x, y] = proj.toPx(at), hw = w / 2 + MARK_MARGIN, hh = h / 2 + MARK_MARGIN;
-    if (!disc(rect, x, y, hw)) return [];
-    return [{ x, y, h: 2 * Math.hypot(hw, hh), hit: [[x - hw, y - hh], [x + hw, y - hh], [x + hw, y + hh], [x - hw, y + hh]], area: 4 * hw * hh, tile }];
-  });
+export const peakHits = (drawn, proj, rect) => drawn.flatMap(({ at, w, h, tile }) => boxHit(at, w / 2 + MARK_MARGIN, h / 2 + MARK_MARGIN, tile, proj, rect));
+// One box mark to hit in `proj`'s px, half-sides `hw` and `hh` round `at`, as a pickMark mark { x, y, h, hit, area, tile }
+// in a list: none where `at` is out of sight or the box is off `rect`
+function boxHit(at, hw, hh, tile, proj, rect) {
+  if (proj.visible && !proj.visible(...at)) return [];
+  const [x, y] = proj.toPx(at);
+  if (!disc(rect, x, y, hw)) return [];
+  return [{ x, y, h: 2 * Math.hypot(hw, hh), hit: [[x - hw, y - hh], [x + hw, y - hh], [x + hw, y + hh], [x - hw, y + hh]], area: 4 * hw * hh, tile }];
+}
+// A bare hub's tile (a sheet whose chart has no rose, drawn with its lines meeting at a point): why there is no rose, and,
+// where a rose is drawn on it, that the rose is `lent`; of an `unscanned` chart (atlas.mjs) it says only what is known.
+// The first rose on a chart is the Catalan Atlas's: docs/atlas/ornaments.md names the source.
+export const hubTile = ({ source, unscanned }, lent) => ({ note: true, title: `${chartName(source)}: no rose${unscanned ? ' known' : ''}`, drawn: unscanned ? 'The point where the lines meet.' : 'Only the point where the lines meet.', real: 'No chart before the Catalan Atlas of 1375 is known to carry a compass rose; ' + (unscanned ? 'of this one only a tracing of its lines has been read here.' : 'the chartmaker marked only the point where the lines meet.') + (lent ? ' The rose drawn here is lent from a later chart.' : '') });
+const HUB_HIT = 48; // half the side of a bare hub's hit box, canvas px: as big as a small rose
+// The bare hubs of a placed scene (anchorScene's), as pickMark marks in `proj`'s px: a box on the hub. As with figureHits, a
+// hub whose sheet the frame at `zoom` does not ink (bandInk) is no mark, and with the roses hidden no tile speaks of one.
+export function hubHits(anchored, proj, rect, zoom) {
+  const roses = anchored?.show?.kinds.has('rose'), inkOf = bandInk(anchored?.bands, zoom, anchored?.turn);
+  return (anchored?.hubs ?? []).filter((h) => inkOf(h.band) > 0)
+    .flatMap((h) => boxHit([h.lon, h.lat], HUB_HIT, HUB_HIT, hubTile(h, h.lent && roses), proj, rect));
 }
 // The places' marks to hit, { x, y, h, tile } in `proj`'s px, for `spots` [{ lon, lat, tile }] (sightMarks'): the one
 // drawn for each (`drawn`, drawnMarks), by name and mark, where the scene drew one; else where the place is (a place
@@ -3164,10 +3184,12 @@ export function sightHits(spots, drawn, proj, rect) {
 // Placeholder copy: every figure that could take a note has one (docs/decisions.md, 2026-10-29).
 const FIGURE_FROM = { 'carta-marina': 'Olaus Magnus, Carta Marina, 1539', catalan: 'the Catalan Atlas, 1375', 'de-la-cosa': 'Juan de la Cosa, 1500',
   plancius: 'Petrus Plancius, Tabula geographica, 1609', pare: 'Ambroise Paré, Des monstres', debry: 'Theodor de Bry after John White, 1590' };
-export function figureTile(s) {
+export function figureTile(s, { lent, unscanned } = {}) {
   const from = s.id.startsWith('ship-w-') ? 'Master W with the Key, about 1475 to 1490' : FIGURE_FROM[s.style];
   const text = !from ? null : s.pack === 'vivid' ? `Redrawn after ${from}.` : `Cut from ${from}.`;
-  return { title: s.kind === 'ship' ? 'A ship' : 'A sea monster', text, ...(s.source?.page && { cited: { url: s.source.page, title: 'The scan' } }) };
+  const none = s.kind === 'ship' ? 'ships at sea' : 'sea monsters';
+  const note = lent && `${unscanned ? `No ${none} are known on ${lent}` : `${lent} drew no ${none}`}; this one is lent.`;
+  return { title: s.kind === 'ship' ? 'A ship' : 'A sea monster', text: [note, text].filter(Boolean).join(' ') || null, ...(s.source?.page && { cited: { url: s.source.page, title: 'The scan' } }) };
 }
 // The ships and sea monsters a placed scene drew (anchorScene's), as pickMark marks in `proj`'s px: the sprite's box,
 // at the size it was placed, is the place to click. A figure the frame at `zoom` does not ink (bandInk) is no mark.
@@ -3178,7 +3200,7 @@ export function figureHits(anchored, proj, rect, zoom) {
     const [x, y] = proj.toPx(at), w = o.size, h = o.sprite.img ? (w * o.sprite.img.height) / o.sprite.img.width : w;
     const x0 = x - w / 2, x1 = x + w / 2, y0 = y - h * up, y1 = y + h * (1 - up);
     if (x1 < rect.x0 || x0 > rect.x1 || y1 < rect.y0 || y0 > rect.y1) return [];
-    return [{ x, y: (y0 + y1) / 2, h, hit: [[x0, y0], [x1, y0], [x1, y1], [x0, y1]], area: w * h, tile: figureTile(o.sprite) }];
+    return [{ x, y: (y0 + y1) / 2, h, hit: [[x0, y0], [x1, y0], [x1, y1], [x0, y1]], area: w * h, tile: figureTile(o.sprite, o) }];
   }));
 }
 
@@ -3519,7 +3541,7 @@ function anchorScene(scene, data) {
     rayBands: [...new Set(rays.map((ray) => ray.band))].flatMap((band) => [...new Set(rays.filter((ray) => ray.band === band).map((ray) => ray.fine))]
       .map((fine) => ({ band, fine, lines: [0, 1, 2].map((kind) => rays.filter((ray) => ray.band === band && ray.fine === fine && ray.kind === kind).map((ray) => ray.line)) }))),
     bands: scene.bands, turn: scene.turn,
-    roses: scene.roseDraws.map(ll), mountains: (scene.mountains ?? []).map(ll),
+    roses: scene.roseDraws.map(ll), hubs: scene.bareHubs ?? [], mountains: (scene.mountains ?? []).map(ll),
     towns: [...scene.towns.filter((t) => !t.city), ...(scene.lesser ?? [])].map(ll),
     monsters: scene.monsters.map(ll), ships: scene.ships.map(ll),
     names: scene.names.filter((n) => !n.plate),
