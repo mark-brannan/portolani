@@ -1,19 +1,5 @@
 {
   "pictures": {
-    "Mata_Menge.png": {
-      "src": "people/mata-menge.jpg",
-      "width": 628,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Mata_Menge.png",
-      "sha1": "21f62433c342194035989cbae38a43ff315e957c"
-    },
-    "Boomstamkano_van_Pesse,_Drents_Museum,_1955-VIII-2.jpg": {
-      "src": "people/boomstamkano-van-pesse-drents-museum-1955-viii-2.jpg",
-      "width": 640,
-      "height": 377,
-      "page": "https://commons.wikimedia.org/wiki/File:Boomstamkano_van_Pesse,_Drents_Museum,_1955-VIII-2.jpg",
-      "sha1": "9ed539ebbec052bce7402e38e44787616d3a6dff"
-    },
     "Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg": {
       "src": "people/christian-krohg-leiv-eirikson-discovering-america-google-art-project.jpg",
       "width": 640,
@@ -588,47 +574,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:King_Sahure_and_a_Nome_God_MET_DP-1691-04.jpg",
       "sha1": "30b61cb7a5e8925796d410f7a00ed225e067364e"
     },
-    "Assuan_12.jpg": {
-      "src": "people/assuan-12.jpg",
+    "Entrance_Tomb_Inscription--Right_and_Far_Right_side--from_Harkhuf’s_tomb.jpg": {
+      "src": "people/entrance-tomb-inscription-right-and-far-right-side-from-harkhuf-s-tomb.jpg",
       "width": 640,
       "height": 480,
-      "page": "https://commons.wikimedia.org/wiki/File:Assuan_12.jpg",
-      "sha1": "b2d980b83d1a95082999642b2e8d8dd412dfee7d"
-    },
-    "Uluburun1.jpg": {
-      "src": "people/uluburun1.jpg",
-      "width": 640,
-      "height": 515,
-      "page": "https://commons.wikimedia.org/wiki/File:Uluburun1.jpg",
-      "sha1": "18cdffa154c463cec2f43059b68c1529f6612265"
-    },
-    "Ancient_Akrotiri.jpeg": {
-      "src": "people/ancient-akrotiri.jpg",
-      "width": 640,
-      "height": 480,
-      "page": "https://commons.wikimedia.org/wiki/File:Ancient_Akrotiri.jpeg",
-      "sha1": "4ad31374788cc8d82ce1dd59a94bf82ed43a8f2d"
-    },
-    "Yamnaya_Culture.png": {
-      "src": "people/yamnaya-culture.jpg",
-      "width": 640,
-      "height": 411,
-      "page": "https://commons.wikimedia.org/wiki/File:Yamnaya_Culture.png",
-      "sha1": "cdee5c31b313822f160b208f047476669bffaa81"
-    },
-    "Beaker_vessel_from_Wetwang_Slack,_East_Yorkshire.jpg": {
-      "src": "people/beaker-vessel-from-wetwang-slack-east-yorkshire.jpg",
-      "width": 560,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Beaker_vessel_from_Wetwang_Slack,_East_Yorkshire.jpg",
-      "sha1": "b946c978249ca911a99d35bea7dd9d6976feb3b1"
-    },
-    "Atlantic_Bronze_Age._Map_of_exchanged_items.jpg": {
-      "src": "people/atlantic-bronze-age-map-of-exchanged-items.jpg",
-      "width": 354,
-      "height": 440,
-      "page": "https://commons.wikimedia.org/wiki/File:Atlantic_Bronze_Age._Map_of_exchanged_items.jpg",
-      "sha1": "b507aafa7ca7adb2ad19ba79ea94624069f06e52"
+      "page": "https://commons.wikimedia.org/wiki/File:Entrance_Tomb_Inscription--Right_and_Far_Right_side--from_Harkhuf%E2%80%99s_tomb.jpg",
+      "sha1": "ed6efeb7c44ecf0ad92dbd765695e28a7d174336"
     },
     "Himilco_Periplus_Map.svg": {
       "src": "people/himilco-periplus-map.jpg",
@@ -1155,27 +1106,6 @@
       "page": "https://commons.wikimedia.org/wiki/File:Afansiy_Nikitin_memorial_theodosia.JPG",
       "sha1": "4241864b9b0642c96eb026ba915294c6e4eca6a5"
     },
-    "Austronesia_with_hypothetical_greatest_expansion_extent_(Blench,_2009)_02.png": {
-      "src": "people/austronesia-with-hypothetical-greatest-expansion-extent-blench-2009-02.jpg",
-      "width": 640,
-      "height": 331,
-      "page": "https://commons.wikimedia.org/wiki/File:Austronesia_with_hypothetical_greatest_expansion_extent_(Blench,_2009)_02.png",
-      "sha1": "05062f13c9d55266317003d5048e0fafa787d074"
-    },
-    "Latte1.jpg": {
-      "src": "people/latte1.jpg",
-      "width": 480,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Latte1.jpg",
-      "sha1": "b23b19225d5ad53d6bbf8dee5975ac987d2a835c"
-    },
-    "Migrations_austronésiennes.png": {
-      "src": "people/migrations-austronesiennes.jpg",
-      "width": 640,
-      "height": 397,
-      "page": "https://commons.wikimedia.org/wiki/File:Migrations_austron%C3%A9siennes.png",
-      "sha1": "bc398ed3e9c3223c9f91f9658cbed5e219b34567"
-    },
     "Captainjamescookportrait.jpg": {
       "src": "people/captainjamescookportrait.jpg",
       "width": 510,
@@ -1218,12 +1148,18 @@
       "page": "https://commons.wikimedia.org/wiki/File:Joshua_Reynolds_-_Portrait_of_Omai.jpg",
       "sha1": "3e07b3aae6700b9d2923993471257ad61d708d77"
     },
-    "Hodges,_Resolution_and_Adventure_in_Matavai_Bay.jpg": {
-      "src": "people/hodges-resolution-and-adventure-in-matavai-bay.jpg",
-      "width": 640,
-      "height": 453,
-      "page": "https://commons.wikimedia.org/wiki/File:Hodges,_Resolution_and_Adventure_in_Matavai_Bay.jpg",
-      "sha1": "26aa4d881b0c1399b87d5d70648b522535d1dc8a"
+    "Oedidee_jongman_van_Bolabola,_KITLV_36D673.tiff": {
+      "src": "people/oedidee-jongman-van-bolabola-kitlv-36d673.jpg",
+      "width": 439,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Oedidee_jongman_van_Bolabola,_KITLV_36D673.tiff",
+      "sha1": "25fd6ee1c65fe2be1c885bbd232f24ef99c0cb10",
+      "crop": [
+        0.262,
+        0.198,
+        0.752,
+        0.728
+      ]
     },
     "Charles_Clerke.jpg": {
       "src": "people/charles-clerke.jpg",
@@ -1316,20 +1252,6 @@
       "page": "https://commons.wikimedia.org/wiki/File:X%C3%BC_Fu.jpg",
       "sha1": "4a27eeecc5381d109d603852430366b810017ecc"
     },
-    "Yoshinogari_Ancient_Ruins_2008.jpg": {
-      "src": "people/yoshinogari-ancient-ruins-2008.jpg",
-      "width": 640,
-      "height": 301,
-      "page": "https://commons.wikimedia.org/wiki/File:Yoshinogari_Ancient_Ruins_2008.jpg",
-      "sha1": "b05741b5d35828dfb421ac46943079bc43c4ef86"
-    },
-    "Departure_of_a_Loo_Choo_(Ryukyu)_Junk_with_Tribute_to_Pekin_(Peking,_China)_1.jpg": {
-      "src": "people/departure-of-a-loo-choo-ryukyu-junk-with-tribute-to-pekin-peking-china-1.jpg",
-      "width": 640,
-      "height": 406,
-      "page": "https://commons.wikimedia.org/wiki/File:Departure_of_a_Loo_Choo_(Ryukyu)_Junk_with_Tribute_to_Pekin_(Peking,_China)_1.jpg",
-      "sha1": "b9e666dfc4c8d5f294c6f6d830fd4c97aa5b0969"
-    },
     "William_Strutt,_Portrait_of_Robert_O'Hara_Burke,_1860.jpg": {
       "src": "people/william-strutt-portrait-of-robert-o-hara-burke-1860.jpg",
       "width": 384,
@@ -1385,13 +1307,6 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Oscar_Wisting.jpg",
       "sha1": "52422edd5b90882c8a4c5bd70b94d4c475243107"
-    },
-    "Map_of_Sogdia.png": {
-      "src": "people/map-of-sogdia.jpg",
-      "width": 640,
-      "height": 318,
-      "page": "https://commons.wikimedia.org/wiki/File:Map_of_Sogdia.png",
-      "sha1": "303a34d6980ce1b3743741bdbec9c1e431b37a22"
     },
     "Central_Asian_trade_routes.jpg": {
       "src": "people/central-asian-trade-routes.jpg",
@@ -1526,27 +1441,6 @@
       "page": "https://commons.wikimedia.org/wiki/File:Text_of_the_Wei_Zhi_(%E9%AD%8F%E5%BF%97),_297.jpg",
       "sha1": "54593807cca2c0a4ba6c3accfcdf2de17b6bdfad"
     },
-    "JapanesePaleolithic_VariousChippedStoneTools.jpg": {
-      "src": "people/japanesepaleolithic-variouschippedstonetools.jpg",
-      "width": 480,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:JapanesePaleolithic_VariousChippedStoneTools.jpg",
-      "sha1": "b5d73e3b107fd07118b0ebd6bd8c6432bf66b7f4"
-    },
-    "Dogu_Miyagi_1000_BCE_400_BCE.jpg": {
-      "src": "people/dogu-miyagi-1000-bce-400-bce.jpg",
-      "width": 395,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Dogu_Miyagi_1000_BCE_400_BCE.jpg",
-      "sha1": "dd3d43bc45eb55f0e2ae9009b820badb26d888cd"
-    },
-    "Een_zeeslag_tussen_Japanse_zeerovers_en_Chinezen.jpg": {
-      "src": "people/een-zeeslag-tussen-japanse-zeerovers-en-chinezen.jpg",
-      "width": 640,
-      "height": 407,
-      "page": "https://commons.wikimedia.org/wiki/File:Een_zeeslag_tussen_Japanse_zeerovers_en_Chinezen.jpg",
-      "sha1": "ffd31eb16992c8fdb97f3f0963d9755cfd496b81"
-    },
     "Tomb_of_Amawari.JPG": {
       "src": "people/tomb-of-amawari.jpg",
       "width": 480,
@@ -1554,12 +1448,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Amawari.JPG",
       "sha1": "e8b9bb6f26c94909ded536840b94c210541aaa98"
     },
-    "Jiangyin_Xu_Xiake_Guju_2015.04.24_09-34-58.jpg": {
-      "src": "people/jiangyin-xu-xiake-guju-2015-04-24-09-34-58.jpg",
-      "width": 640,
-      "height": 427,
-      "page": "https://commons.wikimedia.org/wiki/File:Jiangyin_Xu_Xiake_Guju_2015.04.24_09-34-58.jpg",
-      "sha1": "157cde387b84821613d52b668aaf7b35a428f334"
+    "Xu_Xiake.png": {
+      "src": "people/xu-xiake.jpg",
+      "width": 372,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Xu_Xiake.png",
+      "sha1": "9030172fbb87f645a986cd9d32fa8287209a3d0b"
     },
     "Mamiya_Rinzo.jpg": {
       "src": "people/mamiya-rinzo.jpg",
@@ -1610,26 +1504,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Guy_(Pere)_Tachard_Portrait.png",
       "sha1": "f2c978bef369ee9dd6a33d1306c20102ec622387"
     },
-    "Map_of_the_Periplus_of_the_Erythraean_Sea.jpg": {
-      "src": "people/map-of-the-periplus-of-the-erythraean-sea.jpg",
-      "width": 640,
-      "height": 351,
-      "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Periplus_of_the_Erythraean_Sea.jpg",
-      "sha1": "29506ac354a268eba61766980636d877ab55b9d3"
-    },
     "Diogo_Cão.jpg": {
       "src": "people/diogo-cao.jpg",
       "width": 150,
       "height": 220,
       "page": "https://commons.wikimedia.org/wiki/File:Diogo_C%C3%A3o.jpg",
       "sha1": "ff39f6a6ebf1a93445156eba6af35af8b8a14525"
-    },
-    "Padrão_de_Diogo_Cão_no_Cabo_Negro.jpg": {
-      "src": "people/padrao-de-diogo-cao-no-cabo-negro.jpg",
-      "width": 429,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Padr%C3%A3o_de_Diogo_C%C3%A3o_no_Cabo_Negro.jpg",
-      "sha1": "4fd047505acde1a80d3db4089cc8f7529da4454b"
     },
     "Pero_da_Covilhã_-_Padrão_dos_Descobrimentos.png": {
       "src": "people/pero-da-covilha-padrao-dos-descobrimentos.jpg",
@@ -1750,20 +1630,6 @@
       "page": "https://commons.wikimedia.org/wiki/File:Chuma.jpg",
       "sha1": "092f4e23df60ebbf8d0631b1e4a4be1fbe36c906"
     },
-    "East_and_southern_africa_early_iron_age.png": {
-      "src": "people/east-and-southern-africa-early-iron-age.jpg",
-      "width": 553,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:East_and_southern_africa_early_iron_age.png",
-      "sha1": "c6807646775db9c1526956c40f818a1838bf1a39"
-    },
-    "Young_Ngoni_Warriors,_Livingstonia,_Malawi,_ca.1895,_cut.jpg": {
-      "src": "people/young-ngoni-warriors-livingstonia-malawi-ca-1895-cut.jpg",
-      "width": 640,
-      "height": 489,
-      "page": "https://commons.wikimedia.org/wiki/File:Young_Ngoni_Warriors,_Livingstonia,_Malawi,_ca.1895,_cut.jpg",
-      "sha1": "d01867e9c667712d9bfe4a5bf0cd5c8b2357fe9c"
-    },
     "GiovanniVerrazano.jpg": {
       "src": "people/giovanniverrazano.jpg",
       "width": 401,
@@ -1785,12 +1651,53 @@
       "page": "https://commons.wikimedia.org/wiki/File:Postcard_of_butter_sculpture_tableau_of_the_meeting_of_Jacques_Cartier_and_Donnacona,_Franco-British_Exhibition,London,_1908.jpg",
       "sha1": "8681d72ab0f2b1c3c26ae377745dc1da88a1c0dc"
     },
+    "Donnacona's_Strategy.jpg": {
+      "src": "people/donnacona-s-strategy.jpg",
+      "width": 640,
+      "height": 477,
+      "page": "https://commons.wikimedia.org/wiki/File:Donnacona%27s_Strategy.jpg",
+      "sha1": "beedb03313a2c76b298ce050efec4b20311aca97",
+      "crop": [
+        0,
+        0,
+        1,
+        0.775
+      ]
+    },
+    "La_Terra_De_Hochelaga_Nella_Nova_Francia,_Contributed_by_McGill_University_Library.jpg": {
+      "src": "people/la-terra-de-hochelaga-nella-nova-francia-contributed-by-mcgill-university-librar.jpg",
+      "width": 640,
+      "height": 465,
+      "page": "https://commons.wikimedia.org/wiki/File:La_Terra_De_Hochelaga_Nella_Nova_Francia,_Contributed_by_McGill_University_Library.jpg",
+      "sha1": "076599a7bfe92fcd0bdb504e4fb7322f06a70020"
+    },
     "Jacques_Cartier_Meeting_the_Indians_at_Stadacona,_1535.jpg": {
       "src": "people/jacques-cartier-meeting-the-indians-at-stadacona-1535.jpg",
       "width": 640,
       "height": 420,
       "page": "https://commons.wikimedia.org/wiki/File:Jacques_Cartier_Meeting_the_Indians_at_Stadacona,_1535.jpg",
       "sha1": "959c490f49ac7e9d9f2dd8190b813695b2c12bc9"
+    },
+    "Jacques_Cartier_setting_up_a_cross_at_Gaspé.jpg": {
+      "src": "people/jacques-cartier-setting-up-a-cross-at-gaspe.jpg",
+      "width": 436,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Jacques_Cartier_setting_up_a_cross_at_Gasp%C3%A9.jpg",
+      "sha1": "6b0a10336b41b6ec19fd8217ab143f7fbeb6666d"
+    },
+    "Jacques_Cartier_et_colons_français.jpg": {
+      "src": "people/jacques-cartier-et-colons-francais.jpg",
+      "width": 640,
+      "height": 494,
+      "page": "https://commons.wikimedia.org/wiki/File:Jacques_Cartier_et_colons_fran%C3%A7ais.jpg",
+      "sha1": "989f150a80afe8f9145b33d34a960db2465f426c"
+    },
+    "Droulers_Tsiionhiakwatha_3.JPG": {
+      "src": "people/droulers-tsiionhiakwatha-3.jpg",
+      "width": 640,
+      "height": 480,
+      "page": "https://commons.wikimedia.org/wiki/File:Droulers_Tsiionhiakwatha_3.JPG",
+      "sha1": "7a858912d6c43984e3bda3301e70cf57a678c827"
     },
     "Coronado-Remington_(cropped).jpg": {
       "src": "people/coronado-remington-cropped.jpg",
@@ -1897,13 +1804,6 @@
       "page": "https://commons.wikimedia.org/wiki/File:Kit_Carson_photograph_restored.jpg",
       "sha1": "03d06170c46181141f24d02bb67bd9da544b02cd"
     },
-    "Kalicho.jpg": {
-      "src": "people/kalicho.jpg",
-      "width": 471,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Kalicho.jpg",
-      "sha1": "5160eaabe80bb5e414cb3a9325bead306d81c4d9"
-    },
     "Monument_to_Manteo,_Manteo,_Roanoke_Island,_North_Carolina_(14274079797).jpg": {
       "src": "people/monument-to-manteo-manteo-roanoke-island-north-carolina-14274079797.jpg",
       "width": 480,
@@ -1931,20 +1831,6 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:The_Four_Indian_Kings_(BM_Am2006,Prt.1).jpg",
       "sha1": "4e26a22772c0acb65b00534f1d106e1058f78d7c"
-    },
-    "Estatua_de_Agüeybaná_II,_El_Bravo,_en_el_Parque_Monumento_a_Agüeybaná_II,_El_Bravo,_en_Ponce,_Puerto_Rico_(DSC02672C).jpg": {
-      "src": "people/estatua-de-agueybana-ii-el-bravo-en-el-parque-monumento-a-agueybana-ii-el-bravo-.jpg",
-      "width": 321,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Estatua_de_Ag%C3%BCeyban%C3%A1_II,_El_Bravo,_en_el_Parque_Monumento_a_Ag%C3%BCeyban%C3%A1_II,_El_Bravo,_en_Ponce,_Puerto_Rico_(DSC02672C).jpg",
-      "sha1": "6e68c584708e7e8a9b62bf10d5a12bc6b86ea9bb"
-    },
-    "Jicarilla_Apache_Cultural_Event_(53090397929).jpg": {
-      "src": "people/jicarilla-apache-cultural-event-53090397929.jpg",
-      "width": 467,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Jicarilla_Apache_Cultural_Event_(53090397929).jpg",
-      "sha1": "6be47fb7512f8abd6532ba9e78690d6df15838f2"
     },
     "Retrato_de_Vasco_Nuñez_de_Balboa_(1475-1517)_-_Anónimo.jpg": {
       "src": "people/retrato-de-vasco-nunez-de-balboa-1475-1517-anonimo.jpg",
@@ -2044,20 +1930,6 @@
       "page": "https://commons.wikimedia.org/wiki/File:Morgan,Henry.jpg",
       "sha1": "e1a4521cbc4e17d2b659b997ff20ce085f055cc1"
     },
-    "Entrée_d'Henri_II_à_Rouen_le_premier_octobre_1550.jpg": {
-      "src": "people/entree-d-henri-ii-a-rouen-le-premier-octobre-1550.jpg",
-      "width": 640,
-      "height": 454,
-      "page": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_d%27Henri_II_%C3%A0_Rouen_le_premier_octobre_1550.jpg",
-      "sha1": "9a627f2480c0c28ca706031362036ca5317d42a1"
-    },
-    "Gemelli_Careri_Aztec_Map.jpg": {
-      "src": "people/gemelli-careri-aztec-map.jpg",
-      "width": 640,
-      "height": 473,
-      "page": "https://commons.wikimedia.org/wiki/File:Gemelli_Careri_Aztec_Map.jpg",
-      "sha1": "e878d84e505f0d7fe71f19427df40f2199a45976"
-    },
     "Francisco_Alvares_'The_Prester_John_of_the_India'_(Ho_Preste_Joam_das_Indias)_(CBL_Rare_Books_AA602,_Title_Page).jpg": {
       "src": "people/francisco-alvares-the-prester-john-of-the-india-ho-preste-joam-das-indias-cbl-ra.jpg",
       "width": 464,
@@ -2128,12 +2000,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Abbegga.png",
       "sha1": "6c0758f4ae241bf8cf4de04d64f775629aef9e3c"
     },
-    "Mosquée_de_Kong-1892.jpg": {
-      "src": "people/mosquee-de-kong-1892.jpg",
+    "Abu_Bakr_ibn_Omar.jpg": {
+      "src": "people/abu-bakr-ibn-omar.jpg",
       "width": 640,
-      "height": 476,
-      "page": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_de_Kong-1892.jpg",
-      "sha1": "9ef1b41ad71f347d2e3e49c5739424f532bc906c"
+      "height": 327,
+      "page": "https://commons.wikimedia.org/wiki/File:Abu_Bakr_ibn_Omar.jpg",
+      "sha1": "c0c2abc2e7e973cf4a643d9a15f8c79ee139d3d0"
     },
     "Yusuf_Ben_Tasfin_dinar_22562.jpg": {
       "src": "people/yusuf-ben-tasfin-dinar-22562.jpg",
@@ -2142,40 +2014,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Yusuf_Ben_Tasfin_dinar_22562.jpg",
       "sha1": "4c3b0db79eee277f5e6927f6aabbddffa4699875"
     },
-    "Abu_Bakr_ibn_Omar.jpg": {
-      "src": "people/abu-bakr-ibn-omar.jpg",
-      "width": 640,
-      "height": 327,
-      "page": "https://commons.wikimedia.org/wiki/File:Abu_Bakr_ibn_Omar.jpg",
-      "sha1": "c0c2abc2e7e973cf4a643d9a15f8c79ee139d3d0"
-    },
     "Jacob_Wainwright.jpg": {
       "src": "people/jacob-wainwright.jpg",
       "width": 320,
       "height": 501,
       "page": "https://commons.wikimedia.org/wiki/File:Jacob_Wainwright.jpg",
       "sha1": "95d9c000b75b6979eab4043d39800cc060a37423"
-    },
-    "Priestly_chair.png": {
-      "src": "people/priestly-chair.jpg",
-      "width": 640,
-      "height": 480,
-      "page": "https://commons.wikimedia.org/wiki/File:Priestly_chair.png",
-      "sha1": "0c0828045478012b9ff08c1524c5fb3b59715a7d"
-    },
-    "Museo_Larco_nr_ML400670_(Lima)_Ídolo_Chincha.jpg": {
-      "src": "people/museo-larco-nr-ml400670-lima-idolo-chincha.jpg",
-      "width": 583,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Museo_Larco_nr_ML400670_(Lima)_%C3%8Ddolo_Chincha.jpg",
-      "sha1": "ca683b1e2b275fb5fbd386710361accbda3326df"
-    },
-    "Hokule'aSailing2009.jpg": {
-      "src": "people/hokule-asailing2009.jpg",
-      "width": 640,
-      "height": 480,
-      "page": "https://commons.wikimedia.org/wiki/File:Hokule%27aSailing2009.jpg",
-      "sha1": "93c30b6214d8bf0259c906b4290cff5693e25482"
     },
     "Brooklyn_Museum_-_Tupac_Yupanqui,_Eleventh_Inca,_1_of_14_Portraits_of_Inca_Kings_-_overall.jpg": {
       "src": "people/brooklyn-museum-tupac-yupanqui-eleventh-inca-1-of-14-portraits-of-inca-kings-ove.jpg",
@@ -2478,27 +2322,6 @@
       "page": "https://commons.wikimedia.org/wiki/File:The_English_Company%27s_Islands,_Probasso,_a_Malay_chief.jpg",
       "sha1": "2c1b5499c9f887c058f734ead45d7f765ff95e72"
     },
-    "Complaint_tablet_to_Ea-Nasir_2023.JPG": {
-      "src": "people/complaint-tablet-to-ea-nasir-2023.jpg",
-      "width": 358,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Complaint_tablet_to_Ea-Nasir_2023.JPG",
-      "sha1": "2f5cf1afaaab180d99708701e9837673b8afdb78"
-    },
-    "Sermermiut.JPG": {
-      "src": "people/sermermiut.jpg",
-      "width": 640,
-      "height": 480,
-      "page": "https://commons.wikimedia.org/wiki/File:Sermermiut.JPG",
-      "sha1": "f40a3e6c48ee11ea98f8204422c3001e63299a8a"
-    },
-    "East_Africa,_c.1500.jpg": {
-      "src": "people/east-africa-c-1500.jpg",
-      "width": 439,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:East_Africa,_c.1500.jpg",
-      "sha1": "2cfa49659a7387889b72fb32246b671881ed14a9"
-    },
     "Great_Mosque_Kilwa_Interior.jpg": {
       "src": "people/great-mosque-kilwa-interior.jpg",
       "width": 480,
@@ -2555,12 +2378,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Isabella_Bird_portrait.jpg",
       "sha1": "33237796a6693e32c72110bbaf168d3800126e55"
     },
-    "Unbeaten_Tracks_in_Japan_first_edition_title_page.jpg": {
-      "src": "people/unbeaten-tracks-in-japan-first-edition-title-page.jpg",
-      "width": 427,
+    "Ito_Tsurukichi.jpg": {
+      "src": "people/ito-tsurukichi.jpg",
+      "width": 462,
       "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Unbeaten_Tracks_in_Japan_first_edition_title_page.jpg",
-      "sha1": "a4ba50c801fe41c289fcd26745269de7160e23b6"
+      "page": "https://commons.wikimedia.org/wiki/File:Ito_Tsurukichi.jpg",
+      "sha1": "dd3558a8186df59096643f2734fa92fc0f37db9c"
     },
     "Nellie_Bly_2.jpg": {
       "src": "people/nellie-bly-2.jpg",
@@ -2617,13 +2440,6 @@
       "height": 491,
       "page": "https://commons.wikimedia.org/wiki/File:Jeanne_Barret.jpg",
       "sha1": "b9a1776dcada9b530b23251875a0fb44ae9eca98"
-    },
-    "TabulaPeutingerianaMuziris.jpg": {
-      "src": "people/tabulapeutingerianamuziris.jpg",
-      "width": 457,
-      "height": 373,
-      "page": "https://commons.wikimedia.org/wiki/File:TabulaPeutingerianaMuziris.jpg",
-      "sha1": "c4bd260007a595a076924d4b5b5ce8393158e852"
     },
     "Faxian_zhuan.JPG": {
       "src": "people/faxian-zhuan.jpg",
@@ -2758,6 +2574,33 @@
       "page": "https://commons.wikimedia.org/wiki/File:Grave_JamesPoole.JPG",
       "sha1": "f108235b0125c25b66f719a5e3456c329d34bc23"
     },
+    "Narrative_of_an_Expedition_into_Central_Australia.djvu?page=202": {
+      "src": "people/narrative-of-an-expedition-into-central-australia-djvu-page-202.jpg",
+      "width": 640,
+      "height": 532,
+      "page": "https://commons.wikimedia.org/wiki/File:Narrative_of_an_Expedition_into_Central_Australia.djvu?page=202",
+      "sha1": "9b80f8e19b64f6ea7deaef1bb612d0ffff565144",
+      "crop": [
+        0.07,
+        0.525,
+        0.9,
+        0.935
+      ]
+    },
+    "Narrative_of_an_Expedition_into_Central_Australia.djvu?page=137": {
+      "src": "people/narrative-of-an-expedition-into-central-australia-djvu-page-137.jpg",
+      "width": 640,
+      "height": 391,
+      "page": "https://commons.wikimedia.org/wiki/File:Narrative_of_an_Expedition_into_Central_Australia.djvu?page=137",
+      "sha1": "9b80f8e19b64f6ea7deaef1bb612d0ffff565144",
+      "crop": [
+        0.055,
+        0.045,
+        0.98,
+        0.972
+      ],
+      "turn": 90
+    },
     "Captain_charles_sturt_leaving_adelaide_1844.jpg": {
       "src": "people/captain-charles-sturt-leaving-adelaide-1844.jpg",
       "width": 640,
@@ -2807,19 +2650,25 @@
       "page": "https://commons.wikimedia.org/wiki/File:Yuranigh%27s_gravesite_-_near_Molong.jpg",
       "sha1": "eeead1121e5d421c77681b61f7a051f1cf80eb8c"
     },
-    "StateLibQld_1_186643_Sketch_of_explorer_Edmund_Kennedy,_ca._1848.jpg": {
-      "src": "people/statelibqld-1-186643-sketch-of-explorer-edmund-kennedy-ca-1848.jpg",
-      "width": 399,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_186643_Sketch_of_explorer_Edmund_Kennedy,_ca._1848.jpg",
-      "sha1": "608eee44cb8ca9f85865003dae2ae77dd51b2551"
-    },
     "Kennedy_&_Jackey_memorials_(1848).jpg": {
       "src": "people/kennedy-jackey-memorials-1848.jpg",
       "width": 450,
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Kennedy_%26_Jackey_memorials_(1848).jpg",
       "sha1": "a35bef309ba7130c541d9bdaf1bf4a47a457edfe"
+    },
+    "JackeyJackeyMedallionDrawing.jpg": {
+      "src": "people/jackeyjackeymedalliondrawing.jpg",
+      "width": 448,
+      "height": 384,
+      "page": "https://commons.wikimedia.org/wiki/File:JackeyJackeyMedallionDrawing.jpg",
+      "sha1": "ccf082b998be7bf78eec33ad27cc26407a9c8676",
+      "crop": [
+        0,
+        0,
+        1,
+        0.955
+      ]
     },
     "William_Darton_Kekwick,_c1860.jpg": {
       "src": "people/william-darton-kekwick-c1860.jpg",
@@ -2834,13 +2683,6 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Burke_and_Wills_Track.png",
       "sha1": "c3c3c14c61f8890d2cf8b962d36885c2c0abac32"
-    },
-    "The_Face_Tree.jpg": {
-      "src": "people/the-face-tree.jpg",
-      "width": 426,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:The_Face_Tree.jpg",
-      "sha1": "dfec5ff736881c6f4fb64efa732f6506ff2d1e66"
     },
     "John_Franklin.jpg": {
       "src": "people/john-franklin.jpg",
@@ -3017,13 +2859,6 @@
       "page": "https://commons.wikimedia.org/wiki/File:Piloto_Pardo.jpeg",
       "sha1": "e6e2ceb3d212a8cb183057a68f15d6c43cfc3318"
     },
-    "Kabloka,_Netsilik-inuit_(7602228786).jpg": {
-      "src": "people/kabloka-netsilik-inuit-7602228786.jpg",
-      "width": 497,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Kabloka,_Netsilik-inuit_(7602228786).jpg",
-      "sha1": "f367b0f45df8f64c642dc4e95617ad84e1371592"
-    },
     "Portrett_av_Godfred_Hansen_1876-1937_crop.jpg": {
       "src": "people/portrett-av-godfred-hansen-1876-1937-crop.jpg",
       "width": 450,
@@ -3192,20 +3027,6 @@
       "page": "https://commons.wikimedia.org/wiki/File:Wu_liang_shrine_relief_depicting_xihe,_yi,_and_fusang_tree.jpg",
       "sha1": "eae2b4c23975d03502d4313d89f3c0b596497e4f"
     },
-    "CINMS_-_Chumash_Tomol_(26919549120).jpg": {
-      "src": "people/cinms-chumash-tomol-26919549120.jpg",
-      "width": 640,
-      "height": 512,
-      "page": "https://commons.wikimedia.org/wiki/File:CINMS_-_Chumash_Tomol_(26919549120).jpg",
-      "sha1": "da8b1941f6bdf077c9ddd9f2dc11332dbaf0b4b2"
-    },
-    "Otokichi.jpg": {
-      "src": "people/otokichi.jpg",
-      "width": 165,
-      "height": 360,
-      "page": "https://commons.wikimedia.org/wiki/File:Otokichi.jpg",
-      "sha1": "591087910dff3c35469c404dcc9a292057edcc22"
-    },
     "NHM_Bellariastraße_side_risalit_right_-_Al_Masudi_-_Emmerich_Alexius_Swoboda_3890.jpg": {
       "src": "people/nhm-bellariastra-e-side-risalit-right-al-masudi-emmerich-alexius-swoboda-3890.jpg",
       "width": 362,
@@ -3367,13 +3188,6 @@
       "page": "https://commons.wikimedia.org/wiki/File:Itinerario_legazpi.jpg",
       "sha1": "9423758968af7177564e39e77caba01fc1a4cb07"
     },
-    "Reception_of_the_Manila_Galleon_by_the_Chamorro_in_the_Ladrones_Islands,_ca._1590.jpg": {
-      "src": "people/reception-of-the-manila-galleon-by-the-chamorro-in-the-ladrones-islands-ca-1590.jpg",
-      "width": 640,
-      "height": 204,
-      "page": "https://commons.wikimedia.org/wiki/File:Reception_of_the_Manila_Galleon_by_the_Chamorro_in_the_Ladrones_Islands,_ca._1590.jpg",
-      "sha1": "0d94642f0eeb3b8727c229a5bc0847ace686cc0e"
-    },
     "Jacob_Le_Maire_from_Antonio_de_Herrera_India_Occidentales.png": {
       "src": "people/jacob-le-maire-from-antonio-de-herrera-india-occidentales.jpg",
       "width": 541,
@@ -3423,13 +3237,6 @@
       "page": "https://commons.wikimedia.org/wiki/File:Baltis_amber_road.jpg",
       "sha1": "2eaaf107f7eae6cbb237442a36ba459162228ff9"
     },
-    "Volok_by_Roerich.jpg": {
-      "src": "people/volok-by-roerich.jpg",
-      "width": 595,
-      "height": 479,
-      "page": "https://commons.wikimedia.org/wiki/File:Volok_by_Roerich.jpg",
-      "sha1": "82823292348feebe51d8aaf74ab6c7c51cc2f3b6"
-    },
     "Harold-III-Coin.png": {
       "src": "people/harold-iii-coin.jpg",
       "width": 640,
@@ -3457,13 +3264,6 @@
       "height": 360,
       "page": "https://commons.wikimedia.org/wiki/File:Ruatara_%26_Marsden_plaque.jpg",
       "sha1": "72757b16aee13adf538745436262c40bf04bf443"
-    },
-    "Biface_feuille_de_laurier.JPG": {
-      "src": "people/biface-feuille-de-laurier.jpg",
-      "width": 233,
-      "height": 640,
-      "page": "https://commons.wikimedia.org/wiki/File:Biface_feuille_de_laurier.JPG",
-      "sha1": "8a8a35df230c72ce29361f2254d1bcf9cb82c48b"
     },
     "Al_Masudi's_Map_of_the_World.JPG": {
       "src": "people/al-masudi-s-map-of-the-world.jpg",
