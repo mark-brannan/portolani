@@ -243,7 +243,7 @@
      the eye, play, and in the Voyages drawer the swatch once it is chosen; the row wraps rather than scrolls */
   .vrow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
   #where .vrow button { display: inline-flex; align-items: center; gap: 6px; }
-  #where .vrow .vname { flex: 1 1 auto; min-width: 0; max-width: 100%; white-space: normal; text-align: left; }
+  #where .vrow .vname { flex: 1 1 0; min-width: 0; white-space: normal; text-align: left; } /* basis 0: a long name wraps inside its button, the eye stays beside it */
   #where .pcard .vrow .vtitle { flex: 1 1 0; min-width: 0; text-align: left; }
   .vrow .vname svg { width: 28px; height: 18px; flex: none; }
   .vrow .vname[data-shown="true"] { background: #e2cd9e; color: #3b2a1a; border-color: #b89a68; } /* a shown voyage, lit like an open instrument */
@@ -367,6 +367,7 @@
       transform: translateY(102%);
     }
     .drawer.open { transform: none; }
+    #peoplePanel, #voyagesPanel { width: 100vw; } /* their own width, above, outranks .drawer's */
     #where .row { gap: 2px; } /* seven 44 px buttons close up, so the row fits a 360 px phone */
     #cardCartouche { top: 62px; } /* under the row, which leaves no room beside it */
     .lip { justify-content: center; }
@@ -389,11 +390,11 @@
     #sweep, #compass { width: 44px; height: 44px; }
     #sweep svg { width: 32px; height: 32px; }
     #compass svg { width: 40px; height: 40px; }
-    .drawer, .drawer.menu, #goPanel {
+    .drawer, .drawer.menu, #goPanel, #peoplePanel, #voyagesPanel {
       top: 8px; bottom: 8px; left: 8px; right: auto; width: min(420px, 55vw); min-width: 0; max-width: none; height: auto; max-height: none;
       transform: translateX(calc(-100% - 24px));
     }
-    .drawer.open { transform: none; }
+    .drawer.open, #goPanel.open, #peoplePanel.open, #voyagesPanel.open { transform: none; }
     .lip { justify-content: flex-end; }
     .lip button { border-right: none; border-left: 1px solid var(--rule); border-radius: 0 0 0 8px; }
     .lip svg { transform: rotate(90deg); }

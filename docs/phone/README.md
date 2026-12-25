@@ -34,6 +34,5 @@ Where #167 and #262 differ, #262 holds for the map (it fills the window); the sc
 
 ## Still proposed
 
-- **Position chips in the Charts drawer on a phone**: they sit in the chart's row as on a wide screen until the user has walked the phone's drawers (`docs/spec/design.md`, "a phone (waiting on a UI walk)").
 - **Hover-to-open groups**: whether a group opens as the pointer nears it, and how a phone differs, waits until the user has seen it demoed both ways.
 - **A canvas shaped like the phone** instead of cropping the 1600 by 1000 scene: a much bigger change to the scene's fixed size, not started.

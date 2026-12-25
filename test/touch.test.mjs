@@ -224,6 +224,26 @@ for (const width of [360, 412]) {
       map = await box('#map');
       assert.ok(Math.abs(map.y + map.height / 2 - height / 2) <= 2, 'the map did not come back to the middle of the window');
       assert.ok(map.y <= 0 && map.y + map.height >= height, `the map does not fill the window again: ${JSON.stringify(map)}`);
+
+      // the timelines are full-width sheets too, and a long voyage name leaves its eye beside it
+      for (const [b, id] of [['#people', '#peoplePanel'], ['#voyages', '#voyagesPanel']]) {
+        await page.tap(b);
+        await page.waitForTimeout(400);
+        assert.ok(Math.abs((await box(id)).width - width) <= 1, `${id} is not the window's width`);
+      }
+      await page.waitForSelector('#voyageList li[data-row]', { timeout: 60000 });
+      const orphaned = await page.$$eval('#voyageList li[data-row]', (rows) => rows.filter((li) => li.querySelector('.eye').getBoundingClientRect().top >= li.querySelector('.vname').getBoundingClientRect().bottom - 1).map((li) => li.dataset.row));
+      assert.deepEqual(orphaned, []);
+
+      // turned to landscape, the drawers styled by id open on the window too, at the docked width
+      await page.tap('#voyages');
+      await page.setViewportSize({ width: height, height: width });
+      for (const [b, id] of [['#go', '#goPanel'], ['#voyages', '#voyagesPanel'], ['#people', '#peoplePanel']]) {
+        await page.tap(b);
+        await page.waitForTimeout(400);
+        const docked = await box(id);
+        assert.ok(docked.x >= 0 && Math.abs(docked.width - Math.min(420, height * 0.55)) <= 1, `${id} is not docked on the window: ${JSON.stringify(docked)}`);
+      }
       assert.deepEqual(errors, []);
     } finally {
       await browser.close();
