@@ -837,3 +837,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261225t030447z
 - A bare chart's hub takes no click under a laid chart's sheet, as ships and monsters do Undo: call hubHits outside figuresSeen in public/page.js ([#416](https://github.com/mark-brannan/portolani/pull/416))
+
+### 20261225t030506z
+- Vesconte's sheet is marked unscanned, so its tiles say no rose, ship or monster is known rather than none drawn Undo: drop unscanned from Vesconte's row in scripts/atlas.mjs ([#416](https://github.com/mark-brannan/portolani/pull/416))
