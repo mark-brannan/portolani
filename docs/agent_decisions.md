@@ -852,3 +852,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261225t042518z
 - Atlas candidates table: al-Idrisi's text dated 1154 and the Kitab-i Bahriye 1521/1526, after The History of Cartography, with the Bodleian's 1152 noted in Sources Undo: revert the README rows ([#434](https://github.com/mark-brannan/portolani/pull/434))
+
+### 20261225t044050z
+- The count badge still counts a mark hidden under a corner card; the tile lists only those in sight Undo: filter pointMarks by cardPapers in drawLayer (public/page.js) ([#438](https://github.com/mark-brannan/portolani/pull/438))
