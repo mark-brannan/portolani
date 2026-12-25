@@ -834,3 +834,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261218t220850z
 - Reverted the fixer's caller-level concurrency group; the shared workflow already serialises the fixer per PR Undo: revert 5fb2d95d ([#482](https://github.com/mark-brannan/portolani/pull/482#discussion_r4983880615)) ([#482](https://github.com/mark-brannan/portolani/pull/482))
+
+### 20261225t030447z
+- A bare chart's hub takes no click under a laid chart's sheet, as ships and monsters do Undo: call hubHits outside figuresSeen in public/page.js ([#416](https://github.com/mark-brannan/portolani/pull/416))
