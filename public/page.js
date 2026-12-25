@@ -913,9 +913,9 @@ phone.addEventListener('change', () => { drawCards(); if (ground) render(); }); 
 
 // ---------------------------------------------------------------- the drawers
 
-// Six buttons in the row, left to right, and their drawers: the rose the configuration, the compass Find, the astrolabe
+// Seven buttons in the row, left to right, and their drawers: the rose the configuration, the compass Find, the astrolabe
 // the locations, the dividers the voyages and the medallion the people (each a vertical timeline), the chart the charts.
-// The anchor's button is hidden for now, its anchorages among the locations.
+// The anchor the anchorages, which the locations hold too.
 // At most one is open. A click on a button opens its drawer and a second click shuts it; a click on another
 // button shuts it and opens that one; Esc, or a
 // click or a focus outside the row and the drawer, shuts it. A choice in it leaves it open, and the map does what
@@ -1699,7 +1699,7 @@ const CAPTION = 'notes to come'; // the line under an entry until its caption is
 // else the first; an era's span of years shows beside its heading with its count;
 // a row: [name, view, title, text], the title the cartouche's when it differs from the name. A row with a tile
 // in SIGHT_TILES takes the line under its name (the tile's date) and its caption (the tile's text) from it.
-const ANCHORAGES = [ // the anchor's drawer is hidden for now; its home rows and groups head and close the Locations list (LOCATIONS)
+const ANCHORAGES = [ // the anchor's drawer; its home rows and groups also head and close the Locations list (LOCATIONS)
   ['', [
     ['Home: the Mediterranean', DEFAULT_VIEW, 'The Mediterranean'],
     ['The world', at(10, 25, 0), 'The World'],
@@ -2875,6 +2875,7 @@ function dealRect() {
   let { x0, x1, y0, y1 } = r;
   const row = document.querySelector('#where .row')?.getBoundingClientRect();
   if (row) y0 = Math.max(y0, toY(row.bottom + gap));
+  if (!cardCartouche.hidden) y0 = Math.max(y0, toY(cardCartouche.getBoundingClientRect().bottom + gap)); // and under the title card, which sits below the row
   const d = openDrawer()?.getBoundingClientRect?.();
   if (d && d.width >= innerWidth * 0.9) y1 = Math.min(y1, toY(d.top - gap));
   else if (d && d.left < innerWidth / 2) x0 = Math.max(x0, toX(d.right + gap));
@@ -3283,21 +3284,26 @@ const caption = (text) => `<span class="notes">${text ?? CAPTION}</span>`;
 const placeInfo = new Map(); // a listed place's details, by name: { title, date, text }
 const SIGHT_NAMES = new Set(SIGHTS.flatMap(([, items]) => items.map(([name]) => name))); // the eras' ports, which carry a details card
 {
-  const list = $('sightsList'), groups = LOCATIONS;
   const rows = (items) => items.map(([name, v, title, text, tag]) => { const tile = SIGHT_TILES[name];
     if (SIGHT_NAMES.has(name)) placeInfo.set(name, { title: title ?? name, date: [tile?.date, tag].filter(Boolean).join(' · '), text: text ?? tile?.text ?? CAPTION });
-    return `<li><button type="button" data-place="${places.push({ name, view: { ...v, title: title ?? name } }) - 1}">${title?.startsWith(`${name} (`) ? title : name}${tile?.date ? `<small>${[tile.date, tag].filter(Boolean).join(' · ')}</small>` : ''}</button>${caption(text ?? tile?.text)}</li>`; }).join('');
-  const first = groups.findIndex(([group, , open]) => group && open), opened = first >= 0 ? first : groups.findIndex(([group]) => group);
-  list.innerHTML = groups.map(([group, items, , span], i) => (group ? `<li class="group${i === opened ? ' open' : ''}"><button type="button" class="fold" aria-expanded="${i === opened}">${group}<small>${[items.length, span].filter(Boolean).join(' · ')}</small></button><div class="rows"><div${i === opened ? '' : ' inert'}><ul class="places">${rows(items)}</ul></div></div></li>` : rows(items))).join('');
-  list.addEventListener('click', (e) => {
-    const b = e.target.closest('[data-place]');
-    if (!b) return;
-    const { name, view: to } = places[b.dataset.place];
-    clearSheetFor(to);
-    if (handheld()) hideTile(); // a phone shows the one card, the drawer's, under the row: no tile on the map over the sheet
-    if (SIGHT_NAMES.has(name)) chooseSight(name, DEFAULTS.pictures, null, null, to); else goTo(to); // a place with pictures deals them as the map arrives
-    if (placeInfo.has(name)) { placeShown = name; showSightCard(); $('sightCard').scrollIntoView({ block: 'nearest' }); }
-  });
+    let k = places.findIndex((p) => p.name === name); // a place in both lists is one place
+    if (k < 0) k = places.push({ name, view: { ...v, title: title ?? name } }) - 1;
+    return `<li><button type="button" data-place="${k}">${title?.startsWith(`${name} (`) ? title : name}${tile?.date ? `<small>${[tile.date, tag].filter(Boolean).join(' · ')}</small>` : ''}</button>${caption(text ?? tile?.text)}</li>`; }).join('');
+  const fill = (list, groups) => {
+    const first = groups.findIndex(([group, , open]) => group && open), opened = first >= 0 ? first : groups.findIndex(([group]) => group);
+    list.innerHTML = groups.map(([group, items, , span], i) => (group ? `<li class="group${i === opened ? ' open' : ''}"><button type="button" class="fold" aria-expanded="${i === opened}">${group}<small>${[items.length, span].filter(Boolean).join(' · ')}</small></button><div class="rows"><div${i === opened ? '' : ' inert'}><ul class="places">${rows(items)}</ul></div></div></li>` : rows(items))).join('');
+    list.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-place]');
+      if (!b) return;
+      const { name, view: to } = places[b.dataset.place];
+      clearSheetFor(to);
+      if (handheld()) hideTile(); // a phone shows the one card, the drawer's, under the row: no tile on the map over the sheet
+      if (SIGHT_NAMES.has(name)) chooseSight(name, DEFAULTS.pictures, null, null, to); else goTo(to); // a place with pictures deals them as the map arrives
+      if (placeInfo.has(name)) { placeShown = name; showSightCard(); $('sightCard').scrollIntoView({ block: 'nearest' }); }
+    });
+  };
+  fill($('sightsList'), LOCATIONS);
+  fill($('anchorages'), ANCHORAGES);
 }
 // The Points of interest drawer's details of the place last clicked in it, at the drawer's foot, as the person card shows
 // a person: its name and date, its tile's text, and its pictures as thumbnails, each putting its picture on the table or

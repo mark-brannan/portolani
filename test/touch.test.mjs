@@ -178,6 +178,8 @@ for (const width of [360, 412]) {
       // sheet shut: the map has the window; both cards are shown and clear of it
       assert.equal(await page.evaluate(() => getComputedStyle(document.getElementById('drawer')).visibility), 'hidden');
       assert.ok(await visible('cardCartouche') && await visible('cardScale'), 'the cartouche and scale cards are not shown');
+      const row = await box('#where .row'), title = await box('#cardCartouche');
+      assert.ok(row.x >= 0 && (title.y >= row.y + row.height || title.x + title.width <= row.x), `the row runs off the window or covers the title card: row ${JSON.stringify(row)}, card ${JSON.stringify(title)}`);
       let map = await box('#map');
       assert.ok(map.x <= 0 && map.y <= 0 && map.x + map.width >= width && map.y + map.height >= height, `the map does not fill the window: ${JSON.stringify(map)}`);
       await shot('closed');
@@ -252,7 +254,7 @@ test('mouse: the drawers open on a click, not a hover, one at a time below the r
 
     // each button opens its own drawer and shuts the one before; the row stays put and the drawer clear of it
     const row0 = await row();
-    for (const [b, d] of [['#open', 'drawer'], ['#go', 'goPanel'], ['#sights', 'sightsPanel'], ['#voyages', 'voyagesPanel'], ['#people', 'peoplePanel'], ['#charts', 'chartsDrawer']]) {
+    for (const [b, d] of [['#open', 'drawer'], ['#go', 'goPanel'], ['#sights', 'sightsPanel'], ['#voyages', 'voyagesPanel'], ['#people', 'peoplePanel'], ['#anchor', 'anchorPanel'], ['#charts', 'chartsDrawer']]) {
       await page.click(b);
       await page.waitForTimeout(400);
       assert.equal(await opened(d), true, `${b} did not open ${d}`);
@@ -262,6 +264,7 @@ test('mouse: the drawers open on a click, not a hover, one at a time below the r
       const box = await page.locator(`#${d}`).boundingBox();
       assert.ok(apart(box, row0), `${d} covers the row: ${JSON.stringify(box)}, row ${JSON.stringify(row0)}`);
     }
+    assert.ok(await page.locator('#anchorages [data-place]').count() > 0, 'the anchor\'s drawer is empty');
     assert.equal(await page.locator('.drawer .close, #close').count(), 0, 'a close button is back');
     // what can be tapped is 44 px: the row, the compass, the skull and the quarter turns
     for (const sel of ['#where .row button:not([hidden])', '#compass', '#sweep', '#walkLeft', '#walkRight']) {
