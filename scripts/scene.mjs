@@ -1515,7 +1515,7 @@ function placeSheetRoses(data, world, { bigSizePx, smallSize, roses }) {
     if (lent) put(big, c);
     // a bare chart (atlas.mjs) drew only the point where its lines meet: the hub is a point of interest saying so, rose
     // or none, and where a rose stands on it its tile says the rose is lent from a later chart
-    if (sh.bare && world.historical !== false && !inShadow(sh, c.lon, c.lat)) bareHubs.push({ lon: c.lon, lat: c.lat, source: sh.source, lent });
+    if (sh.bare && world.historical !== false && !inShadow(sh, c.lon, c.lat)) bareHubs.push({ lon: c.lon, lat: c.lat, source: sh.source, lent, band: sh.inked });
     let n = 0;
     for (const i of SHEET_NODE_ORDER) {
       const node = c.nodes[i], sprite = ring[n % ring.length];
@@ -1718,8 +1718,7 @@ function buildScene(data, sprites, ctx, world = {}) {
   for (const { xy: [x, y] } of data.lesser.filter((l) => l.poi && !l.mark)) occupied.push({ x, y, r: POI_ROOM });
   if (landOk && urban.length) built = distanceTo(data, urban.map((u) => u.poly));
   if (sheetRoses) {
-    ({ centre, nodes, roseDraws } = sheetRoses);
-    bareHubs = sheetRoses.bareHubs;
+    ({ centre, nodes, roseDraws, bareHubs } = sheetRoses);
     for (const r of roseDraws) occupied.push({ x: r.x, y: r.y, r: r.size / 2 + (r.size > 200 ? 0 : 10) });
   } else {
     const central = field.cells.filter((c) => c.x > W * 0.25 && c.x < W * 0.75 && c.y > H * 0.25 && c.y < H * 0.8);
@@ -3155,13 +3154,17 @@ function boxHit(at, hw, hh, tile, proj, rect) {
   if (!disc(rect, x, y, hw)) return [];
   return [{ x, y, h: 2 * Math.hypot(hw, hh), hit: [[x - hw, y - hh], [x + hw, y - hh], [x + hw, y + hh], [x - hw, y + hh]], area: 4 * hw * hh, tile }];
 }
-// The bare hubs a scene drew (a sheet whose chart has no rose, drawn with its lines meeting at a point), held to the
-// earth: { at: [lon, lat], tile }. Nothing is drawn on one; a click on the hub opens the tile that says why.
-export const drawnHubs = (scene) => (scene.bareHubs ?? []).map((h) => ({ at: [h.lon, h.lat], tile: hubTile(h.source, h.lent) }));
+// A bare hub's tile (a sheet whose chart has no rose, drawn with its lines meeting at a point): why there is no rose, and,
+// where a rose is drawn on it, that the rose is `lent`
 export const hubTile = (source, lent) => ({ note: true, title: `${chartName(source)}: no rose`, drawn: 'Only the point where the lines meet.', real: 'No chart before the Catalan Atlas of 1375 is known to carry a compass rose; the chartmaker marked only the point where the lines meet.' + (lent ? ' The rose drawn here is lent from a later chart.' : '') });
 const HUB_HIT = 48; // half the side of a bare hub's hit box, canvas px: as big as a small rose
-// The hubs' marks to hit in `proj`'s px: a box on the hub (`hit`), as a pickMark mark { x, y, h, hit, area, tile }
-export const hubHits = (drawn, proj, rect) => drawn.flatMap(({ at, tile }) => boxHit(at, HUB_HIT, HUB_HIT, tile, proj, rect));
+// The bare hubs of a placed scene (anchorScene's), as pickMark marks in `proj`'s px: a box on the hub. As with figureHits, a
+// hub whose sheet the frame at `zoom` does not ink (bandInk) is no mark, and with the roses hidden no tile speaks of one.
+export function hubHits(anchored, proj, rect, zoom) {
+  const roses = anchored?.show?.kinds.has('rose'), inkOf = bandInk(anchored?.bands, zoom, anchored?.turn);
+  return (anchored?.hubs ?? []).filter((h) => inkOf(h.band) > 0)
+    .flatMap((h) => boxHit([h.lon, h.lat], HUB_HIT, HUB_HIT, hubTile(h.source, h.lent && roses), proj, rect));
+}
 // The places' marks to hit, { x, y, h, tile } in `proj`'s px, for `spots` [{ lon, lat, tile }] (sightMarks'): the one
 // drawn for each (`drawn`, drawnMarks), by name and mark, where the scene drew one; else where the place is (a place
 // lettered on the chart, or a stand-in left out for want of room)
@@ -3535,7 +3538,7 @@ function anchorScene(scene, data) {
     rayBands: [...new Set(rays.map((ray) => ray.band))].flatMap((band) => [...new Set(rays.filter((ray) => ray.band === band).map((ray) => ray.fine))]
       .map((fine) => ({ band, fine, lines: [0, 1, 2].map((kind) => rays.filter((ray) => ray.band === band && ray.fine === fine && ray.kind === kind).map((ray) => ray.line)) }))),
     bands: scene.bands, turn: scene.turn,
-    roses: scene.roseDraws.map(ll), mountains: (scene.mountains ?? []).map(ll),
+    roses: scene.roseDraws.map(ll), hubs: scene.bareHubs ?? [], mountains: (scene.mountains ?? []).map(ll),
     towns: [...scene.towns.filter((t) => !t.city), ...(scene.lesser ?? [])].map(ll),
     monsters: scene.monsters.map(ll), ships: scene.ships.map(ll),
     names: scene.names.filter((n) => !n.plate),

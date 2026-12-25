@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas';
-import { createScene, anchorScene, bandInk, placedSheets, tuneOf, viewProjection, panView, zoomView, BUDGET, DEFAULT_VIEW, figureHits, drawnHubs, hubHits, pickMark, W, H } from '../scripts/scene.mjs';
+import { createScene, anchorScene, bandInk, placedSheets, tuneOf, viewProjection, panView, zoomView, BUDGET, DEFAULT_VIEW, figureHits, hubHits, pickMark, W, H } from '../scripts/scene.mjs';
 import { territory, BANDS, bandsAt, WORLD_BAND, ROSE, DEFAULT_OVERLAP } from '../scripts/atlas.mjs';
 import { coastNames, joinNames } from '../scripts/names.mjs';
 
@@ -266,7 +266,7 @@ test('the hub of each bare chart is a point of interest saying it drew no rose; 
     const hub = scene.bareHubs.find((h) => h.source === src);
     assert.ok(hub, `${src}: the sheet's hub is a point of interest`);
     const [x, y] = data.proj.toPx([hub.lon, hub.lat]);
-    const mark = hubHits(drawnHubs(scene), data.proj, { x0: 0, y0: 0, x1: W, y1: H }).find((m) => Math.hypot(m.x - x, m.y - y) < 1);
+    const mark = hubHits(anchorScene(scene, data), data.proj, { x0: 0, y0: 0, x1: W, y1: H }, zoom).find((m) => Math.hypot(m.x - x, m.y - y) < 1);
     assert.equal(mark?.tile.title, `${chart}: no rose`, `${src}: the hub carries the tile`);
     seen.push(src);
     assert.ok(mark.tile.drawn && mark.tile.real, `${src}: the tile says what was drawn and what was there`);
@@ -277,6 +277,31 @@ test('the hub of each bare chart is a point of interest saying it drew no rose; 
     assert.equal(off.bareHubs.length, 0, `${src}: no bare hub with historical accuracy off`);
   }
   assert.equal(seen.length, 4);
+});
+
+test('a hidden bare hub takes no click: none at zero ink in a page turn, and no word of a lent rose with the roses hidden', async () => {
+  // the turn at 4 places two bands' sheets; the Carte Pisane's eastern circle stands in one of them (the test above)
+  const view = { lon: 27.4, lat: 36.8, zoom: 4 }, rect = { x0: 0, y0: 0, x1: W, y1: H };
+  const { scene, data } = await createScene(env, { view, scale: 'off' });
+  const a = anchorScene(scene, data), hub = a.hubs.find((h) => h.source === 'Carte Pisane, eastern circle');
+  assert.equal(a.bands.length, 2, 'both bands are placed');
+  assert.ok(a.bands.includes(hub?.band), 'the hub takes its sheet\'s ink');
+  // the view zoomed past the span either way, before the stop places it anew: one band is whole, the other at no ink
+  const clickAt = (zoom) => { const proj = viewProjection({ ...view, zoom }); return pickMark(hubHits(a, proj, rect, zoom), proj.toPx([hub.lon, hub.lat]), 10); };
+  const shown = [3.5, 4.5].filter((zoom) => bandInk(a.bands, zoom, a.turn)(hub.band) > 0);
+  assert.equal(shown.length, 1, 'the sheet is inked on one side of the turn only');
+  for (const zoom of [3.5, 4.5]) assert.equal(clickAt(zoom)?.tile.title, shown.includes(zoom) ? 'Carte Pisane: no rose' : undefined, `a click on the hub at ${zoom}`);
+
+  // each bare hub with the rose chip off: it still answers, and says nothing of a rose drawn there
+  let lent = 0;
+  for (const [lon, lat, zoom] of [[7.4, 40, 5], [27.4, 36.8, 4], [25.2, 37.5, 7], [14.5, 40, 5]]) {
+    const at = { view: { lon, lat, zoom }, scale: 'off' }, tiles = async (o) => { const s = await createScene(env, { ...at, ...o }); return hubHits(anchorScene(s.scene, s.data), s.data.proj, rect, zoom).map((m) => m.tile); };
+    const on = await tiles({}), off = await tiles({ kinds: ['monster', 'ship'] });
+    lent += on.filter((t) => /lent/.test(t.real)).length;
+    assert.equal(off.length, on.length, 'the hub is there with the roses hidden');
+    assert.ok(off.every((t) => !/lent/.test(t.real)), 'no tile speaks of a rose that is hidden');
+  }
+  assert.ok(lent > 0, 'a rose is lent at one of the hubs with the roses shown');
 });
 
 test('the first page holds the Catalan Atlas rose where its lines meet, and its ships and monsters open a tile', async () => {
