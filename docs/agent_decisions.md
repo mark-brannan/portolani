@@ -873,3 +873,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261225t070320z
 - an older link with a sprites= list opens without Dulcert's figures, as written Undo: revert the PR; or add the figure keys in selectionFromHash ([#437](https://github.com/mark-brannan/portolani/pull/437))
+
+### 20261226t183459z
+- The fuller icons mockup keeps each toolbar icon's subject and draws it at 38 px in the 44 px button, where today's are 28 px. Undo: delete docs/mockups/fuller-icons ([#489](https://github.com/mark-brannan/portolani/pull/489))
