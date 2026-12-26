@@ -221,12 +221,15 @@ test('a line is never cut where another sheet lies, only split at the antimeridi
 test('curated sheets carry their charts\' own figures', () => {
   const ids = new Set(['vivid', 'scanned'].flatMap((p) => JSON.parse(readFileSync(new URL(`../packs/${p}/pack.json`, import.meta.url))).sprites.map((s) => s.id)));
   const by = Object.fromEntries(CURATED.map((c) => [c.source, c]));
-  // the four Mediterranean charts drew no rose, beast or ship at sea: bare, with no set, so they keep the seeded figures, lent
-  for (const s of ['Carte Pisane, western circle', 'Carte Pisane, eastern circle', 'Vesconte, 1311', 'Dulcert, 1339']) assert.deepEqual([by[s].ornaments, by[s].bare], [undefined, true], s);
+  // three Mediterranean charts drew no rose, beast or ship at sea: bare, with no set, so they keep the seeded figures, lent;
+  // Dulcert's set is his land figures alone, so his sheet is bare too and keeps the seeded sea (dulcert-figures.test.mjs)
+  for (const s of ['Carte Pisane, western circle', 'Carte Pisane, eastern circle', 'Vesconte, 1311']) assert.deepEqual([by[s].ornaments, by[s].bare], [undefined, true], s);
+  assert.equal(by['Dulcert, 1339'].bare, true);
+  assert.deepEqual([...new Set(by['Dulcert, 1339'].ornaments.map((f) => f.kind))], ['figure']);
   const marina = by['Carta Marina, 1539'].ornaments;
   assert.deepEqual(['rose', 'monster', 'ship'].map((k) => marina.filter((f) => f.kind === k).length), [4, 11, 12]);
   for (const c of CURATED) for (const f of c.ornaments ?? []) {
-    assert.ok(['rose', 'monster', 'ship'].includes(f.kind) && Math.abs(f.lon) <= 180 && Math.abs(f.lat) <= 90, `${c.source} ${JSON.stringify(f)}`);
+    assert.ok(['rose', 'monster', 'ship', 'figure'].includes(f.kind) && Math.abs(f.lon) <= 180 && Math.abs(f.lat) <= 90, `${c.source} ${JSON.stringify(f)}`);
     if (f.sprite) assert.ok(ids.has(f.sprite), `${c.source}: no sprite ${f.sprite}`);
   }
   const baltic = sheetsFor({ lon: 19.5, lat: 58, zoom: 5.3 }, { curated: true, overlap: 'smallest' });
