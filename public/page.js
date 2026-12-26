@@ -860,7 +860,7 @@ async function render() {
       debug: parseDebug(style.debug).debug, tune: parseTune(style.tune).tune,
     });
     if (me !== run) return; // a newer change or a move superseded this one
-    ground = { world, coarse, bg, voyages: scene.voyages, marks: drawnMarks(scene, data), peaks: drawnPeaks(scene, data), anchored: anchorScene(scene, data), overlays: scene.overlays, cards: { cartouche: kinds.includes('cartouche') ? scene.cartouche : null, scaleSprite: scene.scaleSprite, scale: style.scale, bg } };
+    ground = { world, coarse, bg, clear: data.clear, voyages: scene.voyages, marks: drawnMarks(scene, data), peaks: drawnPeaks(scene, data), anchored: anchorScene(scene, data), overlays: scene.overlays, cards: { cartouche: kinds.includes('cartouche') ? scene.cartouche : null, scaleSprite: scene.scaleSprite, scale: style.scale, bg } };
     if (JSON.stringify(voyageInk()) !== inkKey) { showVoyage(); render(); return; } // the sheet laid or lifted changed which voyages cross it: draw again in their inks
     applyReveal(); applyPulse();
     if (style.autoTitle) $('title').value = scene.cartouche.title; // the box shows what the cartouche letters, and cannot be edited
@@ -871,11 +871,12 @@ async function render() {
     const t1 = performance.now();
     const fading = scene.overlays.find((o) => o.mode === 'sheet' && o.id === fadeIn);
     if (fading) { fadeIn = null; fading.alpha = 0; } // drawn without the sheet, which fades in over it
+    drawCards(); // before the scene, whose lakes keep off the title card
+    data.clear.push(...pinnedBoxes());
     ctx.clearRect(0, 0, W, H);
     drawScene(ctx, scene, data, bg, { scale: 1, x: 0, y: 0 });
     if (fading) fadeSheet(fading, data.proj, me);
     drawPictures(ctx);
-    drawCards();
     placeSheetChips(); showCompass();
     if (!fading || fading.alpha >= 1) placeLayer(); // a sheet fading in places it when whole
     preparePictures().then((fresh) => { if (fresh && me === run) repaint('pictures dealt'); }, () => {}); // the chosen subject's pictures, drawn once loaded
@@ -895,6 +896,12 @@ async function render() {
 // The cards: the cartouche at the top of the window and the scale bar at the foot of the map, each on a
 // canvas of its own, drawn at the sheet's size and shown at 1.1 times the sheet's scale on the page.
 const cardCartouche = $('cardCartouche'), cardScale = $('cardScale');
+// The toolbar and, on a phone, the title card, as boxes in canvas px: a lake's lozenge keeps off them (water.mjs)
+function pinnedBoxes() {
+  const c = canvas.getBoundingClientRect(), kx = W / c.width, ky = H / c.height;
+  return [document.querySelector('#where .row'), cardCartouche].map((el) => el.getBoundingClientRect()).filter((r) => r.width > 0)
+    .map((r) => ({ x0: (r.left - c.left) * kx, y0: (r.top - c.top) * ky, x1: (r.right - c.left) * kx, y1: (r.bottom - c.top) * ky }));
+}
 function drawCards(scaleOnly = false) { // scaleOnly: a moving frame, where only the scale bar depends on the view
   const c = ground?.cards, on = phone.matches && c;
   cardCartouche.hidden = !(on && c.cartouche);
@@ -916,6 +923,13 @@ addEventListener('resize', () => { drawCards(); hideTile(); $('cornerTurn').hidd
 // keep to the window's edges
 addEventListener('resize', () => { if (scrollX || scrollY) scrollTo(0, 0); });
 phone.addEventListener('change', () => { drawCards(); if (ground) render(); }); // the sheet is placed again with or without them
+// The toolbar covers another part of the map once the canvas changes size, with the window or, on a phone, with a drawer
+// opening or closing: the lozenges that keep off it are drawn again, any tile left up. A flight draws them when it lands.
+let resized = 0;
+new ResizeObserver(() => {
+  clearTimeout(resized);
+  if (ground && style.lakes === 'aguiar') resized = setTimeout(() => { if (!flightTo) { keepTile = true; render(); } }, 200);
+}).observe(canvas);
 
 // ---------------------------------------------------------------- the drawers
 
@@ -1110,9 +1124,9 @@ const LOOKS = [
   chartLook('Plain', 'no chart’s hand: the rose, towers and lines drawn in code, no washes or relief', ['rose', 'town'],
     ['p:rose', ...SPRITES.filter((s) => s.pack === 'plain' && s.kind === 'town').map((s) => encodeKey(s.key))],
     { land: 'off', rivers: 'plain', lakes: 'plain', mountains: 'off', trees: 'off', peaks: 'off' }),
-  { ...chartLook('Aguiar, 1492', 'the oldest dated Portuguese chart: its roses and walled towns, wiggled rivers, lakes as lozenges, no creatures', ['rose', 'town'],
+  chartLook('Aguiar, 1492', 'the oldest dated Portuguese chart: its roses and walled towns, wiggled rivers, lakes as lozenges, no creatures', ['rose', 'town'],
     ['s:rose-aguiar', 's:rose-aguiar-b', ...AGUIAR_SCAN, ...AGUIAR_DRAWN, ...HILLS],
-    { density: 0.5, land: 'off', seaTint: true, rivers: 'aguiar', lakes: 'aguiar', mountains: 'off', trees: 'off', ink: '#596456', parchment: '#eae9db' }), mockup: true },
+    { density: 0.5, land: 'off', seaTint: true, rivers: 'aguiar', lakes: 'aguiar', mountains: 'off', trees: 'off', ink: '#596456', parchment: '#eae9db' }),
   { ...chartLook('Carta Marina, 1539', 'Olaus Magnus’s woodcut: a crowded sea of monsters and ships, coloured hills and woods, hatched lakes', ['monster', 'ship'],
     ['s:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:ship-a', 's:ship-b', 'p:rose', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
     { density: 1.5, placement: 'seeded', land: 'off', islands: true, rivers: 'marina', lakes: 'marina', playas: 'ruled', mountains: 'ink', mountainWash: true, trees: 'marina', ink: '#313428', parchment: '#b3a787' }), mockup: true },
@@ -1174,7 +1188,7 @@ function moved(next, flying = false) {
 function paintFrame(doing) {
   const t = performance.now();
   // the 10m cells placed last while they cover the view; 50m otherwise, until it stops and is placed again
-  drawGround(ctx, covers(ground.world, view) ? ground.world : ground.coarse, view, ground.bg);
+  drawGround(ctx, covers(ground.world, view) ? ground.world : ground.coarse, view, ground.bg, ground.clear);
   // the placed ornaments, held to the earth; a flight leaves them out once it is more than fly.hold zoom levels from
   // where they were placed, since shrunk they crowd into a blot and grown they smear, and the coast keeps the place
   const anchored = !flightTo || Math.abs(Math.log2(viewProjection(view).k / ground.anchored.k)) <= fly.hold;
