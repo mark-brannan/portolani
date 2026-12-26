@@ -885,3 +885,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t193319z
 - The moods also reset the region names and the scale bar, and the three looks sit in a row of their own under the moods Undo: revert ([#492](https://github.com/mark-brannan/portolani/pull/492))
+
+### 20261226t193752z
+- Dropped the hill humps from the drag frame rather than drawing them in ink: the still map draws none Undo: revert ([#493](https://github.com/mark-brannan/portolani/pull/493))
