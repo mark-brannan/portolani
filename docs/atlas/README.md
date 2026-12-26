@@ -284,10 +284,8 @@ scan together with its roses in one pass: the centre, the ring and all sixteen n
 similarity fit per ring ([centres.md](centres.md) has the method). The drawn roses are nodes of the
 ring, and the ring is fitted through them. Why: the chartmaker's roses are the evidence of where
 the network stood, and a ring placed by any other rule would put a historical rose where no lines
-meet. Juan de la Cosa's chart is reread in its own session before its roses are drawn: its readings
-in [centres.md](centres.md) and [ornaments.md](ornaments.md) disagree with each other (node roses at
-bearings 57°, 136° and 264° from the read centre, where multiples of 22.5° were expected, and at 306
-to 429 px from it, where the ring is 360 px).
+meet. On Juan de la Cosa's chart the drawn roses of the west ring stand within 2 px of its hub and nodes
+([centres.md](centres.md#juan-de-la-cosa-1500)).
 
 The world band is the exception again: at those zooms the earth is one page, so it takes every
 curated sheet from the planispheres down to the Carte Pisane's two circles.
@@ -458,8 +456,6 @@ wait on it.
 - The exact centres and extents of the curated sheets: a scan of each chart, the ring and its
   roses read off it in one pass, and the position transferred to the modern earth. One chart at a
   time, with the crop kept in this folder as the town and Carta Marina folders keep theirs.
-- Juan de la Cosa's ring and roses, reread in their own session: its readings in centres.md and
-  ornaments.md disagree ("The curated sheets"), and its roses wait on the rereading.
 - The crossfade's cost per frame, measured against the bars in "Risks and the measurement" before it
   ships.
 - Whether a child sheet's circle should sit on a node of its parent's, so zooming in descends into
@@ -533,8 +529,7 @@ references are to the printed chapter where given.
   Book 2, ch. 10, Gari Ledyard: the Kangnido (pp. 244–48):
   <https://press.uchicago.edu/books/HOC/HOC_V2_B2/HOC_VOLUME2_Book2_chapter10.pdf>.
 
-Unverified, and so not claimed above: the geometry of the Juan de la Cosa chart's rhumb network;
-which leaf of the Catalan Atlas carries its rose (the BnF says folio 5v); Pujades's own words on
-Vesconte's order of work, which were read only through Wikipedia; the 1628 printing of the *Wubei
+Unverified, and so not claimed above: which leaf of the Catalan Atlas carries its rose (the BnF says
+folio 5v); Pujades's own words on Vesconte's order of work, which were read only through Wikipedia; the 1628 printing of the *Wubei
 zhi*, also read only there; and the Ryukoku University shelfmark of the Kangnido, which was not
 found.

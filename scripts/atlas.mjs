@@ -90,8 +90,7 @@ export function hiddenCircle(extent, radius = 0.4) {
 // a sheet serves: those in which its extent is one to two windows wide at the band's first zoom, the range a grid
 // sheet spans across its one-level band; wider than that, a chart is a page of the band above. The world band, below
 // the first band, takes every curated sheet seen at the view's zoom (keptIn), under the world sheet (WORLD_SHEET).
-// The Carta Marina has no ring and de la Cosa's is in pixels, so both keep the rule of the old overview grid, 0.4 of
-// its 19.2 degree cell (7.68 degrees).
+// The Carta Marina has no ring, so it keeps the rule of the old overview grid, 0.4 of its 19.2 degree cell (7.68 degrees).
 const RULE = 7.68;
 const servedBands = (extent) => BANDS.filter((b) => { const w = (extent.east - extent.west) / b.width; return w >= 1 - EPS && w <= 2 + EPS; }).map((b) => b.band);
 // A curated chart's own figures (docs/atlas/ornaments.md), as { kind, sprite, lon, lat }: `sprite` names the
@@ -122,11 +121,15 @@ const CATALAN = figures({
   monster: [['catalan-siren', 113.1, 15.8]],
   ship: [[null, -15.5, 26.1], ['catalan-ship', 50.6, 41.1], ['catalan-junk', 81.2, 13.2]],
 });
-// Juan de la Cosa's figures on the sheet's extent (ornaments.md): one ship in the South Atlantic, too faint at the scan's
-// size to cut, which stands in one of the chart's own ships off India. The chart draws no beast at sea. Its four roses are
-// listed in ornaments.md and not drawn until the ring is reread, so the sheet keeps the roses at the hub and nodes of the
-// ring it draws (scene.mjs); its fleet off India and the ship off the Cape lie east of the extent.
+// Juan de la Cosa's west ring (centres.md), and his figures on the sheet's extent (ornaments.md): the roses at that ring's
+// hub and at its south-east, west and east nodes, placed by the ring so each stands where its lines meet; and one ship in
+// the South Atlantic, too faint at the scan's size to cut, which stands in one of the chart's own ships off India. The
+// north-east node's rose is not listed: the Catalan rose every view draws (ROSE) stands 2 degrees from it and would
+// overlap it. The chart draws no beast at sea; its fleet off India, the ship off the Cape and the east ring's roses lie
+// east of the extent.
+const COSA_RING = { lon: -45.9, lat: 21.0, radius: 36.8 };
 const DE_LA_COSA = figures({
+  rose: [COSA_RING, ...[6, 12, 4].map((i) => ringNodes(COSA_RING)[i])].map((n) => [null, n.lon, n.lat]),
   ship: [[null, 2.8, -17.8]],
 });
 export const CURATED = [
@@ -136,7 +139,7 @@ export const CURATED = [
   { name: 'Europe and the Mediterranean', source: 'Dulcert, 1339', extent: { west: -25, east: 42, south: 28, north: 60 }, lon: 14.5, lat: 40.0, radius: 17, bare: true },
   { name: 'The known world of 1375', source: 'Catalan Atlas', extent: { west: -25, east: 120, south: 10, north: 60 }, lon: -5.4, lat: 42.3, radius: 16, ornaments: CATALAN, style: 'catalan' },
   { name: 'Scandinavia and the Baltic', source: 'Carta Marina, 1539', extent: { west: -25, east: 45, south: 53, north: 72 }, lon: 19.7, lat: 61.7, radius: RULE, ornaments: CARTA_MARINA, style: 'carta-marina' },
-  { name: 'The Atlantic and the Americas', source: 'Juan de la Cosa, 1500', extent: { west: -100, east: 20, south: -20, north: 65 }, lon: -45, lat: 23.4, radius: RULE, ornaments: DE_LA_COSA, style: 'de-la-cosa' },
+  { name: 'The Atlantic and the Americas', source: 'Juan de la Cosa, 1500', extent: { west: -100, east: 20, south: -20, north: 65 }, ...COSA_RING, ornaments: DE_LA_COSA, style: 'de-la-cosa' },
 ].map((c) => ({ ...c, bands: servedBands(c.extent), area: (c.extent.east - c.extent.west) * (c.extent.north - c.extent.south) }));
 const within = (e, lon, lat) => lon >= e.west && lon <= e.east && lat >= e.south && lat <= e.north;
 const overlaps = (a, b) => a.west < b.east && b.west < a.east && a.south < b.north && b.south < a.north;
@@ -239,14 +242,17 @@ export function splitAtSeam(line) {
   return out;
 }
 
-function curatedCircle(c) {
-  const cy = mercDeg(c.lat), R = c.radius / Math.cos(c.lat * RAD), nodes = [];
+// A read ring's sixteen nodes, clockwise from north, round on the Mercator page.
+function ringNodes({ lon, lat, radius }) {
+  const cy = mercDeg(lat), R = radius / Math.cos(lat * RAD), nodes = [];
   for (let i = 0; i < NODES; i++) {
     const b = (i * 2 * Math.PI) / NODES;
-    nodes.push({ lon: c.lon + R * Math.sin(b), lat: unMercY(cy + R * Math.cos(b)) });
+    nodes.push({ lon: lon + R * Math.sin(b), lat: unMercY(cy + R * Math.cos(b)) });
   }
-  return { lon: c.lon, lat: c.lat, radius: c.radius / (c.extent.north - c.extent.south), nodes };
+  return nodes;
 }
+
+const curatedCircle = (c) => ({ lon: c.lon, lat: c.lat, radius: c.radius / (c.extent.north - c.extent.south), nodes: ringNodes(c) });
 
 // Widths, in windows, a curated sheet is seen at in the world band; narrower or wider, it contributes nothing to the view.
 const WORLD_SEEN = { min: 0.25, max: 4 };
