@@ -1,0 +1,69 @@
+<!doctype html><meta charset=utf-8><title>Peak tile mockup</title><style>
+/* the page's tile (public/index.html .tile), unpositioned so several stand side by side */
+@font-face { font-family: 'IM Fell English'; src: url('../../../downloads/IMFeENrm28P.ttf'); }
+@font-face { font-family: 'IM Fell English'; font-style: italic; src: url('../../../downloads/IMFeENit28P.ttf'); }
+:root { --fg: #3b2a1a; --muted: #7a6a58; --line: #d8cdb6; --panel: #efe3c6; --rule: #b89a68; --accent: #8c2f1e; --margin: #1d1913; --margin-ink: #a39679;
+  --serif: 'IM Fell English', Georgia, serif; }
+body { margin: 0; padding: 18px; background: var(--margin); color: var(--margin-ink); font: 14px/1.4 system-ui, sans-serif; }
+h2 { margin: 0 0 8px; font: 600 14px system-ui, sans-serif; color: #d8cdb6; }
+.grid { display: grid; width: max-content; padding: 0 0 22px; grid-template-columns: repeat(4, 300px); gap: 18px 22px; align-items: start; }
+.head { font: 12px/1.35 system-ui, sans-serif; color: var(--margin-ink); }
+.head b { display: block; font-size: 13px; color: #e9d8b4; }
+.tile {
+  position: relative; box-sizing: border-box; width: 300px; margin: 0; padding: 10px 28px 12px 14px; background: var(--panel); color: var(--fg); font: 13px/1.4 var(--serif);
+  border: 1px solid var(--rule); outline: 1px solid var(--rule); outline-offset: -4px; box-shadow: 0 4px 20px rgb(0 0 0 / 0.3);
+}
+.tile p { margin: 0 0 6px; }
+.tile p:last-of-type { margin-bottom: 0; }
+.tile-title { font-size: 15px; font-weight: bold; }
+.tile-date { font-style: italic; color: var(--muted); }
+.tile-source { font-size: 12px; color: var(--muted); }
+.tile-close { position: absolute; top: 4px; right: 6px; padding: 0 6px; font: 18px/1 var(--serif); color: var(--fg); background: none; border: 0; }
+/* new in the candidates */
+.tile a { color: var(--accent); text-underline-offset: 2px; }
+.tile-alt { font-style: italic; color: var(--muted); margin-top: -6px !important; }
+</style><body><div id=o></div><script>
+// Natural Earth 10m geography regions elevation points (node_modules/coastlines/data/
+// ne-geography-regions-elevation-points-10m.geojson), these fields verbatim; slimPeaks keeps only name and elevation.
+const PEAKS = [
+  { name: 'Mount Rainier', elevation: 4392, name_alt: null, comment: null, note: 'From PeakBagger.com, with kind permission.', region: 'North America', subregion: null, wikidataid: 'Q194057' },
+  { name: 'Denali', elevation: 6194, name_alt: 'Mt. McKinley', comment: 'Highest point in N. America', note: null, region: 'North America', subregion: null, wikidataid: 'Q130018' },
+  { name: 'Monte Etna', elevation: 3322, name_alt: null, comment: null, note: null, region: 'Europe', subregion: 'Mediterranean Sea', wikidataid: null },
+  { name: 'Mount Taranaki', elevation: 2518, name_alt: 'Mount Egmont', comment: null, note: null, region: 'Oceania', subregion: 'New Zealand', wikidataid: 'Q850051' },
+];
+const height = (p) => { const m = Math.round(p.elevation), ft = Math.round(p.elevation / 0.3048); return `${m.toLocaleString('en')} m (${ft.toLocaleString('en')} ft)`; };
+const where = (p) => [p.region, p.subregion].filter(Boolean).join(', ');
+const wd = (q) => `https://www.wikidata.org/wiki/${q}`;
+const wp = (q) => `https://www.wikidata.org/wiki/Special:GoToLinkedPage/enwiki/${q}`; // English Wikipedia's article, through Wikidata's sitelink
+const esc = (s) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
+const P = (cls, html) => html ? `<p class="${cls}">${html}</p>` : '';
+const link = (href, text) => `<a href="${href}" target=_blank rel="noopener noreferrer">${text}</a>`;
+const tile = (body) => `<div class=tile><button class=tile-close>×</button>${body}</div>`;
+
+const CANDIDATES = [
+  ['Today', 'name and height only (peaks.mjs peakTile)',
+    (p) => P('tile-title', esc(p.name)) + P('tile-date', height(p))],
+  ['A. Notes as lines', 'height; then "Also called", the region, and Wikidata, each its own line',
+    (p) => P('tile-title', esc(p.name)) + P('tile-date', height(p))
+      + P('tile-text', p.name_alt && `Also called ${esc(p.name_alt)}.`)
+      + P('tile-text', esc(where(p)))
+      + P('tile-source', p.wikidataid && `Read: ${link(wd(p.wikidataid), `Wikidata ${p.wikidataid}`)}`)],
+  ['B. One meta line, Wikipedia link', 'the other name under the title; height · region in the meta line; NE comment as text; Wikipedia through Wikidata',
+    (p) => P('tile-title', esc(p.name)) + P('tile-alt', p.name_alt && `or ${esc(p.name_alt)}`)
+      + P('tile-date', [height(p), esc(where(p))].filter(Boolean).join(' · '))
+      + P('tile-text', p.comment && `${esc(p.comment)}.`)
+      + P('tile-source', p.wikidataid && `Read: ${link(wp(p.wikidataid), 'Wikipedia')} · ${link(wd(p.wikidataid), 'Wikidata')}`)],
+  ['C. Gazetteer entry', 'labelled lines, as a laid chart\'s note; the height\'s source when NE names one',
+    (p) => { const L = (k, v) => v ? `<p class=tile-text><strong>${k}</strong> ${v}</p>` : '';
+      return P('tile-title', esc(p.name)) + L('Also.', p.name_alt && esc(p.name_alt)) + L('Where.', esc(where(p)))
+        + L('Height.', height(p) + (p.comment ? `; ${esc(p.comment[0].toLowerCase() + p.comment.slice(1))}` : ''))
+        + P('tile-source', ['Natural Earth', p.note && /PeakBagger/.test(p.note) ? 'height from PeakBagger.com' : null].filter(Boolean).join(', ')
+          + (p.wikidataid ? ` · ${link(wd(p.wikidataid), p.wikidataid)}` : '')); }],
+];
+
+const only = new URLSearchParams(location.search).get('c'); // ?c=1 shows one candidate beside today
+const cols = only == null ? CANDIDATES : [CANDIDATES[0], CANDIDATES[+only]];
+o.innerHTML = `<div class=grid style="grid-template-columns:repeat(${cols.length},300px)">`
+  + cols.map(([n, d]) => `<div class=head><b>${n}</b>${d}</div>`).join('')
+  + PEAKS.map((p) => cols.map(([, , f]) => tile(f(p))).join('')).join('') + '</div>';
+</script>
