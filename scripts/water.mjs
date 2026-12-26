@@ -3,8 +3,9 @@
 // the reader sees it. Each style table maps a menu option to a function drawing it,
 // (g, data, features): `data` is { proj, palette } (the view's projection, and the scene's ink,
 // pigments and seedOf, so a lake keeps its colour across views); `features` are what waterOf made,
-// already cut to the view. 'off' maps to null. A later ground layer (mountains, forests) follows the
-// same shape: a table of styles, a loader, and a pick by zoom.
+// already cut to the view. `data.clear`, if given, is the boxes pinned to the window (the cartouche, the
+// page's toolbar), { x0, y0, x1, y1 } in canvas px, that a lozenge keeps off. 'off' maps to null. A later
+// ground layer (mountains, forests) follows the same shape: a table of styles, a loader, and a pick by zoom.
 
 import { fill, limn, runs, pen, simplify, meander, boundingBox, lozenge, hatch, geojsonRings, geojsonPolygons } from 'coast-wright';
 
@@ -13,6 +14,7 @@ const RIVER_BLUE = '#2f5f8f', RIVER_DARK_BLUE = '#14284f'; // the plain line's b
 const LAKE_BLUE = '#7fa3b8', HATCH_BLUE = '#2e5a7a', LAKE_GREY = '#8fa3a8';
 const LOZENGE_PX = 120; // a lake whose footprint is shorter than this is drawn as a lozenge (Aguiar)
 const LAKE_MIN_PX = 8; // and one shorter than this is too small to draw as one at this zoom
+const CLEAR_PX = 6; // the least gap between a lozenge, its comb with it, and a box of `data.clear`
 
 // Whether a river or lake is worth drawing at a zoom: Natural Earth's own min_zoom, counted in
 // 256 px tiles, one zoom behind the scene's 512 px ones. The greatest show from far out, every 50m
@@ -106,10 +108,15 @@ function spurs({ cx, cy, angle, length, width }) {
   });
 }
 
+// Whether any point of a glyph's lines comes within CLEAR_PX of a box: its points stand closer together than a box is wide.
+const crowds = (lines, boxes) => boxes.some((b) => lines.some((line) => line.some(([x, y]) =>
+  x > b.x0 - CLEAR_PX && x < b.x1 + CLEAR_PX && y > b.y0 - CLEAR_PX && y < b.y1 + CLEAR_PX)));
+
 export const LAKES = {
   off: null,
   // Aguiar, 1492: a small lake is a lozenge washed red, rose or green, with a comb of tributaries
-  // above it; a great one keeps its shape, washed blue and hatched with waves
+  // above it; a great one keeps its shape, washed blue and hatched with waves. A lozenge stands for its
+  // lake, larger than the water it marks, so one that would crowd a box of `data.clear` is left out, as a town is
   aguiar: (g, data, features) => {
     const { toPx, seam } = data.proj, { pigments, seedOf } = data.palette;
     const great = [], shores = [], small = [];
@@ -123,17 +130,18 @@ export const LAKES = {
         if (box.length >= LOZENGE_PX) { great.push(...part.polys); shores.push(...part.shore); }
         else if (box.length >= LAKE_MIN_PX) {
           const length = Math.max(box.length * 1.15, 34);
-          small.push({ fit: { ...box, length, width: Math.max(length * 0.42, box.width) }, wash: pigments[(seedOf(f.key) >>> 0) % pigments.length] });
+          const fit = { ...box, length, width: Math.max(length * 0.42, box.width) }, outline = lozenge(fit), comb = spurs(fit);
+          if (!crowds([outline, ...comb], data.clear ?? [])) small.push({ outline, comb, wash: pigments[(seedOf(f.key) >>> 0) % pigments.length] });
         }
       }
     }
     trueLakes(g, data, great, shores, BLUE_HATCHED);
     if (!small.length) return;
-    stroke(g, small.flatMap((s) => spurs(s.fit)), RIVER_INK, 2);
+    stroke(g, small.flatMap((s) => s.comb), RIVER_INK, 2);
     g.save();
     g.lineWidth = 2; g.lineJoin = 'round'; g.strokeStyle = RIVER_INK;
-    for (const { fit, wash } of small) {
-      g.beginPath(); pen(g, [lozenge(fit)], { close: true });
+    for (const { outline, wash } of small) {
+      g.beginPath(); pen(g, [outline], { close: true });
       g.globalAlpha = 0.85; g.fillStyle = wash; g.fill();
       g.globalAlpha = 1; g.stroke();
     }

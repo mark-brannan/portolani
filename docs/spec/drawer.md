@@ -365,6 +365,9 @@ Feature: Lakes  (chips `#lakes`, hash `lakes`, default `marina`, values `off|agu
     When the user clicks "Lozenges"
     Then the hash gains `lakes=aguiar` and Como draws as a diamond, while Maggiore, about 150 px long at this zoom, keeps its true shape (estimated from `LOZENGE_PX = 120`, water.mjs:14; not rendered)
     # lozenge vs true shape switches at 120 px, not a control
+  Scenario: lozenges keep off the toolbar and the cartouche [verified test/hash.test.mjs, test/water.test.mjs]
+    Given the chart at `#map=3.40/42.000/2.000&lakes=aguiar`
+    Then no lozenge, nor the tributaries above it, is drawn under or against the toolbar or the cartouche, at a desktop's width or a phone's
 
 Feature: Reefs  (chips `#reefs`, hash `reefs`, default `crosses`, values `off|crosses|dots`) [verified page.js:120, 203, 419; reefs.mjs] (#337)
   Scenario: red dots
