@@ -8,6 +8,16 @@
     "name": "The first crossers of Wallacea",
     "group": true,
     "bio": "Hominins who crossed the sea from Bali or Java into the islands east of the Wallace Line between about a million and 700,000 years ago, and reached Flores, where their fossils lie at Mata Menge. They were probably descended from Homo erectus, grown small on the island, and probably ancestral to Homo floresiensis. Whether they crossed on purpose, on rafts, or were carried off by storms and floods, nobody knows.",
+    "images": [
+      {
+        "file": "Mata_Menge.png",
+        "kind": "map",
+        "author": "Meagan J. Powley, Indra Sutisna, Katarina M. Mikac, Unggul Prasetyo Wibowo, Gerrit D. van den Bergh",
+        "date": "2021",
+        "licence": "CC BY 4.0",
+        "note": "Mata Menge on Flores, where stone tools and bones from close to their time lie. No picture of them exists."
+      }
+    ],
     "sources": [
       "ancient-maritime-history",
       "mata-menge"
@@ -22,6 +32,16 @@
     "name": "The first peoples of Sahul",
     "group": true,
     "bio": "The ancestors of Aboriginal Australians and of the first peoples of New Guinea, who crossed from the islands of Wallacea to Sahul, the one continent of Australia and New Guinea, between about 65,000 and 50,000 years ago. The sea stood more than 100 metres lower than today, and still every way across meant open water.",
+    "images": [
+      {
+        "file": "Lake_Mungo_lunette.jpg",
+        "kind": "site",
+        "author": "Rueparadis",
+        "date": "2018",
+        "licence": "CC BY-SA 4.0",
+        "note": "Part of the lunette, the old shore dune, at Lake Mungo in New South Wales. People lived by this lake more than 40,000 years ago."
+      }
+    ],
     "sources": [
       "prehistory-of-australia",
       "madjedbebe"
@@ -36,6 +56,16 @@
     "name": "The makers of the Pesse canoe",
     "group": true,
     "bio": "Mesolithic people of the north European plain who, between about 8040 and 7510 BC, hollowed a Scots pine log into the oldest boat yet found. Nothing else of theirs is known from the find; the canoe stands for them.",
+    "images": [
+      {
+        "file": "Boomstamkano_van_Pesse,_Drents_Museum,_1955-VIII-2.jpg",
+        "kind": "artefact",
+        "author": "Drents Museum",
+        "date": "8040-7510 BC",
+        "licence": "CC BY 3.0",
+        "note": "The Pesse canoe, a hollowed Scots pine log made between 8040 and 7510 BC, in the Drents Museum."
+      }
+    ],
     "sources": [
       "pesse-canoe"
     ]
@@ -1211,6 +1241,16 @@
     "name": "The crew and merchants of the Uluburun ship",
     "group": true,
     "bio": "The unnamed crew of a Late Bronze Age merchant ship that sank off the south coast of Turkey. Among its finds were personal belongings of two elite individuals from the Aegean, perhaps passengers; nothing says who anyone aboard was.",
+    "images": [
+      {
+        "file": "Uluburun_copper_ingot_oxhide_shaped.jpg",
+        "kind": "artefact",
+        "author": "Zunkir",
+        "date": "2026",
+        "licence": "CC BY-SA 4.0",
+        "note": "A copper ingot from the wreck, cast in the shape called an oxhide, in the Bodrum Museum of Underwater Archaeology."
+      }
+    ],
     "sources": [
       "uluburun-shipwreck"
     ],
@@ -1224,6 +1264,16 @@
     "name": "The Minoan traders",
     "group": true,
     "bio": "The sailors and merchants of Bronze Age Crete, whose modern name, Minoan, comes from the mythical King Minos of Knossos; what they called themselves is unknown. They were traders, and their contacts reached Egypt, Cyprus, Canaan and the Levantine coast, and Anatolia. No ship or captain of theirs is known; what survives is pottery, frescoes and Egyptian paintings of men bringing gifts, the keftiu.",
+    "images": [
+      {
+        "file": "Minoan_fresco,_showing_a_fleet_and_settlement_Akrotiri.jpg",
+        "kind": "scene",
+        "author": "Unknown Minoan painter",
+        "date": "17th century BC",
+        "licence": "Public domain",
+        "note": "The ship fresco from Akrotiri on Thera, painted in the Minoan manner about the 17th century BC, showing a fleet and a harbour town."
+      }
+    ],
     "sources": [
       "minoan-civilization"
     ],
@@ -1237,6 +1287,16 @@
     "name": "The Yamnaya",
     "group": true,
     "bio": "Herders of the Pontic–Caspian steppe, 3300–2600 BC, named for the pits of their burials. They rode horses to manage large herds and travelled on wheeled carts and wagons. Much of the ancestry of later steppe and European peoples runs back to them or to a close relation; whether they spread the Indo-European languages is the widely held view and is still questioned. No name of theirs survives.",
+    "images": [
+      {
+        "file": "Tomb_of_Yamnaya_(Ochre_Grave)_culture_3.jpg",
+        "kind": "site",
+        "author": "Sayenko Valeriy",
+        "date": "2019",
+        "licence": "CC BY 4.0",
+        "note": "A Yamnaya grave at Zlatopillia in Ukraine, opened by archaeologists in 2019, with the bones of the person buried there."
+      }
+    ],
     "sources": [
       "yamnaya-culture"
     ],
@@ -1251,6 +1311,16 @@
     "aka": ["Beaker folk"],
     "group": true,
     "bio": "The people of the Bell Beaker culture, c. 2800–1800 BC, named for their inverted-bell drinking cup and known for copper daggers, archery, single graves and long-distance exchange, from Iberia and Britain to Hungary and Poland. Whether they were one people on the move or many peoples taking up one fashion has long been argued; ancient DNA suggests the early spread was mostly of the culture and the later one, above all into Britain, of people. No name of theirs survives.",
+    "images": [
+      {
+        "file": "Sorginaren_Txabolako_kanpai_formako_ontzia_-_1.jpg",
+        "kind": "artefact",
+        "author": "Theklan",
+        "date": "2025",
+        "licence": "CC BY-SA 4.0",
+        "note": "A bell-shaped beaker from Sorginaren Txabola in the Basque Country, in the archaeology museum of Álava."
+      }
+    ],
     "sources": ["bell-beaker-culture"],
     "view": { "lat": 47, "lon": 2, "zoom": 3.5 }
   },
@@ -1258,6 +1328,16 @@
     "name": "The Atlantic Bronze Age seafarers",
     "group": true,
     "bio": "The coastal communities of Portugal, Galicia, Atlantic France, Cornwall, Ireland and Scotland, c. 1300–700 BC, linked by regular sea trade in bronze and the tin and copper it was made from. They built cliff castles and roundhouses and buried hoards of axes and swords in rivers, lakes and bogs. No name of theirs survives.",
+    "images": [
+      {
+        "file": "Atlantic_Bronze_Age._Map_of_exchanged_items.jpg",
+        "kind": "map",
+        "author": "Sugaar",
+        "date": "2023",
+        "licence": "CC BY-SA 3.0",
+        "note": "Where the bronzes they traded along the Atlantic coast have been found. No picture of them survives."
+      }
+    ],
     "sources": ["atlantic-bronze-age", "tin-trade-antiquity"],
     "view": { "lat": 47, "lon": -6, "zoom": 3.5 }
   },
@@ -2458,6 +2538,16 @@
     "group": true,
     "family": "austronesian",
     "bio": "Speakers of the ancestral Austronesian language who left Taiwan from about 3000 BC by sea for the Philippines and the islands beyond. Their descendants spoke the languages from Madagascar to Rapa Nui. No name of theirs survives; the name is the linguists'.",
+    "images": [
+      {
+        "file": "Borobudur_Ship_-_relief.JPG",
+        "kind": "scene",
+        "author": "Andreas Sihono",
+        "date": "2010",
+        "licence": "CC BY-SA 3.0",
+        "note": "A ship with an outrigger carved at Borobudur in Java, more than 3,000 years after the first voyagers left Taiwan. Its carvers’ language, too, was Austronesian."
+      }
+    ],
     "sources": [
       "austronesian-expansion",
       "austronesian-peoples",
@@ -2474,6 +2564,16 @@
     "group": true,
     "family": "austronesian",
     "bio": "The ancestors of the CHamoru, who crossed from the Philippines about 1500 BC to the Marianas, and the people of Island Melanesia who settled central and eastern Micronesia about 200 BC. No name of theirs survives.",
+    "images": [
+      {
+        "file": "Latte1.jpg",
+        "kind": "site",
+        "author": "Hajime NAKANO from Tokyo, Japan",
+        "date": "2006",
+        "licence": "CC BY 2.0",
+        "note": "Latte stones, the pillars of CHamoru houses, in Latte Stone Park, Hagåtña, Guam. They were raised long after the first settlers came."
+      }
+    ],
     "sources": [
       "hung-2011-marianas",
       "micronesia"
@@ -2489,6 +2589,16 @@
     "group": true,
     "family": "austronesian",
     "bio": "Speakers of a Borneo language who crossed the Indian Ocean to Madagascar, and became, with African settlers who came to the island, the Malagasy. When they came is argued, from about 400 to about 1000. No name of theirs survives.",
+    "images": [
+      {
+        "file": "Outrigger_canoes_fishing_in_the_Mozambique_Channel.jpg",
+        "kind": "modern",
+        "author": "LoJallen",
+        "date": "2018",
+        "licence": "CC BY-SA 4.0",
+        "note": "Outrigger canoes fishing in the Mozambique Channel in 2018. The outrigger is an Austronesian boat form."
+      }
+    ],
     "sources": [
       "settlement-madagascar",
       "brucato-2016-madagascar"
@@ -3070,6 +3180,16 @@
     "name": "The first rice farmers of Kyushu",
     "group": true,
     "bio": "The people who brought wet-rice farming to northern Kyushu, with tools and pottery of Korean types, and gave their name to the Yayoi period: archaeologists use \"Yayoi\" for the migrants from the Korean Peninsula and regions south, who gradually mixed with the Jōmon, not for a single ethnic group. How far they were newcomers and how far Jōmon people who took up farming is argued. No name of theirs survives; the name is the archaeologists'.",
+    "images": [
+      {
+        "file": "Yayoi_pottery_(Yoshinogari_Site).JPG",
+        "kind": "artefact",
+        "author": "Abasaa",
+        "date": "2015",
+        "licence": "Public domain",
+        "note": "Yayoi pottery from the Yoshinogari site in Saga, Kyushu."
+      }
+    ],
     "sources": [
       "yayoi-period"
     ]
@@ -3083,6 +3203,16 @@
     "name": "The Ryukyuan merchant mariners",
     "group": true,
     "bio": "The crews and officials of the Ryukyu Kingdom's ships, who carried Japanese silver and swords and Chinese ceramics and medicines from Okinawa to Southeast Asia and brought back sappanwood, tin, sugar and incense. The Rekidai Hōan, the kingdom's official record, notes 150 voyages to Southeast Asia on Ryukyuan ships. Few of them are named.",
+    "images": [
+      {
+        "file": "Departure_of_a_Loo_Choo_(Ryukyu)_Junk_with_Tribute_to_Pekin_(Peking,_China)_1.jpg",
+        "kind": "scene",
+        "author": "William Smyth (sketch), F. Finden (engraving)",
+        "date": "1831",
+        "licence": "Public domain",
+        "note": "A Ryukyu tribute ship ready to sail from Naha to China, engraved in 1831 after a sketch by William Smyth of Beechey’s voyage."
+      }
+    ],
     "sources": [
       "ryukyu-kingdom"
     ]  },
@@ -3274,6 +3404,16 @@
     "name": "The merchants of the Silk Road",
     "group": true,
     "bio": "The caravan traders who carried silk, paper, glass and much else between China and the Mediterranean, most of them over one stretch only, handing goods on from town to town. The Sogdians of Samarkand held the middle of the road for centuries. Few are named; the road was walked by many people and no one is known to have gone its whole length.",
+    "images": [
+      {
+        "file": "BezeklikSogdianMerchants.jpg",
+        "kind": "scene",
+        "author": "Unknown painter",
+        "date": "9th century",
+        "licence": "Public domain",
+        "note": "Two details of a 9th-century wall painting at Bezeklik, near Turfan. One scholar takes the bearded men on the right for Sogdians."
+      }
+    ],
     "sources": [
       "silk-road",
       "sogdians"
@@ -3796,6 +3936,16 @@
     "name": "Christopher and Cosmas",
     "group": true,
     "bio": "Two Japanese youths, about 20 and 16, known only by their Christian names, taken from the Manila galleon Santa Ana by Thomas Cavendish in 1587 and carried to England. They sailed with him again in 1591 and are not mentioned afterwards; the page says they probably died when his ship was lost in 1592.",
+    "images": [
+      {
+        "file": "Thomas-cavendish-captures-the-spanish-mary-evans-picture-library.jpg",
+        "kind": "imaginary",
+        "author": "Alfred R. Waud, in Harper’s New Monthly Magazine",
+        "date": "1883",
+        "licence": "Public domain",
+        "note": "Cavendish taking the Santa Ana, the ship the two youths were on, as imagined in 1883. No picture of them is known."
+      }
+    ],
     "sources": [
       "christopher-and-cosmas"
     ]
@@ -3859,6 +4009,16 @@
     ],
     "group": true,
     "bio": "A seafaring clan of northern Kyushu, the leaders of the Ama mariners, whose night navigation made them the effective navy of Yamato from the 3rd century. They honoured the sea god Watatsumi and Azumi no Isora. Japanese historians are said to hold them Austronesian or Japanese in origin, related to the Hayato, a claim the article's own sources do not clearly support.",
+    "images": [
+      {
+        "file": "Shikanoshima_Island,_enkei.jpg",
+        "kind": "site",
+        "author": "Saigen Jiro",
+        "date": "2017",
+        "licence": "CC0",
+        "note": "Shikanoshima off Fukuoka, home of the Azumi and of their shrine."
+      }
+    ],
     "sources": [
       "azumi-people"
     ]
@@ -3872,6 +4032,16 @@
     "name": "The first people of the Japanese archipelago",
     "group": true,
     "bio": "The Upper Palaeolithic hunter-gatherers whose camps in the archipelago are dated to about 38,000 years ago, and who probably came by boat. No name of theirs survives and no individual is known from the sources read; the name is the archaeologists'.",
+    "images": [
+      {
+        "file": "JapanesePaleolithic_VariousChippedStoneTools.jpg",
+        "kind": "artefact",
+        "author": "サフィル",
+        "date": "2017",
+        "licence": "CC BY-SA 4.0",
+        "note": "Chipped stone tools of the Japanese Palaeolithic."
+      }
+    ],
     "sources": [
       "prehistory-of-japan",
       "japanese-paleolithic"
@@ -3886,6 +4056,16 @@
     "name": "The Jōmon",
     "group": true,
     "bio": "The hunter-gatherers who lived in the archipelago from about 14,000 to 300 BC and made some of the oldest pottery known. Their name is the archaeologists'. Their genes live on in the Japanese and most strongly in the Ainu; the Yayoi mixed with them rather than replacing them.",
+    "images": [
+      {
+        "file": "Jomon_Vessel_with_Flame-like_Ornamentation,_attributed_provenance_Umataka,_Nagaoka-shi,_Niigata,_Jomon_period,_3000-2000_BC_-_Tokyo_National_Museum_-_DSC05620.JPG",
+        "kind": "artefact",
+        "author": "Daderot",
+        "date": "2013",
+        "licence": "CC0",
+        "note": "A flame-style Jōmon vessel, 3000–2000 BC, thought to be from Umataka in Niigata, in the Tokyo National Museum."
+      }
+    ],
     "sources": [
       "jomon-period",
       "jomon-people"
@@ -3896,6 +4076,16 @@
     "name": "The Wakō (wokou)",
     "group": true,
     "bio": "The pirate-traders of the Korean and Chinese coasts, in two eras. The early wokou drew on several peoples; the article follows Murai Shōsuke in calling them multi-ethnic. The late wokou of the 1550s were largely led by Chinese traders: a 1553 memorial put them at 10% barbarian, 20% Ryukyuan and the rest from Fujian and Ningbo, and the History of Ming has 30% Japanese in one party of 1555. How Japanese the Japanese pirates were is the question.",
+    "images": [
+      {
+        "file": "Een_zeeslag_tussen_Japanse_zeerovers_en_Chinezen.jpg",
+        "kind": "scene",
+        "author": "Unknown painter",
+        "date": "1700–1800",
+        "licence": "Public domain",
+        "note": "A sea fight painted in China in the 1700s, long after the wokou. The museum’s title calls the pirates Japanese; many wokou were Chinese."
+      }
+    ],
     "sources": ["wokou"]
   },
   "wang-zhi": {
@@ -4107,6 +4297,16 @@
     "name": "The merchants of the Periplus",
     "group": true,
     "bio": "The Greek and Roman Egyptian traders and shipmasters the Periplus of the Erythraean Sea was written for, sailing from Red Sea ports to the Horn, Arabia and India. Its author is unknown.",
+    "images": [
+      {
+        "file": "Periplus_Maris_Erythraei_World_Map_b29353051_0335.jpg",
+        "kind": "map",
+        "author": "Schoff, Wilfred H. (Wilfred Harvey), 1874-1932",
+        "date": "1912",
+        "licence": "Public domain",
+        "note": "Schoff's 1912 map of the world as the Periplus of the Erythraean Sea knew it."
+      }
+    ],
     "sources": ["periplus-erythraean-sea"]
   },
   "diogo-cao": {
@@ -4142,6 +4342,16 @@
     "name": "The four Kongo men Cão took to Lisbon",
     "group": true,
     "bio": "Four men of the Kongo kingdom who were visiting Cão's ship at the Congo River in 1482 and were carried off to Portugal when four of his own messengers did not come back; Cão had promised to return them within fifteen moons and took them back on his second voyage. Their names are not in the sources used here.",
+    "images": [
+      {
+        "file": "The_Bansa,_or_residence_of_the_King_of_Kongo,_called_St._Salvador_(M'Banza_Kongo),_Astley_1745.jpg",
+        "kind": "site",
+        "author": "Thomas Astley",
+        "date": "1745",
+        "licence": "Public domain",
+        "note": "M’banza-Kongo, the king’s town, in an engraving of 1745, more than two centuries after the four men were taken. No picture of them is known."
+      }
+    ],
     "sources": [
       "diogo-cao"
     ]
@@ -4581,6 +4791,16 @@
     "name": "The Bantu-speaking peoples",
     "group": true,
     "bio": "Speakers of the Proto-Bantu language, who spread from an original nucleus on the highlands between Cameroon and Nigeria across Central, East and Southern Africa between about 4,000 BC and 500 AD, absorbing, displacing and mixing with the hunter-gatherer and herding peoples already there. Whether it was a migration or a long series of smaller dispersals is debated. No name of theirs survives.",
+    "images": [
+      {
+        "file": "Africa_Bantu_Migration_Vegetation_Change.svg",
+        "kind": "map",
+        "author": "Noleander",
+        "date": "2026",
+        "licence": "CC0",
+        "note": "One reading of the early spread: two routes from the homeland, and the places where the vegetation changed after it."
+      }
+    ],
     "sources": [
       "bantu-expansion"
     ]
@@ -4597,6 +4817,16 @@
     ],
     "group": true,
     "bio": "A Sotho-Tswana people of southern Africa, displaced in the early 19th century in the upheavals known as the Mfecane, who under Sebetwane went north through Botswana, crossed the Zambezi at Kazungula, and by 1845 had conquered Barotseland and made their language the Lozi kingdom's. Their kingdom fell in 1864.",
+    "images": [
+      {
+        "file": "Linyanti_aerial_view_(2019).jpg",
+        "kind": "site",
+        "author": "Hp.Baumeler",
+        "date": "2019",
+        "licence": "CC BY-SA 4.0",
+        "note": "Linyanti in Namibia, from the air in 2019. The Kololo had their capital in this country under Sebetwane."
+      }
+    ],
     "sources": [
       "kololo-people"
     ]
@@ -4610,6 +4840,16 @@
     "name": "The Jere Ngoni",
     "group": true,
     "bio": "The followers of Zwangendaba, an induna of the Ndwandwe who after Zwide's defeat by Shaka about 1819 led them in a migration of some thirty years north from Zululand, across the Zambezi in 1835 to the Ufipa plateau, where he died in the late 1840s. His son M'mbelwa led the largest part to Mzimba in Malawi about 1850.",
+    "images": [
+      {
+        "file": "Young_Ngoni_Warriors,_Livingstonia,_Malawi,_ca.1895,_cut.jpg",
+        "kind": "scene",
+        "author": "unknown",
+        "date": "c. 1895",
+        "licence": "Public domain",
+        "note": "Three young Ngoni men at Livingstonia in Malawi about 1895, some fifty years after Zwangendaba died. Nobody wrote down their names."
+      }
+    ],
     "sources": [
       "jere-ngoni-kingdom"
     ]
@@ -5133,6 +5373,24 @@
     "name": "The Inuit taken by Frobisher",
     "group": true,
     "bio": "On Baffin Island in 1576 Frobisher's men seized an Inuk hunter in his kayak, and in 1577 they took three more: a man, Kalicho; a woman, Arnaq; and her small child, Nutaaq. They were shown at Bristol and in London, where they were drawn by John White, and they died of illness in England within weeks. They were among the first Inuit to visit England.",
+    "images": [
+      {
+        "file": "Arnaq_and_Nutaaq_who_were_Inuit_who_went_to_Britain_with_Martin_Frobisher.jpg",
+        "kind": "life",
+        "author": "John White",
+        "date": "c. 1577",
+        "licence": "Public domain",
+        "note": "Arnaq with the child Nutaaq in her hood, drawn by John White after Frobisher’s men took them. Both died in England within weeks."
+      },
+      {
+        "file": "Kalicho.jpg",
+        "kind": "life",
+        "author": "John White",
+        "date": "c. 1577",
+        "licence": "Public domain",
+        "note": "Kalicho, taken in the same year and drawn by John White. He too died in England."
+      }
+    ],
     "sources": [
       "wp-frobisher",
       "wp-kalicho",
@@ -5263,6 +5521,16 @@
     "name": "The first peoples of the Americas",
     "group": true,
     "bio": "The ancestors of Indigenous Americans, who came from north-east Asia by way of Beringia, the land that joined Siberia and Alaska when the sea stood low. Genetics shows they were isolated for some thousands of years before they spread south, and sites in the south put people in Chile by about 14,500 years ago. When, and by which route, are open: the coast, the ice-free corridor, or both.",
+    "images": [
+      {
+        "file": "Clovis_point,_11500-9000_BC,_Sevier_County,_Utah,_chert_-_Natural_History_Museum_of_Utah_-_DSC07376.JPG",
+        "kind": "artefact",
+        "author": "Daderot",
+        "date": "2013",
+        "licence": "CC0",
+        "note": "A Clovis point of chert from Utah, 11,500–9000 BC, made well after the first people came."
+      }
+    ],
     "sources": [
       "wp-settlement-of-the-americas",
       "wp-monte-verde",
@@ -5279,6 +5547,16 @@
     "name": "The Thule",
     "group": true,
     "bio": "The ancestors of the Inuit, whaling people with skin boats and dog sleds who came from the Bering Strait country about a thousand years ago and spread along the Arctic coast to Greenland within a few centuries. They replaced the Dorset people, to whom they were little related by descent. The name is the archaeologists', from a site at Thule in north-west Greenland.",
+    "images": [
+      {
+        "file": "Thule_tent_rings_-_panoramio.jpg",
+        "kind": "site",
+        "author": "Alan Sim",
+        "date": "2009",
+        "licence": "CC BY-SA 3.0",
+        "note": "Thule tent rings, the stones that held down skin tents, photographed in 2009."
+      }
+    ],
     "sources": [
       "wp-thule-people"
     ],
@@ -5292,6 +5570,16 @@
     "name": "The first settlers of the Caribbean and the Taíno",
     "group": true,
     "bio": "People came to Cuba and Hispaniola from the mainland more than six thousand years ago and lived by fishing and gathering. Potters of the Saladoid culture came up from the Orinoco and settled the Lesser Antilles and Puerto Rico from about 500 BC. Their descendants, the Taíno, spread across the Greater Antilles, and the Lucayans took the Bahamas by about AD 800, where Columbus first landed.",
+    "images": [
+      {
+        "file": "Taino_sculpture-71.1887.156.1-DSC00438-white.jpg",
+        "kind": "artefact",
+        "author": "Rama",
+        "date": "2017",
+        "licence": "CC BY-SA 3.0 fr",
+        "note": "A Taíno sculpture in the Musée du quai Branly, Paris. The Taíno came thousands of years after the first settlers."
+      }
+    ],
     "sources": [
       "wp-saladoid",
       "wp-taino",
@@ -5307,6 +5595,16 @@
     "name": "The Apachean ancestors of the Apache and the Navajo",
     "group": true,
     "bio": "Speakers of Southern Athabaskan languages, who came to the American Southwest from the north, where their relatives remain in Canada and Alaska. The Apache and the Navajo took on much from the Pueblo peoples they met, farming and weaving among it. When they came, and by the plains or the mountains, is argued; they were in the Southwest by the 1500s at the latest.",
+    "images": [
+      {
+        "file": "Apache_Wickiup,_Edward_Curtis,_1903.jpg",
+        "kind": "scene",
+        "author": "Edward S. Curtis",
+        "date": "c. 1903",
+        "licence": "Public domain",
+        "note": "An Apache wickiup, a house of poles and grass, photographed by Edward S. Curtis about 1903, centuries after the ancestors came."
+      }
+    ],
     "sources": [
       "wp-apache",
       "wp-navajo"
@@ -5321,6 +5619,16 @@
     "name": "The Turkic ancestors of the Yakut (Sakha)",
     "group": true,
     "bio": "Turkic-speaking horse and cattle people who, from the Baikal country, went north along the Lena to the Yakutsk basin, where they absorbed or displaced the Evenki and Yukaghir. They brought horses and cattle farther north than any people had. When this happened is argued, with the usual dates in the early second millennium AD.",
+    "images": [
+      {
+        "file": "Generalʹnai︠a︡_Karta_I︠A︡kutskoĭ_Oblasti_i_Okhotskago_Okruga_Sʺ_pokazaniemʺ_pochtovykhʺ_i_bolʹshikhʺ_proi︠e︡zzhikhʺ_dorogʺ,_stant︠s︡iĭ_i_razstoi︠a︡nii︠a︡_mezhdu_onymi_verstʺ._LOC_2018688692.tif",
+        "kind": "map",
+        "author": "Vasilii P. Piadyshev",
+        "date": "1826",
+        "licence": "Public domain",
+        "note": "A Russian army map of 1826 of Yakutsk province, the country along the Lena where the ancestors of the Sakha settled."
+      }
+    ],
     "sources": [
       "wp-yakuts"
     ],
@@ -5655,6 +5963,16 @@
     "name": "The Cimarrons of the Isthmus of Panama",
     "group": true,
     "bio": "Africans who escaped Spanish enslavement in Panama in the 1500s and made free settlements in the forests of the isthmus, which the Spanish called cimarrón communities. They raided the mule trains on the road between Nombre de Dios and Panama, and in 1572–73 joined Francis Drake in his attacks on it, because the enemy of the Spanish was their friend. They were the guides who led him to see the Pacific.",
+    "images": [
+      {
+        "file": "Nombre_de_Dios-_(vue)_-_btv1b5970817m.jpg",
+        "kind": "site",
+        "author": "unknown",
+        "date": "17th or 18th century",
+        "licence": "Public domain",
+        "note": "Nombre de Dios, the Spanish port at the end of the road the Cimarrons raided, drawn a century or more later. No picture of the Cimarrons themselves was found."
+      }
+    ],
     "sources": [
       "wp-maroons",
       "wp-drake"
@@ -5691,6 +6009,16 @@
     "name": "The Tupinambá at Rouen",
     "group": true,
     "bio": "Norman merchants trading brazilwood on the coast of Brazil brought Tupinambá men to France. For the royal entry of Henry II at Rouen on 1 October 1550 the city staged a Brazilian village on the river bank, with a mock battle between Tupinambá, allies of the French, and Tabajara, with some three hundred performers. Accounts differ on how many were Tupinambá brought from Brazil and how many Norman sailors in their dress. In his essay Of Cannibals, Montaigne wrote that three of them were at Rouen while the young Charles IX was there, and set down what struck them about France.",
+    "images": [
+      {
+        "file": "Brazilian_ball_for_Henry_II_in_Rouen_October_1_1550.jpg",
+        "kind": "scene",
+        "author": "Anonymous French painter",
+        "date": "1550",
+        "licence": "Public domain",
+        "note": "Henri II’s entry into Rouen on 1 October 1550. At the left are the naked figures of the Brazilian show, some of them Tupinambá, many of them Norman sailors in their dress."
+      }
+    ],
     "sources": [
       "wp-tupinamba",
       "montaigne-of-cannibals"
@@ -5705,6 +6033,16 @@
     "name": "The Romani, from north-west India to Europe",
     "group": true,
     "bio": "The ancestors of the Romani left north-west India, from the Punjab, Rajasthan or Sindh country, and moved west, probably in waves, through Persia and Armenia to the Byzantine lands and the Balkans, and on into the rest of Europe. Their language is Indo-Aryan with Persian, Armenian and Greek words borrowed on the way. The dates and the number of waves are argued: genetic studies put the leaving about 1,500 years ago, and the Balkans are reached by the 1300s at the latest.",
+    "images": [
+      {
+        "file": "Spiezer_Schilling_749.jpg",
+        "kind": "scene",
+        "author": "Diebold Schilling the Elder",
+        "date": "1485",
+        "licence": "Public domain",
+        "note": "Romani families arriving at Bern, painted in a Swiss chronicle of 1485. Its heading calls them “black baptised heathens”: the chronicler’s words, not theirs."
+      }
+    ],
     "sources": [
       "wp-romani"
     ],
@@ -5718,6 +6056,16 @@
     "name": "The Mexica, from Aztlán to Tenochtitlan",
     "group": true,
     "bio": "By their own tradition the Mexica, the people we call Aztec, came from a place called Aztlán, which their painted histories draw as an island, and wandered south for generations to the Valley of Mexico, where they founded Tenochtitlan on an island in the lake in 1325. Whether Aztlán was a real place, and where, is not known. Mexcaltitán in Nayarit is the best-known guess.",
+    "images": [
+      {
+        "file": "Tira-1.jpg",
+        "kind": "source",
+        "author": "Unknown Mexica painter",
+        "date": "16th century",
+        "licence": "Public domain",
+        "note": "The first page of the Codex Boturini, a painted history of the Mexica: the leaving of Aztlán, the island at the left."
+      }
+    ],
     "sources": [
       "wp-aztlan",
       "wp-tenochtitlan"
@@ -6049,6 +6397,16 @@
     ],
     "group": true,
     "bio": "Mande merchants, the Wangara of some sources, whom Mali set near the gold fields in the 14th century and who built a trading diaspora from the Atlantic to the Niger and the forest, keeping a tolerant Islam, the Suwarian tradition, among non-Muslim rulers. Their name is the Mandingo word for merchant.",
+    "images": [
+      {
+        "file": "Mosquée_de_Kong-1892.jpg",
+        "kind": "site",
+        "author": "Édouard Riou",
+        "date": "1892",
+        "licence": "Public domain",
+        "note": "The mosque of Kong, a Dyula town, drawn in 1892 by Édouard Riou."
+      }
+    ],
     "sources": [
       "dyula-people"
     ]
@@ -6065,6 +6423,16 @@
     ],
     "group": true,
     "bio": "A coalition of Sanhaja Berber nomads of the western Sahara, the Lamtuna, Gudala and Massufa, who under Abdallah ibn Yasin's preaching built an empire from the Senegal to al-Andalus in the 1050s to 1147. Their name comes from the ribat, the house of those bound together in the cause of God.",
+    "images": [
+      {
+        "file": "Almoravid_gold_dinar_coin_from_Seville,_Spain,_1116_British_Museum.png",
+        "kind": "artefact",
+        "author": "PHGCOM",
+        "date": "2008",
+        "licence": "CC BY-SA 3.0",
+        "note": "An Almoravid gold dinar struck at Seville in 1116, in the British Museum."
+      }
+    ],
     "sources": [
       "almoravid-dynasty"
     ]
@@ -6143,6 +6511,16 @@
     ],
     "group": true,
     "bio": "The last pre-Columbian culture of the coast of Ecuador, from about 850 to 1600, in what are now Manabí, Santa Elena and Guayas. They dived for the Spondylus, whose shell was money traded as far north as Mexico, and were organised, an archaeologist argued, more like a trading league than a kingdom.",
+    "images": [
+      {
+        "file": "Quito_Museo_Casa_del_Alabado_Statue_of_Manteño-Huancavilca_culture_1.jpg",
+        "kind": "artefact",
+        "author": "Ymblanter",
+        "date": "2023",
+        "licence": "CC BY-SA 4.0",
+        "note": "A Manteño-Huancavilca stone statue in the Casa del Alabado museum, Quito."
+      }
+    ],
     "sources": [
       "manteno-huancavilca",
       "pre-columbian-rafts"
@@ -6157,6 +6535,16 @@
     "name": "The Chincha",
     "group": true,
     "bio": "A people of the south coast of Peru whose kingdom flourished from about 900 to 1450, famous as sea-going traders. After the Inca took the Chimú about 1470 the Chincha ran the raft trade, in worked gold and silver and the Spondylus and Strombus shells of Ecuador.",
+    "images": [
+      {
+        "file": "Huaca_La_Centinela-_Chincha_Baja.jpg",
+        "kind": "site",
+        "author": "Sandro Ruiz",
+        "date": "2022",
+        "licence": "CC BY-SA 4.0",
+        "note": "Adobe walls at La Centinela, the great centre of the Chincha kingdom."
+      }
+    ],
     "sources": [
       "chincha-culture"
     ]
@@ -6170,6 +6558,16 @@
     "name": "The voyagers between Polynesia and South America",
     "group": true,
     "bio": "The people, Polynesian or South American, whose meeting about 1150–1230 left South American ancestry in eastern Polynesia. Nobody knows who made the voyage or which way: Polynesians may have sailed to South America and come home with South Americans or their descendants, or South Americans may have reached Polynesia.",
+    "images": [
+      {
+        "file": "Kumara_(taputini,_ipomoea_batatas).jpg",
+        "kind": "modern",
+        "author": "Szilas",
+        "date": "2016",
+        "licence": "Public domain",
+        "note": "A model of kūmara, the sweet potato, in Rotorua Museum. The plant is South American and grew in Polynesia before Europeans came; how it crossed is argued."
+      }
+    ],
     "sources": [
       "pre-columbian-contact"
     ]
@@ -7651,6 +8049,16 @@
     "name": "The merchants and crews of Siraf",
     "group": true,
     "bio": "The merchants, ship captains and crews of Siraf and the Gulf who ran the sea trade with India and China in the ninth and tenth centuries, and the Arabian or Indian crew of the stitched ship wrecked off Belitung about 830. Their names are lost.",
+    "images": [
+      {
+        "file": "Ruins_in_Siraf.jpg",
+        "kind": "site",
+        "author": "saeed dehghani",
+        "date": "2007",
+        "licence": "CC BY-SA 4.0",
+        "note": "The ruins of Siraf on the Persian coast."
+      }
+    ],
     "sources": [
       "wp-siraf",
       "wp-belitung-shipwreck"
@@ -7665,6 +8073,16 @@
     "name": "The Chola fleet",
     "group": true,
     "bio": "The ships and warriors Rajendra I sent across the Bay of Bengal against Srivijaya, the Chola navy at its height. Who commanded them is not recorded in the articles; one of Rajendra's grandsons led the attack on Kadaram.",
+    "images": [
+      {
+        "file": "Brihadisvara_Temple_-_Gangaikonda_Cholapuram_-_complex_view_from_outside.jpg",
+        "kind": "site",
+        "author": "Nicholas.iyadurai",
+        "date": "2011",
+        "licence": "CC BY-SA 4.0",
+        "note": "The Brihadisvara Temple at Gangaikonda Cholapuram, the capital Rajendra I built after the expeditions."
+      }
+    ],
     "sources": [
       "wp-chola-invasion-of-srivijaya",
       "wp-rajendra-i"
@@ -7779,6 +8197,16 @@
     "name": "The Makassan trepangers",
     "group": true,
     "bio": "Makassarese merchants and Sama-Bajau fishermen of southern Sulawesi who sailed each year to northern Australia for trepang, about a thousand men a year at the height of the trade. They traded cloth, tobacco, metal tools, rice and gin with the Yolngu and others for the right to fish, and left Makassan words in the languages of the north coast.",
+    "images": [
+      {
+        "file": "Bugis-Makassan_prauw_William_Westall_1803.jpg",
+        "kind": "ship",
+        "author": "William Westall",
+        "date": "1803",
+        "licence": "Public domain",
+        "note": "A Makassan prau drawn by William Westall in 1803, when Flinders met the Makassan fleet off Arnhem Land."
+      }
+    ],
     "sources": [
       "wp-makassan-contact",
       "wp-trepanging"
@@ -7817,6 +8245,16 @@
     "name": "The merchants of Ur and the Gulf traders",
     "group": true,
     "bio": "The merchants and shipmasters of Sumer, Dilmun, Magan and Meluhha, who carried copper, wood, pearls, carnelian and wool up and down the Persian Gulf more than four thousand years ago. Their names are mostly lost; the texts speak of them by their cities and their cargoes.",
+    "images": [
+      {
+        "file": "Complaint_tablet_to_Ea-Nasir_2023.JPG",
+        "kind": "artefact",
+        "author": "Geni",
+        "date": "2023",
+        "licence": "CC BY-SA 4.0",
+        "note": "The back of a letter in clay, about 1750 BC, in which Nanni complains to Ea-nāṣir, a merchant of Ur, about poor copper."
+      }
+    ],
     "sources": [
       "wp-dilmun",
       "wp-magan",
@@ -7832,6 +8270,16 @@
     "name": "The Saqqaq",
     "group": true,
     "bio": "The earliest known culture of southern Greenland, from about 2500 BC to about 800 BC. Their ancestors came out of north-east Siberia, and the Saqqaq lived in small tents, hunting seals and seabirds. They are not the forebears of the Kalaallit, the Greenlanders of today.",
+    "images": [
+      {
+        "file": "Artefact_saqqaquien_baie_Disko_3.jpg",
+        "kind": "artefact",
+        "author": "Christian Pingel",
+        "date": "1843",
+        "licence": "CC BY-SA 4.0",
+        "note": "Stone tools of the early Arctic peoples from Disko Bay, published in 1843; Commons files them as Saqqaq."
+      }
+    ],
     "sources": [
       "wp-saqqaq",
       "wp-paleo-eskimo"
@@ -7843,6 +8291,16 @@
     "aka": ["Waungwana"],
     "group": true,
     "bio": "The townspeople of the East African coast, from southern Somalia to Mozambique, descended from Bantu-speaking farmers and fishers and mixed over centuries with Persian, Arab and Indian traders. Middlemen between the interior and the Indian Ocean, they sent out gold, ivory and timber for cloth, beads and porcelain; their Bantu language, full of Arabic words, became East Africa's lingua franca. No merchant of theirs is named in this record.",
+    "images": [
+      {
+        "file": "Great_Mosque_of_Gede.jpg",
+        "kind": "site",
+        "author": "Mgiganteus",
+        "date": "2007",
+        "licence": "CC BY-SA 3.0",
+        "note": "The Great Mosque at Gede, a Swahili coast town of the 13th to 17th centuries."
+      }
+    ],
     "sources": ["wp-swahili-people", "wp-swahili-coast"]
   },
   "ali-ibn-al-hassan-shirazi": {
@@ -8361,6 +8819,16 @@
     "name": "The traders of the Muziris run",
     "group": true,
     "bio": "The shipmasters and merchants of Roman Egypt who sailed from the Red Sea ports for India each summer, the Yavanas of the Tamil poems, and the Chera merchants of Muziris, 'the merchants of the mountains, and the merchants of the sea', who met them with pepper for their gold. Hardly any are named; a 2nd-century papyrus names an Alexandrian importer's ship, the Hermapollon.",
+    "images": [
+      {
+        "file": "Muziris_Papyrus_P.Vindob._G_40822_verso_Austrian_National_Library.jpg",
+        "kind": "source",
+        "author": "Unknown scribe",
+        "date": "c. 150",
+        "licence": "Public domain",
+        "note": "The back of the Muziris papyrus, mid-2nd century: an account of the Indian cargo of the ship Hermapollon."
+      }
+    ],
     "sources": [
       "wp-muziris",
       "pliny-nh-6-26",
@@ -9319,6 +9787,16 @@
     "name": "The Yandruwandha",
     "group": true,
     "bio": "The people of Cooper Creek. In 1861 they fed Burke, Wills and King with fish, padlu and nardoo, and gave them shelter; King lived with one clan for about a month until he was found. Howitt gave three breastplates for the \"Humanity shewn to the Explorers\" to Tchukulow, Mungalee and Carrawaw.",
+    "images": [
+      {
+        "file": "Nma.img-ci20092275-001-ei-vs1.jpg",
+        "kind": "artefact",
+        "author": "Lannon Harley, National Museum of Australia",
+        "date": "1862",
+        "licence": "CC BY 3.0 au",
+        "note": "One of the three brass plates given to the Yandruwandha in 1862 for the help they gave Burke, Wills and King. The space for a name is empty."
+      }
+    ],
     "sources": ["burke-and-wills-expedition", "yandruwandha"],
     "view": {
       "lat": -27.7,
@@ -10045,6 +10523,16 @@
     ],
     "group": true,
     "bio": "Inuit of King William Island and the coasts around it, who hunted caribou on the tundra in summer and fished and hunted seal on the sea ice in winter, lighting and heating their igloos with seal fat. Amundsen's men spent much of nearly two years with them at Uqsuqtuuq, 'lots of fat', from 1903 to 1905, and learned to drive sled dogs and to dress in skins rather than wool. The articles name none of them. The harbour is now Gjoa Haven, where many Netsilik live.",
+    "images": [
+      {
+        "file": "Kabloka,_Netsilik-inuit_(7602228786).jpg",
+        "kind": "life",
+        "author": "Godfred Hansen, Nasjonalbiblioteket",
+        "date": "1903–1905",
+        "licence": "CC BY 2.0",
+        "note": "Kabloka, a Netsilik woman of seventeen, photographed by Godfred Hansen of Amundsen’s expedition."
+      }
+    ],
     "sources": [
       "netsilik",
       "gjoa-haven",
@@ -10156,6 +10644,16 @@
     "name": "The Chukchi of Pitlekaj",
     "group": true,
     "bio": "Coastal Chukchi of the settlement of Pitlekaj, by Kolyuchinskaya Bay on the Chukchi Peninsula. On the Vega's first day in the ice about thirty of them came out to her in three skin boats, shouting, and began to come aboard; the Swedes fired rifles, presumably into the air, to restore order, then took up their offer of hospitality, and over the ten months the two kept birthdays and holidays together. The expedition studied their life, and one of the crew learned their language well enough to make a Swedish–Chukchi dictionary. The articles name none of them.",
+    "images": [
+      {
+        "file": "Taeltstomme_vid_pitlekaj.jpg",
+        "kind": "artefact",
+        "author": "Giacomo Bove (1852-1887)",
+        "date": "1880",
+        "licence": "Public domain",
+        "note": "A Chukchi tent frame near Pitlekaj, drawn by Giacomo Bove of the Vega."
+      }
+    ],
     "sources": [
       "vega-expedition",
       "giacomo-bove"
@@ -10897,6 +11395,16 @@
     "name": "The Chumash",
     "group": true,
     "bio": "A Native American people of the central and southern California coast, from Morro Bay to Malibu and inland to Mount Pinos, and of three of the Channel Islands, Santa Cruz, Santa Rosa and San Miguel. Archaeology shows them deeply rooted in the Santa Barbara Channel area, on that coast for millennia. They built the sewn-plank tomol, and still do.",
+    "images": [
+      {
+        "file": "Chumash_Tomol_'Elye'wun_paddlers,_CINMS.jpg",
+        "kind": "ship",
+        "author": "Robert Schwemmer, CINMS, NOS, NOAA.",
+        "date": "2006",
+        "licence": "Public domain",
+        "note": "Chumash paddlers in the tomol ʼElyeʼwun, launched in 1997, on a crossing to Santa Cruz Island in 2006."
+      }
+    ],
     "sources": [
       "chumash-people",
       "tomol"
@@ -10911,6 +11419,16 @@
     "name": "The Polynesian voyagers to Chile, if they came",
     "group": true,
     "bio": "The Polynesians who, by one reading of the bones from El Arenal, brought chickens to the Mapuche of south-central Chile between 1304 and 1424. Nobody named them, and whether they came at all is argued.",
+    "images": [
+      {
+        "file": "Hokule'aSailing2009.jpg",
+        "kind": "ship",
+        "author": "HongKongHuey",
+        "date": "2009",
+        "licence": "CC BY 2.0",
+        "note": "Hōkūleʻa, a modern Hawaiian voyaging canoe, off Honolulu. No picture of these voyagers exists, and whether they came is argued."
+      }
+    ],
     "sources": [
       "pre-columbian-contact"
     ],
@@ -10924,6 +11442,16 @@
     "name": "The Inuit who reached Europe",
     "group": true,
     "bio": "Inuit of Greenland and the Davis Strait who reached Europe, some as captives and some under their own power: the \"pygmies\" Claudius Clavus saw in 1420, perhaps the two dead at Galway in 1477, and the Finn-men of Orkney from 1682, whom the Orcadians took for Finns. Nobody recorded their names.",
+    "images": [
+      {
+        "file": "Unidentified_Inuit_man_with_a_kayak_RMG_G04267.tiff",
+        "kind": "scene",
+        "author": "Captain Edward Augustus Inglefield",
+        "date": "1854",
+        "licence": "Public domain",
+        "note": "An Inuk with a kayak, photographed by Edward Inglefield in 1854; nobody wrote down his name. No picture of the visitors to Europe is known."
+      }
+    ],
     "sources": [
       "pre-columbian-contact-inuit",
       "finn-men"
@@ -10938,6 +11466,16 @@
     "name": "The Japanese castaways",
     "group": true,
     "bio": "The sailors of Japanese ships carried to North America on the Kuroshio between the early 17th century and the mid-19th, 293 of them in the 23 cases where a head-count was kept; most made their way home on merchant ships. Three are named: Iwakichi, Kyukichi and Otokichi of the Hōjunmaru, who reached Cape Alava in 1834.",
+    "images": [
+      {
+        "file": "Otokichi.jpg",
+        "kind": "life",
+        "author": "Unknown artist",
+        "date": "1849",
+        "licence": "Public domain",
+        "note": "Otokichi in a drawing of 1849. He was one of the three men of the Hōjunmaru who reached Cape Alava in 1834."
+      }
+    ],
     "sources": [
       "pre-columbian-contact-japan",
       "otokichi"
@@ -11814,6 +12352,16 @@
     "name": "The crews of Hōkūleʻa and Hikianalia",
     "group": true,
     "bio": "The crews who sail the Polynesian Voyaging Society’s canoes Hōkūleʻa and Hikianalia, a different crew on each leg of a long voyage. Their captains and navigators, most of them living, are named in each voyage’s text.",
+    "images": [
+      {
+        "file": "Hokule'a.jpg",
+        "kind": "ship",
+        "author": "Phil Uhl",
+        "date": "1976",
+        "licence": "CC BY-SA 3.0",
+        "note": "Hōkūleʻa and her crew coming in to Honolulu from Tahiti in 1976."
+      }
+    ],
     "sources": [
       "hokulea",
       "kealaikahiki-2022-voyage"
@@ -11874,6 +12422,16 @@
     "name": "The crews of the Manila galleons",
     "group": true,
     "bio": "The vast majority of the men who sailed the galleons between Manila and Acapulco were Filipinos, many of them farmers, street children or vagrants press-ganged into service. The officers and skilled hands were usually Spaniards, many of them Basques. Filipinos who jumped ship or stayed made up most of the free Asian settlers in Mexico.",
+    "images": [
+      {
+        "file": "Reception_of_the_Manila_Galleon_by_the_Chamorro_in_the_Ladrones_Islands,_ca._1590.jpg",
+        "kind": "scene",
+        "author": "unknown, in the Boxer Codex",
+        "date": "c. 1590",
+        "licence": "Public domain",
+        "note": "CHamoru canoes round a Manila galleon in the Marianas, about 1590, from the Boxer Codex. The crew, most of them Filipino, can hardly be made out."
+      }
+    ],
     "sources": [
       "wp-manila-galleon"
     ]
@@ -12109,6 +12667,16 @@
     "name": "The Rus merchants",
     "group": true,
     "bio": "Traders and raiders, most of them from coastal eastern Sweden by the scholarly consensus, who settled in north-western Russia in the early 9th century and worked the rivers south: furs, honey and slaves down the Volga to the Volga Bulghars, the Khazars and the caliphate, and fur, honey and wax down the Dnieper to Byzantium, for Arab silver and Byzantine wine, cloth and glass. Arab writers describe them, ibn Khordadbeh, ibn Rustah and Ibn Fadlan among them; whether the Rus were Norse or Slav has long been argued between Normanists and anti-Normanists. Some went on into the emperor's Varangian Guard.",
+    "images": [
+      {
+        "file": "Weights_scales_Staraya_Ladoga_GIM_Zlatnik.jpg",
+        "kind": "artefact",
+        "author": "Лапоть",
+        "date": "2012",
+        "licence": "CC0",
+        "note": "Scales and weights from Staraya Ladoga, a trading town the Rus used."
+      }
+    ],
     "sources": [
       "volga-trade-route",
       "varangians-to-greeks",
@@ -12256,7 +12824,7 @@
       "zoom": 2
     }
   },
-  "solutrean-travellers": {"view": {"lat": 45, "lon": -30, "zoom": 2}, "name": "The Solutrean travellers of the hypothesis", "group": true, "bio": "The people of the Solutrean culture of France and Iberia, about 21,000 to 17,000 years ago, whom Dennis Stanford and Bruce Bradley proposed crossed the Atlantic along the Ice Age pack ice and founded the Clovis tool tradition. Almost no archaeologist, geneticist or linguist accepts it; the Solutreans stand here for the hypothesis, not for a crossing anyone has shown.", "sources": ["solutrean-hypothesis"]},
+  "solutrean-travellers": {"view": {"lat": 45, "lon": -30, "zoom": 2}, "name": "The Solutrean travellers of the hypothesis", "group": true, "bio": "The people of the Solutrean culture of France and Iberia, about 21,000 to 17,000 years ago, whom Dennis Stanford and Bruce Bradley proposed crossed the Atlantic along the Ice Age pack ice and founded the Clovis tool tradition. Almost no archaeologist, geneticist or linguist accepts it; the Solutreans stand here for the hypothesis, not for a crossing anyone has shown.", "images": [{"file": "Solutrean_tools_22000_17000_Crot_du_Charnier_Solutre_Pouilly_Saone_et_Loire_France.jpg", "kind": "artefact", "author": "World Imaging", "date": "2009", "licence": "CC BY-SA 3.0", "note": "Solutrean stone tools, 22,000 to 17,000 years old, from Solutré in France."}], "sources": ["solutrean-hypothesis"]},
   "khashkhash-ibn-saeed": {"view": {"lat": 37, "lon": -8, "zoom": 4}, "name": "Khashkhash ibn Saeed ibn Aswad", "aka": ["Khashkhash", "Khoshkhash"], "bio": "An Andalusian seaman said by al-Masudi, in The Meadows of Gold (947), to have sailed out into the Atlantic with a company of young men from Córdoba and come back after a long time with rich booty. Later writers have him of Delba (Palos de la Frontera) or Pechina, sailing in 889 to an unknown land, Arḍ Majhūlah. Nothing else is known of him.", "sources": ["khashkhash-ibn-saeed"]},
   "henry-sinclair-earl-of-orkney": {"view": {"lat": 59, "lon": -3, "zoom": 4}, "name": "Henry Sinclair, Earl of Orkney", "aka": ["Henry St. Clair"], "bio": "A Scottish nobleman (c. 1345 – c. 1400, or a little after) invested with the earldom of Orkney by the king of Norway in 1379, and Lord High Admiral of Scotland. A modern legend has him cross the Atlantic to North America about 1398; the evidence for it is the Zeno letters of 1558, which most historians take for a hoax.", "sources": ["henry-i-sinclair"]}
 }
