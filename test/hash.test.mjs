@@ -367,8 +367,23 @@ scenario('looks: a cartouche set to None stays None, also after a mood that lays
   for (const label of [...LOOKS, 'All the things']) { await wear(page, label); assert.deepEqual(await cartouche(), [], label); }
   await wear(page, 'Tasteful');
   assert.equal((await cartouche()).length, 1, 'the mood’s own');
+  await reveal(page, '#density');
+  await page.locator('#density').fill('1.5'); // the mood changed by hand: its cartouche is still the mood's
   await wear(page, 'Plain');
-  assert.deepEqual(await cartouche(), []);
+  assert.deepEqual(await cartouche(), [], 'None again');
+  await wear(page, 'Tasteful');
+  await reveal(page, '#pick-cartouche');
+  const picked = page.locator('#pick-cartouche .thumb[data-key]').last();
+  await picked.click();
+  await wear(page, 'Plain');
+  assert.equal((await cartouche()).length, 1, 'one picked over the mood’s is the reader’s');
+});
+
+scenario('looks: a mood opened from its link gives way to the default cartouche, as the mood clicked does', 'map=5.48/40.265/7.000&sprites=p:rose&land=off&rivers=off&lakes=off&mountains=off&trees=off&placement=historic&density=0', async (page) => {
+  await openDrawer(page);
+  assert.equal(await lookChip(page, 'Pilot’s chart').getAttribute('aria-checked'), 'true');
+  await wear(page, 'Genoese, c. 1320–50');
+  assert.match((await params(page)).get('sprites'), /cartouche/);
 });
 
 scenario('sprites: a name this site lacks is said in the console; every look names only sprites it has', 'map=5.48/40.265/7.000', async (page) => {

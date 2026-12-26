@@ -343,7 +343,7 @@ $('drawer').addEventListener('click', (e) => {
   const b = e.target.closest('.thumb');
   if (!b) return;
   const key = b.dataset.key;
-  if (b === none || CARTOUCHES.includes(key)) { for (const k of CARTOUCHES) selection.delete(k); if (key) selection.add(key); ownCartouche = cartoucheOn(); }
+  if (b === none || CARTOUCHES.includes(key)) { for (const k of CARTOUCHES) selection.delete(k); if (key) selection.add(key); laid = null; }
   else if (selection.has(key)) selection.delete(key); else selection.add(key);
   changed();
 });
@@ -1052,14 +1052,22 @@ const MOODS = [
     is: () => style.density === 2 && style.placement.startsWith('seed:') && FIGURES.every((k) => selection.has(k)) && MOOD_STYLES.every((k) => style[k] === PLAIN_LOOK[k]) },
 ];
 // The reader's own cartouche, None included: a look without one of its own keeps it, also after a mood that laid its own.
+// `laid` is the cartouche the last look or mood put on the map, null once the reader picks one; any other on the map is the
+// reader's. A link holds one cartouche: a mood's link reads as the mood's own, with the default the reader's.
 const cartoucheOn = () => CARTOUCHES.filter((k) => selection.has(k));
 const DEFAULT_CARTOUCHE = CARTOUCHES.filter((k) => DEFAULT_SET.has(k));
-let ownCartouche = DEFAULT_CARTOUCHE;
+let ownCartouche, laid;
+function linkCartouche() {
+  ownCartouche = DEFAULT_CARTOUCHE;
+  laid = MOODS.some((m) => !m.all && m.is()) ? String(cartoucheOn()) : null;
+}
+linkCartouche();
 function wear(look) {
-  if (!MOODS.some((m) => !m.all && m.is())) ownCartouche = cartoucheOn();
+  if (String(cartoucheOn()) !== laid) ownCartouche = cartoucheOn();
   const { selection: next, ...styles } = look.set();
   style = { ...style, ...styles };
   selection = next;
+  laid = String(cartoucheOn());
   showPlacement(); changed();
 }
 const lookChip = (look, strip) => {
@@ -3827,7 +3835,7 @@ $('compareLine').addEventListener('pointerdown', (e) => {
 });
 let typing = 0; // a typed title is placed when the typing pauses, not on every key: a placement takes up to a few hundred ms
 $('title').addEventListener('input', () => { clearTimeout(typing); typing = setTimeout(readControls, 400); });
-addEventListener('hashchange', () => { dealing = null; hoverOpen = hoverFromHash(); showHover(); setPeopleView(peopleViewFromHash(), false); view = viewFromHash(); style = styleFromHash(); selection = selectionFromHash(); ownCartouche = DEFAULT_CARTOUCHE; showStyle(); showPlacement(); showVoyage(); showPeople(); render(); });
+addEventListener('hashchange', () => { dealing = null; hoverOpen = hoverFromHash(); showHover(); setPeopleView(peopleViewFromHash(), false); view = viewFromHash(); style = styleFromHash(); selection = selectionFromHash(); linkCartouche(); showStyle(); showPlacement(); showVoyage(); showPeople(); render(); });
 showPlacement();
 render();
 
