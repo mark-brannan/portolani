@@ -915,3 +915,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t220443z
 - De la Cosa's west ring is carried to the earth by one fit through eleven landmarks, not by the overlay's three strips, and drawn north up Undo: three numbers in COSA_RING, scripts/atlas.mjs ([#498](https://github.com/mark-brannan/portolani/pull/498))
+
+### 20261226t221129z
+- The six Carta Marina figures of #494 take the same wide soft edge as the first six, since they joined the look Undo: revert the PR ([#497](https://github.com/mark-brannan/portolani/pull/497))
