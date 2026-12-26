@@ -44,35 +44,43 @@ The drawn views are rendered with the continents and Latin regions on and rivers
 
 ## Monster and ship sprites as patches (#111)
 
-The six Carta Marina sprites of the `scanned` pack are cut as patches: the whole crop, sea and swell
-and ripples with it, its edge feathered, the paper divided out so the renderer's multiply sinks it
-into the parchment. The paper divided out is the plate's own (a bright land patch, `#ded2af`), not the
-mean of the crop's surroundings: a crop of open sea holds no paper, and dividing the sea out would take its
-wash with it. They were cut by ink coverage, which dropped the sea round each figure. Every
-crop box now reaches well below the figure so the bottom edge keeps the most water.
+The six Carta Marina sprites of the `scanned` pack are cut as patches: the figure with the sea and swell and
+ripples round it, the paper divided out so the renderer's multiply sinks it into the parchment. The paper divided
+out is the plate's own (a bright land patch, `#ded2af`), not the mean of the crop's surroundings: a crop of open
+sea holds no paper, and dividing the sea out would take its wash with it.
 
-Rebuild everything here (the other sprites in the pack are untouched and rebuild byte-identical) with:
+The plate's sea is hatched from coast to coast, so a crop of it has no bare paper at its rim and shows as a pasted
+rectangle however light the water. Each patch therefore ends in a wide fade (`maskFeather`, 8 to 12 scan px) along an
+uneven outline (`mask`) drawn in the open water between the figure and its neighbours, and its crop box is wide enough
+for the fade to fall outside the figure. Lettering on the water is closed away (`clean`), which leaves the sea's wash
+where a hole would show the parchment.
+
+Rebuild everything here (the other sprites in the pack rebuild byte-identical) with:
 
     node scripts/build-packs.mjs --only scanned --keep docs/carta-marina
 
-`steps.png` is a row per sprite: the raw crop, the key (white where the sprite is opaque), the cut
-multiplied onto parchment at 1:1, and the cut at the width the map draws it. `<id>.raw.png`,
-`<id>.key.png` and `<id>.cut.png` are the three images behind it. The monster or ship keeps the size
-and anchor it had; the extra water is drawn round it (`figure` in the build script is the old tight box).
+`steps.png` is a row per sprite: the raw crop, the key (white where the sprite is opaque), the cut multiplied onto
+parchment at 1:1, and the raw and the cut at the width the map draws them. `<id>.raw.png`, `<id>.key.png` and
+`<id>.cut.png` are the three images behind it. The map sizes a monster or ship by its inked box, hatched water
+included (`normalized`, `scripts/scene.mjs`), so more water draws the figure a little smaller.
 
 The crop of each sprite is `source.crop` in its `pack.json`. In the raw, absent from the sprite:
 
 | sprite | absent | why |
 |---|---|---|
-| serpent-a | the ship and boat at the top right | neighbouring figures; the cut fades into the sea |
-| serpent-a | "GOTHI", "SOOPEDVM", a "D" | lettering |
-| serpent-a | the coast corner at the foot | land |
-| whale-b | the coast house, bottom right | a neighbour |
-| pistrix-c | two letters of "STR&SIVE", left edge | lettering |
-| cete-e | a "C" and the end of "CETE" | lettering |
-| ship-a | an "L" by the foremast, "ANGLI" under the hull | lettering |
-| ship-b | the islet "HUST" at the foot | land |
-| ship-b | the end of "QUEDEFIORD", and "NA" | lettering |
+| all six | the water past the outline | the fade: a straight edge of hatching reads as a pasted rectangle |
+| serpent-a | the ship, the boat, the whirlpool, the islands and coast at the right and the foot | neighbours and land |
+| serpent-a | "GOTHI", "5OOPEDVM", a "D", "HECEST HORRENDA CARIBDIS" | lettering |
+| whale-b | the wreck above, the heads either side, the coast at the lower right | neighbours and land |
+| whale-b | a "B", the end of "CETE" | lettering |
+| pistrix-c | the ship at the right, the beast at the foot | neighbours |
+| pistrix-c | "PISTR & SIVE PHISET", an "O", a "K", "NORVEGI" | lettering |
+| cete-e | the fish below, the whale's tail above, the ship at the right | neighbours |
+| cete-e | a "C", "CETE", "DANI" | lettering |
+| ship-a | the compass rose at the top right, the beast it is moored to and the far end of its cable | neighbours |
+| ship-a | two "L"s, "ANGLI" | lettering |
+| ship-b | the islet "ROST", the coast, the galley above, the whirlpool below | land and neighbours |
+| ship-b | "QVEDEFIORD", "LANGANES", "GALLEA PEREGRINA" | lettering |
 
 The tiny boat under ship-b's hull stays: it is part of its water.
 

@@ -1109,7 +1109,7 @@ for (const m of MOODS) {
 
 // Draw it as…: a look after a named chart, its figures cut from that chart's own scan where the packs have them, its
 // paper and ink sampled from the scan (docs/mockups/presets). It sets what a mood sets, but the cartouche stays the
-// reader's. A look marked `mockup` shows at ?ui=presets alone.
+// reader's.
 const chartLook = (label, note, kinds, figures, styles) => {
   const look = { ...PLAIN_LOOK, density: DEFAULTS.density, placement: '', ...styles }, keys = knownKeys(figures, label);
   return { label, note, kinds, keys, set: () => ({ ...look, selection: new Set([...keys, ...ownCartouche]) }),
@@ -1127,10 +1127,10 @@ const LOOKS = [
   chartLook('Aguiar, 1492', 'the oldest dated Portuguese chart: its roses and walled towns, wiggled rivers, lakes as lozenges, no creatures', ['rose', 'town'],
     ['s:rose-aguiar', 's:rose-aguiar-b', ...AGUIAR_SCAN, ...AGUIAR_DRAWN, ...HILLS],
     { density: 0.5, land: 'off', seaTint: true, rivers: 'aguiar', lakes: 'aguiar', mountains: 'off', trees: 'off', ink: '#596456', parchment: '#eae9db' }),
-  { ...chartLook('Carta Marina, 1539', 'Olaus Magnus’s woodcut: a crowded sea of monsters and ships, coloured hills and woods, hatched lakes', ['monster', 'ship'],
+  chartLook('Carta Marina, 1539', 'Olaus Magnus’s woodcut: a crowded sea of monsters and ships, coloured hills and woods, hatched lakes', ['monster', 'ship'],
     ['s:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:ship-a', 's:ship-b', 'p:rose', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
-    { density: 1.5, placement: 'seeded', land: 'off', islands: true, rivers: 'marina', lakes: 'marina', playas: 'ruled', mountains: 'ink', mountainWash: true, trees: 'marina', ink: '#313428', parchment: '#b3a787' }), mockup: true },
-].filter((l) => !l.mockup || UI === 'presets');
+    { density: 1.5, placement: 'seeded', land: 'off', islands: true, rivers: 'marina', lakes: 'marina', playas: 'ruled', mountains: 'ink', mountainWash: true, trees: 'marina', ink: '#313428', parchment: '#ded2af' }),
+];
 const looks = Object.assign(document.createElement('div'), { className: 'presets looks' });
 looks.setAttribute('role', 'radiogroup'); looks.setAttribute('aria-labelledby', 'h-looks');
 for (const l of LOOKS) {

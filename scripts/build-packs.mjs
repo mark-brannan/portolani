@@ -116,29 +116,35 @@ const PACKS = [
     licence: 'Public domain (PD-Art); scans via Wikimedia Commons (James Ford Bell Library; Beinecke Library, Yale; BnF Gallica btv1b55002481n; Library of Congress 2003630429; Royal Museums Greenwich). The pare-* sprites: Wellcome Collection, CC BY 4.0. Ships ship-w-*: Art Institute of Chicago 27881 (CC0) and Rijksmuseum RP-P-2014-30 (Public Domain Mark). The oliva sprites: Barry Lawrence Ruderman Antique Maps via Commons (PD-Art); the plancius sprites: National Library of Israel, Eran Laor Cartographic Collection (public domain); the cosa sprites: Museo Naval, Madrid, through the Museo Galileo facsimile (PD-Art)',
     ink: '#3b2a1a',
     sprites: [
-      // Carta Marina figures are patches (#111): the whole crop, sea and swell and all, its edge feathered.
+      // Carta Marina figures are patches (#111): the whole crop, sea and swell and all. The plate's sea is hatched from
+      // coast to coast, so a patch of it ends in the wide fade of `maskFeather` along an uneven outline, drawn in the open
+      // water between the figure and its neighbours: a straight or a narrow edge reads as a pasted rectangle.
       // `figure` is the old tight box round the subject: the sprite is drawn so the figure keeps its sizePx
-      // and its anchor, with the extra water round it. `erase` cuts only lettering and neighbouring figures.
-      // the sea serpent with the ship it coils round; the ship, boat and coast beside it, and lettering, erased
-      { id: 'serpent-a', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1670, 874, 2065, 1215], figure: [1698, 880, 2065, 1190], sizePx: 200, minClearancePx: 160, weight: 3,
-        // the polygon cuts the neighbouring ship and boat at the top right and fades into the sea (the tail runs on beneath them)
-        mask: [[1670, 874], [1990, 874], [1990, 1124], [2065, 1124], [2065, 1215], [1670, 1215]], maskFeather: 12,
-        erase: [[1715, 1108, 1845, 1146], [1900, 927, 1918, 945], [1676, 1008, 1727, 1030], [2010, 1178, 2070, 1215]] },
-      // the whale with its swell and the sea below; the crop stops short of the monster heads either side and the wreck above
-      { id: 'whale-b', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1996, 356, 2362, 590], figure: [2040, 358, 2350, 532], sizePx: 190, minClearancePx: 150, weight: 2,
-        erase: [[2328, 550, 2362, 590]] }, // the coast house in the corner
-      // the spiny sea-beast in its swell, with the water below; the lettering at its left edge erased
-      { id: 'pistrix-c', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [372, 1210, 566, 1480], figure: [374, 1236, 566, 1432], sizePx: 150, minClearancePx: 130, weight: 2,
-        erase: [[370, 1236, 386, 1256], [370, 1334, 386, 1352]] },
-      // the whale that has seized a ship, with its ripples and the sea below; "C" and the "CETE" lettering erased
-      { id: 'cete-e', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1772, 572, 2060, 775], figure: [1788, 572, 2046, 732], sizePx: 180, minClearancePx: 140, weight: 1,
-        erase: [[1960, 590, 1985, 612], [2036, 618, 2062, 640]] },
-      // the three-master with the water round and under the hull; the "L" and "ANGLI" lettering erased
-      { id: 'ship-a', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1130, 780, 1335, 1050], figure: [1160, 800, 1312, 1000], sizePx: 80, heading: 'right',
-        erase: [[1210, 824, 1224, 838], [1232, 962, 1300, 990]] },
-      // the smaller ship under sail; the coast lettering, the islet and the letters above erased
-      { id: 'ship-b', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [2050, 690, 2210, 840], figure: [2085, 708, 2212, 802], sizePx: 64, heading: 'right',
-        erase: [[2198, 706, 2212, 738], [2170, 690, 2212, 705], [2168, 808, 2212, 842]] },
+      // and its anchor, with the extra water round it. `clean` takes lettering off the water and leaves its wash.
+      // the sea serpent with the ship it coils round; the ship, boat and coast beside it fall outside the outline
+      { id: 'serpent-a', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1640, 820, 2110, 1260], figure: [1698, 880, 2065, 1190], sizePx: 200, minClearancePx: 160, weight: 3,
+        mask: [[1692, 900], [1755, 856], [1850, 848], [1915, 880], [1948, 950], [1952, 1050], [1975, 1112], [2050, 1122], [2080, 1146], [2064, 1170], [1990, 1206], [1900, 1226], [1780, 1222], [1704, 1190], [1690, 1100], [1692, 1000]], maskFeather: 12,
+        clean: [[1748, 1121, 1828, 1142], [1676, 1005, 1722, 1025], [1896, 922, 1914, 942]], erase: [[2018, 1184, 2110, 1260], [2064, 1168, 2110, 1190]] },
+      // the whale with its swell and the sea below; the heads either side, the wreck above and the coast fall outside the outline
+      { id: 'whale-b', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1970, 300, 2410, 630], figure: [2040, 358, 2350, 532], sizePx: 190, minClearancePx: 150, weight: 2,
+        mask: [[2016, 460], [2070, 415], [2140, 385], [2200, 345], [2270, 328], [2330, 338], [2368, 375], [2372, 440], [2362, 500], [2330, 548], [2290, 588], [2200, 602], [2090, 598], [2025, 575], [2004, 520]], maskFeather: 11,
+        clean: [[2256, 337, 2278, 357]] },
+      // the spiny sea-beast in its swell, with the water below; the lettering at its back cleaned off
+      { id: 'pistrix-c', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [300, 1180, 650, 1510], figure: [374, 1236, 566, 1432], sizePx: 150, minClearancePx: 130, weight: 2,
+        mask: [[376, 1262], [430, 1216], [520, 1208], [596, 1222], [612, 1262], [600, 1290], [560, 1306], [556, 1380], [574, 1430], [556, 1468], [470, 1482], [380, 1476], [334, 1450], [330, 1390], [350, 1320]], maskFeather: 10,
+        clean: [[300, 1325, 391, 1353], [300, 1353, 373, 1379], [362, 1284, 384, 1309], [556, 1395, 640, 1413]], erase: [[600, 1278, 650, 1340]] },
+      // the whale that has seized a ship, with its ripples and the sea below; the lettering round it cleaned off
+      { id: 'cete-e', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1710, 510, 2120, 830], figure: [1788, 572, 2046, 732], sizePx: 180, minClearancePx: 140, weight: 1,
+        mask: [[1762, 640], [1800, 585], [1870, 548], [1950, 546], [2010, 575], [2064, 612], [2080, 670], [2066, 730], [2020, 772], [1980, 766], [1885, 764], [1850, 784], [1790, 780], [1754, 720]], maskFeather: 11,
+        clean: [[1734, 666, 1776, 684], [1958, 590, 1978, 612], [2032, 613, 2075, 632]], erase: [[1890, 778, 1990, 830]] },
+      // the three-master, bow and all, with the water round and under the hull; its lettering cleaned off
+      { id: 'ship-a', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1120, 730, 1420, 1090], figure: [1203, 800, 1359, 1000], sizePx: 80, heading: 'right',
+        mask: [[1172, 800], [1220, 766], [1300, 762], [1350, 790], [1380, 835], [1384, 900], [1366, 945], [1338, 975], [1326, 1030], [1270, 1050], [1200, 1040], [1165, 990], [1160, 890]], maskFeather: 10,
+        clean: [[1206, 824, 1224, 842], [1241, 962, 1293, 980]] },
+      // the smaller ship under sail and its tiny boat; the islet, the coast and the galley above fall outside the outline
+      { id: 'ship-b', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [2020, 660, 2260, 870], figure: [2085, 708, 2212, 802], sizePx: 64, heading: 'right',
+        mask: [[2072, 730], [2110, 700], [2160, 694], [2200, 712], [2222, 745], [2212, 776], [2176, 798], [2140, 834], [2100, 842], [2066, 820], [2060, 770]], maskFeather: 8,
+        clean: [[2140, 664, 2215, 702], [2197, 717, 2260, 735], [2190, 777, 2260, 792]], erase: [[2214, 760, 2260, 800]] },
       // the Aguiar 1492 rose, a patch (#111): the whole disc inside its ring, wind names and petal inscriptions as drawn
       { id: 'rose-aguiar', kind: 'rose', style: 'aguiar', scan: 'aguiar', key: 'patch', paper: AGUIAR_PAPER, crop: [25, 50, 695, 720], figure: [55, 80, 665, 690], sizePx: 300, circle: [335, 331, 308], circleFeather: 4 },
       // the Catalan Atlas rose, a patch (#111), cut from BnF sheet 5 at full size (docs/catalan-rose), as a pair. The ring's

@@ -324,7 +324,7 @@ scenario('drawer: Moods sets the existing controls at once, a whole look each', 
 
 // The looks after a named chart, under the moods. Any look or mood worn after any other writes the link a fresh page
 // writes, and lights its own chip alone. All the things takes a new seed at each click, so its seed is masked.
-const LOOKS = ['Catalan Atlas, 1375', 'Genoese, c. 1320–50', 'Plain', 'Aguiar, 1492'];
+const LOOKS = ['Catalan Atlas, 1375', 'Genoese, c. 1320–50', 'Plain', 'Aguiar, 1492', 'Carta Marina, 1539'];
 const everyLook = [...MOODS.map(([label]) => label), ...LOOKS];
 const lookChip = (page, label) => page.locator('#drawer :is(.moods, .looks) .preset').filter({ has: page.locator('b', { hasText: new RegExp(`^${label.replaceAll('.', '\\.')}$`) }) });
 const wear = async (page, label) => { await lookChip(page, label).click(); return (await hash(page)).replace(/seed:-?\d+/, 'seed:n'); };
