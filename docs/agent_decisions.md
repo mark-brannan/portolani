@@ -903,3 +903,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t201845z
 - The three new beasts join the Woodcut mood and all six figures join the Carta Marina preset Undo: remove the ids in public/page.js ([#494](https://github.com/mark-brannan/portolani/pull/494))
+
+### 20261226t203911z
+- A lozenge lake that would crowd the toolbar or cartouche is left out, not moved or shrunk The rule belongs to the lozenge lake style, so every look that uses it follows it Only the toolbar and the cartouche are kept clear, not the compass, the skull or the scale bar Undo: revert ([#495](https://github.com/mark-brannan/portolani/pull/495))
