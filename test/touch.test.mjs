@@ -242,7 +242,7 @@ for (const width of [360, 412]) {
         await page.tap(b);
         await page.waitForTimeout(400);
         const docked = await box(id);
-        assert.ok(docked.x >= 0 && Math.abs(docked.width - Math.min(420, height * 0.55)) <= 1, `${id} is not docked on the window: ${JSON.stringify(docked)}`);
+        assert.ok(docked.x >= 0 && docked.width <= 420 && docked.height > width * 0.9, `${id} is not docked on the window: ${JSON.stringify(docked)}`);
       }
       assert.deepEqual(errors, []);
     } finally {
@@ -974,6 +974,63 @@ test('phone: a tap looks, a pinch on the card zooms the map with it; a finger dr
     await page.tap('#sightsPanel .lip button');
     await page.waitForFunction(() => !document.getElementById('sightsPanel').classList.contains('open'), null, { timeout: 5000 });
     assert.deepEqual(errors, []);
+  } finally {
+    await browser.close();
+    server.close();
+  }
+});
+
+// (docs/spec/design.md, "a phone turned to landscape": "clear of the row of instruments and of the compass and the skull")
+for (const [width, height] of [[568, 320], [667, 375], [740, 360], [844, 390]]) {
+  test(`phone turned, ${width} by ${height}: every drawer opens clear of the row of instruments, the compass and the skull, and nothing in it runs off its side`, { skip, timeout: 240000 }, async () => {
+    const server = serve();
+    const browser = await chromium.launch();
+    try {
+      const ctx = await browser.newContext({ viewport: { width, height }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
+      const page = await ctx.newPage();
+      await page.goto(`http://localhost:${server.address().port}/#map=7/40/12`);
+      await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+      const buttons = await page.$$eval('#where .row button', (bs) => bs.map((b) => [b.id, b.getAttribute('aria-controls')]));
+      assert.equal(buttons.length, 7);
+      for (const [button, drawer] of buttons) {
+        await page.tap(`#${button}`); // the drawer before it is still open: a covered button would not take the tap
+        await page.waitForTimeout(400);
+        const { box, covered, over } = await page.evaluate((id) => {
+          const d = document.getElementById(id), r = d.getBoundingClientRect();
+          const covered = [...document.querySelectorAll('#where .row button, #compass, #sweep')].filter((e) => { const b = e.getBoundingClientRect(); return b.left < r.right && b.right > r.left && b.top < r.bottom && b.bottom > r.top; }).map((e) => e.id);
+          return { box: { left: r.left, width: r.width, height: r.height }, covered, over: d.scrollWidth - d.clientWidth };
+        }, drawer);
+        assert.deepEqual(covered, [], `${drawer} covers ${covered}`);
+        assert.ok(box.left >= 0 && box.width >= 300 && box.height >= height - 20, `${drawer} is not docked: ${JSON.stringify(box)}`);
+        assert.ok(over <= 0, `${drawer} runs ${over} px off its side`);
+      }
+    } finally {
+      await browser.close();
+      server.close();
+    }
+  });
+}
+
+test('phone, 390 by 844: the Voyages sheet opens at the height it has once its list is loaded', { skip, timeout: 240000 }, async () => {
+  const server = serve();
+  const browser = await chromium.launch();
+  try {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
+    const page = await ctx.newPage();
+    let release;
+    const held = new Promise((r) => { release = r; });
+    await page.route('**/data/voyages/index.json', async (route) => { await held; await route.continue(); });
+    await page.goto(`http://localhost:${server.address().port}/#map=7/40/12`);
+    await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+    const tall = () => page.$eval('#voyagesPanel', (d) => d.getBoundingClientRect().height);
+    await page.tap('#voyages');
+    await page.waitForTimeout(400);
+    assert.equal(await page.locator('#voyageList li').count(), 0, 'the list was not held back');
+    const loading = await tall();
+    release();
+    await page.waitForSelector('#voyageList li[data-row]', { timeout: 60000 });
+    assert.equal(loading, await tall());
+    assert.ok(Math.abs(loading - 422) <= 1, `the sheet is ${loading} px, not half the window`);
   } finally {
     await browser.close();
     server.close();

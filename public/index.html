@@ -292,6 +292,7 @@
   #voyageDrawSample { width: 40px; height: 10px; flex: none; }
   #voyageDrawSample path { fill: none; stroke: #8c2f1e; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 1; }
   .vrow .when, #peopleList .when { font-size: 11px; font-style: italic; opacity: 0.75; margin-left: 6px; }
+  #voyageList:empty::after { content: 'Loading the voyages\2026'; font: italic 13px var(--serif); color: var(--muted); }
   #voyageList .vsum { display: none; margin: 2px 0 4px; font: 12px/1.35 var(--serif); opacity: 0.85; } /* a shown voyage in brief, and where to read more */
   #voyageList li.on .vsum { display: block; }
   #voyageList .vsum a, .pcard .pvoyages a { color: inherit; font-style: italic; }
@@ -378,6 +379,7 @@
        the window, over the foot of the map; the scale card stays put and goes under a tall one, as the
        sheet is brief and shuts on a touch on the map */
     .drawer.menu { height: auto; max-height: 50vh; max-height: 50dvh; }
+    #voyagesPanel { min-height: 50vh; min-height: 50dvh; } /* its list fills the half once loaded, so the sheet opens there */
     /* the settings or the charts open: the map fills the half above the sheet, cropped as above, the cards on it */
     html.sheet #map { top: 25vh; top: 25dvh; width: max(100vw, 80vh); height: max(50vh, 62.5vw); width: max(100vw, 80dvh); height: max(50dvh, 62.5vw); }
     html.sheet #cardScale { bottom: calc(50vh + 8px); bottom: calc(50dvh + 8px); }
@@ -390,8 +392,9 @@
     #sweep, #compass { width: 44px; height: 44px; }
     #sweep svg { width: 32px; height: 32px; }
     #compass svg { width: 40px; height: 40px; }
+    #where .row { gap: 2px; } /* as upright; the row and its margin are then 332 px, which the drawer's width leaves clear */
     .drawer, .drawer.menu, #goPanel, #peoplePanel, #voyagesPanel {
-      top: 8px; bottom: 8px; left: 8px; right: auto; width: min(420px, 55vw); min-width: 0; max-width: none; height: auto; max-height: none;
+      top: 8px; bottom: 8px; left: 8px; right: auto; width: min(420px, 55vw, 100vw - 348px); min-width: 0; max-width: none; height: auto; max-height: none;
       transform: translateX(calc(-100% - 24px));
     }
     .drawer.open, #goPanel.open, #peoplePanel.open, #voyagesPanel.open { transform: none; }
@@ -400,6 +403,11 @@
     .lip svg { transform: rotate(90deg); }
     #sightsList #sightCard { position: static; box-sizing: border-box; width: 100%; margin: 4px 0 6px; padding: 6px 8px; border: 1px solid #b89a68; border-radius: 6px; }
     #clearTune { left: auto; right: 12px; }
+  }
+  /* the smallest phones turned: the row in two lines, four and three, or the drawer beside it is too narrow for the settings */
+  @media (min-width: 521px) and (max-width: 668px) and (max-height: 520px) and (pointer: coarse) {
+    #where .row { flex-wrap: wrap; justify-content: flex-end; width: 182px; }
+    .drawer, .drawer.menu, #goPanel, #peoplePanel, #voyagesPanel { width: min(420px, 60vw); }
   }
 
   #chartList { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
@@ -457,6 +465,7 @@
   header { display: flex; align-items: start; justify-content: space-between; gap: 8px; }
   h1 { font: 28px/1.1 var(--serif); margin: 4px 0 2px; letter-spacing: 0.06em; }
   header p { margin: 0; color: var(--muted); font-size: 12px; }
+  #chartsDrawer header p { font: 13px/1.4 var(--serif); }
 
   #share { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; }
   #share .chip { cursor: pointer; }
