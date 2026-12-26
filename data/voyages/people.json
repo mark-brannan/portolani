@@ -1173,6 +1173,16 @@
   "nehsi": {
     "name": "Nehsi",
     "bio": "An official at Hatshepsut's court, Wearer of the Royal Seal and chief treasurer, who may have been of Nubian descent, going by his name. The Punt reliefs at Deir el-Bahari show him as responsible for dispatching the expedition; some read that as his having led it from beginning to end. He was buried in a rock-cut tomb at Saqqara.",
+    "images": [
+      {
+        "file": "Ancient_Egyptian_Seafaring_Ship.jpg",
+        "kind": "ship",
+        "author": "unknown Egyptian sculptors",
+        "date": "c. 1470 BC",
+        "licence": "Public domain",
+        "note": "No likeness survives; a seagoing ship from the relief in Hatshepsut's temple at Deir el-Bahari, the kind of ship he led to Punt."
+      }
+    ],
     "sources": [
       "nehsi"
     ],
@@ -1185,6 +1195,16 @@
   "sahure": {
     "name": "Sahure",
     "bio": "The second pharaoh of Egypt's Fifth Dynasty, who reigned about 13 years in the early 25th century BC and built his pyramid at Abusir. His navy made the earliest documented expedition to Punt, in his last year, and the reliefs of his mortuary temple are the first definite pictures of seagoing ships in Egypt.",
+    "images": [
+      {
+        "file": "King_Sahure_and_a_Nome_God_MET_DP-1691-04.jpg",
+        "kind": "near",
+        "author": "unknown Egyptian sculptors",
+        "date": "c. 2458 BC",
+        "licence": "CC0",
+        "note": "A statue group of the king with a nome god, made in his reign, now in the Metropolitan Museum."
+      }
+    ],
     "sources": [
       "sahure"
     ],
@@ -1198,6 +1218,16 @@
     "name": "Harkhuf",
     "aka": ["Herkhuf", "Horkhuf", "Hirkhuf"],
     "bio": "A native of Elephantine who served the Sixth Dynasty kings Merenre I and Pepi II as governor of Upper Egypt and overseer of caravans, his business being trade with Nubia. Everything known of his life comes from the autobiography carved on his tomb at Qubbet el-Hawa, at Aswan, which tells his journeys to the land of Yam.",
+    "images": [
+      {
+        "file": "Entrance_Tomb_Inscription--Right_and_Far_Right_side--from_Harkhuf’s_tomb.jpg",
+        "kind": "artefact",
+        "author": "Tobeytravels",
+        "date": "2022",
+        "licence": "CC BY-SA 2.0",
+        "note": "His own account of his journeys to Yam, carved at the entrance of his tomb at Qubbet el-Hawa; at the far right, the letter the boy king Pepi II sent him."
+      }
+    ],
     "sources": [
       "autobiography-of-harkhuf"
     ],
@@ -2600,6 +2630,16 @@
       "Tayeto"
     ],
     "bio": "Tupaia's young attendant, whom Cook's journal calls \"our poor Indian boy Tayeto\", Cook's words, not ours. He died at Batavia in early November 1770, some weeks before Tupaia.",
+    "images": [
+      {
+        "file": "The_Lad_Taiyota,_Native_of_Otaheite,_in_the_Dress_of_his_Country.jpg",
+        "kind": "life",
+        "author": "Richard Bernard Godfrey after Sydney Parkinson",
+        "date": "c. 1769",
+        "licence": "Public domain",
+        "note": "An engraving after Parkinson of \"the lad Taiyota\", Tupaia's young attendant on the Endeavour."
+      }
+    ],
     "sources": [
       "tupaia-navigator"
     ],
@@ -2623,6 +2663,16 @@
   "thomas-richmond": {
     "name": "Thomas Richmond",
     "bio": "One of two Black servants of Joseph Banks aboard the Endeavour, listed in the crew as \"a Negro servant\" (the crew list's words). He froze to death on 16 January 1769 when Banks's party, collecting plants inland from the Bay of Good Success in Tierra del Fuego, was caught by snow and cold. Banks wrote that Richmond was upon his legs but not able to walk.",
+    "images": [
+      {
+        "file": "HMS_Endeavour_off_the_coast_of_New_Holland,_by_Samuel_Atkins_c.1794.jpg",
+        "kind": "ship",
+        "author": "Samuel Atkins",
+        "date": "c. 1794",
+        "licence": "Public domain",
+        "note": "No likeness is known; the Endeavour off New Holland, painted by Samuel Atkins."
+      }
+    ],
     "sources": [
       "banks-servants-1769"
     ],
@@ -2645,6 +2695,16 @@
   "george-dorlton": {
     "name": "George Dorlton",
     "bio": "One of two Black servants of Joseph Banks aboard the Endeavour, listed in the crew as \"a Negro servant\" (the crew list's words). He froze to death on 16 January 1769 when Banks's party, collecting plants inland from the Bay of Good Success in Tierra del Fuego, was caught by snow and cold. One researcher reads the records as showing that Dorlton was Banks's slave, the man called George 'Rupee'.",
+    "images": [
+      {
+        "file": "HMS_Endeavour_off_the_coast_of_New_Holland,_by_Samuel_Atkins_c.1794.jpg",
+        "kind": "ship",
+        "author": "Samuel Atkins",
+        "date": "c. 1794",
+        "licence": "Public domain",
+        "note": "No likeness is known; the Endeavour off New Holland, painted by Samuel Atkins."
+      }
+    ],
     "sources": [
       "banks-servants-1769"
     ],
@@ -2703,6 +2763,17 @@
   "hitihiti": {
     "name": "Hitihiti",
     "bio": "A man of Bora Bora who came aboard the Resolution at Raʻiatea in September 1773 and sailed with her to Tonga, New Zealand, the Antarctic and Easter Island before going home in 1774.",
+    "images": [
+      {
+        "file": "Oedidee_jongman_van_Bolabola,_KITLV_36D673.tiff",
+        "kind": "life",
+        "author": "unknown engraver, after William Hodges",
+        "date": "c. 1780",
+        "licence": "CC BY 4.0",
+        "note": "A Dutch copy, cropped here, of the portrait William Hodges drew from life aboard the Resolution; Oedidee is Cook's spelling of his name.",
+        "crop": [0.262, 0.198, 0.752, 0.728]
+      }
+    ],
     "sources": [
       "hitihiti-wellcome"
     ],
@@ -2771,6 +2842,16 @@
       "Tiarooa"
     ],
     "bio": "A boy of about seventeen from Queen Charlotte Sound who volunteered with Koa to serve Mai, and sailed with Cook to Huahine in 1777. One source says the two boys died of sickness some thirty months after the ships left Huahine.",
+    "images": [
+      {
+        "file": "Queen_Charlotte_Sound.jpg",
+        "kind": "site",
+        "author": "JShook (English Wikipedia)",
+        "date": "2006",
+        "licence": "CC BY 2.5",
+        "note": "No likeness is known; Queen Charlotte Sound, his home, which he left with Cook and Mai in 1777."
+      }
+    ],
     "sources": [
       "te-ara-maori-overseas"
     ],
@@ -2786,6 +2867,16 @@
       "Coaa"
     ],
     "bio": "A boy of about twelve from Queen Charlotte Sound who volunteered with Te Weherua to serve Mai, and sailed with Cook to Huahine in 1777. One source says the two boys died of sickness some thirty months after the ships left Huahine.",
+    "images": [
+      {
+        "file": "Queen_Charlotte_Sound.jpg",
+        "kind": "site",
+        "author": "JShook (English Wikipedia)",
+        "date": "2006",
+        "licence": "CC BY 2.5",
+        "note": "No likeness is known; Queen Charlotte Sound, his home, which he left with Cook and Mai in 1777."
+      }
+    ],
     "sources": [
       "te-ara-maori-overseas"
     ],
@@ -2802,6 +2893,16 @@
       "Marcos of Nice"
     ],
     "bio": "A Franciscan born at Nice, then in Savoy, who had been with Pizarro in Peru and was a vice-commissary of his order in New Spain. Viceroy Mendoza chose him in 1539 to lead the party that went north to learn of the cities of Cíbola, and Esteban was sent ahead of him. His report, that he had seen Cíbola from a hill and that it looked larger than Mexico City, started the Coronado expedition of 1540, which he guided; Coronado found only Zuni towns, blamed him and sent him back to Mexico. Whether he came near Cíbola at all is still argued.",
+    "images": [
+      {
+        "file": "Fray_Marcos_de_Niza_Monument_Lochiel_Arizona_2014.JPG",
+        "kind": "modern",
+        "author": "The Old Pueblo",
+        "date": "2014",
+        "licence": "CC BY-SA 4.0",
+        "note": "No likeness survives; the monument to him at Lochiel, Arizona, on the border he crossed."
+      }
+    ],
     "death": {
       "date": "25 Mar 1558",
       "label": "Marcos de Niza died, 25 Mar 1558",
@@ -2832,6 +2933,16 @@
       "鑑真"
     ],
     "bio": "A Chinese Buddhist monk who tried about six times between 743 and 754 to reach Japan, at the invitation of Japanese monks, and went blind on the way. He landed in Kyushu on 20 December 753, reached Nara in 754, presided over Tōdai-ji and in 759 founded Tōshōdai-ji, where he died in 763.",
+    "images": [
+      {
+        "file": "Ganjin_wajyo_portrait.JPG",
+        "kind": "near",
+        "author": "unknown sculptors, Tōshōdai-ji; photograph by Ogawa Seiyō",
+        "date": "c. 763",
+        "licence": "Public domain",
+        "note": "The dry-lacquer statue of him in Tōshōdai-ji, made about the time he died."
+      }
+    ],
     "sources": [
       "jianzhen"
     ],
@@ -3041,6 +3152,16 @@
     },
     "name": "Luis Sotelo",
     "bio": "A Spanish Franciscan who went with Hasekura Tsunenaga as the embassy's adviser and interpreter.",
+    "images": [
+      {
+        "file": "Japanese_Embassy_Fresco_Quirinal_Palace.png",
+        "kind": "scene",
+        "author": "a group of painters under Agostino Tassi",
+        "date": "1616–1617",
+        "licence": "Public domain",
+        "note": "From the frieze of the 1615 Japanese embassy in the Quirinal Palace: the friar leaning beside Hasekura Tsunenaga is identified as Sotelo."
+      }
+    ],
     "sources": [
       "hasekura-tsunenaga"
     ]
@@ -3057,6 +3178,16 @@
       "徐福"
     ],
     "bio": "A court sorcerer of Qin Shi Huang from the state of Qi, said to have been sent twice, in 219 and 210 BC, to the eastern seas for the elixir of life, with a fleet of sixty ships and some six thousand boys and girls, and never to have come back. The Records of the Grand Historian say only that he found flat plains and wide swamps and made himself king; the Japanese tradition that he reached Japan is much later.",
+    "images": [
+      {
+        "file": "Xü_Fu.jpg",
+        "kind": "modern",
+        "author": "Fanghong",
+        "date": "2008",
+        "licence": "CC BY-SA 3.0",
+        "note": "No likeness survives; his statue at Weihai, Shandong."
+      }
+    ],
     "sources": [
       "xu-fu"
     ]
@@ -3150,6 +3281,16 @@
   "john-king-explorer": {
     "name": "John King",
     "bio": "An Irish soldier who joined the expedition as a camel handler, went to the Gulf with Burke and Wills, and was the only one of the four to come back. He was found on 15 September 1861 by Howitt's party, having lived about a month with the Yandruwandha.",
+    "images": [
+      {
+        "file": "John_King_explorer_c._1861_DL_PXX_3_3_a.jpg",
+        "kind": "life",
+        "author": "unknown",
+        "date": "c. 1861",
+        "licence": "Public domain",
+        "note": "Photograph taken about 1861, after the expedition, of the sole survivor."
+      }
+    ],
     "sources": ["john-king-explorer", "burke-and-wills-expedition", "yandruwandha"],
     "view": {
       "lat": -27.6,
@@ -3309,6 +3450,16 @@
       "Carpini"
     ],
     "bio": "A Franciscan from Umbria, a companion of the disciples of Saint Francis and provincial of Germany, whom Pope Innocent IV chose in 1245 to carry a letter to the Great Khan. With Benedict of Poland he rode to the Mongol court and back, and wrote the earliest important Western account of the Mongols, the Ystoria Mongalorum. He was archbishop of Antivari from 1247 and died on 1 August 1252.",
+    "images": [
+      {
+        "file": "Central_Asian_trade_routes.jpg",
+        "kind": "map",
+        "author": "William Robert Shepherd",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "No likeness is known; the medieval trade routes of Central Asia, by which he went to the Mongols."
+      }
+    ],
     "sources": [
       "giovanni-da-pian-del-carpine",
       "ystoria-mongalorum"
@@ -3424,6 +3575,16 @@
   "jacob-roggeveen": {
     "name": "Jacob Roggeveen",
     "bio": "A Dutch lawyer and explorer who, at over sixty, led three ships of the West India Company into the Pacific in 1721–22 to look for Terra Australis. He found Rapa Nui on Easter Sunday 1722, the first European known to have seen it, and sighted islands in the Tuamotus and the Manuʻa group of Samoa. The Arend was lost on a reef in the Tuamotus.",
+    "images": [
+      {
+        "file": "Roggeveen_voyage.jpg",
+        "kind": "map",
+        "author": "unknown, for an edition of Carl Friedrich Behrens",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "No portrait of him was found; a modern German map of his voyage of 1721–1722, made for the account by Behrens, who sailed with him."
+      }
+    ],
     "sources": [
       "jacob-roggeveen"
     ],
@@ -3567,6 +3728,16 @@
   "john-norton": {
     "name": "John Norton",
     "bio": "A quartermaster of the Bounty who stayed loyal to Bligh. When the launch put in at Tofua on 2 May 1789 for supplies, islanders attacked; he was stoned to death on the beach while helping to cast off.",
+    "images": [
+      {
+        "file": "HMS_BOUNTY_II_with_Full_Sails.jpg",
+        "kind": "ship",
+        "author": "Dan Kasberger",
+        "date": "2010",
+        "licence": "CC BY-SA 3.0",
+        "note": "No likeness is known; HMS Bounty II, a replica of the ship, built in 1960."
+      }
+    ],
     "sources": [
       "mutiny-on-the-bounty"
     ],
@@ -3638,6 +3809,16 @@
     },
     "name": "Ono no Imoko",
     "bio": "The envoy Empress Suiko sent to the Sui court in 607 with Prince Shōtoku's letter to \"the Son of Heaven where the sun sets\". Emperor Yang was angered but sent Pei Shiqing back with him; Imoko sailed again in 608 and was home in 609. Listed first at the fifth rank, he was later raised to the top rank, Greater Virtue, largely for his missions to Sui. No birth or death is recorded.",
+    "images": [
+      {
+        "file": "Ono_no_Imoko.jpg",
+        "kind": "posthumous",
+        "author": "unknown",
+        "date": "13th century",
+        "licence": "Public domain",
+        "note": "A portrait made centuries after his death."
+      }
+    ],
     "sources": [
       "ono-no-imoko",
       "kenzuishi-ja"
@@ -3651,6 +3832,16 @@
     },
     "name": "Kibi no Makibi",
     "bio": "A scholar and statesman of the Nara period who went to Tang China with the embassy of 717–718, stayed seventeen years and came home in 735 with the Tang rites, a calendar, a sundial and instruments. He went again in 752 as vice-ambassador and returned in 753, served at Dazaifu, and in 764 was made head of the Tōdai-ji project. He is credited with bringing back the game of go and the art of embroidery.",
+    "images": [
+      {
+        "file": "Kibino_Makibi.jpg",
+        "kind": "posthumous",
+        "author": "Kikuchi Yōsai",
+        "date": "19th century",
+        "licence": "Public domain",
+        "note": "Drawn more than a thousand years after his death, for a book of Japanese worthies."
+      }
+    ],
     "sources": [
       "kibi-no-makibi",
       "kibi-no-makibi-ja"
@@ -3682,6 +3873,16 @@
       "Chao Heng"
     ],
     "bio": "A Japanese student who went to Tang China with the embassy of 717–718 and stayed on as an official. A ship that was to take him home sank in 734; another, in 752, was wrecked off Annam, and he found his way back to Chang'an in 755. He was governor-protector of Annam from 761 to 767 and died in Chang'an about 770. His poem of longing for Mount Mikasa at Nara is in the Hyakunin Isshu.",
+    "images": [
+      {
+        "file": "Hyakuninisshu_007.jpg",
+        "kind": "posthumous",
+        "author": "unknown, in a Hyakunin Isshu card set",
+        "date": "Edo period",
+        "licence": "Public domain",
+        "note": "A portrait made about a thousand years after his death, for a poem card."
+      }
+    ],
     "sources": [
       "abe-no-nakamaro"
     ],
@@ -3707,6 +3908,16 @@
       "Dengyō Daishi"
     ],
     "bio": "A Japanese monk who sailed with the embassy of 804 on the second of four ships, with his disciple Gishin. He landed at Mingzhou, studied about 135 days on Mount Tiantai under Daosui, and was back at Tsushima in June 805. He died in 822.",
+    "images": [
+      {
+        "file": "最澄像_一乗寺蔵_平安時代.jpg",
+        "kind": "posthumous",
+        "author": "unknown, Ichijō-ji",
+        "date": "11th century",
+        "licence": "Public domain",
+        "note": "A portrait of the monk, kept at Ichijō-ji and a national treasure, made two centuries after his death."
+      }
+    ],
     "sources": [
       "saicho"
     ],
@@ -3811,6 +4022,16 @@
       "島谷市左衛門"
     ],
     "bio": "A captain in the shogunate’s service who in 1675 led a survey of the uninhabited Bonin (Ogasawara) Islands. His life before and after is not in the sources read.",
+    "images": [
+      {
+        "file": "Ogasawara_islands.png",
+        "kind": "map",
+        "author": "unknown",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "No likeness survives; a map of the Ogasawara (Bonin) Islands he surveyed in 1675."
+      }
+    ],
     "sources": [
       "ogasawara-spf"
     ]
@@ -3827,6 +4048,16 @@
       "難升米"
     ],
     "bio": "The envoy Himiko sent to Wei in 238 or 239, called a taifu in the Wajinden, with Tsushigori as his second. Cao Rui made him General of the Household. A decree sending him a yellow banner is dated 245 or 246. The romanisation varies: Natome, Nashime, Nanshōme. When and where he died is not recorded.",
+    "images": [
+      {
+        "file": "Text_of_the_Wei_Zhi_(魏志),_297.jpg",
+        "kind": "source",
+        "author": "Chen Shou",
+        "date": "c. 297",
+        "licence": "Public domain",
+        "note": "No likeness survives; a text of the Wei Zhi, the Chinese record that tells of his embassy."
+      }
+    ],
     "sources": [
       "wajinden"
     ]
@@ -3921,6 +4152,16 @@
     "view": { "lat": 26.3, "lon": 127.8, "zoom": 6 },
     "name": "Amawari",
     "bio": "Born to a peasant family in Yara, in what is now Kadena, he overthrew the Katsuren aji and took his domain. The article says he used the opportunities of maritime trade to gain wealth and power, and he married Momoto-fumiagari, a daughter of King Shō Taikyū. In 1458 he accused Gosamaru of plotting against the king and led the royal armies against Nakagusuku, where Gosamaru killed himself. The king then sent an army to Katsuren, where Amawari was defeated and executed.",
+    "images": [
+      {
+        "file": "Tomb_of_Amawari.JPG",
+        "kind": "site",
+        "author": "Kugel~commonswiki",
+        "date": "2017",
+        "licence": "CC BY-SA 4.0",
+        "note": "No likeness is known; his tomb at Katsuren Castle."
+      }
+    ],
     "sources": ["amawari", "katsuren-castle"],
     "death": {
       "lon": 127.8786,
@@ -3940,6 +4181,16 @@
     "name": "Xu Xiake",
     "aka": ["Xu Hongzu"],
     "bio": "Born at Jiangyin on 5 January 1587, he travelled China for more than thirty years, often on foot, and wrote it up in travel diaries of some 404,000 characters. His last journey, from 1636, took him to the southwest. He found the true source of the West River in Guizhou, showed that the Mekong and Salween drain separately, and named the Jinsha as the Yangtze's headwater.",
+    "images": [
+      {
+        "file": "Xu_Xiake.png",
+        "kind": "posthumous",
+        "author": "Wu Jun",
+        "date": "1852",
+        "licence": "Public domain",
+        "note": "Copied by Wu Jun in 1852, as its inscription says, two centuries after his death; what he copied from is not known."
+      }
+    ],
     "sources": ["xu-xiake", "xu-xiake-zh"],
     "born": {
       "lon": 120.27,
@@ -4316,6 +4567,16 @@
     },
     "name": "Walter Oudney",
     "bio": "A Scottish naval surgeon appointed consul to Bornu who led the expedition from Tripoli with Clapperton and was joined by Denham; he and Clapperton left Denham at Kuka to explore the Niger, and he did not come back.",
+    "images": [
+      {
+        "file": "Carte_itinéraire_des_découvertes_faites_en_1823_par_le_Dr_Oudney,_le_Major_Denham_et_le_Lieutenant_Clapperton_(33746955104).jpg",
+        "kind": "map",
+        "author": "Journal des voyages, after Oudney",
+        "date": "1823",
+        "licence": "No restrictions",
+        "note": "No likeness is known; the map of his discoveries of 1823, from the Journal des voyages."
+      }
+    ],
     "sources": [
       "hugh-clapperton"
     ],
@@ -4704,6 +4965,33 @@
   "taignoagny": {
     "name": "Taignoagny",
     "bio": "One of Donnacona's two sons, taken by Cartier at Gaspé in 1534 and brought back in 1535. He learned some French in France and was Cartier's interpreter, then fell out with him over the way to Hochelaga and over the French winter. He was taken to France again in 1536 and did not return.",
+    "images": [
+      {
+        "file": "Donnacona's_Strategy.jpg",
+        "kind": "imaginary",
+        "author": "unknown, in Bryant's Popular History of the United States",
+        "date": "1876",
+        "licence": "No restrictions",
+        "note": "Imagined in 1876: in 1535 men dressed as devils try to scare Cartier off going to Hochelaga. Taignoagny had a part in the ruse, but nobody here is named as him.",
+        "crop": [0, 0, 1, 0.775]
+      },
+      {
+        "file": "La_Terra_De_Hochelaga_Nella_Nova_Francia,_Contributed_by_McGill_University_Library.jpg",
+        "kind": "map",
+        "author": "attributed to Giacomo Gastaldi, in Ramusio",
+        "date": "1556",
+        "licence": "Public domain",
+        "note": "Hochelaga, the town he and Cartier fell out over, as a Venetian book printed it in 1556. It is not his own town, Stadacona."
+      },
+      {
+        "file": "Jacques_Cartier_Meeting_the_Indians_at_Stadacona,_1535.jpg",
+        "kind": "scene",
+        "author": "Marc-Aurèle de Foy Suzor-Coté",
+        "date": "1907",
+        "licence": "Public domain",
+        "note": "Imagined in 1907: Cartier meeting the people of Stadacona in 1535. Nobody in it is named as Taignoagny."
+      }
+    ],
     "sources": [
       "wp-donnacona",
       "wp-jacques-cartier"
@@ -4717,6 +5005,40 @@
   "domagaya": {
     "name": "Domagaya",
     "bio": "Donnacona's other son, taken to France in 1534 and brought back in 1535. In the winter of 1535–36 he showed the sick French the infusion of the tree called annedda, which cured their scurvy. He was taken to France in 1536 and did not return.",
+    "images": [
+      {
+        "file": "Jacques_Cartier_setting_up_a_cross_at_Gaspé.jpg",
+        "kind": "imaginary",
+        "author": "unknown, in Higginson's Larger History of the United States",
+        "date": "1886",
+        "licence": "No restrictions",
+        "note": "Imagined in 1886, dress and all: Cartier raises a cross at Gaspé in July 1534, just before he took Domagaya and his brother to France. Nobody in it is named as Domagaya."
+      },
+      {
+        "file": "Jacques_Cartier_et_colons_français.jpg",
+        "kind": "map",
+        "author": "attributed to Nicolas Vallard",
+        "date": "1547",
+        "licence": "Public domain",
+        "note": "A European view of the French in Canada, on a map drawn about thirteen years after he was first taken, with north at the bottom. Nobody in it is named."
+      },
+      {
+        "file": "Droulers_Tsiionhiakwatha_3.JPG",
+        "kind": "modern",
+        "author": "Hans-Jürgen Hübner",
+        "date": "2010",
+        "licence": "CC BY 3.0",
+        "note": "An Iroquoian village rebuilt in modern times at Droulers, Quebec. It is not Stadacona, his own town."
+      },
+      {
+        "file": "Jacques_Cartier_Meeting_the_Indians_at_Stadacona,_1535.jpg",
+        "kind": "scene",
+        "author": "Marc-Aurèle de Foy Suzor-Coté",
+        "date": "1907",
+        "licence": "Public domain",
+        "note": "Imagined in 1907: Cartier meeting the people of Stadacona in 1535. Nobody in it is named as Domagaya."
+      }
+    ],
     "sources": [
       "wp-donnacona",
       "wp-jacques-cartier"
@@ -4753,6 +5075,16 @@
   "the-turk": {
     "name": "The Turk (El Turco)",
     "bio": "A man of the plains, called El Turco by the Spaniards, held at Pecos pueblo when Coronado's men met him in 1540. He told of a rich land called Quivira to the east and led the expedition across the plains. When no gold was found he was accused of lying and, in most accounts, garrotted at Quivira in 1541. His own people and name are not recorded; Pawnee and Wichita origins have both been argued.",
+    "images": [
+      {
+        "file": "Ceremonial_Kiva_Remains_at_Pecos_Pueblo_(known_historically_as_Cicuye).jpg",
+        "kind": "site",
+        "author": "Netherzone",
+        "date": "2007",
+        "licence": "CC BY-SA 4.0",
+        "note": "No likeness is known; the ruins of Pecos Pueblo (Cicuye), where he was held."
+      }
+    ],
     "death": {
       "lon": -98.2,
       "lat": 38.3,
@@ -4953,6 +5285,16 @@
   "matonabbee": {
     "name": "Matonabbee",
     "bio": "A Chipewyan (Dene) leader, who traded at Churchill, and who led Hearne's third journey in 1770–72 after Hearne's first two attempts, led by others, failed. He took women with the party, saying they could haul and cook and keep the men alive, and so made the journey. He took his own life in 1782, after Hearne gave up Fort Prince of Wales to a French squadron.",
+    "images": [
+      {
+        "file": "A_Map_of_Part_of_the_Inland_Country_to_the_North_West_of_Prince_of_Wales_Fort_Hudon's,_Bay_Samuel_Hearne_1772_(1969).jpg",
+        "kind": "map",
+        "author": "Samuel Hearne",
+        "date": "1772",
+        "licence": "CC BY 2.0",
+        "note": "No likeness survives; Hearne's map of the inland country he crossed under Matonabbee's guidance."
+      }
+    ],
     "sources": [
       "wp-matonabbee",
       "wp-hearne"
@@ -5147,6 +5489,16 @@
   "manteo": {
     "name": "Manteo",
     "bio": "A man of the Croatan people of the Outer Banks. He went to England in 1584 with Wanchese, and came back with the English in 1585. He served as interpreter and guide, helped the colonists on Roanoke Island, and was baptised in August 1587, among the first Indigenous people baptised in English America. He was named Lord of Roanoke by Raleigh's order. What became of him after the colonists vanished is not known.",
+    "images": [
+      {
+        "file": "Monument_to_Manteo,_Manteo,_Roanoke_Island,_North_Carolina_(14274079797).jpg",
+        "kind": "modern",
+        "author": "Ken Lund from Reno, Nevada, USA",
+        "date": "2014",
+        "licence": "CC BY-SA 2.0",
+        "note": "No likeness is known; the monument to him at Manteo on Roanoke Island."
+      }
+    ],
     "sources": [
       "wp-manteo",
       "wp-roanoke-colony"
@@ -5599,6 +5951,16 @@
   "vicente-yanez-pinzon": {
     "name": "Vicente Yáñez Pinzón",
     "bio": "A Spanish captain of Palos who had commanded the Niña on Columbus's first voyage. In 1499–1500 he sailed on his own to the coast of Brazil, probably some months before Cabral, and followed it north to the Amazon's mouth, which he called the Sea of Fresh Water. He reached Hispaniola on the way home.",
+    "images": [
+      {
+        "file": "Vicente_Yáñez_Pinzón.jpg",
+        "kind": "modern",
+        "author": "CarlosVdeHabsburgo",
+        "date": "2019",
+        "licence": "CC BY-SA 4.0",
+        "note": "No likeness survives; a modern portrait plaque to him at the Plaza de España in Palos de la Frontera."
+      }
+    ],
     "sources": [
       "wp-pinzon"
     ],
@@ -5769,6 +6131,16 @@
     },
     "name": "Francisco Álvares",
     "bio": "A Portuguese priest of Coimbra, chaplain and almoner to Manuel I, who went with the 1515 embassy to Ethiopia, lived there six years, and wrote the True Relation of the Lands of Prester John, the first detailed account of Axum and Lalibela. He took Lebna Dengel's letter to Pope Clement VII in 1533 and may have died in Rome, about 1540.",
+    "images": [
+      {
+        "file": "Francisco_Alvares_'The_Prester_John_of_the_India'_(Ho_Preste_Joam_das_Indias)_(CBL_Rare_Books_AA602,_Title_Page).jpg",
+        "kind": "source",
+        "author": "Francisco Álvares",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "No likeness is known; the title page of his book on Prester John's land."
+      }
+    ],
     "sources": [
       "francisco-alvares"
     ]
@@ -6077,6 +6449,16 @@
     },
     "name": "Abu Bakr ibn Umar",
     "bio": "A Lamtuna chief, Amir of the Almoravids from 1056, who took the Sous and Aghmat and is credited with founding Marrakesh. He left the north to his cousin Yusuf ibn Tashfin and led the southern Almoravids, whose dealings with Ghana are disputed.",
+    "images": [
+      {
+        "file": "Abu_Bakr_ibn_Omar.jpg",
+        "kind": "artefact",
+        "author": "unknown (a coin of Abu Bakr ibn Umar); photograph by alif",
+        "date": "c. 1070",
+        "licence": "Public domain",
+        "note": "No likeness is known; a coin of his reign."
+      }
+    ],
     "sources": [
       "abu-bakr-ibn-umar",
       "almoravid-dynasty"
@@ -6101,6 +6483,16 @@
     },
     "name": "Yusuf ibn Tashfin",
     "bio": "A Sanhaja leader who ruled the northern Almoravids from about 1061 to 1106, co-founded Marrakesh, crossed to al-Andalus at the taifa kings' call, won at Sagrajas in 1086, and annexed the taifas.",
+    "images": [
+      {
+        "file": "Yusuf_Ben_Tasfin_dinar_22562.jpg",
+        "kind": "artefact",
+        "author": "unknown (a coin of Yusuf ibn Tashfin); photograph by Numismática Pliego",
+        "date": "c. 1090",
+        "licence": "CC BY-SA 3.0",
+        "note": "No likeness is known; a gold dinar of his reign."
+      }
+    ],
     "sources": [
       "yusuf-ibn-tashfin",
       "almoravid-dynasty"
@@ -6221,6 +6613,16 @@
       "Hui Te Rangiora"
     ],
     "bio": "A navigator of Rarotongan legend, said in a 19th-century reading to have sailed south in the Te Ivi o Atea to a frozen sea, and so sometimes claimed as the first to find Antarctica, early in the seventh century. The reading is much questioned.",
+    "images": [
+      {
+        "file": "AP97_ice_floes_(3422931129).jpg",
+        "kind": "site",
+        "author": "michael clarke stuff",
+        "date": "2009",
+        "licence": "CC BY-SA 2.0",
+        "note": "No likeness exists; ice floes of the Southern Ocean, the kind of sea he is said to have found."
+      }
+    ],
     "sources": [
       "ui-te-rangiora"
     ]
@@ -6564,6 +6966,16 @@
     },
     "name": "Nanbaree",
     "bio": "A young Cadigal man of Sydney and a keen sailor, who went to Norfolk Island in the Reliance with Bungaree in 1798 and joined Flinders's Investigator in 1802. Homesick, he went back to Sydney from the Cumberland Islands in the Lady Nelson.",
+    "images": [
+      {
+        "file": "Nanbaree.jpg",
+        "kind": "life",
+        "author": "Thomas Watling",
+        "date": "c. 1800",
+        "licence": "Public domain",
+        "note": "Portrait of him by Thomas Watling, about 1800, from life."
+      }
+    ],
     "sources": [
       "bungaree",
       "matthew-flinders"
@@ -6744,6 +7156,16 @@
     },
     "name": "Médard Chouart des Groseilliers",
     "bio": "A lay helper at the Jesuit missions among the Wendat, then a fur trader west of the Great Lakes. With Radisson he wintered at Lac Courte Oreilles in 1659–60, and in 1668 sailed in the Nonsuch to James Bay, the voyage that began the Hudson’s Bay Company.",
+    "images": [
+      {
+        "file": "Frederic_Remington_-_Radisson_and_Groseilliers.jpg",
+        "kind": "imaginary",
+        "author": "Frederic Remington",
+        "date": "1905",
+        "licence": "Public domain",
+        "note": "Radisson and Groseilliers, painted by Remington long after their time; it is no likeness."
+      }
+    ],
     "sources": [
       "wp-groseilliers"
     ],
@@ -6839,6 +7261,16 @@
     },
     "name": "Auchagah",
     "bio": "A Cree guide who drew La Vérendrye a map of the canoe routes from Lake Superior to Lake Winnipeg, from his own travels and other Cree’s. On it La Vérendrye built his way west.",
+    "images": [
+      {
+        "file": "Map_by_Chief_Ochagach_for_Verendrye.jpg",
+        "kind": "map",
+        "author": "Chief Ochagach",
+        "date": "1729",
+        "licence": "Public domain",
+        "note": "His own map, drawn on birch bark for La Vérendrye about 1729."
+      }
+    ],
     "sources": [
       "wp-verendrye"
     ]
@@ -6892,6 +7324,16 @@
     },
     "name": "John Colter",
     "bio": "A hunter and scout of the Lewis and Clark expedition, discharged early to trap on the upper Missouri. Alone in the winter of 1807–08 he was the first known person of European descent to see what became Yellowstone and the Tetons, and is called the first mountain man. His escape from the Blackfeet in 1809 is Colter’s Run.",
+    "images": [
+      {
+        "file": "Cody_-_Old_Trail_Town_-_John_Colter_11-09-2014.jpg",
+        "kind": "modern",
+        "author": "Paul Hermans",
+        "date": "2014",
+        "licence": "CC BY-SA 4.0",
+        "note": "No likeness survives; his statue at Old Trail Town, Cody, Wyoming."
+      }
+    ],
     "sources": [
       "wp-colter"
     ],
@@ -7195,6 +7637,16 @@
     },
     "name": "Hernán Pérez de Quesada",
     "bio": "Gonzalo Jiménez de Quesada’s brother and second in command on the march to the Muisca in 1536–37.",
+    "images": [
+      {
+        "file": "Conquest_of_Colombia_route_map.png",
+        "kind": "map",
+        "author": "Sojourner in the earth",
+        "date": "2024",
+        "licence": "CC BY-SA 4.0",
+        "note": "No likeness is known; a map of the route of the conquest of the Muisca country."
+      }
+    ],
     "sources": [
       "wp-muisca-conquest"
     ]
@@ -7533,6 +7985,16 @@
       "Elleparu"
     ],
     "bio": "A Fuegian man of about twenty-six taken to England by FitzRoy in 1830 and named York Minster by the crew. Brought home on the Beagle, he left Wulaia with Yokcushlu, whom he had married, in a canoe of his own making with the mission’s stores.",
+    "images": [
+      {
+        "file": "The_Three_Fuegians_brought_to_England_by_Captn._Fitz-Roy,_1831.jpg",
+        "kind": "life",
+        "author": "John Hayter (1800-1891)",
+        "date": "1831",
+        "licence": "Public domain",
+        "note": "The three Fuegians FitzRoy took to England, drawn in 1831, attributed to John Hayter; by the order of its title, El’leparu is at the right."
+      }
+    ],
     "sources": [
       "wp-yokcushlu",
       "wp-jemmy-button"
@@ -7638,6 +8100,16 @@
       "Sulaiman the Merchant"
     ],
     "bio": "A ninth-century merchant from Siraf who sailed to India and China and wrote of his voyages about 850. At Guangzhou in 851 he described the Muslim quarter with its own mosque, imam and judge, the Chinese fingerprinting of newly arrived foreigners, and porcelain he marvelled at. Little else is known of him.",
+    "images": [
+      {
+        "file": "Siraf-Wharf.jpg",
+        "kind": "site",
+        "author": "MrSamma",
+        "date": "2022",
+        "licence": "CC BY-SA 4.0",
+        "note": "No likeness survives; the wharf at Siraf, the port he sailed from."
+      }
+    ],
     "sources": [
       "wp-sulaiman-al-tajir"
     ]
@@ -7682,6 +8154,16 @@
       "Rajendra the Great"
     ],
     "bio": "Chola emperor from 1014 to 1044, son of Rajaraja I. He completed the conquest of Ruhuna in Sri Lanka, subdued the Maldives, marched to the Ganges and built a new capital, Gangaikonda Cholapuram, to mark it; his fleet's raid on Srivijaya won him the title 'He who took Kedah'. He sent the fleet; the articles do not say he sailed with it.",
+    "images": [
+      {
+        "file": "Rajendra_Chola_(cropped).JPG",
+        "kind": "near",
+        "author": "unknown, Chola sculptors",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "Rajendra crowned by Shiva, in a carving at Gangaikondacholapuram, the city he founded."
+      }
+    ],
     "sources": [
       "wp-rajendra-i"
     ],
@@ -7792,6 +8274,16 @@
     },
     "name": "Pobasso",
     "bio": "Chief of a Makassan trepang fleet whom Matthew Flinders met off Arnhem Land in February 1803, and from whom, through Flinders's Malay cook, the British learned the extent of the trade.",
+    "images": [
+      {
+        "file": "The_English_Company's_Islands,_Probasso,_a_Malay_chief.jpg",
+        "kind": "life",
+        "author": "William Westall",
+        "date": "1803",
+        "licence": "Public domain",
+        "note": "Probasso, as Flinders's artist William Westall drew him in 1803."
+      }
+    ],
     "sources": [
       "wp-makassan-contact"
     ]
@@ -7849,6 +8341,16 @@
     "view": { "lat": -8.96, "lon": 39.52, "zoom": 6 },
     "name": "Ali ibn al-Hassan Shirazi",
     "bio": "The founder of Kilwa in the legend the Kilwa Chronicle tells: one of seven sons of a ruler of Shiraz by an Abyssinian slave, driven from his inheritance by his brothers, who sailed from Hormuz to Mogadishu and on down the coast to buy the island of Kilwa. He is known only from that legend, the head of the coast's Shirazi origin story.",
+    "images": [
+      {
+        "file": "Great_Mosque_Kilwa_Interior.jpg",
+        "kind": "site",
+        "author": "Khalidsalewa",
+        "date": "2021",
+        "licence": "CC BY-SA 4.0",
+        "note": "No likeness survives; the Great Mosque of Kilwa, the town he is said to have founded."
+      }
+    ],
     "sources": ["wp-kilwa-sultanate"]
   },
   "egeria": {
@@ -7858,6 +8360,16 @@
       "Aetheria"
     ],
     "bio": "A Hispano-Roman Christian woman of means who made the pilgrimage to the Holy Land about 381–384 and wrote it up for the women of her community at home, whom she called her sisters. Valerio of Bierzo, a 7th-century Galician monk, praised her and took her for a nun; she may as well have been a laywoman. Her name, her origin and even her dates were argued over once the text was found in 1884.",
+    "images": [
+      {
+        "file": "Codex_Aretinus_405_containing_the_only_surviving_copy_of_Egeria’s_Travels_(Itinerarium_Eteriae).jpg",
+        "kind": "source",
+        "author": "unknown scribe",
+        "date": "before the 16th century",
+        "licence": "Public domain",
+        "note": "No likeness exists; the only surviving copy of her travels, Codex Aretinus 405, at Arezzo."
+      }
+    ],
     "sources": [
       "egeria"
     ],
@@ -8041,6 +8553,16 @@
       "Harriette Tinne"
     ],
     "bio": "A baroness, daughter of the Dutch vice-admiral Theodorus van Capellen, and Alexine Tinne's mother. She went with her daughter up the White Nile and on to the Bahr el Ghazal, where she died. Her body was carried back to Cairo and buried in The Hague.",
+    "images": [
+      {
+        "file": "Alexandrine_Tinne,_Henriëtte_Tinne-van_Capellen_and_Jetty_Hora_Siccama,_by_Robert_Bingham.jpg",
+        "kind": "life",
+        "author": "Robert J. Bingham",
+        "date": "c. 1860",
+        "licence": "Public domain",
+        "note": "With her daughters, the explorer Alexine Tinne and Jetty, about 1860."
+      }
+    ],
     "sources": [
       "alexine-tinne"
     ],
@@ -8098,6 +8620,16 @@
       "Ito"
     ],
     "bio": "Isabella Bird's interpreter and servant for the whole of her 1878 journey, a young man who spoke fairly good English when they left Tokyo and much better by study on the road. She came to depend on him for everything, though she found his manner disagreeable and knew he disliked foreigners.",
+    "images": [
+      {
+        "file": "Ito_Tsurukichi.jpg",
+        "kind": "life",
+        "author": "unknown",
+        "date": "before 1913",
+        "licence": "Public domain",
+        "note": "A photograph printed in a Japanese book of portraits in 1914; he is older here than on the journey with Isabella Bird."
+      }
+    ],
     "sources": [
       "unbeaten-tracks",
       "bird-unbeaten-tracks-text"
@@ -8273,6 +8805,16 @@
   "aphur-yongden": {
     "name": "Aphur Yongden",
     "bio": "A young lama she met in a Sikkimese monastery in 1914, when he was fifteen, and later adopted as her son. He went with her through Japan, Korea, China and Mongolia, helped her translate at Kumbum, walked to Lhasa with her disguised as a monk, and lived with her at Digne.",
+    "images": [
+      {
+        "file": "Le_Lama_Yongden.jpg",
+        "kind": "life",
+        "author": "Preus museum",
+        "date": "1933",
+        "licence": "CC BY 2.0",
+        "note": "Photograph of him in 1933."
+      }
+    ],
     "sources": [
       "david-neel"
     ],
@@ -8427,6 +8969,16 @@
       "Kwuy-king"
     ],
     "bio": "One of the four monks who set out with Faxian from Chang'an in 399 to find the monastic rules in India. He died of the cold crossing the Little Snowy Mountains, telling Faxian to go on without him.",
+    "images": [
+      {
+        "file": "Faxian_zhuan.JPG",
+        "kind": "source",
+        "author": "unknown (a text of Faxian's record)",
+        "date": "12th century",
+        "licence": "Public domain",
+        "note": "No likeness survives; a copy of Faxian's account of the journey on which he went."
+      }
+    ],
     "sources": [
       "legge-faxian"
     ],
@@ -8504,6 +9056,16 @@
       "Zhang Wenming"
     ],
     "bio": "A Tang Chinese Buddhist monk, born Zhang Wenming and ordained at twenty, who went to India by sea in 671, studied at Nalanda for ten years and spent years more in Srivijaya, coming home in 695. He translated more than sixty texts, and his Record of Buddhist Practices Sent Home from the Southern Sea is a main source for the sea route and for Srivijaya.",
+    "images": [
+      {
+        "file": "Yi_Jing.JPG",
+        "kind": "imaginary",
+        "author": "unknown artist",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "An artist's impression, with no likeness behind it."
+      }
+    ],
     "sources": [
       "wp-yijing",
       "takakusu-yijing"
@@ -8534,6 +9096,16 @@
       "Piyadasi"
     ],
     "bio": "The third Maurya emperor, ruling from Pataliputra from about 268 BCE over most of the subcontinent. After his conquest of Kalinga, about 260 BCE, he turned to dhamma, righteous conduct, which his rock and pillar edicts proclaim, and became a patron of Buddhism. The Sri Lankan chronicles credit him with the Third Buddhist Council and the missions that followed it.",
+    "images": [
+      {
+        "file": "Ashoka's_visit_to_the_Ramagrama_stupa_Sanchi_Stupa_1_Southern_gateway.jpg",
+        "kind": "posthumous",
+        "author": "unknown, Sanchi sculptors",
+        "date": "1st century BC",
+        "licence": "CC BY 2.0",
+        "note": "Ashoka visiting the Ramagrama stupa, a relief on the Sanchi stupa made two centuries after his death."
+      }
+    ],
     "sources": [
       "wp-ashoka",
       "wp-edicts-of-ashoka"
@@ -8560,6 +9132,16 @@
       "Mahendra"
     ],
     "bio": "A Buddhist monk who in the Sri Lankan tradition was Ashoka's eldest son and led the mission that brought Buddhism to Sri Lanka, converting King Devanampiya Tissa at Mihintale. An inscription of about 200 BC at Rajagala names the stupa of the elder Mahinda 'who came to this Island'. His sister Sanghamitta followed him with a sapling of the Bodhi tree.",
+    "images": [
+      {
+        "file": "Mihintale_Rock.jpg",
+        "kind": "site",
+        "author": "Dennis Sylvester Hurd",
+        "date": "2020",
+        "licence": "CC0",
+        "note": "No likeness survives; the rock at Mihintale where tradition says he met King Devanampiya Tissa."
+      }
+    ],
     "sources": [
       "wp-mahinda",
       "wp-sanghamitta"
@@ -8622,6 +9204,16 @@
     },
     "name": "Ganfu",
     "bio": "A Xiongnu taken in war who went with Zhang Qian as his guide in 138 BC, was taken with him by the Xiongnu and escaped with him, and with Zhang was the only one of the hundred to come home.",
+    "images": [
+      {
+        "file": "ZhangQianTravels.jpg",
+        "kind": "scene",
+        "author": "unknown, Mogao Caves",
+        "date": "Tang dynasty",
+        "licence": "Public domain",
+        "note": "No likeness of him; Zhang Qian leaving the emperor about 130 BC, from a Tang cave painting at Mogao. He went with Zhang."
+      }
+    ],
     "sources": [
       "wp-zhang-qian"
     ]
@@ -8864,6 +9456,16 @@
       "Ordek"
     ],
     "bio": "A Lop man in Hedin's party in 1900, who carried water, blew up the goatskins for a raft on the Kara-koshun and, sent back for a forgotten spade, found the ruins of Loulan. He is known only from Hedin's books.",
+    "images": [
+      {
+        "file": "Map_of_the_Lop_Nor_region_by_Folke_Bergman_1935.jpg",
+        "kind": "map",
+        "author": "Folke Bergman",
+        "date": "1935",
+        "licence": "CC BY 2.5",
+        "note": "No likeness is known; Folke Bergman's map of the Lop Nur region, his home."
+      }
+    ],
     "sources": [
       "hedin-1925"
     ]
@@ -8939,6 +9541,16 @@
       "Chiang Yin-ma"
     ],
     "bio": "Stein's Chinese secretary and interpreter on the 1906–08 expedition, trained in traditional Chinese law, whom Stein called the Ssu-yeh. At Dunhuang he talked Wang Yuanlu round and carried the manuscripts to Stein's tent by night, which won Stein the Diamond Sutra.",
+    "images": [
+      {
+        "file": "Chiang_Ssu-Yeh,_Chinese_Secretary_and_Helpmate_of_Aurel_Stein_(1912).jpg",
+        "kind": "life",
+        "author": "Aurel Stein",
+        "date": "1912",
+        "licence": "No restrictions",
+        "note": "Photograph in Stein's Ruins of Desert Cathay, taken on the expedition."
+      }
+    ],
     "sources": [
       "jiang-xiaowan",
       "stein-1912-2"
@@ -9052,6 +9664,16 @@
   "james-poole": {
     "name": "James Poole",
     "bio": "Sturt's assistant on the expedition of 1844–46, who scouted the country ahead from the Darling. Scurvy took hold of him at the Depot Glen, and he was being sent home when he died.",
+    "images": [
+      {
+        "file": "Grave_JamesPoole.JPG",
+        "kind": "site",
+        "author": "Peterdownunder",
+        "date": "undated",
+        "licence": "CC BY-SA 3.0",
+        "note": "His grave at Depot Glen, New South Wales."
+      }
+    ],
     "sources": ["sturt-narrative-1849"],
     "view": {
       "lat": -29.68,
@@ -9082,6 +9704,35 @@
   "toonda": {
     "name": "Toonda",
     "bio": "A man of the Darling, of Cawndilla by the Menindee lakes, who joined Sturt on the lower Darling in 1844, more than 200 miles from his home, and travelled with him up the river. Sturt thought him more intelligent than any native he had met; he grew attached to the surgeon Browne, and stayed with his own people when the party struck into the desert.",
+    "images": [
+      {
+        "file": "Narrative_of_an_Expedition_into_Central_Australia.djvu?page=202",
+        "kind": "site",
+        "author": "E. Jewitt, in Charles Sturt's Narrative",
+        "date": "1849",
+        "licence": "Public domain",
+        "note": "No picture of him is known. This is Parnari, as far as he went with Sturt before he turned back to Cawndilla in 1844; the figure in it is not named.",
+        "crop": [0.07, 0.525, 0.9, 0.935]
+      },
+      {
+        "file": "Narrative_of_an_Expedition_into_Central_Australia.djvu?page=137",
+        "kind": "site",
+        "author": "after Charles Sturt",
+        "date": "1849",
+        "licence": "Public domain",
+        "note": "The ana-branch, a side channel, of the Darling, which he travelled with Sturt in 1844. He is not in it.",
+        "crop": [0.055, 0.045, 0.98, 0.972],
+        "turn": 90
+      },
+      {
+        "file": "Captain_charles_sturt_leaving_adelaide_1844.jpg",
+        "kind": "scene",
+        "author": "S. T. Gill",
+        "date": "1844",
+        "licence": "Public domain",
+        "note": "Sturt leaving Adelaide in 1844, drawn by S. T. Gill. Toonda is not in it; he joined the party later, on the lower Darling."
+      }
+    ],
     "sources": ["sturt-narrative-1849"],
     "view": {
       "lat": -33.0,
@@ -9147,6 +9798,16 @@
   "harry-brown-explorer": {
     "name": "Harry Brown",
     "bio": "An Awabakal man from Newcastle, son of Ngoakoro, born about 1820, who worked as a house servant and on whaling ships. He guided Leichhardt's expeditions of 1844–45 and 1846–47, hunting, finding water and talking with the peoples they met; on the second he led the party home when Leichhardt lost his way. He searched for Leichhardt with Hely in 1852, and died at Newcastle in 1854 of burns from a fall into a fire.",
+    "images": [
+      {
+        "file": "Harry_Brown,_Awabakal_explorer.jpg",
+        "kind": "life",
+        "author": "Ludwig Leichhardt",
+        "date": "1846",
+        "licence": "Public domain",
+        "note": "From Leichhardt's Journal of an Overland Expedition; Commons gives Leichhardt as the artist."
+      }
+    ],
     "sources": ["harry-brown-explorer", "leichhardt-journal-1847"],
     "view": {
       "lat": -20.0,
@@ -9167,6 +9828,16 @@
   "john-gilbert-naturalist": {
     "name": "John Gilbert",
     "bio": "An English naturalist, born in London about 1812, who collected birds and mammals in Western Australia for John Gould and joined Leichhardt's expedition in 1844. Many Australian animals were first described from his specimens.",
+    "images": [
+      {
+        "file": "Memorial_to_John_Gilbert,_Gilbert's_Lookout,_Taroom,_2014.JPG",
+        "kind": "modern",
+        "author": "Kerry Raymond",
+        "date": "2014",
+        "licence": "CC BY 3.0",
+        "note": "The memorial to him at Gilbert's Lookout, Taroom, where he was killed in 1845."
+      }
+    ],
     "sources": ["john-gilbert-naturalist", "leichhardt-journal-1847"],
     "view": {
       "lat": -16.05,
@@ -9227,6 +9898,16 @@
   "yuranigh": {
     "name": "Yuranigh",
     "bio": "A Wiradjuri man from Boree, born about 1820, who was Mitchell's guide in 1845–46. Mitchell called him his \"guide, companion, counsellor and friend\", and named Yuranigh's Ponds on the Barcoo for him. He did not like Sydney and went to work as a stockman. He died in 1850 and was buried by his people near Molong, his grave marked by four carved trees.",
+    "images": [
+      {
+        "file": "Yuranigh's_gravesite_-_near_Molong.jpg",
+        "kind": "site",
+        "author": "Stitchingbushwalker",
+        "date": "2013",
+        "licence": "CC BY-SA 4.0",
+        "note": "No likeness is known; his gravesite near Molong, raised by Mitchell."
+      }
+    ],
     "sources": ["yuranigh", "grave-of-yuranigh", "mitchell-journal-1848"],
     "view": {
       "lat": -24.3,
@@ -9247,6 +9928,16 @@
   "edmund-kennedy": {
     "name": "Edmund Kennedy",
     "bio": "A surveyor from Guernsey who was Mitchell's second in 1845–46 and in 1847 showed that Mitchell's Victoria was the Barcoo, running to Cooper's Creek. In 1848 he led the Cape York expedition, on which he was killed. He wrote that he hoped the Aboriginal people would \"soon be exterminated\".",
+    "images": [
+      {
+        "file": "Kennedy_&_Jackey_memorials_(1848).jpg",
+        "kind": "modern",
+        "author": "Gerteugen",
+        "date": "2016",
+        "licence": "CC BY-SA 4.0",
+        "note": "The colony's tablet to him in St James' Church, Sydney. It names Jackey Jackey, who tended him as he died, and calls the people who killed him savages."
+      }
+    ],
     "sources": ["edmund-kennedy"],
     "view": {
       "lat": -12.5,
@@ -9268,6 +9959,17 @@
     "name": "Jackey Jackey",
     "aka": ["Galmahra", "Galmarra"],
     "bio": "Galmahra, born about 1833, grew up at Jerrys Plains near Muswellbrook, most likely Wonnarua; to his people the Songman. He guided Kennedy up Cape York in 1848, tended him as he died, and walked alone to the ship Ariel, then guided it back for the others. The colony gave him a silver breastplate and £50 he never touched. He died in 1854 after falling into a campfire on the way to Albury. Jackey Jackey later became a slur.",
+    "images": [
+      {
+        "file": "JackeyJackeyMedallionDrawing.jpg",
+        "kind": "artefact",
+        "author": "Walter G. Mason",
+        "date": "1857",
+        "licence": "Public domain",
+        "note": "The silver breastplate the governor of New South Wales gave him, engraved in 1857; no portrait of him was found.",
+        "crop": [0, 0, 1, 0.955]
+      }
+    ],
     "sources": ["jackey-jackey", "edmund-kennedy"],
     "view": {
       "lat": -11.5,
@@ -9297,6 +9999,16 @@
   "esau-khan": {
     "name": "Esau Khan",
     "bio": "A camel driver, a Muslim from Kalat, one of the four from the Indian subcontinent who left Melbourne with the Burke and Wills expedition in 1860.",
+    "images": [
+      {
+        "file": "Burke_and_Wills_Track.png",
+        "kind": "map",
+        "author": "Rocketfrog at en.wikipedia",
+        "date": "2006",
+        "licence": "CC BY-SA 3.0",
+        "note": "No likeness survives; a map of the Burke and Wills track, which he travelled."
+      }
+    ],
     "sources": ["burke-and-wills-expedition"],
     "view": {
       "lat": -34.0,
@@ -9688,6 +10400,16 @@
   "ootah": {
     "name": "Ootah",
     "bio": "An Inuk of the Cape York people of north-west Greenland, brother of Egingwah, who went with Henson's sledge to the place Peary called the Pole in April 1909. Peary's spelling of the name is the one on record.",
+    "images": [
+      {
+        "file": "Peary_Sledge_Party_and_Flags_at_the_Pole.jpg",
+        "kind": "life",
+        "author": "Robert E. Peary (attributed)",
+        "date": "1909",
+        "licence": "Public domain",
+        "note": "At the place Peary called the Pole, April 1909: Ootah is second from the left, with a fraternity flag. Matthew Henson stands in the middle."
+      }
+    ],
     "sources": [
       "peary-expedition-1908",
       "robert-peary"
@@ -9704,6 +10426,16 @@
       "Egigingwah"
     ],
     "bio": "An Inuk of the Cape York people, Ootah's brother, who drove a sledge with Peary on the last marches toward the Pole in 1909. His wife Tookoomah is named in the expedition report.",
+    "images": [
+      {
+        "file": "Peary_Sledge_Party_and_Flags_at_the_Pole.jpg",
+        "kind": "life",
+        "author": "Robert E. Peary (attributed)",
+        "date": "1909",
+        "licence": "Public domain",
+        "note": "At the place Peary called the Pole, April 1909: Egingwah is second from the right, with the D.A.R. peace flag. Matthew Henson stands in the middle."
+      }
+    ],
     "sources": [
       "peary-expedition-1908",
       "robert-peary"
@@ -9717,6 +10449,16 @@
   "seegloo": {
     "name": "Seegloo",
     "bio": "An Inuk of the Cape York people who went with Peary's sledge to the place Peary called the Pole in April 1909.",
+    "images": [
+      {
+        "file": "Peary_Sledge_Party_and_Flags_at_the_Pole.jpg",
+        "kind": "life",
+        "author": "Robert E. Peary (attributed)",
+        "date": "1909",
+        "licence": "Public domain",
+        "note": "At the place Peary called the Pole, April 1909: Seegloo is at the far right, with the Red Cross flag. Matthew Henson stands in the middle."
+      }
+    ],
     "sources": [
       "peary-expedition-1908",
       "robert-peary"
@@ -9730,6 +10472,16 @@
   "ooqueah": {
     "name": "Ooqueah",
     "bio": "An Inuk of the Cape York people, twenty when the expedition set out, who went with Henson's sledge to the place Peary called the Pole in 1909. Peary wrote that he went so that the pay and the fame might win the woman he loved at Cape York.",
+    "images": [
+      {
+        "file": "Peary_Sledge_Party_and_Flags_at_the_Pole.jpg",
+        "kind": "life",
+        "author": "Robert E. Peary (attributed)",
+        "date": "1909",
+        "licence": "Public domain",
+        "note": "At the place Peary called the Pole, April 1909: Ooqueah is at the far left, with the Navy League flag. Matthew Henson stands in the middle."
+      }
+    ],
     "sources": [
       "peary-expedition-1908"
     ],
@@ -10059,6 +10811,15 @@
   "godfred-hansen": {
     "name": "Godfred Hansen",
     "bio": "A Danish naval lieutenant, the Gjøa's first officer through the Northwest Passage in 1903–06.",
+    "images": [
+      {
+        "file": "Portrett_av_Godfred_Hansen_1876-1937_crop.jpg",
+        "kind": "life",
+        "author": "unknown",
+        "date": "c. 1905",
+        "licence": "CC BY 2.0"
+      }
+    ],
     "sources": [
       "gjoa"
     ],
@@ -10071,6 +10832,16 @@
   "anton-lund": {
     "name": "Anton Lund",
     "bio": "An experienced sealing captain, one of the Gjøa's crew of six through the Northwest Passage in 1903–06.",
+    "images": [
+      {
+        "file": "Nome_Gjoa_Amundsen.jpg",
+        "kind": "life",
+        "author": "unknown",
+        "date": "1906",
+        "licence": "Public domain",
+        "note": "The crew of the Gjøa at Nome in 1906, after the Northwest Passage; Lund is in the back row, on the right."
+      }
+    ],
     "sources": [
       "gjoa"
     ],
@@ -10083,6 +10854,15 @@
   "peder-ristvedt": {
     "name": "Peder Ristvedt",
     "bio": "The Gjøa's chief engineer through the Northwest Passage in 1903–06, keeping her small paraffin motor running.",
+    "images": [
+      {
+        "file": "Peder_Ristvedt.jpg",
+        "kind": "life",
+        "author": "unknown",
+        "date": "undated",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "gjoa"
     ],
@@ -10117,6 +10897,16 @@
   "adolf-henrik-lindstrom": {
     "name": "Adolf Henrik Lindstrøm",
     "bio": "The Gjøa's cook through the Northwest Passage in 1903–06.",
+    "images": [
+      {
+        "file": "Adolf_Lindstrøm_med_prøver_av_fisken_på_King_William_Island,_1904.jpg",
+        "kind": "life",
+        "author": "Nasjonalbiblioteket",
+        "date": "1904",
+        "licence": "CC BY 2.0",
+        "note": "Lindstrøm with samples of the fish of King William Island."
+      }
+    ],
     "sources": [
       "gjoa"
     ],
@@ -10129,6 +10919,15 @@
   "adolf-erik-nordenskiold": {
     "name": "Adolf Erik Nordenskiöld",
     "bio": "A Finland-Swedish geologist and mineralogist, born in Helsinki in 1832, whose anti-tsarist views forced him out of Finland in 1857 to Sweden. After expeditions to Spitsbergen and Greenland, and twice by sea to the mouth of the Yenisei, he led the Vega through the Northeast Passage in 1878–79, the first ship to sail round Eurasia, and was made a baron on his return. He died in 1901.",
+    "images": [
+      {
+        "file": "MECHELIN(1894)_p311_Adolf_Erik_Nordenskiöld.jpg",
+        "kind": "life",
+        "author": "Oscar Andersen",
+        "date": "1894",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "adolf-erik-nordenskiold",
       "vega-expedition"
@@ -10142,6 +10941,15 @@
   "louis-palander": {
     "name": "Louis Palander",
     "bio": "A Swedish naval officer from Karlskrona who had sailed with Nordenskiöld to Spitsbergen in 1868 and 1872–73. He secured the whaler Vega, chose her officers and crew and captained her through the Northeast Passage, and brought home 76 photographic plates of the voyage and the people met on it. He was ennobled as Palander af Vega and rose to rear admiral in 1896.",
+    "images": [
+      {
+        "file": "Adolf_Arnold_Louis_Palander_af_Vega_by_Benque_&_Klary.png",
+        "kind": "life",
+        "author": "Benque & Klary",
+        "date": "c. 1880",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "louis-palander",
       "vega-expedition"
@@ -10169,6 +10977,15 @@
   "giacomo-bove": {
     "name": "Giacomo Bove",
     "bio": "An Italian naval lieutenant who sailed in the Vega for Italy as sailing master, in charge of the chronometers and the star sights that fixed her position. He later explored Tierra del Fuego and the Congo River, and died in 1887.",
+    "images": [
+      {
+        "file": "Giacomo_Bove.gif",
+        "kind": "life",
+        "author": "unknown",
+        "date": "19th century",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "giacomo-bove",
       "vega-expedition"
@@ -10185,6 +11002,15 @@
       "Oscar Nordquist"
     ],
     "bio": "A Finnish lieutenant, twenty when the Vega sailed, who went as the expedition's Russian interpreter and hydrographer. In 1887 he led the survey of the Gulf of Bothnia that began Finland's hydrographic work.",
+    "images": [
+      {
+        "file": "Oscar_Frithiof_Nordqvist.png",
+        "kind": "life",
+        "author": "unknown",
+        "date": "c. 1920",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "oscar-nordqvist",
       "vega-expedition"
@@ -10201,6 +11027,16 @@
       "Þorfinnr Karlsefni Þórðarson"
     ],
     "bio": "An Icelandic merchant from Skagafjörður, born about 980–985; his byname is usually read as 'makings of a man'. Trading in Greenland, he married Gudrid at Brattahlíð and led the attempt to settle Vinland. Afterwards he and Gudrid went home to Iceland, where their descendants included some of the first Icelandic bishops.",
+    "images": [
+      {
+        "file": "Thorfinn_Karlsefni_1918.jpg",
+        "kind": "modern",
+        "author": "Einar Jónsson; photograph by Smallbones",
+        "date": "1918",
+        "licence": "Public domain",
+        "note": "No likeness survives; Einar Jónsson's statue of him, cast in 1918 and set in Philadelphia."
+      }
+    ],
     "sources": [
       "thorfinn-karlsefni",
       "saga-of-erik-the-red"
@@ -10862,6 +11698,16 @@
       "Madog"
     ],
     "bio": "A Welsh prince of folklore, said to be a son of Owain Gwynedd, king of Gwynedd, who died in 1170. Owain was real and had at least thirteen children, but no contemporary record attests that Madoc and his brother Rhirid were among them. The earliest certain mention of a seafaring Madog of Owain Gwynedd's line is in a poem by Maredudd ap Rhys, who flourished 1450–1483.",
+    "images": [
+      {
+        "file": "01madog07.jpg",
+        "kind": "imaginary",
+        "author": "unknown, in \"Prince Madog, Discoverer of America\"",
+        "date": "1909",
+        "licence": "Public domain",
+        "note": "A twentieth-century picture of a prince of legend, who may never have lived."
+      }
+    ],
     "sources": [
       "madoc"
     ],
@@ -10884,6 +11730,16 @@
       "Hwai Shan"
     ],
     "bio": "A Buddhist missionary who came to China from Kabul in 450, said he went by ship to Fusang in 458, and reported on it to the Liang emperor on his return in 499. His account is kept in the Book of Liang.",
+    "images": [
+      {
+        "file": "Wu_liang_shrine_relief_depicting_xihe,_yi,_and_fusang_tree.jpg",
+        "kind": "source",
+        "author": "unknown, Wu Liang shrine",
+        "date": "2nd century",
+        "licence": "Public domain",
+        "note": "No likeness exists; the Fusang tree on a Han carving, the land he said he had reached."
+      }
+    ],
     "sources": [
       "fusang"
     ],
@@ -10954,6 +11810,16 @@
       "Abu al-Hasan Ali ibn al-Husayn al-Mas'udi"
     ],
     "bio": "A historian and geographer of Baghdad, called the Herodotus of the Arabs, who travelled for most of his life: Persia, Armenia and the Caspian, Arabia, Syria and Egypt, the Indus and western India, and East Africa more than once, on the Indian Ocean, the Red Sea, the Mediterranean and the Caspian. His Meadows of Gold, drafted in 947, joins universal history to geography, and is an early source on the Rus, the Khazars and the Byzantines.",
+    "images": [
+      {
+        "file": "NHM_Bellariastraße_side_risalit_right_-_Al_Masudi_-_Emmerich_Alexius_Swoboda_3890.jpg",
+        "kind": "modern",
+        "author": "Hubertl",
+        "date": "2016",
+        "licence": "CC BY-SA 4.0",
+        "note": "No likeness survives; a figure of him on the facade of the Natural History Museum in Vienna."
+      }
+    ],
     "sources": [
       "al-masudi",
       "sprenger-meadows-of-gold"
@@ -10989,6 +11855,16 @@
       "Abu al-Qasim Muhammad ibn Hawqal al-Nasibi"
     ],
     "bio": "A merchant geographer of Nisibis, raised in Baghdad, who travelled for about thirty years from 943, from the Indus to the Atlantic, and wrote The Face of the Earth (Surat al-Ard) in 977. He met the geographer al-Istakhri on his travels and built his book on al-Istakhri's, adding what he had seen: al-Andalus, Sicily, the Saharan trade of Sijilmasa, the 360 languages of the Caucasus, and a map of Sind.",
+    "images": [
+      {
+        "file": "Almassalik_ibn_hawqal.jpg",
+        "kind": "source",
+        "author": "Brill",
+        "date": "1873",
+        "licence": "Public domain",
+        "note": "No likeness survives; the cover of the 1873 Leiden edition of his Surat al-Ard."
+      }
+    ],
     "sources": [
       "ibn-hawqal",
       "ibn-hauqal-de"
@@ -11024,6 +11900,16 @@
       "Avraham ben Yaakov"
     ],
     "bio": "A traveller of Tortosa in al-Andalus, of Jewish birth; whether he stayed a Jew or became a Muslim is argued. Probably a merchant, perhaps also an envoy and a spy, he travelled in central Europe for the caliph of Córdoba in the 960s and 970s. His book is lost but survives in extracts in al-Bakri: the first reliable description of Mieszko I's Poland, the first mention of Prague, the Vikings of Hedeby and the Obodrite fortress of Mecklenburg.",
+    "images": [
+      {
+        "file": "Ibrahim_ibn_Jakub.jpg",
+        "kind": "map",
+        "author": "Popik",
+        "date": "2019",
+        "licence": "CC BY-SA 4.0",
+        "note": "No likeness survives; a map of his route."
+      }
+    ],
     "sources": [
       "ibrahim-ibn-yaqub",
       "ibrahim-ibn-yaqub-de"
@@ -11041,6 +11927,16 @@
       "Naser-e Khosrow"
     ],
     "bio": "A Persian poet, philosopher and Ismaili missionary, a financial administrator at Merv under the Seljuks until a dream at about 41 turned him to the pilgrimage. His seven years on the road, 1046 to 1052, are the Safarnama, the Book of Travels. Made a missionary for Khurasan in Fatimid Cairo, he was driven from home by Sunni hostility and spent his last decades at Yamgan in Badakhshan, where the Ismailis of Badakhshan revere him as their founder.",
+    "images": [
+      {
+        "file": "ناصرخسرو_-_رسام_ارژنگی_(cropped).jpg",
+        "kind": "imaginary",
+        "author": "Abbas Rassam Arjangi",
+        "date": "1960",
+        "licence": "Public domain",
+        "note": "A portrait of 1960, some nine centuries after his life; no earlier likeness is known."
+      }
+    ],
     "sources": [
       "nasir-khusraw",
       "safarnama",
@@ -11117,6 +12013,16 @@
       "Katib-i Rumi"
     ],
     "bio": "An Ottoman admiral and navigator, born at Galata, who served in every major Mediterranean campaign from Rhodes in 1522 and commanded the left wing at Preveza in 1538. Made admiral of the Indian Ocean fleet in 1552, he lost it to the Portuguese and a storm and came home overland from Gujarat. He wrote the Mirror of Countries about that journey and the Muhit, a book of navigation, astronomy and pilot's directions.",
+    "images": [
+      {
+        "file": "Seydi_Ali-Ambush.png",
+        "kind": "scene",
+        "author": "Lisuarte de Abreu",
+        "date": "c. 1565",
+        "licence": "Public domain",
+        "note": "His galleys taken in the Portuguese ambush of 1554, drawn in the Livro de Lisuarte de Abreu."
+      }
+    ],
     "sources": [
       "seydi-ali-reis",
       "vambery-sidi-ali-reis"
@@ -11155,6 +12061,16 @@
       "Dervish Mehmed Zilli"
     ],
     "bio": "An Ottoman courtier, son of the court jeweller, who could recite the Quran by heart and refused any post that would stop him travelling. For over forty years from 1640 he went through the empire and beyond, Crimea, Persia, Austria and Egypt, and wrote the ten volumes of the Seyahatnâme, part reportage and part tall tale, with samples of some thirty Turkic dialects and the only written Ubykh outside linguistics.",
+    "images": [
+      {
+        "file": "Evliya_Celebi_by_Piros_Rostás_Bea_(2014)_in_Eger,_2016_Hungary.jpg",
+        "kind": "modern",
+        "author": "Globetrotter19",
+        "date": "2016",
+        "licence": "CC BY-SA 3.0",
+        "note": "No likeness survives; his statue at Eger by Bea Piros Rostás."
+      }
+    ],
     "sources": [
       "evliya-celebi",
       "evliya-celebi-de",
@@ -11198,6 +12114,16 @@
       "Odoric of Friuli"
     ],
     "bio": "A Franciscan friar from Friuli who travelled for more than ten years through Persia, India, the islands and China, three of them at Khanbaliq, and dictated his Relatio at Padua in 1330. He died at Udine the next year and was beatified in 1755.",
+    "images": [
+      {
+        "file": "DepartureOfOdoricOfPordenone.jpg",
+        "kind": "scene",
+        "author": "unknown",
+        "date": "14th century",
+        "licence": "Public domain",
+        "note": "The departure of Odoric of Pordenone, in a medieval picture."
+      }
+    ],
     "sources": [
       "odoric-of-pordenone"
     ],
@@ -11231,6 +12157,16 @@
     },
     "name": "James of Ireland",
     "bio": "A friar who was Odoric's companion for at least part of his journey. He was at Odoric's funeral, and the city of Udine paid him two marks, 'for the love of God and Odoric'.",
+    "images": [
+      {
+        "file": "DepartureOfOdoricOfPordenone.jpg",
+        "kind": "scene",
+        "author": "unknown",
+        "date": "14th century",
+        "licence": "Public domain",
+        "note": "No likeness is known; the departure of Odoric of Pordenone, his companion, in a medieval picture."
+      }
+    ],
     "sources": [
       "odoric-of-pordenone"
     ]
@@ -11243,6 +12179,16 @@
     },
     "name": "Niccolò de' Conti",
     "bio": "A Venetian merchant from Chioggia who spent twenty-five years in the Islamic world, India and Southeast Asia, travelling in Muslim merchants' ships with his Indian wife and children. Poggio Bracciolini's record of his account, made in 1444, is one of the best descriptions of the East by a fifteenth-century traveller.",
+    "images": [
+      {
+        "file": "Fra_Mauro_World_Map,_c.1450_(1806_copy).jpg",
+        "kind": "map",
+        "author": "Fra Mauro (copy by W. Fraser)",
+        "date": "1806",
+        "licence": "Public domain",
+        "note": "No likeness survives; Fra Mauro's world map of about 1450, which drew on his reports."
+      }
+    ],
     "sources": [
       "niccolo-de-conti"
     ],
@@ -11273,6 +12219,16 @@
     },
     "name": "Fernão Mendes Pinto",
     "bio": "A Portuguese adventurer of a poor family who went to India in 1537 and spent twenty-one years in the East as a soldier, trader, captive, envoy and, for a while, a Jesuit. His Peregrinação, published in 1614, is a byword for tall tales; much of it can be checked, much cannot.",
+    "images": [
+      {
+        "file": "Putativo_retrato_de_Fernão_Mendes_Pinto_no_retábulo_da_Igreja_da_Misericórdia_de_Almada_(Visitação_da_Virgem_a_Santa_Isabel,_1589-91_-_Giraldo_Fernandes_de_Prado).png",
+        "kind": "posthumous",
+        "author": "Giraldo Fernandes de Prado",
+        "date": "1589–1591",
+        "licence": "Public domain",
+        "note": "A possible likeness in a painting of the Visitation in the church of the Misericórdia at Almada, painted a few years after his death."
+      }
+    ],
     "sources": [
       "fernao-mendes-pinto"
     ],
@@ -11310,6 +12266,16 @@
       "Saint Francis Xavier"
     ],
     "bio": "A Navarrese priest, one of the first seven Jesuits, who sailed for India in 1541 as the Pope's nuncio and the Portuguese king's missionary, and worked in Goa, the Pearl Fishery Coast, Malacca and the Moluccas. He led the first Christian mission to Japan in 1549 and died off the coast of China in 1552. He also proposed the Goa Inquisition to the king.",
+    "images": [
+      {
+        "file": "Franciscus_de_Xabier.jpg",
+        "kind": "posthumous",
+        "author": "unknown",
+        "date": "undated",
+        "licence": "Public domain",
+        "note": "A portrait made after his death."
+      }
+    ],
     "sources": [
       "francis-xavier"
     ],
@@ -11348,6 +12314,16 @@
       "Paulo de Santa Fé"
     ],
     "bio": "A samurai of Satsuma who fled Japan after killing a man and sought out Francis Xavier at Malacca. Baptized at Goa as Paulo de Santa Fé, the first recorded Japanese Christian, he went home with Xavier in 1549 as interpreter. Left to lead the Kagoshima Christians, he was driven out by persecution, took to piracy, and died a wakō on a raid in China.",
+    "images": [
+      {
+        "file": "Anjirō_and_Francis_Xavier.jpg",
+        "kind": "imaginary",
+        "author": "Satō Haruo",
+        "date": "1943",
+        "licence": "Public domain",
+        "note": "No likeness survives; a 1943 illustration of Anjirō and Francis Xavier."
+      }
+    ],
     "sources": [
       "anjiro"
     ],
@@ -11368,6 +12344,16 @@
     },
     "name": "Anthony Jenkinson",
     "bio": "An English merchant and traveller for the Muscovy Company and the Crown, one of the first Englishmen in Russia and Central Asia. He went to Bukhara in 1558–59, to Shah Tahmasp at Qazvin in 1562, was the first English ambassador to Russia, and met Ivan the Terrible several times. His map of Russia and Tartary went into Ortelius's atlas.",
+    "images": [
+      {
+        "file": "1562-anthony_jenkinson.2.jpg",
+        "kind": "map",
+        "author": "Anthony Jenkinson",
+        "date": "1562",
+        "licence": "Public domain",
+        "note": "No likeness is known; his map of Russia, Muscovy and Tartary of 1562."
+      }
+    ],
     "sources": [
       "anthony-jenkinson",
       "jenkinson-early-voyages"
@@ -11403,6 +12389,16 @@
       "利玛窦"
     ],
     "bio": "An Italian Jesuit trained in mathematics under Clavius who went to Goa in 1578, reached Macau in 1582, settled in China the next year and reached the Ming court at Beijing in 1601. He mastered classical Chinese, made the 1602 world map Kunyu Wanguo Quantu, and with Xu Guangqi put Euclid into Chinese. He also owned African slaves and served the Portuguese as a slave catcher.",
+    "images": [
+      {
+        "file": "利玛窦像，游文辉绘.jpg",
+        "kind": "near",
+        "author": "Yu Wenhui (Emmanuel Pereira)",
+        "date": "c. 1610",
+        "licence": "Public domain",
+        "note": "Painted in Beijing by the Jesuit brother Yu Wenhui soon after Ricci died in May 1610; the inscription records his death."
+      }
+    ],
     "sources": [
       "matteo-ricci"
     ],
@@ -11440,6 +12436,16 @@
       "Hsü Kuang-ch’i"
     ],
     "bio": "A Ming agronomist, astronomer, mathematician and minister from Shanghai, baptized Paul in 1603, one of the Three Pillars of Chinese Catholicism. With Ricci he translated the first part of Euclid’s Elements into Chinese, wrote the Complete Treatise on Agriculture, and from 1629 led the calendar reform with the Jesuits.",
+    "images": [
+      {
+        "file": "Kircher_-_Toonneel_van_China_-_Ricci_and_Guangqi.jpg",
+        "kind": "posthumous",
+        "author": "Athanasius Kircher",
+        "date": "1668",
+        "licence": "Public domain",
+        "note": "Ricci and Xu Guangqi, engraved in Kircher's China illustrata, after his death."
+      }
+    ],
     "sources": [
       "xu-guangqi",
       "three-pillars"
@@ -11498,6 +12504,16 @@
       "Yermak"
     ],
     "bio": "A Don Cossack ataman, once a porter in the Stroganovs' river fleet and then a river pirate, whose taking of Qashliq in 1582 began the Russian conquest of Siberia. Little of his life is sure; he is a hero of Russian folklore.",
+    "images": [
+      {
+        "file": "Yermak_Timofeyevich.jpg",
+        "kind": "posthumous",
+        "author": "unknown",
+        "date": "17th century",
+        "licence": "Public domain",
+        "note": "A portrait of the Cossack in the Russian parsuna style, made after his death."
+      }
+    ],
     "sources": [
       "yermak-timofeyevich"
     ],
@@ -11617,6 +12633,16 @@
     },
     "name": "Manuel Marques",
     "bio": "A Jesuit brother who went with António de Andrade from Delhi with the Badrinath pilgrims and over the Mana Pass into Tibet in 1624.",
+    "images": [
+      {
+        "file": "Ngari_Tsaparang_07.jpg",
+        "kind": "site",
+        "author": "yuen yan",
+        "date": "2011",
+        "licence": "CC BY-SA 2.0",
+        "note": "No likeness is known; the ruins of Tsaparang, where he went with Andrade."
+      }
+    ],
     "sources": [
       "antonio-de-andrade"
     ]
@@ -11629,6 +12655,16 @@
     },
     "name": "Yasuke",
     "bio": "An African man who came to Japan in 1579 in the service of the Jesuit Alessandro Valignano and in 1581 entered the service of Oda Nobunaga, who gave him a stipend, a sword and a house, which historians read as the rank of samurai. He fought at the Honnō-ji in 1582, was spared and handed back to the Jesuits, and is not heard of afterwards. His birth name and birthplace are unknown.",
+    "images": [
+      {
+        "file": "Rinpa_style_ink-stone_box_(cropped).jpg",
+        "kind": "artefact",
+        "author": "unknown",
+        "date": "1590s",
+        "licence": "Public domain",
+        "note": "An ink-stone box of the 1590s, painted with a dark-skinned man in Portuguese dress; some take it to show him."
+      }
+    ],
     "sources": [
       "yasuke"
     ],
@@ -11658,6 +12694,16 @@
     },
     "name": "Alessandro Valignano",
     "bio": "An Italian Jesuit of Chieti, made Visitor of the Jesuit missions in the Indies in 1573, who oversaw them from Macau and made three long visits to Japan, in 1579–83, 1590–92 and 1598–1603. He set the missionaries to learn Japanese, founded seminaries for Japanese priests, began the Tenshō embassy to Europe, and founded St Paul’s College at Macau.",
+    "images": [
+      {
+        "file": "Alessandro_Valignano_2.jpg",
+        "kind": "near",
+        "author": "unknown",
+        "date": "1599",
+        "licence": "CC BY 4.0",
+        "note": "An engraving by an unknown hand. Commons dates it 1599; its own inscription, which calls him Visitor of the Indies, says 1600."
+      }
+    ],
     "sources": [
       "alessandro-valignano"
     ],
@@ -11690,6 +12736,16 @@
     },
     "name": "Daikokuya Kōdayū",
     "bio": "A ship’s captain of Shiroko in Ise, castaway on Amchitka in 1783, who crossed Siberia to St Petersburg, was received by Catherine the Great, and came home in 1792 with Adam Laxman’s embassy, nearly ten years after he sailed. He lived out his life in Edo, where his account of Russia went into Katsuragawa Hoshū’s Hokusa Bunryaku and fed the Dutch learning of the day.",
+    "images": [
+      {
+        "file": "Captain_Daikokuya_Kodayu_and_crewmate_Isokichi_1792.png",
+        "kind": "life",
+        "author": "anonymous Japanese painter",
+        "date": "1792",
+        "licence": "Public domain",
+        "note": "Painted in 1792, with his shipmate Isokichi."
+      }
+    ],
     "sources": [
       "daikokuya-kodayu",
       "daikokuya-kodayu-ja"
@@ -11727,6 +12783,16 @@
       "John Mung"
     ],
     "bio": "A Tosa fisherman wrecked on Torishima in 1841 and rescued by an American whaler, who went to school in Fairhaven, Massachusetts, sailed as a whaler, dug gold in California and came home in 1851. Made a hatamoto, he interpreted and translated in the opening of Japan, sailed on the Kanrin Maru to the United States in 1860, translated Bowditch’s American Practical Navigator, and taught at the Tokyo Imperial University.",
+    "images": [
+      {
+        "file": "Manjiro_Nakahama_circa_1880,_Millicent_Library_collection.jpg",
+        "kind": "life",
+        "author": "unknown",
+        "date": "c. 1880",
+        "licence": "Public domain",
+        "note": "A photograph of him about 1880."
+      }
+    ],
     "sources": [
       "john-manjiro"
     ],
@@ -11760,6 +12826,16 @@
       "Henrique de Malaca"
     ],
     "bio": "A Malay man enslaved by Magellan, probably at the taking of Malacca in 1511, who went with him to Europe and on the voyage of 1519 as his interpreter. Left behind at Cebu on 1 May 1521 and never named in a document again, he may have been the first person to go round the world.",
+    "images": [
+      {
+        "file": "HenriqueofMalacca.jpg",
+        "kind": "modern",
+        "author": "abdullatif hamidin",
+        "date": "2011",
+        "licence": "CC BY-SA 2.0",
+        "note": "No likeness survives; a statue of him as the Malay navigator Panglima Awang."
+      }
+    ],
     "sources": [
       "enrique-of-malacca"
     ],
@@ -11786,6 +12862,16 @@
       "Heke-nuku-mai-nga-iwi Puhipi"
     ],
     "bio": "A Māori navigator and waka builder of Te Rarawa and Ngāti Kahu, a leading figure in the revival of Polynesian wayfinding. He built 26 traditional waka, among them Te Aurere, the first waka hourua of modern times in Aotearoa, which has sailed over 30,000 nautical miles in the Pacific, and Ngahiraka-Mai-Tawhiti, with which it reached Rapa Nui in 2012.",
+    "images": [
+      {
+        "file": "Sir_Hec_Busby_(cropped).jpg",
+        "kind": "life",
+        "author": "New Zealand Government, Office of the Governor-General",
+        "date": "2019",
+        "licence": "CC BY 4.0",
+        "note": "Photograph of him in 2019."
+      }
+    ],
     "sources": [
       "hector-busby",
       "te-aurere-rarotonga-1992"
@@ -11860,6 +12946,16 @@
     },
     "name": "Felipe de Salcedo",
     "bio": "A grandson of Miguel López de Legazpi, who sailed with his brother Juan de Salcedo on their grandfather's expedition to the Philippines in 1564. At seventeen he commanded the San Pedro, the largest ship, on the first crossing back to Mexico in 1565, with Urdaneta as chief adviser.",
+    "images": [
+      {
+        "file": "Itinerario_legazpi.jpg",
+        "kind": "map",
+        "author": "unknown",
+        "date": "16th century",
+        "licence": "Public domain",
+        "note": "No likeness is known; a map of the Legazpi route to the Philippines, which he sailed."
+      }
+    ],
     "sources": [
       "wp-andres-de-urdaneta",
       "wp-miguel-lopez-de-legazpi"
@@ -11886,6 +12982,16 @@
     },
     "name": "Jacob Le Maire",
     "bio": "The eldest son of Isaac Le Maire, a founder of the Dutch East India Company who broke with it. Jacob led the trading side of his father's expedition of 1615–16, found the strait named for him and rounded Cape Horn with Willem Schouten, and crossed the Pacific to the Moluccas, where the company seized his ship.",
+    "images": [
+      {
+        "file": "Jacob_Le_Maire_from_Antonio_de_Herrera_India_Occidentales.png",
+        "kind": "posthumous",
+        "author": "unknown, in Herrera's Descripcion",
+        "date": "1622",
+        "licence": "Public domain",
+        "note": "A portrait printed some years after his death in 1616."
+      }
+    ],
     "sources": [
       "wp-jacob-le-maire",
       "wp-isaac-le-maire"
@@ -11920,6 +13026,16 @@
       "Willem Cornelisz Schouten"
     ],
     "bio": "A ship master of Hoorn who had sailed for the Dutch East India Company, and took an equal share with Isaac Le Maire in the expedition of 1615–16. As master of the Eendracht he was the first to sail the Cape Horn route into the Pacific. The journal of the voyage was published under his name in 1618, and Tasman later used his charts of the north coast of New Guinea.",
+    "images": [
+      {
+        "file": "Willem_Cornelisz_Schouten_1625.png",
+        "kind": "near",
+        "author": "Matthäus Merian",
+        "date": "1625",
+        "licence": "Public domain",
+        "note": "A portrait of the year he died."
+      }
+    ],
     "sources": [
       "wp-willem-schouten"
     ],
@@ -11948,6 +13064,15 @@
     },
     "name": "William Dampier",
     "bio": "An English buccaneer, navigator and naturalist, the first person to sail round the world three times and the first Englishman to explore parts of Australia. His A New Voyage Round the World (1697) won him command of the Roebuck. He gave English many first words, avocado, barbecue and chopsticks among them, wrote with contempt of the Aboriginal people he met, and sold Jeoly, a tattooed man he had brought from the East Indies, to be exhibited in London.",
+    "images": [
+      {
+        "file": "Dampier-portrait.jpg",
+        "kind": "life",
+        "author": "Thomas Murray",
+        "date": "c. 1697",
+        "licence": "Public domain"
+      }
+    ],
     "sources": [
       "wp-william-dampier"
     ],
@@ -11982,6 +13107,16 @@
     },
     "name": "Jeoly",
     "bio": "A tattooed man from the island of Miangas who, with his mother, was captured by slave traders and taken to Mindanao, bought there for sixty dollars, and passed to William Dampier. Dampier brought him to England in 1691 and, penniless, sold him; he was exhibited in London as a \"prince\" and died of smallpox three months later. False stories were written about him afterwards, among them the title \"Prince Giolo\".",
+    "images": [
+      {
+        "file": "Prince_Giolo,_Son_to_the_King_of_Moangis_a1528388.jpg",
+        "kind": "life",
+        "author": "J. Savage",
+        "date": "c. 1692",
+        "licence": "Public domain",
+        "note": "Etched while he was exhibited in London, where Dampier had sold him; the title of prince was made up for the show."
+      }
+    ],
     "sources": [
       "wp-william-dampier",
       "russell-dampier-1889"
@@ -12014,6 +13149,16 @@
       "Prajñāvikrama"
     ],
     "bio": "A Buddhist monk of Silla who studied esoteric Buddhism in Tang China under Śubhakarasiṃha and Vajrabodhi, who called him one of six living people well trained in the five sections of the canon. About 723 he went to India by sea and came back overland through Central Asia. His Memoir of a Pilgrimage to the Five Kingdoms of India, the first known travel book in Chinese by a Korean, was lost until a fragment turned up at Dunhuang in 1908.",
+    "images": [
+      {
+        "file": "Wang_ocheonchukguk_jeon_BnF_Pelliot_chinois_3532.jpg",
+        "kind": "source",
+        "author": "Hyecho (manuscript from Dunhuang)",
+        "date": "8th century",
+        "licence": "Public domain",
+        "note": "No likeness survives; the Dunhuang manuscript of his Wang Ocheonchukguk jeon."
+      }
+    ],
     "sources": [
       "wp-hyecho",
       "wp-wang-ocheonchukguk-jeon"
@@ -12044,6 +13189,16 @@
       "Zhou Dake"
     ],
     "bio": "A Yuan diplomat from Yongjia (Wenzhou) who went with the embassy to Cambodia of 1296 and stayed eleven months at Angkor. His The Customs of Cambodia, written within fifteen years of his return, is the only surviving first-hand account of daily life in the Khmer Empire. In later life he called himself the Thatched Courtyard Recluse; he may have lived until the 1350s.",
+    "images": [
+      {
+        "file": "Angkor_Thom_(II).jpg",
+        "kind": "site",
+        "author": "Supanut Arunoprayote",
+        "date": "2019",
+        "licence": "CC BY 4.0",
+        "note": "No likeness survives; the south gate of Angkor Thom, which he saw in 1296."
+      }
+    ],
     "sources": [
       "wp-zhou-daguan",
       "wp-customs-of-cambodia"
@@ -12096,6 +13251,16 @@
     },
     "name": "Nero's amber knight",
     "bio": "A Roman of the equestrian order, never named, sent by Julianus, who managed the gladiatorial shows for the emperor Nero, to fetch amber from the coast of Germany. He travelled its coast and markets and brought back enough to deck out the games, the largest piece thirteen pounds. Pliny the Elder, who tells the story, says he was still living.",
+    "images": [
+      {
+        "file": "Baltis_amber_road.jpg",
+        "kind": "map",
+        "author": "Bearas",
+        "date": "undated",
+        "licence": "CC BY-SA 3.0",
+        "note": "No likeness exists; a map of the amber road from the Baltic."
+      }
+    ],
     "sources": [
       "pliny-nh-37-11"
     ]
@@ -12127,6 +13292,16 @@
       "Harald III of Norway"
     ],
     "bio": "A Norwegian prince who spent fifteen years in exile after his half-brother Olaf's defeat at Stiklestad in 1030: a captain for Yaroslav the Wise in Kievan Rus', then a commander of the Varangian Guard at Constantinople, fighting at sea, in Asia Minor, Sicily, southern Italy and Bulgaria. He came home rich in 1045–46, was king of Norway from 1046, and claimed the Danish and then the English throne. Adam of Bremen called him the 'Thunderbolt of the North'.",
+    "images": [
+      {
+        "file": "Harold-III-Coin.png",
+        "kind": "artefact",
+        "author": "C. I. Schive",
+        "date": "1865",
+        "licence": "Public domain",
+        "note": "A drawing of a coin of his reign."
+      }
+    ],
     "sources": [
       "harald-hardrada",
       "varangian-guard"
@@ -12156,6 +13331,16 @@
       "Lebu"
     ],
     "bio": "The second son of Abba Thulle, the ruler of Koror in the Pelew Islands, now Palau. After the Antelope was wrecked there in 1783, Captain Henry Wilson took him to London to learn about Europe. He landed at Portsmouth in July 1784, was taken into the Wilson family's home, and died of smallpox at Rotherhithe that December at about twenty. His tomb at St Mary's, Rotherhithe, is listed Grade II.",
+    "images": [
+      {
+        "file": "Prince_Lee_Boo.jpg",
+        "kind": "near",
+        "author": "Henry Kingsbury after Georgiana Keate",
+        "date": "1788",
+        "licence": "Public domain",
+        "note": "Engraved in 1788, four years after his death, after Georgiana Keate, who knew him in England."
+      }
+    ],
     "sources": [
       "wp-prince-lee-boo"
     ],
@@ -12182,6 +13367,16 @@
       "Winée"
     ],
     "bio": "A woman of the island of Hawaiʻi, then called Owhyhee by Europeans, hired in 1787 as maid to Frances Barkley aboard the Imperial Eagle. She was the first Native Hawaiian to sail abroad on a Western ship and to reach British Columbia, and she went on to China. She asked to go home, left the Barkleys at Macau, and sailed from Canton with Kaʻiana in Meares's Felice Adventurero. She died of illness on the way and was buried at sea on 5 February 1788, leaving her goods to her parents; Captain Meares wrote that she had virtues rare in her class and a good understanding.",
+    "images": [
+      {
+        "file": "Wynee_by_John_Meares2.jpg",
+        "kind": "life",
+        "author": "unknown (sketched by a member of Meares's company)",
+        "date": "1786–1789",
+        "licence": "Public domain",
+        "note": "Sketched by one of Captain John Meares's company, then engraved in the manner of a European classical figure."
+      }
+    ],
     "sources": [
       "wp-wynee",
       "wp-charles-barkley"
@@ -12225,6 +13420,16 @@
       "Duaterra"
     ],
     "bio": "A chief of the Ngāpuhi, whose pā was Rangihoua on the north shore of the Bay of Islands. He shipped on a whaler and a sealer, stranded in Sydney, reached London in 1809, and came home in 1812 having met Samuel Marsden and learned the British farming of the day. He brought wheat and a mill to his people, and on Christmas Day 1814 he and Hongi Hika welcomed Marsden and the first mission. He died on 3 March 1815 after a month's fever; Marsden mourned him at length.",
+    "images": [
+      {
+        "file": "Ruatara_&_Marsden_plaque.jpg",
+        "kind": "modern",
+        "author": "Nurg",
+        "date": "2022",
+        "licence": "CC BY-SA 4.0",
+        "note": "No likeness is known; the plaque at Matauri Bay for his return to New Zealand with Samuel Marsden in 1814."
+      }
+    ],
     "sources": [
       "wp-ruatara"
     ],
@@ -12257,6 +13462,6 @@
     }
   },
   "solutrean-travellers": {"view": {"lat": 45, "lon": -30, "zoom": 2}, "name": "The Solutrean travellers of the hypothesis", "group": true, "bio": "The people of the Solutrean culture of France and Iberia, about 21,000 to 17,000 years ago, whom Dennis Stanford and Bruce Bradley proposed crossed the Atlantic along the Ice Age pack ice and founded the Clovis tool tradition. Almost no archaeologist, geneticist or linguist accepts it; the Solutreans stand here for the hypothesis, not for a crossing anyone has shown.", "sources": ["solutrean-hypothesis"]},
-  "khashkhash-ibn-saeed": {"view": {"lat": 37, "lon": -8, "zoom": 4}, "name": "Khashkhash ibn Saeed ibn Aswad", "aka": ["Khashkhash", "Khoshkhash"], "bio": "An Andalusian seaman said by al-Masudi, in The Meadows of Gold (947), to have sailed out into the Atlantic with a company of young men from Córdoba and come back after a long time with rich booty. Later writers have him of Delba (Palos de la Frontera) or Pechina, sailing in 889 to an unknown land, Arḍ Majhūlah. Nothing else is known of him.", "sources": ["khashkhash-ibn-saeed"]},
-  "henry-sinclair-earl-of-orkney": {"view": {"lat": 59, "lon": -3, "zoom": 4}, "name": "Henry Sinclair, Earl of Orkney", "aka": ["Henry St. Clair"], "bio": "A Scottish nobleman (c. 1345 – c. 1400, or a little after) invested with the earldom of Orkney by the king of Norway in 1379, and Lord High Admiral of Scotland. A modern legend has him cross the Atlantic to North America about 1398; the evidence for it is the Zeno letters of 1558, which most historians take for a hoax.", "sources": ["henry-i-sinclair"]}
+  "khashkhash-ibn-saeed": {"view": {"lat": 37, "lon": -8, "zoom": 4}, "name": "Khashkhash ibn Saeed ibn Aswad", "aka": ["Khashkhash", "Khoshkhash"], "bio": "An Andalusian seaman said by al-Masudi, in The Meadows of Gold (947), to have sailed out into the Atlantic with a company of young men from Córdoba and come back after a long time with rich booty. Later writers have him of Delba (Palos de la Frontera) or Pechina, sailing in 889 to an unknown land, Arḍ Majhūlah. Nothing else is known of him.", "images": [{"file": "Al_Masudi's_Map_of_the_World.JPG", "kind": "map", "author": "al-Masudi", "date": "10th century", "licence": "Public domain", "note": "No likeness survives; al-Masudi's map of the world, in which his voyage is told."}], "sources": ["khashkhash-ibn-saeed"]},
+  "henry-sinclair-earl-of-orkney": {"view": {"lat": 59, "lon": -3, "zoom": 4}, "name": "Henry Sinclair, Earl of Orkney", "aka": ["Henry St. Clair"], "bio": "A Scottish nobleman (c. 1345 – c. 1400, or a little after) invested with the earldom of Orkney by the king of Norway in 1379, and Lord High Admiral of Scotland. A modern legend has him cross the Atlantic to North America about 1398; the evidence for it is the Zeno letters of 1558, which most historians take for a hoax.", "images": [{"file": "Henry_Sinclair_Statue.jpg", "kind": "modern", "author": "Steven Wood Collins", "date": "2022", "licence": "CC BY 4.0", "note": "No likeness is known; a statue of him at the lighthouse on Noss, Scotland."}], "sources": ["henry-i-sinclair"]}
 }

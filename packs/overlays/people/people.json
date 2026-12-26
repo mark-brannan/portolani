@@ -560,6 +560,27 @@
       "page": "https://commons.wikimedia.org/wiki/File:Relief_of_Hatshepsut%27s_expedition_to_the_Land_of_Punt_by_%CE%A3%CF%84%CE%B1%CF%8D%CF%81%CE%BF%CF%82.jpg",
       "sha1": "632ee3d7aa74bd728e7af4d9a88a7672761a2d3d"
     },
+    "Ancient_Egyptian_Seafaring_Ship.jpg": {
+      "src": "people/ancient-egyptian-seafaring-ship.jpg",
+      "width": 515,
+      "height": 225,
+      "page": "https://commons.wikimedia.org/wiki/File:Ancient_Egyptian_Seafaring_Ship.jpg",
+      "sha1": "76e75ac39333932eb0b0372935949901fcf85220"
+    },
+    "King_Sahure_and_a_Nome_God_MET_DP-1691-04.jpg": {
+      "src": "people/king-sahure-and-a-nome-god-met-dp-1691-04.jpg",
+      "width": 438,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:King_Sahure_and_a_Nome_God_MET_DP-1691-04.jpg",
+      "sha1": "30b61cb7a5e8925796d410f7a00ed225e067364e"
+    },
+    "Entrance_Tomb_Inscription--Right_and_Far_Right_side--from_Harkhuf’s_tomb.jpg": {
+      "src": "people/entrance-tomb-inscription-right-and-far-right-side-from-harkhuf-s-tomb.jpg",
+      "width": 640,
+      "height": 480,
+      "page": "https://commons.wikimedia.org/wiki/File:Entrance_Tomb_Inscription--Right_and_Far_Right_side--from_Harkhuf%E2%80%99s_tomb.jpg",
+      "sha1": "ed6efeb7c44ecf0ad92dbd765695e28a7d174336"
+    },
     "Himilco_Periplus_Map.svg": {
       "src": "people/himilco-periplus-map.jpg",
       "width": 565,
@@ -1106,12 +1127,39 @@
       "page": "https://commons.wikimedia.org/wiki/File:Tupaia%27s_map,_c._1769.jpg",
       "sha1": "e42ced93c0f7e7b56869e6090d90deb9f52183fb"
     },
+    "The_Lad_Taiyota,_Native_of_Otaheite,_in_the_Dress_of_his_Country.jpg": {
+      "src": "people/the-lad-taiyota-native-of-otaheite-in-the-dress-of-his-country.jpg",
+      "width": 491,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Lad_Taiyota,_Native_of_Otaheite,_in_the_Dress_of_his_Country.jpg",
+      "sha1": "3e465ed566225c75f7f3e65054bea4290508af3c"
+    },
+    "HMS_Endeavour_off_the_coast_of_New_Holland,_by_Samuel_Atkins_c.1794.jpg": {
+      "src": "people/hms-endeavour-off-the-coast-of-new-holland-by-samuel-atkins-c-1794.jpg",
+      "width": 640,
+      "height": 461,
+      "page": "https://commons.wikimedia.org/wiki/File:HMS_Endeavour_off_the_coast_of_New_Holland,_by_Samuel_Atkins_c.1794.jpg",
+      "sha1": "5c9cbae721c1234318c3b960d48f61a2b0e5b312"
+    },
     "Joshua_Reynolds_-_Portrait_of_Omai.jpg": {
       "src": "people/joshua-reynolds-portrait-of-omai.jpg",
       "width": 392,
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Joshua_Reynolds_-_Portrait_of_Omai.jpg",
       "sha1": "3e07b3aae6700b9d2923993471257ad61d708d77"
+    },
+    "Oedidee_jongman_van_Bolabola,_KITLV_36D673.tiff": {
+      "src": "people/oedidee-jongman-van-bolabola-kitlv-36d673.jpg",
+      "width": 439,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Oedidee_jongman_van_Bolabola,_KITLV_36D673.tiff",
+      "sha1": "25fd6ee1c65fe2be1c885bbd232f24ef99c0cb10",
+      "crop": [
+        0.262,
+        0.198,
+        0.752,
+        0.728
+      ]
     },
     "Charles_Clerke.jpg": {
       "src": "people/charles-clerke.jpg",
@@ -1126,6 +1174,27 @@
       "height": 401,
       "page": "https://commons.wikimedia.org/wiki/File:Kalani%CA%BB%C5%8Dpu%CA%BBu_%CA%BBAhu_%CA%BBula_and_mahiole.jpg",
       "sha1": "edbc8650b195cbb96c527a6b468aeabc40efc73f"
+    },
+    "Queen_Charlotte_Sound.jpg": {
+      "src": "people/queen-charlotte-sound.jpg",
+      "width": 640,
+      "height": 425,
+      "page": "https://commons.wikimedia.org/wiki/File:Queen_Charlotte_Sound.jpg",
+      "sha1": "464ce7a66a3a594fb024b117f09820e634f00217"
+    },
+    "Fray_Marcos_de_Niza_Monument_Lochiel_Arizona_2014.JPG": {
+      "src": "people/fray-marcos-de-niza-monument-lochiel-arizona-2014.jpg",
+      "width": 640,
+      "height": 480,
+      "page": "https://commons.wikimedia.org/wiki/File:Fray_Marcos_de_Niza_Monument_Lochiel_Arizona_2014.JPG",
+      "sha1": "fb9d9c91fa53e8c549725cb30bb088ea5df6ee24"
+    },
+    "Ganjin_wajyo_portrait.JPG": {
+      "src": "people/ganjin-wajyo-portrait.jpg",
+      "width": 470,
+      "height": 610,
+      "page": "https://commons.wikimedia.org/wiki/File:Ganjin_wajyo_portrait.JPG",
+      "sha1": "af64586e2b22ee72affec3e484dbfe487adb410d"
     },
     "Jikaku_Daishi_(Chorakuji_Ota).jpg": {
       "src": "people/jikaku-daishi-chorakuji-ota.jpg",
@@ -1169,6 +1238,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:Hasekura_in_Rome.JPG",
       "sha1": "0b9186b644696647733419802d23bcae5d75b301"
     },
+    "Japanese_Embassy_Fresco_Quirinal_Palace.png": {
+      "src": "people/japanese-embassy-fresco-quirinal-palace.jpg",
+      "width": 640,
+      "height": 410,
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_Embassy_Fresco_Quirinal_Palace.png",
+      "sha1": "7c82a7d2c8a7cfc68b1f6c0f5c3b9927b9692d20"
+    },
+    "Xü_Fu.jpg": {
+      "src": "people/xu-fu.jpg",
+      "width": 430,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:X%C3%BC_Fu.jpg",
+      "sha1": "4a27eeecc5381d109d603852430366b810017ecc"
+    },
     "William_Strutt,_Portrait_of_Robert_O'Hara_Burke,_1860.jpg": {
       "src": "people/william-strutt-portrait-of-robert-o-hara-burke-1860.jpg",
       "width": 384,
@@ -1182,6 +1265,13 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:William_John_Wills.jpg",
       "sha1": "994e63ae1bf736c78398778b1e80b8306a6df908"
+    },
+    "John_King_explorer_c._1861_DL_PXX_3_3_a.jpg": {
+      "src": "people/john-king-explorer-c-1861-dl-pxx-3-3-a.jpg",
+      "width": 416,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:John_King_explorer_c._1861_DL_PXX_3_3_a.jpg",
+      "sha1": "9c8b1e3a29f5949402d642e6ce69c42b487accaa"
     },
     "Amundsen_in_fur_skins.jpg": {
       "src": "people/amundsen-in-fur-skins.jpg",
@@ -1218,6 +1308,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Oscar_Wisting.jpg",
       "sha1": "52422edd5b90882c8a4c5bd70b94d4c475243107"
     },
+    "Central_Asian_trade_routes.jpg": {
+      "src": "people/central-asian-trade-routes.jpg",
+      "width": 640,
+      "height": 452,
+      "page": "https://commons.wikimedia.org/wiki/File:Central_Asian_trade_routes.jpg",
+      "sha1": "b22bf446e8f765f790558e1fa129131cd6e99329"
+    },
     "NainSingh.gif": {
       "src": "people/nainsingh.jpg",
       "width": 236,
@@ -1238,6 +1335,13 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Abel_Tasman_Navigateur_en_Australie_(cropped).jpg",
       "sha1": "ae771af608055e412f986bac6bc0c668329613a9"
+    },
+    "Roggeveen_voyage.jpg": {
+      "src": "people/roggeveen-voyage.jpg",
+      "width": 640,
+      "height": 397,
+      "page": "https://commons.wikimedia.org/wiki/File:Roggeveen_voyage.jpg",
+      "sha1": "af39b59f3c1d52970ba3341733ed235dbae300e2"
     },
     "Portrait_of_Samuel_Wallis.jpg": {
       "src": "people/portrait-of-samuel-wallis.jpg",
@@ -1274,6 +1378,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Fletcher_Christian2.jpg",
       "sha1": "845a7a7ed813be7bde071d7518c56f8478361900"
     },
+    "HMS_BOUNTY_II_with_Full_Sails.jpg": {
+      "src": "people/hms-bounty-ii-with-full-sails.jpg",
+      "width": 640,
+      "height": 427,
+      "page": "https://commons.wikimedia.org/wiki/File:HMS_BOUNTY_II_with_Full_Sails.jpg",
+      "sha1": "fc43801ce1aa765c33f91581a2be12c965354c39"
+    },
     "Mau_Piailug.gif": {
       "src": "people/mau-piailug.jpg",
       "width": 200,
@@ -1281,12 +1392,68 @@
       "page": "https://commons.wikimedia.org/wiki/File:Mau_Piailug.gif",
       "sha1": "7f26e691cddcb3735611bdeb2a86de35673f66e7"
     },
+    "Ono_no_Imoko.jpg": {
+      "src": "people/ono-no-imoko.jpg",
+      "width": 465,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Ono_no_Imoko.jpg",
+      "sha1": "e666c0f492ea66ce53098656009f4962809365ad"
+    },
+    "Kibino_Makibi.jpg": {
+      "src": "people/kibino-makibi.jpg",
+      "width": 317,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Kibino_Makibi.jpg",
+      "sha1": "e3b0809b661d362edf26ae916979fc9b0984f1e4"
+    },
+    "Hyakuninisshu_007.jpg": {
+      "src": "people/hyakuninisshu-007.jpg",
+      "width": 323,
+      "height": 455,
+      "page": "https://commons.wikimedia.org/wiki/File:Hyakuninisshu_007.jpg",
+      "sha1": "e76789782b8b19b16515415512e87d4a9d141965"
+    },
+    "最澄像_一乗寺蔵_平安時代.jpg": {
+      "src": "people/commons-94b68f4b.jpg",
+      "width": 388,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%80%E6%BE%84%E5%83%8F_%E4%B8%80%E4%B9%97%E5%AF%BA%E8%94%B5_%E5%B9%B3%E5%AE%89%E6%99%82%E4%BB%A3.jpg",
+      "sha1": "ff23de8c6ccf299a421d467dff8a12e2c5df009e"
+    },
     "Portrait_of_Kōbō_Daishi.jpg": {
       "src": "people/portrait-of-kobo-daishi.jpg",
       "width": 325,
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_K%C5%8Db%C5%8D_Daishi.jpg",
       "sha1": "028ed4b665c443ebc1f5d2e23a13b45f56916a85"
+    },
+    "Ogasawara_islands.png": {
+      "src": "people/ogasawara-islands.jpg",
+      "width": 640,
+      "height": 506,
+      "page": "https://commons.wikimedia.org/wiki/File:Ogasawara_islands.png",
+      "sha1": "de19a6f94834f11e6378003de482d123927b6ae6"
+    },
+    "Text_of_the_Wei_Zhi_(魏志),_297.jpg": {
+      "src": "people/text-of-the-wei-zhi-297.jpg",
+      "width": 640,
+      "height": 316,
+      "page": "https://commons.wikimedia.org/wiki/File:Text_of_the_Wei_Zhi_(%E9%AD%8F%E5%BF%97),_297.jpg",
+      "sha1": "54593807cca2c0a4ba6c3accfcdf2de17b6bdfad"
+    },
+    "Tomb_of_Amawari.JPG": {
+      "src": "people/tomb-of-amawari.jpg",
+      "width": 480,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Amawari.JPG",
+      "sha1": "e8b9bb6f26c94909ded536840b94c210541aaa98"
+    },
+    "Xu_Xiake.png": {
+      "src": "people/xu-xiake.jpg",
+      "width": 372,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Xu_Xiake.png",
+      "sha1": "9030172fbb87f645a986cd9d32fa8287209a3d0b"
     },
     "Mamiya_Rinzo.jpg": {
       "src": "people/mamiya-rinzo.jpg",
@@ -1386,6 +1553,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Dixon_Denham_by_Thomas_Phillips.jpg",
       "sha1": "b9538cbd75870ceb7007708ac4879f5ec9df30fc"
     },
+    "Carte_itinéraire_des_découvertes_faites_en_1823_par_le_Dr_Oudney,_le_Major_Denham_et_le_Lieutenant_Clapperton_(33746955104).jpg": {
+      "src": "people/carte-itineraire-des-decouvertes-faites-en-1823-par-le-dr-oudney-le-major-denham.jpg",
+      "width": 530,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Carte_itin%C3%A9raire_des_d%C3%A9couvertes_faites_en_1823_par_le_Dr_Oudney,_le_Major_Denham_et_le_Lieutenant_Clapperton_(33746955104).jpg",
+      "sha1": "0d6295a0326b67c1dd9275e6d1e5931bac2d1c62"
+    },
     "René_Caillié.jpg": {
       "src": "people/rene-caillie.jpg",
       "width": 463,
@@ -1477,12 +1651,67 @@
       "page": "https://commons.wikimedia.org/wiki/File:Postcard_of_butter_sculpture_tableau_of_the_meeting_of_Jacques_Cartier_and_Donnacona,_Franco-British_Exhibition,London,_1908.jpg",
       "sha1": "8681d72ab0f2b1c3c26ae377745dc1da88a1c0dc"
     },
+    "Donnacona's_Strategy.jpg": {
+      "src": "people/donnacona-s-strategy.jpg",
+      "width": 640,
+      "height": 477,
+      "page": "https://commons.wikimedia.org/wiki/File:Donnacona%27s_Strategy.jpg",
+      "sha1": "beedb03313a2c76b298ce050efec4b20311aca97",
+      "crop": [
+        0,
+        0,
+        1,
+        0.775
+      ]
+    },
+    "La_Terra_De_Hochelaga_Nella_Nova_Francia,_Contributed_by_McGill_University_Library.jpg": {
+      "src": "people/la-terra-de-hochelaga-nella-nova-francia-contributed-by-mcgill-university-librar.jpg",
+      "width": 640,
+      "height": 465,
+      "page": "https://commons.wikimedia.org/wiki/File:La_Terra_De_Hochelaga_Nella_Nova_Francia,_Contributed_by_McGill_University_Library.jpg",
+      "sha1": "076599a7bfe92fcd0bdb504e4fb7322f06a70020"
+    },
+    "Jacques_Cartier_Meeting_the_Indians_at_Stadacona,_1535.jpg": {
+      "src": "people/jacques-cartier-meeting-the-indians-at-stadacona-1535.jpg",
+      "width": 640,
+      "height": 420,
+      "page": "https://commons.wikimedia.org/wiki/File:Jacques_Cartier_Meeting_the_Indians_at_Stadacona,_1535.jpg",
+      "sha1": "959c490f49ac7e9d9f2dd8190b813695b2c12bc9"
+    },
+    "Jacques_Cartier_setting_up_a_cross_at_Gaspé.jpg": {
+      "src": "people/jacques-cartier-setting-up-a-cross-at-gaspe.jpg",
+      "width": 436,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Jacques_Cartier_setting_up_a_cross_at_Gasp%C3%A9.jpg",
+      "sha1": "6b0a10336b41b6ec19fd8217ab143f7fbeb6666d"
+    },
+    "Jacques_Cartier_et_colons_français.jpg": {
+      "src": "people/jacques-cartier-et-colons-francais.jpg",
+      "width": 640,
+      "height": 494,
+      "page": "https://commons.wikimedia.org/wiki/File:Jacques_Cartier_et_colons_fran%C3%A7ais.jpg",
+      "sha1": "989f150a80afe8f9145b33d34a960db2465f426c"
+    },
+    "Droulers_Tsiionhiakwatha_3.JPG": {
+      "src": "people/droulers-tsiionhiakwatha-3.jpg",
+      "width": 640,
+      "height": 480,
+      "page": "https://commons.wikimedia.org/wiki/File:Droulers_Tsiionhiakwatha_3.JPG",
+      "sha1": "7a858912d6c43984e3bda3301e70cf57a678c827"
+    },
     "Coronado-Remington_(cropped).jpg": {
       "src": "people/coronado-remington-cropped.jpg",
       "width": 191,
       "height": 239,
       "page": "https://commons.wikimedia.org/wiki/File:Coronado-Remington_(cropped).jpg",
       "sha1": "f812853776b8a717aab2f57f3033bb1b5f6088b5"
+    },
+    "Ceremonial_Kiva_Remains_at_Pecos_Pueblo_(known_historically_as_Cicuye).jpg": {
+      "src": "people/ceremonial-kiva-remains-at-pecos-pueblo-known-historically-as-cicuye.jpg",
+      "width": 640,
+      "height": 425,
+      "page": "https://commons.wikimedia.org/wiki/File:Ceremonial_Kiva_Remains_at_Pecos_Pueblo_(known_historically_as_Cicuye).jpg",
+      "sha1": "2aeb86a43deadd97eefda4a46acb70edb326af3f"
     },
     "De_Soto_by_Telfer_&_Sartain.jpg": {
       "src": "people/de-soto-by-telfer-sartain.jpg",
@@ -1526,6 +1755,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Discovery_of_Coppermine_River_by_Samuel_Hearne,_1771,_by_Frank_Johnston,_ca._1922.jpg",
       "sha1": "a872f036b963f2b498a34f12032c36b71eb21f21"
     },
+    "A_Map_of_Part_of_the_Inland_Country_to_the_North_West_of_Prince_of_Wales_Fort_Hudon's,_Bay_Samuel_Hearne_1772_(1969).jpg": {
+      "src": "people/a-map-of-part-of-the-inland-country-to-the-north-west-of-prince-of-wales-fort-hu.jpg",
+      "width": 640,
+      "height": 602,
+      "page": "https://commons.wikimedia.org/wiki/File:A_Map_of_Part_of_the_Inland_Country_to_the_North_West_of_Prince_of_Wales_Fort_Hudon%27s,_Bay_Samuel_Hearne_1772_(1969).jpg",
+      "sha1": "c2f70c8de92fa26ea545e415ee34606956a5256e"
+    },
     "Alexander_MacKenzie_by_Thomas_Lawrence_(c.1800).jpg": {
       "src": "people/alexander-mackenzie-by-thomas-lawrence-c-1800.jpg",
       "width": 529,
@@ -1567,6 +1803,13 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Kit_Carson_photograph_restored.jpg",
       "sha1": "03d06170c46181141f24d02bb67bd9da544b02cd"
+    },
+    "Monument_to_Manteo,_Manteo,_Roanoke_Island,_North_Carolina_(14274079797).jpg": {
+      "src": "people/monument-to-manteo-manteo-roanoke-island-north-carolina-14274079797.jpg",
+      "width": 480,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Monument_to_Manteo,_Manteo,_Roanoke_Island,_North_Carolina_(14274079797).jpg",
+      "sha1": "de048b83c330b4fc3b3a857d0dd64258e1c0cfb5"
     },
     "Squantoteaching.png": {
       "src": "people/squantoteaching.jpg",
@@ -1659,6 +1902,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Pedro_%C3%81lvares_Cabral_-_steel_engraving_by_American_Bank_Note_Company.jpg",
       "sha1": "b439175e7b1d461306cf164e970374d487e3b931"
     },
+    "Vicente_Yáñez_Pinzón.jpg": {
+      "src": "people/vicente-yanez-pinzon.jpg",
+      "width": 420,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Vicente_Y%C3%A1%C3%B1ez_Pinz%C3%B3n.jpg",
+      "sha1": "377fb701303221f49e70134d2006413d4443b605"
+    },
     "AlonsoDeOjeda.jpg": {
       "src": "people/alonsodeojeda.jpg",
       "width": 241,
@@ -1679,6 +1929,13 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Morgan,Henry.jpg",
       "sha1": "e1a4521cbc4e17d2b659b997ff20ce085f055cc1"
+    },
+    "Francisco_Alvares_'The_Prester_John_of_the_India'_(Ho_Preste_Joam_das_Indias)_(CBL_Rare_Books_AA602,_Title_Page).jpg": {
+      "src": "people/francisco-alvares-the-prester-john-of-the-india-ho-preste-joam-das-indias-cbl-ra.jpg",
+      "width": 464,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Francisco_Alvares_%27The_Prester_John_of_the_India%27_(Ho_Preste_Joam_das_Indias)_(CBL_Rare_Books_AA602,_Title_Page).jpg",
+      "sha1": "5f3db81891c6b1dd28d22e51dfa1380b4f369a8a"
     },
     "Sebastiano_del_Piombo_Portrait_of_a_Humanist.jpg": {
       "src": "people/sebastiano-del-piombo-portrait-of-a-humanist.jpg",
@@ -1743,6 +2000,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:Abbegga.png",
       "sha1": "6c0758f4ae241bf8cf4de04d64f775629aef9e3c"
     },
+    "Abu_Bakr_ibn_Omar.jpg": {
+      "src": "people/abu-bakr-ibn-omar.jpg",
+      "width": 640,
+      "height": 327,
+      "page": "https://commons.wikimedia.org/wiki/File:Abu_Bakr_ibn_Omar.jpg",
+      "sha1": "c0c2abc2e7e973cf4a643d9a15f8c79ee139d3d0"
+    },
+    "Yusuf_Ben_Tasfin_dinar_22562.jpg": {
+      "src": "people/yusuf-ben-tasfin-dinar-22562.jpg",
+      "width": 640,
+      "height": 320,
+      "page": "https://commons.wikimedia.org/wiki/File:Yusuf_Ben_Tasfin_dinar_22562.jpg",
+      "sha1": "4c3b0db79eee277f5e6927f6aabbddffa4699875"
+    },
     "Jacob_Wainwright.jpg": {
       "src": "people/jacob-wainwright.jpg",
       "width": 320,
@@ -1756,6 +2027,13 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Tupac_Yupanqui,_Eleventh_Inca,_1_of_14_Portraits_of_Inca_Kings_-_overall.jpg",
       "sha1": "a0f10b0cfdcc8d83b4c7576d0cbaa347c07ae25d"
+    },
+    "AP97_ice_floes_(3422931129).jpg": {
+      "src": "people/ap97-ice-floes-3422931129.jpg",
+      "width": 640,
+      "height": 481,
+      "page": "https://commons.wikimedia.org/wiki/File:AP97_ice_floes_(3422931129).jpg",
+      "sha1": "f3cfe79b32d435d358502d89a58ecb6cd1397f3c"
     },
     "Alvaro_de_Mendaña_de_Neyra.png": {
       "src": "people/alvaro-de-mendana-de-neyra.jpg",
@@ -1813,6 +2091,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Augustus_Earle_Portrait_of_Bungaree.jpg",
       "sha1": "e476146bdc69b953817b4538785046854ec15f39"
     },
+    "Nanbaree.jpg": {
+      "src": "people/nanbaree.jpg",
+      "width": 462,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Nanbaree.jpg",
+      "sha1": "d0eae12bf88e20c8926c3e481d2472e9b51dcee5"
+    },
     "Nicolas_Baudin_André-Joseph_Mécou_after_Joseph_Jauffret.jpg": {
       "src": "people/nicolas-baudin-andre-joseph-mecou-after-joseph-jauffret.jpg",
       "width": 485,
@@ -1841,6 +2126,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Pierre-Esprit_Radisson.jpg",
       "sha1": "add7478e481da73d7dc4b9f10c2e2cf445b8b4e3"
     },
+    "Frederic_Remington_-_Radisson_and_Groseilliers.jpg": {
+      "src": "people/frederic-remington-radisson-and-groseilliers.jpg",
+      "width": 640,
+      "height": 365,
+      "page": "https://commons.wikimedia.org/wiki/File:Frederic_Remington_-_Radisson_and_Groseilliers.jpg",
+      "sha1": "0ce242624e17b4a33e2380afa844f7194549f61a"
+    },
     "Henry_Kelsey_sees_the_buffalo_on_the_western_plains.jpg": {
       "src": "people/henry-kelsey-sees-the-buffalo-on-the-western-plains.jpg",
       "width": 618,
@@ -1855,12 +2147,26 @@
       "page": "https://commons.wikimedia.org/wiki/File:Pierre_Gaultier_de_Varennes_et_de_la_Verendrye.JPG",
       "sha1": "6021f607c6da960d6d8c94d9381d0ff0f9a75ab5"
     },
+    "Map_by_Chief_Ochagach_for_Verendrye.jpg": {
+      "src": "people/map-by-chief-ochagach-for-verendrye.jpg",
+      "width": 640,
+      "height": 225,
+      "page": "https://commons.wikimedia.org/wiki/File:Map_by_Chief_Ochagach_for_Verendrye.jpg",
+      "sha1": "06e02e3fb19a5cfcb74addadf6d148272dee1655"
+    },
     "ZebulonPikeByPeale.jpg": {
       "src": "people/zebulonpikebypeale.jpg",
       "width": 285,
       "height": 318,
       "page": "https://commons.wikimedia.org/wiki/File:ZebulonPikeByPeale.jpg",
       "sha1": "e2fc980743d8a411dfaff2b207b1f009d77ca193"
+    },
+    "Cody_-_Old_Trail_Town_-_John_Colter_11-09-2014.jpg": {
+      "src": "people/cody-old-trail-town-john-colter-11-09-2014.jpg",
+      "width": 507,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Cody_-_Old_Trail_Town_-_John_Colter_11-09-2014.jpg",
+      "sha1": "49fce935f2b5afbb0cc12aee4cde569ff99c45e8"
     },
     "1814ThompsonMap.jpg": {
       "src": "people/1814thompsonmap.jpg",
@@ -1903,6 +2209,13 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Gonzalo_Jimenez_de_Quesada.jpg",
       "sha1": "3087545e25a6a1902ed1f8cef33e6a4716562494"
+    },
+    "Conquest_of_Colombia_route_map.png": {
+      "src": "people/conquest-of-colombia-route-map.jpg",
+      "width": 590,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Conquest_of_Colombia_route_map.png",
+      "sha1": "8040b0df1390bce21470ecf2099a133830b7e916"
     },
     "Pedro_de_Valdivia.jpg": {
       "src": "people/pedro-de-valdivia.jpg",
@@ -1953,6 +2266,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Yokcushlu_of_The_Three_Fuegians.jpg",
       "sha1": "cae7cb25246a6d469c9a5b273ce2944c2ed64f85"
     },
+    "The_Three_Fuegians_brought_to_England_by_Captn._Fitz-Roy,_1831.jpg": {
+      "src": "people/the-three-fuegians-brought-to-england-by-captn-fitz-roy-1831.jpg",
+      "width": 640,
+      "height": 443,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Three_Fuegians_brought_to_England_by_Captn._Fitz-Roy,_1831.jpg",
+      "sha1": "94c7548264a82cf43a9be1b9fa8405ae267c60d2"
+    },
     "Robert_Fitzroy.jpg": {
       "src": "people/robert-fitzroy.jpg",
       "width": 508,
@@ -1974,12 +2294,47 @@
       "page": "https://commons.wikimedia.org/wiki/File:Vatican_Apostolic_Library_Christian_Topography_of_Cosmas_Indicopleustes_Miniature.jpg",
       "sha1": "96f6502fe0daa7e2454122d1c503ee63653890ff"
     },
+    "Siraf-Wharf.jpg": {
+      "src": "people/siraf-wharf.jpg",
+      "width": 640,
+      "height": 288,
+      "page": "https://commons.wikimedia.org/wiki/File:Siraf-Wharf.jpg",
+      "sha1": "3a7e6e1567d376b4e7a72f4823be209556a05af7"
+    },
+    "Rajendra_Chola_(cropped).JPG": {
+      "src": "people/rajendra-chola-cropped.jpg",
+      "width": 303,
+      "height": 353,
+      "page": "https://commons.wikimedia.org/wiki/File:Rajendra_Chola_(cropped).JPG",
+      "sha1": "dde2a71ac49c9f6f8e1d73dbf04c6c09ce960bf3"
+    },
     "Ibn_Majid_Gulf_of_Berbera.png": {
       "src": "people/ibn-majid-gulf-of-berbera.jpg",
       "width": 624,
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Ibn_Majid_Gulf_of_Berbera.png",
       "sha1": "f7ba27cb6f37099d7d67ebda409d97efa5bf59ff"
+    },
+    "The_English_Company's_Islands,_Probasso,_a_Malay_chief.jpg": {
+      "src": "people/the-english-company-s-islands-probasso-a-malay-chief.jpg",
+      "width": 409,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:The_English_Company%27s_Islands,_Probasso,_a_Malay_chief.jpg",
+      "sha1": "2c1b5499c9f887c058f734ead45d7f765ff95e72"
+    },
+    "Great_Mosque_Kilwa_Interior.jpg": {
+      "src": "people/great-mosque-kilwa-interior.jpg",
+      "width": 480,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Great_Mosque_Kilwa_Interior.jpg",
+      "sha1": "966c0d53cac48c18d240d982e08476d4c70d201a"
+    },
+    "Codex_Aretinus_405_containing_the_only_surviving_copy_of_Egeria’s_Travels_(Itinerarium_Eteriae).jpg": {
+      "src": "people/codex-aretinus-405-containing-the-only-surviving-copy-of-egeria-s-travels-itiner.jpg",
+      "width": 415,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Codex_Aretinus_405_containing_the_only_surviving_copy_of_Egeria%E2%80%99s_Travels_(Itinerarium_Eteriae).jpg",
+      "sha1": "e0660e751cd361ff58b0553c7b9447ca625063dc"
     },
     "Lady_Hester_Stanhope_by_Beeche.jpg": {
       "src": "people/lady-hester-stanhope-by-beeche.jpg",
@@ -2009,12 +2364,26 @@
       "page": "https://commons.wikimedia.org/wiki/File:Alexandrine_Tinne_gefotografeerd_door_Robert_Jefferson_Bingham.jpg",
       "sha1": "d75af7c22fa2e26a3d7b6b4a00da39076520c4c4"
     },
+    "Alexandrine_Tinne,_Henriëtte_Tinne-van_Capellen_and_Jetty_Hora_Siccama,_by_Robert_Bingham.jpg": {
+      "src": "people/alexandrine-tinne-henriette-tinne-van-capellen-and-jetty-hora-siccama-by-robert-.jpg",
+      "width": 409,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Alexandrine_Tinne,_Henri%C3%ABtte_Tinne-van_Capellen_and_Jetty_Hora_Siccama,_by_Robert_Bingham.jpg",
+      "sha1": "340dc54b44382a969b67ddf716b5cabd16311bbf"
+    },
     "Isabella_Bird_portrait.jpg": {
       "src": "people/isabella-bird-portrait.jpg",
       "width": 640,
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Isabella_Bird_portrait.jpg",
       "sha1": "33237796a6693e32c72110bbaf168d3800126e55"
+    },
+    "Ito_Tsurukichi.jpg": {
+      "src": "people/ito-tsurukichi.jpg",
+      "width": 462,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Ito_Tsurukichi.jpg",
+      "sha1": "dd3558a8186df59096643f2734fa92fc0f37db9c"
     },
     "Nellie_Bly_2.jpg": {
       "src": "people/nellie-bly-2.jpg",
@@ -2051,6 +2420,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Alexandra_David-N%C3%A9el,_also_know_as_Louise_Eugenie_Alexandrine_Marie_David_19th_century_(cropped).gif",
       "sha1": "a848cb2de8d6a6a521cd00edc26196ae487745e4"
     },
+    "Le_Lama_Yongden.jpg": {
+      "src": "people/le-lama-yongden.jpg",
+      "width": 479,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Le_Lama_Yongden.jpg",
+      "sha1": "fc37800688a0cd7b72480ae4b9b894f9b745453e"
+    },
     "Dame_Freya_Madeline_Stark_(1923).jpg": {
       "src": "people/dame-freya-madeline-stark-1923.jpg",
       "width": 573,
@@ -2079,12 +2455,40 @@
       "page": "https://commons.wikimedia.org/wiki/File:Xuanzang_w.jpg",
       "sha1": "c445d7f212abe7b34f75468bd17f154ba87e028a"
     },
+    "Yi_Jing.JPG": {
+      "src": "people/yi-jing.jpg",
+      "width": 339,
+      "height": 450,
+      "page": "https://commons.wikimedia.org/wiki/File:Yi_Jing.JPG",
+      "sha1": "99ab4bffa61236305b47ba14e5a4e2c2073d0938"
+    },
+    "Ashoka's_visit_to_the_Ramagrama_stupa_Sanchi_Stupa_1_Southern_gateway.jpg": {
+      "src": "people/ashoka-s-visit-to-the-ramagrama-stupa-sanchi-stupa-1-southern-gateway.jpg",
+      "width": 640,
+      "height": 611,
+      "page": "https://commons.wikimedia.org/wiki/File:Ashoka%27s_visit_to_the_Ramagrama_stupa_Sanchi_Stupa_1_Southern_gateway.jpg",
+      "sha1": "e3a45856da2e4e9e7dba1456777eca11b2cc57fe"
+    },
+    "Mihintale_Rock.jpg": {
+      "src": "people/mihintale-rock.jpg",
+      "width": 640,
+      "height": 360,
+      "page": "https://commons.wikimedia.org/wiki/File:Mihintale_Rock.jpg",
+      "sha1": "74b8221bae7e6e8e7982f0bc8dab24faa685ab58"
+    },
     "Zhang_Qian.jpg": {
       "src": "people/zhang-qian.jpg",
       "width": 640,
       "height": 399,
       "page": "https://commons.wikimedia.org/wiki/File:Zhang_Qian.jpg",
       "sha1": "3f88b2ae22fc64946780bde2e997198afc25971d"
+    },
+    "ZhangQianTravels.jpg": {
+      "src": "people/zhangqiantravels.jpg",
+      "width": 640,
+      "height": 466,
+      "page": "https://commons.wikimedia.org/wiki/File:ZhangQianTravels.jpg",
+      "sha1": "6686ce6403a673e6279b72145de358c516d6867a"
     },
     "Kishen_Singh.png": {
       "src": "people/kishen-singh.jpg",
@@ -2121,12 +2525,26 @@
       "page": "https://commons.wikimedia.org/wiki/File:Sven_Hedin_01.jpg",
       "sha1": "098b7a13776e635792f13081ad05ce9d029858a7"
     },
+    "Map_of_the_Lop_Nor_region_by_Folke_Bergman_1935.jpg": {
+      "src": "people/map-of-the-lop-nor-region-by-folke-bergman-1935.jpg",
+      "width": 640,
+      "height": 436,
+      "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Lop_Nor_region_by_Folke_Bergman_1935.jpg",
+      "sha1": "8f38b8b7b4fb241091d8bc88ecc31f1ba991b836"
+    },
     "Aurel_Stein_1909.jpg": {
       "src": "people/aurel-stein-1909.jpg",
       "width": 491,
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Aurel_Stein_1909.jpg",
       "sha1": "d84fe34b586d200087d1f95e6728b5d6a76ea5f8"
+    },
+    "Chiang_Ssu-Yeh,_Chinese_Secretary_and_Helpmate_of_Aurel_Stein_(1912).jpg": {
+      "src": "people/chiang-ssu-yeh-chinese-secretary-and-helpmate-of-aurel-stein-1912.jpg",
+      "width": 432,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Chiang_Ssu-Yeh,_Chinese_Secretary_and_Helpmate_of_Aurel_Stein_(1912).jpg",
+      "sha1": "61e6c3cd3b396779231a2714441361c4a38a5854"
     },
     "Wang_Yuanlu.jpg": {
       "src": "people/wang-yuanlu.jpg",
@@ -2149,6 +2567,47 @@
       "page": "https://commons.wikimedia.org/wiki/File:Charles_Sturt_by_John_Michael_Crossland_lowres_color.jpg",
       "sha1": "a763669bde22a7d893ff656aa1f9d996296ad5ff"
     },
+    "Grave_JamesPoole.JPG": {
+      "src": "people/grave-jamespoole.jpg",
+      "width": 640,
+      "height": 480,
+      "page": "https://commons.wikimedia.org/wiki/File:Grave_JamesPoole.JPG",
+      "sha1": "f108235b0125c25b66f719a5e3456c329d34bc23"
+    },
+    "Narrative_of_an_Expedition_into_Central_Australia.djvu?page=202": {
+      "src": "people/narrative-of-an-expedition-into-central-australia-djvu-page-202.jpg",
+      "width": 640,
+      "height": 532,
+      "page": "https://commons.wikimedia.org/wiki/File:Narrative_of_an_Expedition_into_Central_Australia.djvu?page=202",
+      "sha1": "9b80f8e19b64f6ea7deaef1bb612d0ffff565144",
+      "crop": [
+        0.07,
+        0.525,
+        0.9,
+        0.935
+      ]
+    },
+    "Narrative_of_an_Expedition_into_Central_Australia.djvu?page=137": {
+      "src": "people/narrative-of-an-expedition-into-central-australia-djvu-page-137.jpg",
+      "width": 640,
+      "height": 391,
+      "page": "https://commons.wikimedia.org/wiki/File:Narrative_of_an_Expedition_into_Central_Australia.djvu?page=137",
+      "sha1": "9b80f8e19b64f6ea7deaef1bb612d0ffff565144",
+      "crop": [
+        0.055,
+        0.045,
+        0.98,
+        0.972
+      ],
+      "turn": 90
+    },
+    "Captain_charles_sturt_leaving_adelaide_1844.jpg": {
+      "src": "people/captain-charles-sturt-leaving-adelaide-1844.jpg",
+      "width": 640,
+      "height": 489,
+      "page": "https://commons.wikimedia.org/wiki/File:Captain_charles_sturt_leaving_adelaide_1844.jpg",
+      "sha1": "a82df8a8a3b3a3bfca8fdb218afa24ceb8821425"
+    },
     "John_McDouall_Stuart_(Portrait).jpg": {
       "src": "people/john-mcdouall-stuart-portrait.jpg",
       "width": 477,
@@ -2163,6 +2622,20 @@
       "page": "https://commons.wikimedia.org/wiki/File:Ludwig_Leichhardt_by_Isobel_Fox_1846_SL_DG_P1-4.jpg",
       "sha1": "b5a4195373d0404a1a0f31deeca856e65807fc24"
     },
+    "Harry_Brown,_Awabakal_explorer.jpg": {
+      "src": "people/harry-brown-awabakal-explorer.jpg",
+      "width": 500,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Harry_Brown,_Awabakal_explorer.jpg",
+      "sha1": "4d82822caa764d546c56a4a7c002f8a28bb79f8c"
+    },
+    "Memorial_to_John_Gilbert,_Gilbert's_Lookout,_Taroom,_2014.JPG": {
+      "src": "people/memorial-to-john-gilbert-gilbert-s-lookout-taroom-2014.jpg",
+      "width": 640,
+      "height": 360,
+      "page": "https://commons.wikimedia.org/wiki/File:Memorial_to_John_Gilbert,_Gilbert%27s_Lookout,_Taroom,_2014.JPG",
+      "sha1": "f0ae12f726524c7a0b71e4c2b8166622388317a0"
+    },
     "Mitchell,_Sir_Thomas_Livingstone,_Explorer,_1792-1855,_NLA.jpg": {
       "src": "people/mitchell-sir-thomas-livingstone-explorer-1792-1855-nla.jpg",
       "width": 512,
@@ -2170,12 +2643,46 @@
       "page": "https://commons.wikimedia.org/wiki/File:Mitchell,_Sir_Thomas_Livingstone,_Explorer,_1792-1855,_NLA.jpg",
       "sha1": "993673d5ecf18f1a7e3b4f94b7d49d704c2aede3"
     },
+    "Yuranigh's_gravesite_-_near_Molong.jpg": {
+      "src": "people/yuranigh-s-gravesite-near-molong.jpg",
+      "width": 640,
+      "height": 480,
+      "page": "https://commons.wikimedia.org/wiki/File:Yuranigh%27s_gravesite_-_near_Molong.jpg",
+      "sha1": "eeead1121e5d421c77681b61f7a051f1cf80eb8c"
+    },
+    "Kennedy_&_Jackey_memorials_(1848).jpg": {
+      "src": "people/kennedy-jackey-memorials-1848.jpg",
+      "width": 450,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Kennedy_%26_Jackey_memorials_(1848).jpg",
+      "sha1": "a35bef309ba7130c541d9bdaf1bf4a47a457edfe"
+    },
+    "JackeyJackeyMedallionDrawing.jpg": {
+      "src": "people/jackeyjackeymedalliondrawing.jpg",
+      "width": 448,
+      "height": 384,
+      "page": "https://commons.wikimedia.org/wiki/File:JackeyJackeyMedallionDrawing.jpg",
+      "sha1": "ccf082b998be7bf78eec33ad27cc26407a9c8676",
+      "crop": [
+        0,
+        0,
+        1,
+        0.955
+      ]
+    },
     "William_Darton_Kekwick,_c1860.jpg": {
       "src": "people/william-darton-kekwick-c1860.jpg",
       "width": 438,
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:William_Darton_Kekwick,_c1860.jpg",
       "sha1": "c2c34325323a3b12c121938cb98ff075a54e2bf6"
+    },
+    "Burke_and_Wills_Track.png": {
+      "src": "people/burke-and-wills-track.jpg",
+      "width": 356,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Burke_and_Wills_Track.png",
+      "sha1": "c3c3c14c61f8890d2cf8b962d36885c2c0abac32"
     },
     "John_Franklin.jpg": {
       "src": "people/john-franklin.jpg",
@@ -2275,6 +2782,13 @@
       "page": "https://commons.wikimedia.org/wiki/File:Matthew_Henson_1910.jpg",
       "sha1": "aff0b88fb5b904ecbfdf50addc343dcf3b45fc6d"
     },
+    "Peary_Sledge_Party_and_Flags_at_the_Pole.jpg": {
+      "src": "people/peary-sledge-party-and-flags-at-the-pole.jpg",
+      "width": 481,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Peary_Sledge_Party_and_Flags_at_the_Pole.jpg",
+      "sha1": "9ab0342a0e665be987e1c0239b120c801d5a44a6"
+    },
     "Ross_Marvin.jpg": {
       "src": "people/ross-marvin.jpg",
       "width": 300,
@@ -2344,6 +2858,69 @@
       "height": 640,
       "page": "https://commons.wikimedia.org/wiki/File:Piloto_Pardo.jpeg",
       "sha1": "e6e2ceb3d212a8cb183057a68f15d6c43cfc3318"
+    },
+    "Portrett_av_Godfred_Hansen_1876-1937_crop.jpg": {
+      "src": "people/portrett-av-godfred-hansen-1876-1937-crop.jpg",
+      "width": 450,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Portrett_av_Godfred_Hansen_1876-1937_crop.jpg",
+      "sha1": "9ad663563494cf2ae32b2ba3555c8cfc6ed64039"
+    },
+    "Nome_Gjoa_Amundsen.jpg": {
+      "src": "people/nome-gjoa-amundsen.jpg",
+      "width": 620,
+      "height": 417,
+      "page": "https://commons.wikimedia.org/wiki/File:Nome_Gjoa_Amundsen.jpg",
+      "sha1": "cca52c33c5e4b0a7400765fc4faa74dd11749b16"
+    },
+    "Peder_Ristvedt.jpg": {
+      "src": "people/peder-ristvedt.jpg",
+      "width": 441,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Peder_Ristvedt.jpg",
+      "sha1": "5ae6893e1af4fc01f7ced0a82229dc45d796d748"
+    },
+    "Adolf_Lindstrøm_med_prøver_av_fisken_på_King_William_Island,_1904.jpg": {
+      "src": "people/adolf-lindstr-m-med-pr-ver-av-fisken-pa-king-william-island-1904.jpg",
+      "width": 461,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Adolf_Lindstr%C3%B8m_med_pr%C3%B8ver_av_fisken_p%C3%A5_King_William_Island,_1904.jpg",
+      "sha1": "36330db8e22ee4d91d4d5e81799c5e336d0905fd"
+    },
+    "MECHELIN(1894)_p311_Adolf_Erik_Nordenskiöld.jpg": {
+      "src": "people/mechelin-1894-p311-adolf-erik-nordenskiold.jpg",
+      "width": 512,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:MECHELIN(1894)_p311_Adolf_Erik_Nordenski%C3%B6ld.jpg",
+      "sha1": "ade6c484d990d10aa928c3ece2ff740d5c55bfbe"
+    },
+    "Adolf_Arnold_Louis_Palander_af_Vega_by_Benque_&_Klary.png": {
+      "src": "people/adolf-arnold-louis-palander-af-vega-by-benque-klary.jpg",
+      "width": 415,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Adolf_Arnold_Louis_Palander_af_Vega_by_Benque_%26_Klary.png",
+      "sha1": "f60518306bfa8fd2e854e8b96b0b3578ac126eaa"
+    },
+    "Giacomo_Bove.gif": {
+      "src": "people/giacomo-bove.jpg",
+      "width": 188,
+      "height": 259,
+      "page": "https://commons.wikimedia.org/wiki/File:Giacomo_Bove.gif",
+      "sha1": "cf12210bb8f8330c9f37f1fca584002bac7ce605"
+    },
+    "Oscar_Frithiof_Nordqvist.png": {
+      "src": "people/oscar-frithiof-nordqvist.jpg",
+      "width": 333,
+      "height": 428,
+      "page": "https://commons.wikimedia.org/wiki/File:Oscar_Frithiof_Nordqvist.png",
+      "sha1": "87e021f8b11d20ac521147391cec8d15843979ed"
+    },
+    "Thorfinn_Karlsefni_1918.jpg": {
+      "src": "people/thorfinn-karlsefni-1918.jpg",
+      "width": 480,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Thorfinn_Karlsefni_1918.jpg",
+      "sha1": "71e3fa0d68d376082cd91f71eb5e4c8f885751cf"
     },
     "JohnCabotPainting.jpg": {
       "src": "people/johncabotpainting.jpg",
@@ -2435,6 +3012,272 @@
       "height": 422,
       "page": "https://commons.wikimedia.org/wiki/File:Craggaunowen_-_St.Brendans_Boot_2.jpg",
       "sha1": "3c1b4d32aad48fdb88bd0bb1d31ecff3ca11a724"
+    },
+    "01madog07.jpg": {
+      "src": "people/01madog07.jpg",
+      "width": 282,
+      "height": 410,
+      "page": "https://commons.wikimedia.org/wiki/File:01madog07.jpg",
+      "sha1": "ddaa5542223a515c6dad7b21ed2375347308f4df"
+    },
+    "Wu_liang_shrine_relief_depicting_xihe,_yi,_and_fusang_tree.jpg": {
+      "src": "people/wu-liang-shrine-relief-depicting-xihe-yi-and-fusang-tree.jpg",
+      "width": 498,
+      "height": 406,
+      "page": "https://commons.wikimedia.org/wiki/File:Wu_liang_shrine_relief_depicting_xihe,_yi,_and_fusang_tree.jpg",
+      "sha1": "eae2b4c23975d03502d4313d89f3c0b596497e4f"
+    },
+    "NHM_Bellariastraße_side_risalit_right_-_Al_Masudi_-_Emmerich_Alexius_Swoboda_3890.jpg": {
+      "src": "people/nhm-bellariastra-e-side-risalit-right-al-masudi-emmerich-alexius-swoboda-3890.jpg",
+      "width": 362,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:NHM_Bellariastra%C3%9Fe_side_risalit_right_-_Al_Masudi_-_Emmerich_Alexius_Swoboda_3890.jpg",
+      "sha1": "64992c9241612dd12210fdde1d44b4bc21dc7c4a"
+    },
+    "Almassalik_ibn_hawqal.jpg": {
+      "src": "people/almassalik-ibn-hawqal.jpg",
+      "width": 380,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Almassalik_ibn_hawqal.jpg",
+      "sha1": "96868b531b7f0696e2fa3061bdef758e2dfdbf67"
+    },
+    "Ibrahim_ibn_Jakub.jpg": {
+      "src": "people/ibrahim-ibn-jakub.jpg",
+      "width": 600,
+      "height": 457,
+      "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_ibn_Jakub.jpg",
+      "sha1": "1ded3e69ec133d0b5cf13211ef70511a3e0c72d6"
+    },
+    "ناصرخسرو_-_رسام_ارژنگی_(cropped).jpg": {
+      "src": "people/cropped.jpg",
+      "width": 481,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:%D9%86%D8%A7%D8%B5%D8%B1%D8%AE%D8%B3%D8%B1%D9%88_-_%D8%B1%D8%B3%D8%A7%D9%85_%D8%A7%D8%B1%DA%98%D9%86%DA%AF%DB%8C_(cropped).jpg",
+      "sha1": "d7c40ed093bb08d8e159aa87f901995cee3a7e1f"
+    },
+    "Seydi_Ali-Ambush.png": {
+      "src": "people/seydi-ali-ambush.jpg",
+      "width": 507,
+      "height": 509,
+      "page": "https://commons.wikimedia.org/wiki/File:Seydi_Ali-Ambush.png",
+      "sha1": "b833dad0e438a84b28822f21cd7cbf857a58cd6a"
+    },
+    "Evliya_Celebi_by_Piros_Rostás_Bea_(2014)_in_Eger,_2016_Hungary.jpg": {
+      "src": "people/evliya-celebi-by-piros-rostas-bea-2014-in-eger-2016-hungary.jpg",
+      "width": 480,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Evliya_Celebi_by_Piros_Rost%C3%A1s_Bea_(2014)_in_Eger,_2016_Hungary.jpg",
+      "sha1": "12c8caf82141ae90381e5c713eeccc6c0db2aa32"
+    },
+    "DepartureOfOdoricOfPordenone.jpg": {
+      "src": "people/departureofodoricofpordenone.jpg",
+      "width": 640,
+      "height": 304,
+      "page": "https://commons.wikimedia.org/wiki/File:DepartureOfOdoricOfPordenone.jpg",
+      "sha1": "e619f649fd3c8e7853c34dde726411d8e13594e7"
+    },
+    "Fra_Mauro_World_Map,_c.1450_(1806_copy).jpg": {
+      "src": "people/fra-mauro-world-map-c-1450-1806-copy.jpg",
+      "width": 640,
+      "height": 639,
+      "page": "https://commons.wikimedia.org/wiki/File:Fra_Mauro_World_Map,_c.1450_(1806_copy).jpg",
+      "sha1": "28086cbb287f5ca62a2e1c09eee5484b3ea27abe"
+    },
+    "Putativo_retrato_de_Fernão_Mendes_Pinto_no_retábulo_da_Igreja_da_Misericórdia_de_Almada_(Visitação_da_Virgem_a_Santa_Isabel,_1589-91_-_Giraldo_Fernandes_de_Prado).png": {
+      "src": "people/putativo-retrato-de-fernao-mendes-pinto-no-retabulo-da-igreja-da-misericordia-de.jpg",
+      "width": 315,
+      "height": 422,
+      "page": "https://commons.wikimedia.org/wiki/File:Putativo_retrato_de_Fern%C3%A3o_Mendes_Pinto_no_ret%C3%A1bulo_da_Igreja_da_Miseric%C3%B3rdia_de_Almada_(Visita%C3%A7%C3%A3o_da_Virgem_a_Santa_Isabel,_1589-91_-_Giraldo_Fernandes_de_Prado).png",
+      "sha1": "7f47ea5a53e429a6a40de4b66bba78fd1168b7b0"
+    },
+    "Franciscus_de_Xabier.jpg": {
+      "src": "people/franciscus-de-xabier.jpg",
+      "width": 502,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Franciscus_de_Xabier.jpg",
+      "sha1": "d7a8c88de0524564666c80583bc5e7128e97b722"
+    },
+    "Anjirō_and_Francis_Xavier.jpg": {
+      "src": "people/anjiro-and-francis-xavier.jpg",
+      "width": 598,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Anjir%C5%8D_and_Francis_Xavier.jpg",
+      "sha1": "c31af4e450a47ceb5b42dfdf2bcb1a40790a2c4d"
+    },
+    "1562-anthony_jenkinson.2.jpg": {
+      "src": "people/1562-anthony-jenkinson-2.jpg",
+      "width": 640,
+      "height": 505,
+      "page": "https://commons.wikimedia.org/wiki/File:1562-anthony_jenkinson.2.jpg",
+      "sha1": "346b5169219bab7ec982a98574b7e2bd732508c1"
+    },
+    "利玛窦像，游文辉绘.jpg": {
+      "src": "people/commons-480bff9a.jpg",
+      "width": 497,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%88%A9%E7%8E%9B%E7%AA%A6%E5%83%8F%EF%BC%8C%E6%B8%B8%E6%96%87%E8%BE%89%E7%BB%98.jpg",
+      "sha1": "c4e9518ec9299639fb0ca02bc77871a9928aa2de"
+    },
+    "Kircher_-_Toonneel_van_China_-_Ricci_and_Guangqi.jpg": {
+      "src": "people/kircher-toonneel-van-china-ricci-and-guangqi.jpg",
+      "width": 428,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Kircher_-_Toonneel_van_China_-_Ricci_and_Guangqi.jpg",
+      "sha1": "8fb8f6b21d5eeee699240905b204c08bc31e35a7"
+    },
+    "Yermak_Timofeyevich.jpg": {
+      "src": "people/yermak-timofeyevich.jpg",
+      "width": 346,
+      "height": 480,
+      "page": "https://commons.wikimedia.org/wiki/File:Yermak_Timofeyevich.jpg",
+      "sha1": "7acf435961de4c20c7367c05b2e6719ec533f650"
+    },
+    "Ngari_Tsaparang_07.jpg": {
+      "src": "people/ngari-tsaparang-07.jpg",
+      "width": 640,
+      "height": 480,
+      "page": "https://commons.wikimedia.org/wiki/File:Ngari_Tsaparang_07.jpg",
+      "sha1": "9f391512152abe9beb70474963aea7344d6d2383"
+    },
+    "Rinpa_style_ink-stone_box_(cropped).jpg": {
+      "src": "people/rinpa-style-ink-stone-box-cropped.jpg",
+      "width": 506,
+      "height": 496,
+      "page": "https://commons.wikimedia.org/wiki/File:Rinpa_style_ink-stone_box_(cropped).jpg",
+      "sha1": "2bf770822c94ae41868f720071e1ccc9a29d3f06"
+    },
+    "Alessandro_Valignano_2.jpg": {
+      "src": "people/alessandro-valignano-2.jpg",
+      "width": 472,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Alessandro_Valignano_2.jpg",
+      "sha1": "ae4dcbd6b6b53ace208fd0f7e432223ee93276f1"
+    },
+    "Captain_Daikokuya_Kodayu_and_crewmate_Isokichi_1792.png": {
+      "src": "people/captain-daikokuya-kodayu-and-crewmate-isokichi-1792.jpg",
+      "width": 498,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Captain_Daikokuya_Kodayu_and_crewmate_Isokichi_1792.png",
+      "sha1": "252adcd2e341b95f7fc8c1855330dc77c827a37f"
+    },
+    "Manjiro_Nakahama_circa_1880,_Millicent_Library_collection.jpg": {
+      "src": "people/manjiro-nakahama-circa-1880-millicent-library-collection.jpg",
+      "width": 469,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Manjiro_Nakahama_circa_1880,_Millicent_Library_collection.jpg",
+      "sha1": "e27ff88402cfd0a72fc577d32c36592345bee5a6"
+    },
+    "HenriqueofMalacca.jpg": {
+      "src": "people/henriqueofmalacca.jpg",
+      "width": 466,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:HenriqueofMalacca.jpg",
+      "sha1": "a0b40f13af464d8fe92a3f33f21e4e637ba0f491"
+    },
+    "Sir_Hec_Busby_(cropped).jpg": {
+      "src": "people/sir-hec-busby-cropped.jpg",
+      "width": 523,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Sir_Hec_Busby_(cropped).jpg",
+      "sha1": "9620995be8cd90d9ad4190f6b93bf15bea68f053"
+    },
+    "Itinerario_legazpi.jpg": {
+      "src": "people/itinerario-legazpi.jpg",
+      "width": 293,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Itinerario_legazpi.jpg",
+      "sha1": "9423758968af7177564e39e77caba01fc1a4cb07"
+    },
+    "Jacob_Le_Maire_from_Antonio_de_Herrera_India_Occidentales.png": {
+      "src": "people/jacob-le-maire-from-antonio-de-herrera-india-occidentales.jpg",
+      "width": 541,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Jacob_Le_Maire_from_Antonio_de_Herrera_India_Occidentales.png",
+      "sha1": "8b7ce836075a577c917b93bac25271c4e6a42a9c"
+    },
+    "Willem_Cornelisz_Schouten_1625.png": {
+      "src": "people/willem-cornelisz-schouten-1625.jpg",
+      "width": 595,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Willem_Cornelisz_Schouten_1625.png",
+      "sha1": "ca79c6db97848033cc62f79844c3f6813ec582e8"
+    },
+    "Dampier-portrait.jpg": {
+      "src": "people/dampier-portrait.jpg",
+      "width": 528,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Dampier-portrait.jpg",
+      "sha1": "d0bbd4c7b1e8fea75d8a0109b74eb9c50ebf41b0"
+    },
+    "Prince_Giolo,_Son_to_the_King_of_Moangis_a1528388.jpg": {
+      "src": "people/prince-giolo-son-to-the-king-of-moangis-a1528388.jpg",
+      "width": 473,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Prince_Giolo,_Son_to_the_King_of_Moangis_a1528388.jpg",
+      "sha1": "8c6f9a7d8a88be7db60dac859379fdb5f13075a6"
+    },
+    "Wang_ocheonchukguk_jeon_BnF_Pelliot_chinois_3532.jpg": {
+      "src": "people/wang-ocheonchukguk-jeon-bnf-pelliot-chinois-3532.jpg",
+      "width": 512,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Wang_ocheonchukguk_jeon_BnF_Pelliot_chinois_3532.jpg",
+      "sha1": "564bac1f5d21153ee30afca7f48a7cfe7a272ca2"
+    },
+    "Angkor_Thom_(II).jpg": {
+      "src": "people/angkor-thom-ii.jpg",
+      "width": 640,
+      "height": 427,
+      "page": "https://commons.wikimedia.org/wiki/File:Angkor_Thom_(II).jpg",
+      "sha1": "b79ad4a6ee7cabf8cd9501e98cebe0d72a591eaf"
+    },
+    "Baltis_amber_road.jpg": {
+      "src": "people/baltis-amber-road.jpg",
+      "width": 622,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Baltis_amber_road.jpg",
+      "sha1": "2eaaf107f7eae6cbb237442a36ba459162228ff9"
+    },
+    "Harold-III-Coin.png": {
+      "src": "people/harold-iii-coin.jpg",
+      "width": 640,
+      "height": 621,
+      "page": "https://commons.wikimedia.org/wiki/File:Harold-III-Coin.png",
+      "sha1": "a46226a0268a85f0441fe86215ea8775b3fd943d"
+    },
+    "Prince_Lee_Boo.jpg": {
+      "src": "people/prince-lee-boo.jpg",
+      "width": 490,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Prince_Lee_Boo.jpg",
+      "sha1": "a9192f28f891557007cbade0675450d40cb258f6"
+    },
+    "Wynee_by_John_Meares2.jpg": {
+      "src": "people/wynee-by-john-meares2.jpg",
+      "width": 517,
+      "height": 640,
+      "page": "https://commons.wikimedia.org/wiki/File:Wynee_by_John_Meares2.jpg",
+      "sha1": "c88659003e735c283fed72363b3e52007b2c2aa9"
+    },
+    "Ruatara_&_Marsden_plaque.jpg": {
+      "src": "people/ruatara-marsden-plaque.jpg",
+      "width": 640,
+      "height": 360,
+      "page": "https://commons.wikimedia.org/wiki/File:Ruatara_%26_Marsden_plaque.jpg",
+      "sha1": "72757b16aee13adf538745436262c40bf04bf443"
+    },
+    "Al_Masudi's_Map_of_the_World.JPG": {
+      "src": "people/al-masudi-s-map-of-the-world.jpg",
+      "width": 404,
+      "height": 402,
+      "page": "https://commons.wikimedia.org/wiki/File:Al_Masudi%27s_Map_of_the_World.JPG",
+      "sha1": "b934b51fe9de0dc0d632233d492bb1bd9e1d0c45"
+    },
+    "Henry_Sinclair_Statue.jpg": {
+      "src": "people/henry-sinclair-statue.jpg",
+      "width": 401,
+      "height": 368,
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_Sinclair_Statue.jpg",
+      "sha1": "c3ac3abc1a8fcecb0f88504d221a449f5cd63874"
     }
   }
 }
