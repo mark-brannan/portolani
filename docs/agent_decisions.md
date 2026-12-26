@@ -918,3 +918,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t221129z
 - The six Carta Marina figures of #494 take the same wide soft edge as the first six, since they joined the look Undo: revert the PR ([#497](https://github.com/mark-brannan/portolani/pull/497))
+
+### 20261226t224042z
+- Under 669 px wide, held sideways, the row of buttons wraps to two lines so the drawer keeps its width Held sideways, the gap between buttons is 2 px, as upright The Configuration drawer's introduction keeps the system's sans; only the Charts one changes Undo: revert the PR ([#499](https://github.com/mark-brannan/portolani/pull/499))
