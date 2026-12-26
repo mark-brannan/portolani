@@ -304,7 +304,7 @@ ring, not by the strip each lies in: a rose is at its ring's hub or a node of it
 | | figure | scan px | piece | lon, lat | sprite | note |
 |---|---|---|---|---|---|---|
 | R1 | the west ring's hub, the rose with the Virgin and Child | 670, 563 | ring | -45.9, 21.0 | stand-in | drawn, as the sheet's big rose |
-| R2 | the west ring's north-east node | 931, 320 | ring | -18.0, 44.2 | none | not drawn: the Catalan rose every view draws, at 20.2°W 43.5°N, stands 2° from it and would overlap it |
+| R2 | the west ring's north-east node | 931, 320 | ring | -18.0, 44.2 | stand-in | drawn; the Catalan rose every view draws, at 20.2°W 43.5°N, stands 2° from it, so the two touch below about zoom 4 |
 | R3 | the west ring's south-east node | 914, 829 | ring | -18.0, -6.4 | stand-in | drawn |
 | R4 | the west ring's west node, the Caribbean | 311, 552 | ring | -85.3, 21.0 | stand-in | drawn |
 | R5 | the west ring's east node, by the coast of Guinea | 1026, 577 | ring | -6.5, 21.0 | stand-in | drawn |

@@ -122,14 +122,13 @@ const CATALAN = figures({
   ship: [[null, -15.5, 26.1], ['catalan-ship', 50.6, 41.1], ['catalan-junk', 81.2, 13.2]],
 });
 // Juan de la Cosa's west ring (centres.md), and his figures on the sheet's extent (ornaments.md): the roses at that ring's
-// hub and at its south-east, west and east nodes, placed by the ring so each stands where its lines meet; and one ship in
-// the South Atlantic, too faint at the scan's size to cut, which stands in one of the chart's own ships off India. The
-// north-east node's rose is not listed: the Catalan rose every view draws (ROSE) stands 2 degrees from it and would
-// overlap it. The chart draws no beast at sea; its fleet off India, the ship off the Cape and the east ring's roses lie
-// east of the extent.
+// hub and at its north-east, south-east, west and east nodes, placed by the ring so each stands where its lines meet; and
+// one ship in the South Atlantic, too faint at the scan's size to cut, which stands in one of the chart's own ships off
+// India. The chart draws no beast at sea; its fleet off India, the ship off the Cape and the east ring's roses lie east
+// of the extent.
 const COSA_RING = { lon: -45.9, lat: 21.0, radius: 36.8 };
 const DE_LA_COSA = figures({
-  rose: [COSA_RING, ...[6, 12, 4].map((i) => ringNodes(COSA_RING)[i])].map((n) => [null, n.lon, n.lat]),
+  rose: [COSA_RING, ...[2, 6, 12, 4].map((i) => ringNodes(COSA_RING)[i])].map((n) => [null, n.lon, n.lat]),
   ship: [[null, 2.8, -17.8]],
 });
 export const CURATED = [
