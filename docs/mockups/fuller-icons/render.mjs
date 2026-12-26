@@ -27,7 +27,7 @@ const swap = (page) => page.evaluate(({ icons, size }) => {
 const browser = await chromium.launch();
 const errors = [], rows = [];
 for (const [name, screen] of Object.entries(SCREENS)) {
-  const context = await browser.newContext(screen);
+  const context = await browser.newContext({ ...screen, colorScheme: 'dark' });
   const page = await context.newPage();
   page.on('pageerror', (e) => errors.push(e.message));
   await page.goto(`${base}#map=3.40/42.000/2.000`);
@@ -43,7 +43,7 @@ for (const [name, screen] of Object.entries(SCREENS)) {
   await context.close();
 }
 
-const sheet = await browser.newPage({ viewport: { width: 1060, height: 370 }, deviceScaleFactor: 2 });
+const sheet = await browser.newPage({ viewport: { width: 1060, height: 370 }, deviceScaleFactor: 2, colorScheme: 'dark' });
 const line = (label, key, size) => `<div class="row"><b>${label}</b>${rows.map((r) => `<figure><button><i style="--g:${size}px">${r[key]}</i></button><figcaption>${r.title}</figcaption></figure>`).join('')}</div>`;
 await sheet.setContent(`<style>body{margin:0;padding:22px;background:#e9d8b4;color:#3b2a1a;font:16px Georgia,serif}.row{display:flex;align-items:center;gap:20px;margin-bottom:14px}
   b{width:70px}figure{margin:0;text-align:center}button{width:132px;height:132px;padding:0;display:grid;place-items:center;border-radius:50%;background:#efe3c6;border:3px solid #b89a68;box-shadow:0 3px 14px rgb(0 0 0/.25)}
