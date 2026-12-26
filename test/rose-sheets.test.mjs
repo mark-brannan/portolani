@@ -252,6 +252,17 @@ test('a chart whose own set lists no rose keeps roses where its drawn lines meet
   for (const r of roses) assert.ok(sites.some((q) => Math.abs(q.lon - r.lon) < 1e-9 && Math.abs(q.lat - r.lat) < 1e-9), `${r.sprite.id} at ${r.lon}, ${r.lat} sits at the ring's hub or a node`);
 });
 
+test('the Carta Marina\'s sheet draws each figure cut from it once, and stands others in for the rest', async () => {
+  const cut = ['serpent-a', 'whale-b', 'cete-e', 'pistrix-c', 'ziphius', 'serpent-spotted', 'vermis', 'ship-a', 'ship-b', 'ship-svetica', 'ship-gotland', 'ship-oland'];
+  const { scene } = await createScene(env, { view: { lon: 10, lat: 60, zoom: 5 }, scale: 'off', overlap: 'smallest' });
+  const sheet = scene.sheets.find((s) => s.source === 'Carta Marina, 1539');
+  assert.ok(sheet, 'the Carta Marina sheet is drawn');
+  const mine = [...scene.monsters, ...scene.ships].filter((f) => f.sheet === sheet.name);
+  for (const f of sheet.ornaments.filter((o) => o.sprite)) assert.ok(mine.some((m) => m.sprite.id === f.sprite && m.lon === f.lon && m.lat === f.lat), `${f.sprite} at ${f.lon}, ${f.lat}`);
+  assert.deepEqual(sheet.ornaments.flatMap((o) => o.sprite ?? []).sort(), [...cut].sort());
+  for (const id of ['ziphius', 'serpent-spotted', 'vermis', 'ship-svetica']) assert.equal(mine.filter((m) => m.sprite.id === id).length, 1, `${id} is drawn once`);
+});
+
 test('the hub of each bare chart is a point of interest saying it drew no rose; it is not there with historical accuracy off', async () => {
   const hubs = [['Carte Pisane, western circle', 7.4, 40.0, 'Carte Pisane'], ['Carte Pisane, eastern circle', 27.4, 36.8, 'Carte Pisane'], ['Vesconte, 1311', 25.2, 37.5, 'Vesconte (1311)'], ['Dulcert, 1339', 14.5, 40.0, 'Dulcert (1339)']];
   const seen = [];

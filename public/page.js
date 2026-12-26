@@ -1036,7 +1036,7 @@ const MOODS = [
     ['s:rose-catalan', 's:rose-catalan-small', 'v:rose-catalan', 'v:rose-catalan-small', 'v:cartouche-frame', 'v:merman', 'v:hippocampus', 'v:galley', 'v:caravel', ...HILLS, ...AGUIAR_SCAN],
     { density: 0.5, islands: true, seaTint: true, mountains: 'off' }), // the Catalan hills carry the relief
   fixedMood('Woodcut', 'printed: ink on paper, the Carta Marina’s and Paré’s creatures, hatched mountains', ['monster', 'ship'],
-    ['p:rose', 's:cartouche-dewit', 's:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:pare-truie', 's:pare-boar', 's:pare-lion', 's:pare-calf', 's:pare-elephant', 's:pare-bear', 's:pare-seaman', 's:pare-bishop', 'd:debry-monster', 's:ship-a', 's:ship-b', 's:ship-w-key', 's:ship-w-buss', 'd:debry-ship-a', 'd:debry-ship-b', 'd:debry-canoe', 'p:tower', 'p:tower-dome', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
+    ['p:rose', 's:cartouche-dewit', 's:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:ziphius', 's:serpent-spotted', 's:vermis', 's:pare-truie', 's:pare-boar', 's:pare-lion', 's:pare-calf', 's:pare-elephant', 's:pare-bear', 's:pare-seaman', 's:pare-bishop', 'd:debry-monster', 's:ship-a', 's:ship-b', 's:ship-svetica', 's:ship-gotland', 's:ship-oland', 's:ship-w-key', 's:ship-w-buss', 'd:debry-ship-a', 'd:debry-ship-b', 'd:debry-canoe', 'p:tower', 'p:tower-dome', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
     { density: 1, land: 'off', rivers: 'marina', lakes: 'marina', mountains: 'ink', mountainWash: false, trees: 'ink', ink: '#1d1913', parchment: '#efe9dc' }),
   fixedMood('Illuminated', 'gilt land, blue rivers, coloured islands, the scanned roses, every Aguiar town', ['rose', 'monster', 'town'],
     ['s:rose-aguiar', 's:rose-catalan', 's:rose-catalan-small', 's:rose-prunes', 's:rose-aguiar-b', 'k:rose-kitab', 'v:rose-fleurs', 'v:rose-fleurs-small', 'v:cartouche-frame', 'v:sea-dragon', 'v:sea-lion', 'v:dolphin', 'v:merman', 'v:hippocampus', 'v:walrus', 'v:galleon', 'v:caravel-heraldic', 'v:carrack', 'v:galley', 'v:caravel', ...HILLS, ...AGUIAR_SCAN, ...AGUIAR_DRAWN],
@@ -1086,7 +1086,7 @@ if (UI === 'presets') {
   };
   const CHARTS = [
     chartLook('Carta Marina, 1539', 'Olaus Magnus’s woodcut: a crowded sea of monsters and ships, coloured hills and woods, hatched lakes', ['monster', 'ship'],
-      ['s:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:ship-a', 's:ship-b', 'p:rose', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
+      ['s:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:ziphius', 's:serpent-spotted', 's:vermis', 's:ship-a', 's:ship-b', 's:ship-svetica', 's:ship-gotland', 's:ship-oland', 'p:rose', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
       { density: 1.5, placement: 'seeded', land: 'off', islands: true, rivers: 'marina', lakes: 'marina', playas: 'ruled', mountains: 'ink', mountainWash: true, trees: 'marina', ink: '#313428', parchment: '#b3a787' }),
     chartLook('Catalan Atlas, 1375', 'Cresques’s gilt roses, coloured islands and a red Red Sea, the realms it names in red and blue', ['rose', 'ship', 'monster'],
       ['s:rose-catalan', 's:rose-catalan-small', 's:catalan-ship', 's:catalan-junk', 's:catalan-siren', ...HILLS, 'p:tower', 'p:tower-dome', 'p:tent'],

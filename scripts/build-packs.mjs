@@ -139,6 +139,30 @@ const PACKS = [
       // the smaller ship under sail; the coast lettering, the islet and the letters above erased
       { id: 'ship-b', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [2050, 690, 2210, 840], figure: [2085, 708, 2212, 802], sizePx: 64, heading: 'right',
         erase: [[2198, 706, 2212, 738], [2170, 690, 2212, 705], [2168, 808, 2212, 842]] },
+      // The Carta Marina's figures off Norway and in the Baltic (docs/atlas/ornaments.md; docs/carta-marina). `clean` closes
+      // lettering over with the sea's own wash, where an erased box would leave a hole of bare paper in the water.
+      // the Ziphius and the spotted beast biting its flank, one drawing: the polygon cuts the whale's tail at top left, and the
+      // crop ends at the printed sheet's joint on the right, where the beast's own drawing ends
+      { id: 'ziphius', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1262, 1478, 1677, 1836], figure: [1303, 1504, 1660, 1750], sizePx: 195, minClearancePx: 160, weight: 2,
+        mask: [[1325, 1478], [1677, 1478], [1677, 1836], [1262, 1836], [1262, 1562], [1325, 1522]], maskFeather: 4,
+        clean: [[1424, 1507, 1562, 1536], [1360, 1732, 1388, 1759], [1517, 1684, 1539, 1711]] },
+      // the red-spotted serpent with the lobster in its jaws: the polygon cuts the islet of Fose
+      { id: 'serpent-spotted', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1660, 1240, 1925, 1658], figure: [1674, 1258, 1880, 1598], sizePx: 125, minClearancePx: 150, weight: 2,
+        mask: [[1660, 1240], [1925, 1240], [1925, 1455], [1892, 1475], [1892, 1658], [1660, 1658]], maskFeather: 4,
+        clean: [[1813, 1445, 1835, 1467], [1862, 1562, 1912, 1596]] },
+      // the Vermis off Bergen, with the crab on its back: the polygon follows the coast and cuts the islet under its tail
+      { id: 'vermis', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1674, 2104, 1946, 2386], figure: [1750, 2200, 1945, 2308], sizePx: 160, minClearancePx: 130, weight: 1,
+        mask: [[1674, 2104], [1856, 2104], [1860, 2130], [1884, 2166], [1876, 2204], [1890, 2217], [1938, 2218], [1938, 2234], [1908, 2254], [1896, 2264], [1864, 2264], [1861, 2306], [1880, 2316], [1880, 2386], [1674, 2386]], maskFeather: 3,
+        clean: [[1690, 2305, 1890, 2328], [1755, 2203, 1778, 2225]] },
+      // the Navis Svetica, the Swedish great ship: the polygon cuts the islands on either side
+      { id: 'ship-svetica', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [3140, 2550, 3347, 2862], figure: [3150, 2572, 3338, 2780], sizePx: 80, heading: 'right',
+        mask: [[3187, 2550], [3247, 2550], [3247, 2612], [3304, 2612], [3318, 2622], [3347, 2636], [3347, 2862], [3140, 2862], [3140, 2834], [3157, 2828], [3157, 2774], [3140, 2768], [3140, 2690], [3161, 2680], [3157, 2652], [3187, 2636]], maskFeather: 4,
+        clean: [[3190, 2787, 3322, 2813], [3302, 2696, 3324, 2719], [3270, 2618, 3346, 2645]] },
+      // the two small ships of the southern Baltic: off Gotland, the polygon cutting the coast of Curland, and south of Oland
+      { id: 'ship-gotland', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [3200, 3030, 3336, 3190], figure: [3240, 3061, 3290, 3137], sizePx: 40, heading: 'right',
+        mask: [[3200, 3030], [3336, 3030], [3336, 3106], [3301, 3130], [3301, 3158], [3294, 3190], [3200, 3190]], maskFeather: 4 },
+      { id: 'ship-oland', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [2893, 3181, 3085, 3322], figure: [2945, 3192, 3031, 3293], sizePx: 60, heading: 'right',
+        clean: [[2893, 3214, 2915, 3231], [2893, 3181, 2922, 3192]] },
       // the Aguiar 1492 rose, a patch (#111): the whole disc inside its ring, wind names and petal inscriptions as drawn
       { id: 'rose-aguiar', kind: 'rose', style: 'aguiar', scan: 'aguiar', key: 'patch', paper: AGUIAR_PAPER, crop: [25, 50, 695, 720], figure: [55, 80, 665, 690], sizePx: 300, circle: [335, 331, 308], circleFeather: 4 },
       // the Catalan Atlas rose, a patch (#111), cut from BnF sheet 5 at full size (docs/catalan-rose), as a pair. The ring's
