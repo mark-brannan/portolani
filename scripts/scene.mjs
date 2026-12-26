@@ -3605,7 +3605,8 @@ const EVERY_ZOOM = Array.from({ length: 31 }, (_, z) => z);
 const IN_DRAG = { relief: new Set(EVERY_ZOOM), trees: new Set(EVERY_ZOOM), worldNames: new Set(EVERY_ZOOM), cities: new Set(EVERY_ZOOM) };
 function lateOf(scene, data, ll) {
   return {
-    relief: scene.relief && { peaks: scene.relief.peaks.map(ll), humps: scene.relief.humps.map(ll) },
+    // the peaks alone: a hump is never drawn as a shape, only stood on by a Catalan sprite, one of the ornaments
+    relief: scene.relief && { peaks: scene.relief.peaks.map(ll) },
     trees: [...(data.trees ?? []), ...(data.palms ?? [])].map((s) => ({ s, at: [s.lon, s.lat] })),
     worldNames: scene.worldNames.map(ll),
     // a city's plan is in the px of the view it was placed in; a frame draws it there, moved and grown about its centre
@@ -3627,9 +3628,9 @@ function drawLate(g, a, view, layers = LATE.filter((l) => IN_DRAG[l].has(Math.fl
   const { proj, at, scaled } = fr, late = a.late, palette = { ink: STYLE.ink, parchment: STYLE.parchment, land: STYLE.land, wash: STYLE.reliefWash };
   if (layers.includes('relief') && late.relief) {
     const s = scaled('mountain'), live = { peaks: [], humps: [] };
-    for (const kind of ['peaks', 'humps']) for (const { o, at: ll } of late.relief[kind]) {
+    for (const { o, at: ll } of late.relief.peaks) {
       const p = at(ll, o.w * s);
-      if (p) live[kind].push({ ...o, x: p[0], y: p[1], w: o.w * s, h: o.h * s });
+      if (p) live.peaks.push({ ...o, x: p[0], y: p[1], w: o.w * s, h: o.h * s });
     }
     drawRelief(g, { proj, palette }, live);
   }
