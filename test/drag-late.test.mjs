@@ -6,7 +6,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas';
-import { createScene, anchorScene, drawLate, panView, zoomView, viewProjection, LATE, IN_DRAG, W, H } from '../scripts/scene.mjs';
+import { createScene, anchorScene, drawLate, drawScene, drawGround, drawAnchored, panView, zoomView, viewProjection, LATE, IN_DRAG, W, H } from '../scripts/scene.mjs';
 import { coastNames, joinNames } from '../scripts/names.mjs';
 import { joinUrban } from '../scripts/urban.mjs';
 
@@ -53,6 +53,26 @@ for (const [layer, view] of [['relief', { lon: 8.93, lat: 44.41, zoom: 6 }], ['t
     assert.ok(share > 0.95, `${layer}: ${(share * 100).toFixed(1)}% of its ink stood 10 px east after a 10 px drag east`);
   });
 }
+
+// "Ink only" (no `reliefWash`): the hills found under the Catalan drawings are never drawn as shapes at a stop,
+// so a drag frame draws none either. Counted over the whole frame: pixels in the lit side's wash, #d2965a.
+const washPx = (canvas) => {
+  const d = canvas.getContext('2d').getImageData(0, 0, W, H).data;
+  let n = 0;
+  for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - 0xd2) < 4 && Math.abs(d[i + 1] - 0x96) < 4 && Math.abs(d[i + 2] - 0x5a) < 4) n++;
+  return n;
+};
+test('a frame mid-drag shows the colours of the still frame with Ink only', async () => {
+  const view = { lon: 8.93, lat: 44.41, zoom: 6 };
+  const { scene, data, bg, world } = await createScene(env, { view, scale: 'off', relief: ['engraved'] });
+  assert.ok(scene.relief.humps.length > 0, 'no hills at this view to check');
+  const still = createCanvas(W, H), drag = createCanvas(W, H);
+  drawScene(still.getContext('2d'), scene, data, bg, { x: 0, y: 0, scale: 1 });
+  drawGround(drag.getContext('2d'), world, view, bg);
+  drawAnchored(drag.getContext('2d'), anchorScene(scene, data), bg, view);
+  const [a, b] = [washPx(still), washPx(drag)];
+  assert.ok(b < a * 1.1 + 100, `${b} px of wash mid-drag, ${a} px at the stop`);
+});
 
 // A city's plan is the one late layer with a transform of its own (moved, then grown about its centre):
 // a pan moves it by the drag, and a zoom step scales it about the city's place on the earth.
