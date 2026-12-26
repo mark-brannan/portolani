@@ -8,7 +8,7 @@ Feature: Presets drawer  (query `?ui=presets`, not hash) [verified page.js:408-4
   Scenario: a preset reads as checked
     Given the chart at `?ui=presets` with the default selection
     When the page loads
-    Then the "Everything" chip has `aria-checked=true`; the other four (Scans, Drawn, Plain, Bare chart) do not
+    Then the "Everything" chip has `aria-checked=true`; the other four (Scans, Drawn, Code-drawn, Bare chart) do not
   Scenario: switches
     Given the same
     When the user clicks the "Monsters" switch
