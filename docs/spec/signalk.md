@@ -21,8 +21,9 @@ Recorded verbatim before the spec was written; the Features below are their spec
 
 Answers to the questions (the user, 2026-11-04): the inked 1937 ranges stay; the plugin letters names
 on the map, unlike the page's tap-only tiles; the monsters are a choice of Paré or heraldic. The peak icon (nit 5) is the lone ink peak, `PEAK_INK` in
-`scripts/peaks.mjs`. The triangle was rejected as gross. The main page
-draws a tall mountain instead ([drawer.md](drawer.md), Landmark peaks).
+`scripts/peaks.mjs`. The triangle was rejected as gross, and the main page's peaks change to the same
+drawing. Superseded for the page on 2026-12-26 ([decisions.md](../decisions.md)): the page draws a tall
+mountain ([drawer.md](drawer.md), Landmark peaks); the plugin keeps the ink peak.
 
 ## Nits on the nits, as given (the user, 2026-11-04)
 
