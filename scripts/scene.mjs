@@ -161,7 +161,7 @@ async function loadGround(reefsOn, playasOn) {
     playasOn ? env.readJSON('geo/playas-10m.json').catch(missing) : null]);
   return { reefs: reefsOf(reefs), playas: playasOf(playas) };
 }
-// The landmark peaks (peaks.mjs) at geo/peaks-10m.json, which build-preview.mjs writes (about 40 KB),
+// The landmark peaks (peaks.mjs) at geo/peaks-10m.json, which build-preview.mjs writes (about 120 KB),
 // read when the mountain sprites are selected and `peaks` is on; a site without the file stands none.
 let peaks = null;
 const peaksRead = new WeakMap(); // the file's read, once per environment
@@ -1302,7 +1302,7 @@ function placePeaks(blocked, field, proj) {
       const x = px + dx * shift * w, y = py + dy * shift * h, box = { x0: x - w / 2, y0: y - h / 2, x1: x + w / 2, y1: y + h / 2 };
       if (box.x0 < PEAK_MARGIN || box.y0 < PEAK_MARGIN || box.x1 > W - PEAK_MARGIN || box.y1 > H - PEAK_MARGIN) continue;
       if (!field.isLand(x, y) || blocked(box) || out.some((o) => meets(box, o.box))) continue;
-      out.push({ ink: true, x, y, size: w, h, box, peak: { name: p.name, elevation: p.elevation, lon: p.lon, lat: p.lat } });
+      out.push({ ink: true, x, y, size: w, h, box, peak: p });
       break placing;
     }
   }
@@ -3141,7 +3141,7 @@ const MARK_MARGIN = 8;
 export const drawnMarks = (scene, data) => (scene.lesser ?? []).filter((l) => l.mark && l.label)
   .map((l) => ({ at: data.proj.invert(l.label.cx, l.label.cy), h: 2 * (Math.hypot(l.label.hw, l.label.hh) + MARK_MARGIN), name: l.name, site: l.site ?? null }));
 // The landmark peaks a scene stood (its `mountains` with `peak`), held to the earth: { at: [lon, lat], w, h, tile },
-// `at` the drawing's middle (a sprite or the ink mark), `w` and `h` its drawn size, `tile` its name and height (peaks.mjs peakTile)
+// `at` the drawing's middle (a sprite or the ink mark), `w` and `h` its drawn size, `tile` its card (peaks.mjs peakTile)
 export const drawnPeaks = (scene, data) => (scene.mountains ?? []).filter((m) => m.peak)
   .map((m) => ({ at: data.proj.invert(m.x, m.y), w: m.size, h: m.h, tile: peakTile(m.peak) }));
 // The peaks' marks to hit in `proj`'s px: the whole drawn sprite and MARK_MARGIN round it (`hit`, a box, so a tap

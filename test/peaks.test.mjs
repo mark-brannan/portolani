@@ -23,8 +23,32 @@ test('every named summit is kept, inland ones too; a pass or a depression is not
   assert.equal(fixture.features.length, points.filter((f) => (f.properties.featurecla === 'mountain' || f.properties.featurecla === 'spot elevation') && f.properties.name && f.properties.elevation > 0).length);
 });
 
+const peak = (name, lat) => peaksOf(fixture).find((p) => p.name === name && (lat == null || Math.abs(p.lat - lat) < 1));
+
 test('a peak\'s tile gives its name and its height in metres and feet', () => {
   assert.deepEqual(peakTile({ name: 'Mount Rainier', elevation: 4392 }), { title: 'Mount Rainier', date: '4,392 m (14,409 ft)' });
+});
+
+test('a peak\'s tile adds its region to the height\'s line, its other name, and a link named by its Wikidata id', () => {
+  assert.deepEqual(peakTile(peak('Denali')), {
+    title: 'Denali', date: '6,194 m (20,322 ft) · North America', text: 'Also called Mt. McKinley.',
+    cited: { title: 'Wikidata Q130018', url: 'https://www.wikidata.org/wiki/Q130018' },
+  });
+  assert.deepEqual(peakTile(peak('Monte Etna')), { title: 'Monte Etna', date: '3,322 m (10,899 ft) · Europe' });
+});
+
+test('no two peaks share a Wikidata id', () => {
+  const ids = peaksOf(fixture).map((p) => p.wikidata).filter(Boolean);
+  assert.deepEqual(ids.filter((q, i) => ids.indexOf(q) !== i), []);
+  assert.equal(peak('Mount Olympus', 40).wikidata, 'Q80344');
+  assert.equal(peak('Mount Olympus', 48).wikidata, 'Q522586');
+});
+
+test('a region is never a sea beside a continent', () => {
+  assert.equal(peak('Pico del Teide').region, 'Africa');
+  assert.equal(peak('Mount Taranaki').region, 'Oceania, New Zealand');
+  assert.equal(peak('Piton des Neiges').region, 'Indian Ocean'); // no continent: the ocean is all there is
+  assert.deepEqual(peaksOf(fixture).filter((p) => /,.*\b(Ocean|Sea)\b|Seven seas/.test(p.region)).map((p) => p.name), []);
 });
 
 test('a click anywhere on a peak\'s drawing, or just off it, takes the peak', () => {
