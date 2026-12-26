@@ -909,3 +909,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t204013z
 - The Ziphius's row is read at the middle of the pair its patch holds, 3.4W 62.7N, since the map centres a beast on its patch Undo: put the row back at 1378, 1612 ([#494](https://github.com/mark-brannan/portolani/pull/494))
+
+### 20261226t212452z
+- The Carta Marina figures table keeps its by-eye places, within 13 px of the measured hubs, since the overlay fits are computed from it Undo: put the measured hubs in the rows and run npm run overlays ([#496](https://github.com/mark-brannan/portolani/pull/496))
