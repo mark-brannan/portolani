@@ -894,3 +894,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t201814z
 - The Carta Marina's cropped figures come first in its list, so a sheet short of room draws them before any stand-in Undo: reorder the list in scripts/atlas.mjs ([#494](https://github.com/mark-brannan/portolani/pull/494))
+
+### 20261226t201824z
+- Lettering on the six Carta Marina crops is closed over with the sea's own wash Undo: drop clean from the entry in scripts/build-packs.mjs ([#494](https://github.com/mark-brannan/portolani/pull/494))
