@@ -241,13 +241,14 @@ test('a bare chart keeps its seeded figures, lent and named so in their tiles; w
   assert.ok([...off.monsters, ...off.ships].every((f) => !f.lent), 'nothing is lent with historical accuracy off');
 });
 
-test('a chart whose own set lists no rose keeps roses where its drawn lines meet', async () => {
-  // de la Cosa's roses wait on the ring reading (ornaments.md); its sheet still draws the roses of the ring it draws
+test('de la Cosa\'s sheet draws his roses where its drawn lines meet, the hub\'s the biggest', async () => {
   const { scene } = await createScene(env, { view: { lon: -20, lat: -2, zoom: 3.5 }, scale: 'off' });
   const sheet = scene.sheets.find((s) => s.source === 'Juan de la Cosa, 1500');
   assert.ok(sheet?.circle, 'the de la Cosa sheet is drawn, with its ring');
   const roses = scene.roseDraws.filter((r) => r.sheet === sheet.name);
-  assert.ok(roses.length > 0, 'the sheet draws a rose');
+  assert.ok(roses.length > 1, 'the sheet draws his roses');
+  const hub = roses.find((r) => r.lon === sheet.circle.lon && r.lat === sheet.circle.lat);
+  assert.ok(hub && roses.every((r) => r === hub || r.size < hub.size), 'the rose at the hub is the big one');
   const sites = [sheet.circle, ...sheet.circle.nodes];
   for (const r of roses) assert.ok(sites.some((q) => Math.abs(q.lon - r.lon) < 1e-9 && Math.abs(q.lat - r.lat) < 1e-9), `${r.sprite.id} at ${r.lon}, ${r.lat} sits at the ring's hub or a node`);
 });
