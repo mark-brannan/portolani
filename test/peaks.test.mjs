@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { slimPeaks, peaksOf, peakTile } from '../scripts/peaks.mjs';
+import { slimPeaks, peaksOf, peakTile, peakHeight, snowShare, PEAK_SIZE } from '../scripts/peaks.mjs';
 import { peakHits } from '../scripts/scene.mjs';
 
 const read = (u) => JSON.parse(readFileSync(fileURLToPath(u), 'utf8'));
@@ -35,4 +35,12 @@ test('a click anywhere on a peak\'s drawing, or just off it, takes the peak', ()
   assert.ok(inside(500 - 45 - 7, 400 - 27 - 7) && inside(500 + 45 + 7, 400 + 27 + 7), 'the whole sprite and a margin');
   assert.ok(!inside(500 + 45 + 10, 400));
   assert.deepEqual(peakHits([{ at: [500, 40], w: 90, h: 55, tile }], proj, { x0: 0, y0: 0, x1: 1600, y1: 1000 }), []); // off the window
+});
+
+test('a higher mountain stands taller, within the two ends, and only a high one has snow', () => {
+  const { min, max, low, high } = PEAK_SIZE;
+  assert.ok(peakHeight(4392) > peakHeight(2429) && peakHeight(2429) > peakHeight(1281));
+  assert.deepEqual([peakHeight(300), peakHeight(low), peakHeight(high), peakHeight(8848)], [min, min, max, max]);
+  assert.equal(snowShare(1281), 0);
+  assert.ok(snowShare(4392) > snowShare(2429) && snowShare(8848) <= 0.5);
 });

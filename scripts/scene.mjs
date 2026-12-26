@@ -20,7 +20,7 @@ import { urbanKey } from './urban.mjs';
 import { RIVERS, LAKES, RIVER_STYLES, LAKE_STYLES, waterOf, shown, boxOf } from './water.mjs';
 import { REEFS, REEF_STYLES, reefsOf } from './reefs.mjs';
 import { PLAYAS, PLAYA_STYLES, playasOf } from './playas.mjs';
-import { peaksOf, peakTile, peakInkSvg, PEAK_STYLES, PEAK_INK, PEAK_INK_H } from './peaks.mjs';
+import { peaksOf, peakTile, peakInkSvg, peakTallSvg, peakHeight, peakFoot, drawPeakTall, PEAK_STYLES, PEAK_INK, PEAK_INK_H } from './peaks.mjs';
 import { RELIEF_STYLES, reliefOf, clearOf, drawRelief } from './relief.mjs';
 import { rangesOf } from './ranges.mjs';
 import { TREES, TREE_STYLES, plantTrees, plantPalms, inLake, tracePath, hexA } from './trees.mjs';
@@ -1285,8 +1285,8 @@ function placeHillSprites(humps, sprites, blocked, field, proj) {
 }
 
 // The landmark peaks (peaks.mjs) a view stands, highest first, each as PEAK_INK, a lone mountain in ink PEAK_INK_H
-// tall, on land, inside the frame and clear of `blocked` (which may let it stand on a city's wash) and of the peaks
-// already stood. It is centred on the summit, or, where a town or a city is there, moved by up to PEAK_SHIFTS of its
+// tall (growPeaks then stands the tall one where there is room), on land, inside the frame and clear of `blocked`
+// (which may let it stand on a city's wash) and of the peaks already stood. It is centred on the summit, or, where a town or a city is there, moved by up to PEAK_SHIFTS of its
 // size (the summit near the drawing) to the first spot of PEAK_SPOTS that is clear, so a town on the summit (Catania
 // under Etna, Naples by Vesuvius) does not lose the peak. Each keeps its name, height and lon/lat for its tile, and
 // `h`, its drawn height.
@@ -1307,6 +1307,26 @@ function placePeaks(blocked, field, proj) {
     }
   }
   return out;
+}
+// Each peak placePeaks stood, highest first, grown into the tall mountain (peakHeight by its elevation) once the names
+// are lettered, so no name is lost to it: on its mark or moved off it by up to PEAK_GROW_SHIFTS of its size, its foot on
+// land, clear of `blocked` and of the other peaks; failing that at 80% and then 60%, else it stays in ink. `blocked`
+// leaves out the peaks' own boxes.
+const PEAK_SCALES = [1, 0.8, 0.6], PEAK_GROW_SHIFTS = [0, 0.4, 0.8];
+const PEAK_GROW_SPOTS = [[0, -1], [-1, 0], [1, 0], [-1, -1], [1, -1]];
+function growPeaks(stood, blocked, field) {
+  for (const p of stood) {
+    const { x: mx, y: my } = p;
+    placing: for (const scale of PEAK_SCALES) for (const shift of PEAK_GROW_SHIFTS) for (const [dx, dy] of shift ? PEAK_GROW_SPOTS : [[0, 0]]) {
+      const h = peakHeight(p.peak.elevation) * scale, x = mx + dx * shift * h, y = my + dy * shift * h;
+      const box = { x0: x - h / 2, y0: y - h / 2, x1: x + h / 2, y1: y + h / 2 };
+      if (box.x0 < PEAK_MARGIN || box.y0 < PEAK_MARGIN || box.x1 > W - PEAK_MARGIN || box.y1 > H - PEAK_MARGIN) continue;
+      if ([-0.35, 0, 0.35].some((fx) => !field.isLand(x + fx * h, y + 0.45 * h))) continue;
+      if (blocked(box) || stood.some((o) => o !== p && meets(box, o.box))) continue;
+      Object.assign(p, { ink: false, x, y, size: h, h, box });
+      break placing;
+    }
+  }
 }
 
 // A name coast-wright placed, as an oriented box from its corners.
@@ -1809,19 +1829,21 @@ function buildScene(data, sprites, ctx, world = {}) {
     towns.push({ x, y, size, h: th, family, red: p.rank <= 2, name: p.name, rank: p.rank, labelY: y - th - 6, icon, ...(p.quiet && { quiet: true }), ...(sprite ? { sprite } : { tower: tower.id }) });
     boxes.push(icon);
   }
-  // the landmark peaks (peaks.mjs), after the towns and before the names, so a name gives way to a peak
+  // the landmark peaks (peaks.mjs), in ink, after the towns and before the names, so a name gives way to the ink mark
   const barCorner = cornerOf(world.scalePos, DEFAULT_SCALE_CORNER);
   const bar = world.scaleBar ? scaleBox(barCorner, world.pinned !== false && barCorner === cartoucheCorner ? cartouche.h + 10 : 0) : null;
   // (the ink mark may stand on a city's wash, as a tower does, but never on a town, a city's plan or a name)
-  const peakSprites = world.peaks ? placePeaks(({ x0, y0, x1, y1 }) => {
+  const peakBoxes = new Map(); // each peak's own box among `boxes`
+  const peakBlocked = ({ x0, y0, x1, y1 }) => {
     const b = obb((x0 + x1) / 2, (y0 + y1) / 2, 0, (x1 - x0) / 2, (y1 - y0) / 2);
-    return boxes.some((o) => obbOverlap(o, b)) || (bar && obbOverlap(bar, b));
-  }, field, data.proj) : [];
-  for (const p of peakSprites) boxes.push(obb(p.x, p.y, 0, p.size / 2, p.h / 2));
+    return boxes.some((o) => !peakBoxes.has(o) && obbOverlap(o, b)) || (bar && obbOverlap(bar, b));
+  };
+  const peakSprites = world.peaks ? placePeaks(peakBlocked, field, data.proj) : [];
+  for (const p of peakSprites) { const b = obb(p.x, p.y, 0, p.size / 2, p.h / 2); boxes.push(b); peakBoxes.set(b, p); }
   // each peak's name beside it, right or else left, in the chart's italic, when asked for (`peakNames`), clear of
   // what is placed and of the scale bar; the names after give way to it
   const peakNames = [];
-  if (world.peakNames) for (const p of peakSprites) {
+  const letterPeaks = () => { if (world.peakNames) for (const p of peakSprites) {
     ctx.font = `italic ${PEAK_NAME_SIZE}px "${STYLE.font}"`;
     const tw = ctx.measureText(p.peak.name).width;
     for (const side of [1, -1]) {
@@ -1830,7 +1852,8 @@ function buildScene(data, sprites, ctx, world = {}) {
       boxes.push(box); peakNames.push({ text: p.peak.name, x, y, box });
       break;
     }
-  }
+  } };
+  if (world.peaks === 'ink') letterPeaks();
 
   // Names, lettered by coast-wright: seas, then the metros (a town of size 1 or more, or a city),
   // then countries along their coasts, then the other towns above their towers; a country once, on
@@ -1862,18 +1885,27 @@ function buildScene(data, sprites, ctx, world = {}) {
     names.push({ ...n, x: box.cx, y: box.cy, r: Math.max(box.hw, box.hh), box });
   }
   const lesser = [...pois, ...(families.length ? placeLesser(data, field, boxes, ctx, towns, names, false) : [])];
+  // the names all placed, each peak takes its full size where it finds room
+  if (world.peaks !== 'ink') {
+    growPeaks(peakSprites, peakBlocked, field);
+    for (const [b, p] of peakBoxes) Object.assign(b, obb(p.x, p.y, 0, p.size / 2, p.h / 2));
+    letterPeaks();
+  }
   for (const b of boxes.slice(1 + roseDraws.length + (sheetBeasts ? sheetBeasts.monsters.length + sheetBeasts.ships.length : 0)).filter((b) => !cityBoxes.has(b))) occupied.push({ x: b.cx, y: b.cy, r: Math.max(b.hw, b.hh) * 0.6 });
   // hills and mountains (relief.mjs), seeded once: each range takes one of the mountain styles selected
   // and the Catalan sprites stand on the hills; all clear of what is placed so far and of the built-up
   // areas washed on the land
-  const blocked = (x0, y0, x1, y1) => {
+  const blocked = (x0, y0, x1, y1, counts = () => true) => {
     const b = obb((x0 + x1) / 2, (y0 + y1) / 2, 0, (x1 - x0) / 2, (y1 - y0) / 2);
-    return boxes.some((o) => obbOverlap(o, b)) || (bar && obbOverlap(bar, b)) || urban.some((u) => meets({ x0, y0, x1, y1 }, u.box)) || onLake(x0, y0, x1, y1);
+    return boxes.some((o) => counts(o) && obbOverlap(o, b)) || (bar && obbOverlap(bar, b)) || urban.some((u) => meets({ x0, y0, x1, y1 }, u.box)) || onLake(x0, y0, x1, y1);
   };
   // a drawn lake is water: no mountain or hill stands on it, at its box's corners, edge middles or centre
   const lakes = STYLE.lakes !== 'off' && water ? keptWater(data).lakes : [];
   const onLake = (x0, y0, x1, y1) => lakes.length > 0 && [x0, (x0 + x1) / 2, x1].some((x) => [y0, (y0 + y1) / 2, y1].some((y) => inLake(lakes, data.proj.invert(x, y))));
-  const relief = reliefWanted() ? clearOf(reliefFor(data.proj, data.land), blocked) : null;
+  // a range's peak behind a landmark peak stays, its foot no lower, and the landmark is drawn over it; one in front,
+  // and any hill under it, gives way
+  const behind = (y1) => (o) => !peakBoxes.has(o) || peakBoxes.get(o).ink || y1 > peakFoot(o.cy, 2 * o.hh);
+  const relief = reliefWanted() ? clearOf(reliefFor(data.proj, data.land), blocked, (x0, y0, x1, y1) => blocked(x0, y0, x1, y1, behind(y1))) : null;
   const mountains = [...peakSprites.map(({ box, ...m }) => m), ...(relief ? placeHillSprites(relief.humps, sprites.mountains ?? [], blocked, field, data.proj) : [])];
 
   // Monsters: farthest-first on the open-water field, >= MONSTER_GAP apart, in the view's cast order
@@ -3141,7 +3173,7 @@ const MARK_MARGIN = 8;
 export const drawnMarks = (scene, data) => (scene.lesser ?? []).filter((l) => l.mark && l.label)
   .map((l) => ({ at: data.proj.invert(l.label.cx, l.label.cy), h: 2 * (Math.hypot(l.label.hw, l.label.hh) + MARK_MARGIN), name: l.name, site: l.site ?? null }));
 // The landmark peaks a scene stood (its `mountains` with `peak`), held to the earth: { at: [lon, lat], w, h, tile },
-// `at` the drawing's middle (a sprite or the ink mark), `w` and `h` its drawn size, `tile` its name and height (peaks.mjs peakTile)
+// `at` the drawing's middle, `w` and `h` its drawn size, `tile` its name and height (peaks.mjs peakTile)
 export const drawnPeaks = (scene, data) => (scene.mountains ?? []).filter((m) => m.peak)
   .map((m) => ({ at: data.proj.invert(m.x, m.y), w: m.size, h: m.h, tile: peakTile(m.peak) }));
 // The peaks' marks to hit in `proj`'s px: the whole drawn sprite and MARK_MARGIN round it (`hit`, a box, so a tap
@@ -3365,7 +3397,7 @@ function drawScene(g, scene, data, bg, view) {
 
   // 5.5 mountains, inland, under the towns and names
   for (const m of show.kinds.has('mountain') ? scene.mountains ?? [] : []) {
-    if (m.ink) { if (disc(r, m.x, m.y, m.h)) drawPeakInk(g, m.x, m.y, m.h); continue; }
+    if (m.peak) { if (disc(r, m.x, m.y, m.h)) (m.ink ? drawPeakInk(g, m.x, m.y, m.h) : drawPeakTall(g, m.x, m.y, m.h, m.peak.elevation, STYLE.ink)); continue; }
     if (spriteIn(m.sprite, m.x, m.y, m.size)) drawSprite(g, m.sprite, m.x, m.y, m.size, { anchor: [0.5, 0.5] });
   }
 
@@ -3654,6 +3686,7 @@ function drawAnchored(g, a, bg, view, layers) {
     const size = o.size * scaled('mountain'), p = at(ll, size);
     if (!p) continue;
     if (o.ink) drawPeakInk(g, p[0], p[1], o.h * scaled('mountain'));
+    else if (o.peak) drawPeakTall(g, p[0], p[1], o.h * scaled('mountain'), o.peak.elevation, STYLE.ink);
     else drawSprite(g, o.sprite, p[0], p[1], size, { anchor: [0.5, 0.5] });
   }
   for (const { o: t, at: ll } of a.towns) {
@@ -3838,7 +3871,7 @@ export async function createScene(environment, opts = {}) {
   const [, coarse, chosen, regionNames] = await Promise.all([env.loadFont(STYLE.font), loadWorld(), sprites, regions === 'off' ? REGIONS : regionNamesOf(regionSet, env)]);
   const { scaleSprite, ...placed } = chosen;
   STYLE.mountainSprites = placed.mountains.length > 0;
-  // the landmark peaks are drawn in ink (PEAK_INK), with the mountains' kind; they need no mountain sprite
+  // the landmark peaks are drawn in code, with the mountains' kind; they need no mountain sprite. `peaks: 'ink'` keeps every one in ink (PEAK_INK)
   const peaksWanted = peaksOn !== false && peaksOn !== 'off' && show.kinds.has('mountain');
   if (peaksWanted && !peaksRead.has(env)) peaksRead.set(env, env.readJSON('geo/peaks-10m.json').catch(missing).then(peaksOf).catch((e) => { peaksRead.delete(env); throw e; })); // a failed read is not kept
   const rangesWanted = STYLE.relief.length > 0;
@@ -3885,7 +3918,7 @@ export async function createScene(environment, opts = {}) {
   const roseReach = sheetReach(roseSheet(view.zoom, { origin, curated: knobs.curated === 1, overlap }).extent, knobs.reach);
   const scene = { ...buildScene(data, placed, createCanvas(10, 10).getContext('2d'), { sheets, viewBeasts: atlas === 'roses', historical, roseLines: knobs.roselines === 1, seaAt: sheets && seaAtOf(coarse), placesLL: world.places, continents: continents && (regions === 'english' ? 'english' : 'latin'), regions, regionNames, regionStyle, title, autoTitle, pinTitle,
     continentsEnd: zoomEnd(continentsZoom, CONTINENT_ZOOM_END), regionsEnd: zoomEnd(regionsZoom, REGION_ZOOM_END),
-    scaleBar: scale in SCALE_STYLES && view.zoom >= SCALE_MIN_ZOOM && pinned, pinned, cartouchePos, scalePos, peaks: peaksWanted, peakNames, townSize: townBy, seed: legacy ? null : pickedSeed == null ? castSeed(view) : pickedSeed | 0, salt: legacy || pickedSeed == null ? 0 : pickedSeed | 0 }), show, scaleSprite, voyages, overlays, roseReach, roseLines: knobs.roselines === 1, debug, overlap, scalePos: cornerOf(scalePos, DEFAULT_SCALE_CORNER), scaleGap, zoom: view.zoom, turn: knobs.turn, bands: turned.map(({ band }) => band.band) };
+    scaleBar: scale in SCALE_STYLES && view.zoom >= SCALE_MIN_ZOOM && pinned, pinned, cartouchePos, scalePos, peaks: peaksWanted && (peaksOn === 'ink' ? 'ink' : true), peakNames, townSize: townBy, seed: legacy ? null : pickedSeed == null ? castSeed(view) : pickedSeed | 0, salt: legacy || pickedSeed == null ? 0 : pickedSeed | 0 }), show, scaleSprite, voyages, overlays, roseReach, roseLines: knobs.roselines === 1, debug, overlap, scalePos: cornerOf(scalePos, DEFAULT_SCALE_CORNER), scaleGap, zoom: view.zoom, turn: knobs.turn, bands: turned.map(({ band }) => band.band) };
   scene.voyages = placeDoubts(scene, data);
   data.trees = TREES[STYLE.trees] ? plantTrees({ proj: data.proj, isLand: scene.field.isLand, scene, lakes: STYLE.lakes !== 'off' && water ? water.lakes : [], w: W, h: H }) : [];
   data.palms = plantPalms({ proj: data.proj, isLand: scene.field.isLand, scene, w: W, h: H,
@@ -3988,7 +4021,7 @@ export function voyageView(voyage, view, pad = VOYAGE_FIT_PAD, always = false, r
   return clampView({ lon: west + span / 2 - dx / (k * RAD), lat: mercLat((yMin + yMax) / 2 + dy / k), zoom: Math.log2((k * 2 * Math.PI) / 512), projection: view.projection });
 }
 export const TOWN_SIZES = ['area', 'population', 'rank'];
-export { RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, TREE_STYLES, RELIEF_STYLES, PEAK_STYLES, peakInkSvg };
+export { RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, TREE_STYLES, RELIEF_STYLES, PEAK_STYLES, peakInkSvg, peakTallSvg };
 export const MAX_ZOOM = ZOOM.max;
 export { OVERLAP_RULES, DEFAULT_OVERLAP };
 export { paperSheet, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, anchorScene, drawAnchored, towerGlyph, SCALE_NAMES, readManifests, listStyles, listSprites, defaultSprites, selectSprites, chooseSprites, drawScene, drawGround, drawLate, LATE, IN_DRAG, covers, panView, zoomView, clampView, viewOfFrame, holdPoint, HOME_ROSE_PAD, DEFAULT_VIEW, ZOOM, DETAIL_ZOOM, W, H, DETAIL };

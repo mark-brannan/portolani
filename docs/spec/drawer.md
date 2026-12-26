@@ -387,7 +387,8 @@ Feature: Landmark peaks  (chips `#peaks`, hash `peaks`, default `catalan`, value
   Scenario: the peaks seen from the water
     Given the chart at `#map=6.80/47.800/-122.400`
     When the page loads
-    Then Mount Rainier and Mount Baker each stand as a lone Catalan mountain, larger than the hills, and no name is lettered beside either
+    Then Mount Rainier and Mount Baker each stand as one tall white-capped mountain in the hills' ochre, larger than the hills, Rainier the taller, and no name is lettered beside either
+    # 47 to 97 px tall by height in metres (`PEAK_SIZE`), white above a snowline from 1,500 m up; how the sizes compare with Tolkien's maps: docs/tall-mountains/README.md
   Scenario: a click on a peak
     Given the same view
     When the user clicks anywhere on Rainier's drawing
@@ -397,7 +398,7 @@ Feature: Landmark peaks  (chips `#peaks`, hash `peaks`, default `catalan`, value
     When the user clicks "Off" in Landmark peaks
     Then the hash gains `peaks=off` and the peaks are gone; the hills stay
     # which peaks: Natural Earth's 10m named summits, each from its own min_zoom (in 256 px tiles, water.mjs `shown`); the mountain sprites must be selected (the Hills chip), as the peaks are drawn with them
-    # a peak whose sprite finds no ground (a town on the summit) stands smaller, then as a lone mountain in ink, with the same tile; it is never dropped for a town alone
+    # a peak with no room at full size (a town on the summit) stands smaller, then as the lone ink peak (`PEAK_INK`), with the same tile; it is never dropped for a town alone
     # a site without geo/peaks-10m.json stands no peaks and draws the rest of the map as before
 
 Feature: Scale bar  (chips `#scale`, hash `scale`, default `genoese`, values `off|chequer|chevron|ribbon|beads|ruled|genoese`) [verified page.js:96, 286; scene.mjs:2077-2170]
