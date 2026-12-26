@@ -876,3 +876,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t183459z
 - The fuller icons mockup keeps each toolbar icon's subject and draws it at 38 px in the 44 px button, where today's are 28 px. Undo: delete docs/mockups/fuller-icons ([#489](https://github.com/mark-brannan/portolani/pull/489))
+
+### 20261226t184314z
+- peak card links Wikidata only, as mockup A; no Wikipedia link Natural Earth comment line left out open-ocean islands name the ocean; sea subregions dropped peak link keeps the page's link style fixed Merapi and three other shared Wikidata ids beyond the two asked Undo: revert the PR ([#490](https://github.com/mark-brannan/portolani/pull/490))
