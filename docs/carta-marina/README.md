@@ -87,7 +87,7 @@ script), which takes the few water lines behind the letters with it and leaves t
 
 | sprite | figure | crop, scan px | drawn at |
 |---|---|---|---|
-| `ziphius` | the Ziphius, and the spotted beast biting its flank | (1262, 1478)-(1677, 1836) | 4.5°W 62.5°N, by the Faroes |
+| `ziphius` | the Ziphius, and the spotted beast biting its flank | (1262, 1478)-(1677, 1836) | 3.4°W 62.7°N, by the Faroes |
 | `serpent-spotted` | the red-spotted serpent with a lobster in its jaws | (1660, 1240)-(1925, 1658) | 5.8°E 64.2°N, off Trondheim |
 | `vermis` | the worm of "Vermis 40 pe lo", a crab on its back | (1674, 2104)-(1946, 2386) | 5.1°E 60.1°N, off Bergen |
 | `ship-svetica` | the "Navis Svetica", firing | (3140, 2550)-(3347, 2862) | 19.5°E 58.8°N, off Stockholm |

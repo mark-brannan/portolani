@@ -262,7 +262,7 @@ Lofoten is drawn by the Baltic fit. See [the coast under each fit](carta-marina-
 | M4 | pistrix-c | 455, 1350 | west | -13.6, 59.7 | `pistrix-c` | drawn |
 | M5 | Balena and Orcha | 429, 1859 | west | -9.5, 57.6 | stand-in | drawn |
 | M6 | spiny fish (K) | 351, 1547 | west | -12.7, 58.5 | stand-in | drawn |
-| M7 | Ziphius | 1378, 1612 | west | -4.5, 62.5 | `ziphius` | drawn |
+| M7 | Ziphius | 1469, 1657 | west | -3.4, 62.7 | `ziphius` | drawn |
 | M8 | whale by the Mare Glaciale rose | 1417, 1001 | west | -9.3, 64.7 | stand-in | drawn |
 | M9 | spotted serpent | 1755, 1443 | norway | 5.8, 64.2 | `serpent-spotted` | drawn |
 | M10 | lobster | 408, 2163 | west | -7.1, 56.3 | stand-in | drawn |
@@ -283,6 +283,7 @@ Lofoten is drawn by the Baltic fit. See [the coast under each fit](carta-marina-
 The Ziphius, the spotted serpent, the Vermis and the three Baltic ships were cut on 2026-12-26 ([docs/carta-marina](../carta-marina/README.md#the-figures-off-norway-and-in-the-baltic)).
 The Vermis was read again then: the first reading, 1807, 2808, is the Dutch ship lettered "Hollandi", 540 px south of the worm.
 Its place is the middle of its three big loops; the middle of its whole length, thin tail and all, falls ashore at Bergen in the fit.
+The Ziphius was read again too, from 1378, 1612 on its shoulder to the middle of the pair it makes with the beast on its flank, since the map centres a beast on its crop.
 
 Lake Vänern's ships are inland and left out. Every figure of the table lies on the sheet, whose extent runs from 25°W to
 45°E (README.md, "The curated sheets"). Where the charts overlap, the default rule draws this sheet only from zoom 3.65

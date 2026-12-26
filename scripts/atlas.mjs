@@ -106,7 +106,7 @@ const figures = (sets) => Object.entries(sets).flatMap(([kind, list]) => list.ma
 // taken by its place in the list, so this order gives a whale a whale, and no second Ziphius or Navis Svetica is drawn.
 const CARTA_MARINA = figures({
   rose: [[null, -10.5, 65.8], [null, -4.7, 60.7], [null, 7.8, 58.3], [null, 20.6, 62.4]],
-  monster: [['serpent-a', 7.6, 66.0], ['whale-b', 11.8, 68.3], ['cete-e', 8.6, 67.6], ['pistrix-c', -13.6, 59.7], ['ziphius', -4.5, 62.5], ['serpent-spotted', 5.8, 64.2], ['vermis', 5.1, 60.1],
+  monster: [['serpent-a', 7.6, 66.0], ['whale-b', 11.8, 68.3], ['cete-e', 8.6, 67.6], ['pistrix-c', -13.6, 59.7], ['ziphius', -3.4, 62.7], ['serpent-spotted', 5.8, 64.2], ['vermis', 5.1, 60.1],
     [null, -7.1, 56.3], [null, -9.5, 57.6], [null, -12.7, 58.5], [null, -9.3, 64.7]],
   ship: [['ship-a', -11.5, 64.5], ['ship-b', 10.8, 67.0], ['ship-svetica', 19.5, 58.8], ['ship-gotland', 20.1, 57.0], ['ship-oland', 17.4, 56.0],
     [null, -19.6, 60.6], [null, -17.5, 61.3], [null, -14.1, 62.8], [null, -12.5, 60.5], [null, -20.1, 62.0], [null, -14.5, 64.0], [null, 8.7, 55.1]],
