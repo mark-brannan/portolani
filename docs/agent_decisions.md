@@ -888,3 +888,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t193752z
 - Dropped the hill humps from the drag frame rather than drawing them in ink: the still map draws none Undo: revert ([#493](https://github.com/mark-brannan/portolani/pull/493))
+
+### 20261226t201801z
+- The Vermis stands at the middle of its three big loops, 5.1E 60.1N; the middle of its whole length falls ashore in the fit Undo: change the table row and the list entry ([#494](https://github.com/mark-brannan/portolani/pull/494))
