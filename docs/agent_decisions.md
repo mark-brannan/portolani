@@ -912,3 +912,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t212452z
 - The Carta Marina figures table keeps its by-eye places, within 13 px of the measured hubs, since the overlay fits are computed from it Undo: put the measured hubs in the rows and run npm run overlays ([#496](https://github.com/mark-brannan/portolani/pull/496))
+
+### 20261226t220443z
+- De la Cosa's west ring is carried to the earth by one fit through eleven landmarks, not by the overlay's three strips, and drawn north up Undo: three numbers in COSA_RING, scripts/atlas.mjs ([#498](https://github.com/mark-brannan/portolani/pull/498))
