@@ -102,10 +102,14 @@ const servedBands = (extent) => BANDS.filter((b) => { const w = (extent.east - e
 // from later charts, and their tiles say so (scene.mjs), so the first page is never plainer for the reading (decisions.md, 2026-11-25).
 // `unscanned` marks a bare chart no scan of which has been read (Vesconte's of 1311, centres.md): its tiles say none is known, not none drawn.
 const figures = (sets) => Object.entries(sets).flatMap(([kind, list]) => list.map(([sprite, lon, lat]) => ({ kind, sprite, lon, lat })));
+// The Carta Marina's cropped figures come first: a sheet short of room draws them before any stand-in, and a stand-in is
+// taken by its place in the list, so this order gives a whale a whale, and no second Ziphius or Navis Svetica is drawn.
 const CARTA_MARINA = figures({
   rose: [[null, -10.5, 65.8], [null, -4.7, 60.7], [null, 7.8, 58.3], [null, 20.6, 62.4]],
-  monster: [['serpent-a', -5.5, 66.2], ['whale-b', -8.2, 69.0], ['cete-e', -8.4, 67.5], ['pistrix-c', -13.6, 59.7], [null, -9.5, 57.6], [null, -12.7, 58.5], [null, -4.5, 62.5], [null, -9.3, 64.7], [null, -3.1, 64.5], [null, -7.1, 56.3], [null, 8.9, 60.0]],
-  ship: [['ship-a', -11.5, 64.5], ['ship-b', -5.9, 67.9], [null, -19.6, 60.6], [null, -17.5, 61.3], [null, -14.1, 62.8], [null, -12.5, 60.5], [null, -20.1, 62.0], [null, -14.5, 64.0], [null, 8.7, 55.1], [null, 19.5, 58.8], [null, 20.1, 57.0], [null, 17.4, 56.0]],
+  monster: [['serpent-a', 7.6, 66.0], ['whale-b', 11.8, 68.3], ['cete-e', 8.6, 67.6], ['pistrix-c', -13.6, 59.7], ['ziphius', -3.4, 62.7], ['serpent-spotted', 5.8, 64.2], ['vermis', 5.1, 60.1],
+    [null, -7.1, 56.3], [null, -9.5, 57.6], [null, -12.7, 58.5], [null, -9.3, 64.7]],
+  ship: [['ship-a', -11.5, 64.5], ['ship-b', 10.8, 67.0], ['ship-svetica', 19.5, 58.8], ['ship-gotland', 20.1, 57.0], ['ship-oland', 17.4, 56.0],
+    [null, -19.6, 60.6], [null, -17.5, 61.3], [null, -14.1, 62.8], [null, -12.5, 60.5], [null, -20.1, 62.0], [null, -14.5, 64.0], [null, 8.7, 55.1]],
 });
 // The Carte Pisane's two rings are tangent (centres.md): the west reaches 17.8E, the east 18.0E. Its two sheets meet
 // there, edge to edge, so no overlap rule drops one for the other and the chart's two networks stand together.
