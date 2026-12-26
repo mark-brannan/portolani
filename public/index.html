@@ -584,11 +584,12 @@
   .lo { display: block; }
   .ctl + .ctl, .ctl + .lead { margin-top: 8px; }
   #layoutGroups > h2 { margin-top: 12px; }
-  .moods { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
-  .moods .preset { flex: 1 1 auto; min-width: 0; align-items: center; text-align: center; padding: 4px 5px; }
-  .moods .preset small { display: none; }
-  .moods .preset b { font-size: 13px; }
-  .moods .sample img, .moods .sample svg { height: 28px; max-width: 22px; }
+  .moods, .looks { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+  :is(.moods, .looks) .preset { flex: 1 1 auto; min-width: 0; align-items: center; text-align: center; padding: 4px 5px; }
+  :is(.moods, .looks) .preset small { display: none; }
+  :is(.moods, .looks) .preset b { font-size: 13px; }
+  :is(.moods, .looks) .sample :is(img, svg) { height: 28px; max-width: 22px; }
+  .looks .paper { width: 20px; height: 26px; border-radius: 3px; }
   /* All the things: the whole row, one small picture of every figure, edge to edge */
   .moods .preset.all { flex: 1 0 100%; align-items: stretch; padding: 4px 4px 5px; }
   .moods .preset.all b { font-size: 15px; }

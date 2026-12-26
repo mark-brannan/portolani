@@ -1,14 +1,14 @@
 # "Draw it as…": presets after named charts (#106 piece 4), a mockup
 
-Five chips at the top of the `?ui=presets` drawer, each a whole look after one chart. A mockup for the user's pick of
-which charts and what each sets; the default drawer and every default are untouched. Try it: `?ui=presets`, open the
-drawer, "Draw it as…" is the first row.
+Five chips, each a whole look after one chart. The Catalan Atlas, Genoese and Plain chips are in the settings drawer,
+under the moods; the Aguiar and the Carta Marina are still mockups, shown beside them at `?ui=presets` alone. The renders
+below are the mockup's.
 
 Each preset's figures come from that chart's own scan where the packs have them; where the packs have none from it
 (towns on the Carta Marina and the Catalan Atlas), the code-drawn buildings closest to what the scan shows stand in.
-Paper and ink are sampled from the scan by `sample-colours.mjs`. The cartouche stays whatever was chosen.
+Paper and ink are sampled from the scan by `sample-colours.mjs`. The cartouche stays whatever was chosen, None included.
 
-Each preset's figures and styles are the `CHARTS` list in `public/page.js`.
+Each preset's figures and styles are the `LOOKS` list in `public/page.js`.
 
 | Preset | Scan | Paper, ink (sampled) |
 |---|---|---|

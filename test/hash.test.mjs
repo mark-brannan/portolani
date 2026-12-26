@@ -322,6 +322,66 @@ scenario('drawer: Moods sets the existing controls at once, a whole look each', 
   assert.equal(await value(page, 'ink'), '#3b2a1a');
 });
 
+// The looks after a named chart, under the moods. Any look or mood worn after any other writes the link a fresh page
+// writes, and lights its own chip alone. All the things takes a new seed at each click, so its seed is masked.
+const LOOKS = ['Catalan Atlas, 1375', 'Genoese, c. 1320–50', 'Plain'];
+const everyLook = [...MOODS.map(([label]) => label), ...LOOKS];
+const lookChip = (page, label) => page.locator('#drawer :is(.moods, .looks) .preset').filter({ has: page.locator('b', { hasText: new RegExp(`^${label.replaceAll('.', '\\.')}$`) }) });
+const wear = async (page, label) => { await lookChip(page, label).click(); return (await hash(page)).replace(/seed:-?\d+/, 'seed:n'); };
+
+scenario('looks: switching between any two, in either order, gives the link a fresh page gives', 'map=5.48/40.265/7.000', async (page) => {
+  assert.deepEqual(await page.locator('#drawer .looks .preset b').allTextContents(), LOOKS);
+  const fresh = {};
+  for (const label of everyLook) {
+    const at = await open('map=5.48/40.265/7.000');
+    try { await openDrawer(at.page); fresh[label] = await wear(at.page, label); } finally { await at.close(); }
+  }
+  assert.equal(new Set(Object.values(fresh)).size, everyLook.length, 'each look has a link of its own');
+  await openDrawer(page);
+  // one walk through every ordered pair: a b a c a … then b c b …
+  const walk = everyLook.flatMap((a, i) => [...everyLook.slice(i + 1).flatMap((b) => [a, b]), a]), pairs = new Set();
+  let last = 'the default';
+  for (const label of walk) {
+    assert.equal(await wear(page, label), fresh[label], `${label} after ${last}`);
+    assert.deepEqual(await page.locator('#drawer :is(.moods, .looks) .preset[aria-checked=true] b').allTextContents(), [label], `${label} after ${last}: its chip alone is lit`);
+    pairs.add(`${last} > ${label}`);
+    last = label;
+  }
+  assert.equal(pairs.size, everyLook.length * (everyLook.length - 1) + 1, 'every ordered pair, and the first from the default');
+});
+
+scenario('looks: each replaces the region names and the scale bar it finds', 'map=5.48/40.265/7.000&regionset=catalan-1375&regionstyle=plain&scale=beads&scaleborder=blank', async (page) => {
+  await openDrawer(page);
+  await wear(page, 'Plain');
+  const q = await params(page);
+  for (const k of ['regionset', 'regionstyle', 'scale', 'scaleborder']) assert.equal(q.get(k), null, k);
+});
+
+scenario('looks: a cartouche set to None stays None, also after a mood that lays its own', 'map=5.48/40.265/7.000', async (page) => {
+  const cartouche = async () => (await params(page)).get('sprites').split(',').filter((k) => k.includes('cartouche'));
+  await openDrawer(page);
+  await wear(page, 'Plain');
+  assert.equal((await cartouche()).length, 1, 'the default cartouche');
+  await reveal(page, '#pick-cartouche');
+  await page.locator('#pick-cartouche .none').click();
+  for (const label of [...LOOKS, 'All the things']) { await wear(page, label); assert.deepEqual(await cartouche(), [], label); }
+  await wear(page, 'Tasteful');
+  assert.equal((await cartouche()).length, 1, 'the mood’s own');
+  await wear(page, 'Plain');
+  assert.deepEqual(await cartouche(), []);
+});
+
+scenario('sprites: a name this site lacks is said in the console; every look names only sprites it has', 'map=5.48/40.265/7.000', async (page) => {
+  const said = [];
+  page.on('console', (m) => { if (/no sprite/.test(m.text())) said.push(m.text()); });
+  await page.reload();
+  await placed(page);
+  assert.deepEqual(said, [], 'a look names a sprite the packs lack');
+  await page.evaluate(() => { document.getElementById('status').textContent = ''; location.hash = 'map=5.48/40.265/7.000&sprites=p:rose,v:no-such'; });
+  await placed(page);
+  assert.deepEqual(said, ['sprites=: no sprite v:no-such on this site']);
+});
+
 // ---------------------------------------------------------------- overlap, person, voyage line and other traditions
 
 scenario('overlap: a rule round-trips, the default is left out, an unknown word is the default', 'map=6.14/40.474/7.400&overlap=cut', async (page) => {
