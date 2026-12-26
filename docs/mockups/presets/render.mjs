@@ -19,15 +19,15 @@ const errors = [];
 page.on('pageerror', (e) => errors.push(e.message));
 await page.goto(`${base}?ui=presets#${VIEW}`);
 await placed(page);
-const labels = await page.$$eval('.presets.charts .preset b', (bs) => bs.map((b) => b.textContent));
+const labels = await page.$$eval('.presets.looks .preset b', (bs) => bs.map((b) => b.textContent));
 await page.screenshot({ path: path.join(out, 'today.png') });
 for (const [i, label] of labels.entries()) {
   await page.evaluate(() => { document.getElementById('status').textContent = ''; });
   await page.locator('#open').click();
-  await page.locator('.presets.charts .preset').nth(i).click();
+  await page.locator('.presets.looks .preset').nth(i).click();
   await placed(page);
   await page.waitForTimeout(1500); // the sprites' images
-  const checked = await page.locator('.presets.charts .preset').nth(i).getAttribute('aria-checked');
+  const checked = await page.locator('.presets.looks .preset').nth(i).getAttribute('aria-checked');
   const hash = await page.evaluate(() => location.hash);
   await page.screenshot({ path: path.join(out, `${slug(label)}-drawer.png`) });
   await page.locator('#open').click();

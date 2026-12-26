@@ -92,6 +92,12 @@ const SHORT = { vivid: 'v', scanned: 's', plain: 'p', debry: 'd', kitab: 'k' };
 const LONG = Object.fromEntries(Object.entries(SHORT).map(([k, v]) => [v, k]));
 const encodeKey = (key) => { const [pack, id] = key.split('/'); return `${SHORT[pack] ?? pack}:${id}`; };
 const decodeKey = (t) => { const i = t.indexOf(':'); return `${LONG[t.slice(0, i)] ?? t.slice(0, i)}/${t.slice(i + 1)}`; };
+// the sprites a link or a look names; one this site lacks is left out, and the console says which
+const knownKeys = (names, by) => names.filter((t) => {
+  const known = BY_KEY.has(decodeKey(t));
+  if (!known) console.warn(`${by}: no sprite ${t} on this site`);
+  return known;
+}).map(decodeKey);
 
 // ---------------------------------------------------------------- the hash
 
@@ -192,7 +198,7 @@ function voyagesFromHash(q) {
 // The selection a hash names; an older link's rendering, styles and kinds become the selection they drew.
 function selectionFromHash() {
   const q = hashParams();
-  if (q.has('sprites')) return new Set(q.get('sprites').split(',').filter(Boolean).map(decodeKey).filter((k) => BY_KEY.has(k)));
+  if (q.has('sprites')) return new Set(knownKeys(q.get('sprites').split(',').filter(Boolean), 'sprites='));
   if (!LEGACY_KEYS.some((k) => q.has(k))) return new Set(DEFAULT_SET);
   const rendering = RENDERINGS.includes(q.get('rendering')) ? q.get('rendering') : LEGACY_PACK[q.get('pack')] ?? 'vivid';
   const chosen = chooseSprites(MANIFESTS, { rendering, rose: q.get('rose') || undefined, monster: q.get('monster') || undefined, town: q.get('town') || undefined });
@@ -337,7 +343,7 @@ $('drawer').addEventListener('click', (e) => {
   const b = e.target.closest('.thumb');
   if (!b) return;
   const key = b.dataset.key;
-  if (b === none || CARTOUCHES.includes(key)) { for (const k of CARTOUCHES) selection.delete(k); if (key) selection.add(key); }
+  if (b === none || CARTOUCHES.includes(key)) { for (const k of CARTOUCHES) selection.delete(k); if (key) selection.add(key); laid = null; }
   else if (selection.has(key)) selection.delete(key); else selection.add(key);
   changed();
 });
@@ -745,7 +751,7 @@ if (UI) {
       ['everything', 'Everything', 'the default: every figure the chart draws', () => new Set(DEFAULT_SET)],
       ['scans', 'Scans', 'figures cut from the old charts, with the default cartouche', () => ofPack((s) => scan.has(s.pack) || (s.kind === 'cartouche' && s.pack === 'vivid'))],
       ['drawn', 'Drawn', 'the vector redrawings', () => ofPack((s) => s.pack === 'vivid')],
-      ['plain', 'Plain', 'a rose, a cartouche and tower towns, drawn in code', () => new Set(SPRITES.filter((s) => s.pack === 'plain').map((s) => s.key))],
+      ['plain', 'Code-drawn', 'a rose, a cartouche and tower towns, drawn in code', () => new Set(SPRITES.filter((s) => s.pack === 'plain').map((s) => s.key))],
       ['bare', 'Bare chart', 'a rose and a cartouche, no creatures or towns', () => new Set(SPRITES.filter((s) => DEFAULT_SET.has(s.key) && ['rose', 'cartouche'].includes(s.kind) && s.pack === 'vivid').map((s) => s.key))],
     ];
     body.insertAdjacentHTML('beforeend', '<h3>Presets</h3><div class="presets" role="radiogroup" aria-label="Preset"></div><h3>Switches</h3><div class="switches" role="group" aria-label="Decorations"></div>');
@@ -1014,18 +1020,18 @@ const LEADS = new Map([...document.querySelectorAll('#drawer [data-lead-for]')].
 
 // Moods: five whole looks at a click, sparse to dense, and every control in the tabs below. A mood sets the
 // density, the placement, the figures and every style of the land, the water and the colours, each at its default
-// where the mood does not depart from it, so a mood replaces the whole look another left. Figures are named as the
-// hash names them (v:merman). All the things: every figure of every kind (the cartouche as chosen), the density at
-// the top, a new seed.
+// where the mood does not depart from it, the region names and the scale bar with them, so a mood replaces the whole
+// look another left. Figures are named as the hash names them (v:merman). All the things: every figure of every kind
+// (the cartouche as chosen), the density at the top, a new seed.
 const FIGURES = SPRITES.filter((s) => FIGURE_KINDS.includes(s.kind)).map((s) => s.key);
-const MOOD_STYLES = ['land', 'islands', 'seaTint', 'rivers', 'lakes', 'reefs', 'playas', 'peaks', 'mountains', 'mountainWash', 'trees', 'ink', 'parchment'];
+const MOOD_STYLES = ['land', 'islands', 'seaTint', 'rivers', 'lakes', 'reefs', 'playas', 'peaks', 'mountains', 'mountainWash', 'trees', 'ink', 'parchment', 'regionSet', 'regionStyle', 'scale', 'scaleBorder'];
 const PLAIN_LOOK = Object.fromEntries(MOOD_STYLES.map((k) => [k, DEFAULTS[k]]));
 const HILLS = ['v:mountains-a', 'v:mountains-b', 'v:mountains-c'];
 const AGUIAR_SCAN = ['venice', 'genoa', 'lisbon', 'lake', 'lake-moat', 'smina', 'jerusalem', 'ceuta', 'avignon'].map((t) => `s:town-aguiar-${t}`);
 const AGUIAR_DRAWN = ['walled', 'walled-2', 'walled-3', 'hall', 'hall-2', 'hall-3', 'towers', 'towers-2', 'towers-3', 'hill', 'hill-2', 'hill-3', 'church', 'church-2', 'church-3', 'gate', 'gate-2', 'gate-3', 'venice', 'moat'].map((t) => `v:town-aguiar-${t}`);
 // a look with fixed figures, at the charts' own places; its chip shows the first of its figures of each of `kinds`
 const fixedMood = (label, note, kinds, figures, styles) => {
-  const look = { ...PLAIN_LOOK, placement: 'historic', ...styles }, keys = figures.map(decodeKey).filter((k) => BY_KEY.has(k));
+  const look = { ...PLAIN_LOOK, placement: 'historic', ...styles }, keys = knownKeys(figures, label);
   return { label, note, kinds, keys, set: () => ({ ...look, selection: new Set(keys) }),
     is: () => Object.entries(look).every(([k, v]) => style[k] === v) && sameSet(selection, new Set(keys)) };
 };
@@ -1042,12 +1048,34 @@ const MOODS = [
     ['s:rose-aguiar', 's:rose-catalan', 's:rose-catalan-small', 's:rose-prunes', 's:rose-aguiar-b', 'k:rose-kitab', 'v:rose-fleurs', 'v:rose-fleurs-small', 'v:cartouche-frame', 'v:sea-dragon', 'v:sea-lion', 'v:dolphin', 'v:merman', 'v:hippocampus', 'v:walrus', 'v:galleon', 'v:caravel-heraldic', 'v:carrack', 'v:galley', 'v:caravel', ...HILLS, ...AGUIAR_SCAN, ...AGUIAR_DRAWN],
     { density: 1.5, land: 'gilt', islands: true, seaTint: true, rivers: 'aguiar', lakes: 'aguiar', trees: 'marina' }),
   { label: 'All the things', note: 'density 2, re-rolled, every figure on, the styles at their defaults', kinds: FIGURE_KINDS, keys: FIGURES, all: true,
-    set: () => {
-      const cartouche = CARTOUCHES.filter((k) => selection.has(k));
-      return { ...PLAIN_LOOK, density: 2, placement: `seed:${(Math.random() * 2 ** 31) | 0}`, selection: new Set([...FIGURES, ...(cartouche.length ? cartouche : CARTOUCHES.filter((k) => DEFAULT_SET.has(k)))]) };
-    },
+    set: () => ({ ...PLAIN_LOOK, density: 2, placement: `seed:${(Math.random() * 2 ** 31) | 0}`, selection: new Set([...FIGURES, ...ownCartouche]) }),
     is: () => style.density === 2 && style.placement.startsWith('seed:') && FIGURES.every((k) => selection.has(k)) && MOOD_STYLES.every((k) => style[k] === PLAIN_LOOK[k]) },
 ];
+// The reader's own cartouche, None included: a look without one of its own keeps it, also after a mood that laid its own.
+// `laid` is the cartouche the last look or mood put on the map, null once the reader picks one; any other on the map is the
+// reader's. A link holds one cartouche: a mood's link reads as the mood's own, with the default the reader's.
+const cartoucheOn = () => CARTOUCHES.filter((k) => selection.has(k));
+const DEFAULT_CARTOUCHE = CARTOUCHES.filter((k) => DEFAULT_SET.has(k));
+let ownCartouche, laid;
+function linkCartouche() {
+  ownCartouche = DEFAULT_CARTOUCHE;
+  laid = MOODS.some((m) => !m.all && m.is()) ? String(cartoucheOn()) : null;
+}
+linkCartouche();
+function wear(look) {
+  if (String(cartoucheOn()) !== laid) ownCartouche = cartoucheOn();
+  const { selection: next, ...styles } = look.set();
+  style = { ...style, ...styles };
+  selection = next;
+  laid = String(cartoucheOn());
+  showPlacement(); changed();
+}
+const lookChip = (look, strip) => {
+  const b = chipButton('radio', strip, Object.assign(document.createElement('b'), { textContent: look.label }), Object.assign(document.createElement('small'), { textContent: look.note }));
+  b.classList.add('preset'); b.title = `${look.label}: ${look.note}`;
+  b.addEventListener('click', () => wear(look));
+  return b;
+};
 const moods = Object.assign(document.createElement('div'), { className: 'presets moods' });
 moods.setAttribute('role', 'radiogroup'); moods.setAttribute('aria-label', 'Mood');
 for (const m of MOODS) {
@@ -1060,68 +1088,46 @@ for (const m of MOODS) {
     const of = m.keys.map((k) => BY_KEY.get(k)).filter((s) => s.kind === kind), pick = (m.all ? of.filter((s) => !DEFAULT_SET.has(s.key)) : []).concat(of)[0];
     if (pick) strip.append(...sampleOf(pick).children);
   }
-  const b = chipButton('radio', strip, Object.assign(document.createElement('b'), { textContent: m.label }), Object.assign(document.createElement('small'), { textContent: m.note }));
-  b.classList.add('preset'); if (m.all) b.classList.add('all'); b.title = `${m.label}: ${m.note}`;
-  b.addEventListener('click', () => {
-    const { selection: next, ...look } = m.set();
-    style = { ...style, ...look };
-    selection = next;
-    showPlacement(); changed();
-  });
+  const b = lookChip(m, strip);
+  if (m.all) b.classList.add('all');
   moods.append(b);
 }
-showMoods = () => { MOODS.forEach((m, i) => moods.children[i].setAttribute('aria-checked', String(m.is()))); };
 
-// Draw it as… (#106 piece 4, a mockup behind ?ui=presets only): a look after a named chart, its figures cut from
-// that chart's own scan where the packs have them and its paper and ink sampled from the scan
-// (docs/mockups/presets/sample-colours.mjs). The cartouche stays as chosen; everything else is the chart's.
-if (UI === 'presets') {
-  const CHART_STYLES = [...MOOD_STYLES, 'density', 'placement', 'regionSet', 'regionStyle', 'scale'];
-  const chartLook = (label, note, kinds, figures, styles) => {
-    const look = { ...Object.fromEntries(CHART_STYLES.map((k) => [k, DEFAULTS[k]])), placement: '', ...styles };
-    const keys = figures.map(decodeKey).filter((k) => BY_KEY.has(k)), cartouches = () => CARTOUCHES.filter((k) => selection.has(k));
-    return { label, note, kinds, keys,
-      set: () => ({ ...look, selection: new Set([...keys, ...(cartouches().length ? cartouches() : CARTOUCHES.filter((k) => DEFAULT_SET.has(k)))]) }),
-      is: () => Object.entries(look).every(([k, v]) => style[k] === v) && sameSet(new Set([...selection].filter((k) => !CARTOUCHES.includes(k))), new Set(keys)) };
-  };
-  const CHARTS = [
-    chartLook('Carta Marina, 1539', 'Olaus Magnus’s woodcut: a crowded sea of monsters and ships, coloured hills and woods, hatched lakes', ['monster', 'ship'],
-      ['s:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:ship-a', 's:ship-b', 'p:rose', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
-      { density: 1.5, placement: 'seeded', land: 'off', islands: true, rivers: 'marina', lakes: 'marina', playas: 'ruled', mountains: 'ink', mountainWash: true, trees: 'marina', ink: '#313428', parchment: '#b3a787' }),
-    chartLook('Catalan Atlas, 1375', 'Cresques’s gilt roses, coloured islands and a red Red Sea, the realms it names in red and blue', ['rose', 'ship', 'monster'],
-      ['s:rose-catalan', 's:rose-catalan-small', 's:catalan-ship', 's:catalan-junk', 's:catalan-siren', ...HILLS, 'p:tower', 'p:tower-dome', 'p:tent'],
-      { density: 0.5, placement: 'seeded', land: 'off', islands: true, seaTint: true, rivers: 'plain', lakes: 'plain', mountains: 'off', trees: 'off', regionSet: 'catalan-1375', regionStyle: 'combination', ink: '#6a5b53', parchment: '#ccc4b5' }),
-    chartLook('Aguiar, 1492', 'the oldest dated Portuguese chart: its roses and walled towns, wiggled rivers, lakes as lozenges, no creatures', ['rose', 'town'],
-      ['s:rose-aguiar', 's:rose-aguiar-b', ...AGUIAR_SCAN, ...AGUIAR_DRAWN, ...HILLS],
-      { density: 0.5, land: 'off', seaTint: true, rivers: 'aguiar', lakes: 'aguiar', mountains: 'off', trees: 'off', ink: '#596456', parchment: '#eae9db' }),
-    chartLook('Genoese, c. 1320–50', 'the working chart: coasts, names, coloured islets and the rhumb web, no roses and nothing on the sea', ['rose'],
-      [], { density: 0, land: 'off', islands: true, rivers: 'off', lakes: 'off', mountains: 'off', trees: 'off', peaks: 'off', scale: 'chevron', ink: '#716751', parchment: '#c1b6a6' }),
-    chartLook('Plain', 'no chart’s hand: the rose, towers and lines drawn in code, no washes or relief', ['rose', 'town'],
-      ['p:rose', ...SPRITES.filter((s) => s.pack === 'plain' && s.kind === 'town').map((s) => encodeKey(s.key))],
-      { land: 'off', rivers: 'plain', lakes: 'plain', mountains: 'off', trees: 'off', peaks: 'off' }),
-  ];
-  const row = Object.assign(document.createElement('div'), { className: 'presets charts' });
-  row.setAttribute('role', 'radiogroup'); row.setAttribute('aria-label', 'Draw it as');
-  for (const c of CHARTS) {
-    const strip = document.createElement('span');
-    strip.className = 'sample';
-    for (const kind of c.kinds) { const s = c.keys.map((k) => BY_KEY.get(k)).find((x) => x.kind === kind); if (s) strip.append(...sampleOf(s).children); }
-    const { parchment, ink } = c.set(); // the paper and the ink: the one effect every preset has, and the Genoese's only picture
-    strip.append(Object.assign(document.createElement('span'), { style: `display:inline-block;width:20px;height:26px;border-radius:3px;background:${parchment};box-shadow:inset 0 0 0 3px ${ink}` }));
-    const b = chipButton('radio', strip, Object.assign(document.createElement('b'), { textContent: c.label }), Object.assign(document.createElement('small'), { textContent: c.note }));
-    b.classList.add('preset'); b.title = `${c.label}: ${c.note}`;
-    b.addEventListener('click', () => {
-      const { selection: next, ...look } = c.set();
-      style = { ...style, ...look };
-      selection = next;
-      showPlacement(); changed();
-    });
-    row.append(b);
-  }
-  $('ui-body').prepend(Object.assign(document.createElement('h3'), { textContent: 'Draw it as…' }), row);
-  const prev = showMoods;
-  showMoods = () => { prev(); CHARTS.forEach((c, i) => row.children[i].setAttribute('aria-checked', String(c.is()))); };
+// Draw it as…: a look after a named chart, its figures cut from that chart's own scan where the packs have them, its
+// paper and ink sampled from the scan (docs/mockups/presets). It sets what a mood sets, but the cartouche stays the
+// reader's. A look marked `mockup` shows at ?ui=presets alone.
+const chartLook = (label, note, kinds, figures, styles) => {
+  const look = { ...PLAIN_LOOK, density: DEFAULTS.density, placement: '', ...styles }, keys = knownKeys(figures, label);
+  return { label, note, kinds, keys, set: () => ({ ...look, selection: new Set([...keys, ...ownCartouche]) }),
+    is: () => Object.entries(look).every(([k, v]) => style[k] === v) && sameSet(new Set([...selection].filter((k) => !CARTOUCHES.includes(k))), new Set(keys)) };
+};
+const LOOKS = [
+  chartLook('Catalan Atlas, 1375', 'Cresques’s gilt roses, coloured islands and a red Red Sea, the realms it names in red and blue', ['rose', 'ship', 'monster'],
+    ['s:rose-catalan', 's:rose-catalan-small', 's:catalan-ship', 's:catalan-junk', 's:catalan-siren', ...HILLS, 'p:tower', 'p:tower-dome', 'p:tent'],
+    { density: 0.5, placement: 'seeded', land: 'off', islands: true, seaTint: true, rivers: 'plain', lakes: 'plain', mountains: 'off', trees: 'off', regionSet: 'catalan-1375', regionStyle: 'combination', ink: '#6a5b53', parchment: '#ccc4b5' }),
+  chartLook('Genoese, c. 1320–50', 'the working chart: coasts, names, coloured islets and the rhumb web, no roses and nothing on the sea', [],
+    [], { density: 0, land: 'off', islands: true, rivers: 'off', lakes: 'off', mountains: 'off', trees: 'off', peaks: 'off', scale: 'chevron', ink: '#716751', parchment: '#c1b6a6' }),
+  chartLook('Plain', 'no chart’s hand: the rose, towers and lines drawn in code, no washes or relief', ['rose', 'town'],
+    ['p:rose', ...SPRITES.filter((s) => s.pack === 'plain' && s.kind === 'town').map((s) => encodeKey(s.key))],
+    { land: 'off', rivers: 'plain', lakes: 'plain', mountains: 'off', trees: 'off', peaks: 'off' }),
+  { ...chartLook('Aguiar, 1492', 'the oldest dated Portuguese chart: its roses and walled towns, wiggled rivers, lakes as lozenges, no creatures', ['rose', 'town'],
+    ['s:rose-aguiar', 's:rose-aguiar-b', ...AGUIAR_SCAN, ...AGUIAR_DRAWN, ...HILLS],
+    { density: 0.5, land: 'off', seaTint: true, rivers: 'aguiar', lakes: 'aguiar', mountains: 'off', trees: 'off', ink: '#596456', parchment: '#eae9db' }), mockup: true },
+  { ...chartLook('Carta Marina, 1539', 'Olaus Magnus’s woodcut: a crowded sea of monsters and ships, coloured hills and woods, hatched lakes', ['monster', 'ship'],
+    ['s:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:ship-a', 's:ship-b', 'p:rose', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
+    { density: 1.5, placement: 'seeded', land: 'off', islands: true, rivers: 'marina', lakes: 'marina', playas: 'ruled', mountains: 'ink', mountainWash: true, trees: 'marina', ink: '#313428', parchment: '#b3a787' }), mockup: true },
+].filter((l) => !l.mockup || UI === 'presets');
+const looks = Object.assign(document.createElement('div'), { className: 'presets looks' });
+looks.setAttribute('role', 'radiogroup'); looks.setAttribute('aria-labelledby', 'h-looks');
+for (const l of LOOKS) {
+  const strip = Object.assign(document.createElement('span'), { className: 'sample' }), { parchment, ink, scale } = l.set();
+  for (const kind of l.kinds) { const s = l.keys.map((k) => BY_KEY.get(k)).find((x) => x.kind === kind); if (s) strip.append(...sampleOf(s).children); }
+  if (scale !== DEFAULTS.scale) strip.insertAdjacentHTML('beforeend', SCALE_GLYPHS[scale]);
+  strip.append(Object.assign(document.createElement('span'), { className: 'paper', style: `background:${parchment};box-shadow:inset 0 0 0 3px ${ink}` }));
+  looks.append(lookChip(l, strip));
 }
+showMoods = () => { for (const [row, all] of [[moods, MOODS], [looks, LOOKS]]) all.forEach((l, i) => row.children[i].setAttribute('aria-checked', String(l.is()))); };
+
 let tab = 0;
 function buildDrawer() {
   const box = $('layoutGroups'), tabs = document.createElement('div');
@@ -1144,7 +1150,8 @@ function buildDrawer() {
   };
   [...tabs.children].forEach((b, i) => b.addEventListener('click', () => show(i)));
   const heading = Object.assign(document.createElement('h2'), { id: 'h-mood', textContent: 'Mood' });
-  box.append(heading, Object.assign(document.createElement('p'), { className: 'lead', textContent: 'None lit is Default. A mood sets the whole look; every control below still moves.' }), moods, tabs, ...panes);
+  box.append(heading, Object.assign(document.createElement('p'), { className: 'lead', textContent: 'None lit is Default. A mood sets the whole look; every control below still moves.' }), moods,
+    Object.assign(document.createElement('h2'), { id: 'h-looks', textContent: 'Draw it as…' }), looks, tabs, ...panes);
   for (const s of document.querySelectorAll('#drawer section.home')) s.hidden = true;
   box.hidden = false;
   show(tab);
@@ -3828,7 +3835,7 @@ $('compareLine').addEventListener('pointerdown', (e) => {
 });
 let typing = 0; // a typed title is placed when the typing pauses, not on every key: a placement takes up to a few hundred ms
 $('title').addEventListener('input', () => { clearTimeout(typing); typing = setTimeout(readControls, 400); });
-addEventListener('hashchange', () => { dealing = null; hoverOpen = hoverFromHash(); showHover(); setPeopleView(peopleViewFromHash(), false); view = viewFromHash(); style = styleFromHash(); selection = selectionFromHash(); showStyle(); showPlacement(); showVoyage(); showPeople(); render(); });
+addEventListener('hashchange', () => { dealing = null; hoverOpen = hoverFromHash(); showHover(); setPeopleView(peopleViewFromHash(), false); view = viewFromHash(); style = styleFromHash(); selection = selectionFromHash(); linkCartouche(); showStyle(); showPlacement(); showVoyage(); showPeople(); render(); });
 showPlacement();
 render();
 
