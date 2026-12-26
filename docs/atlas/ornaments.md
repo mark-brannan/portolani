@@ -298,15 +298,16 @@ Read off the Commons scan (2127 x 1163, `1500_map_by_Juan_de_la_Cosa_rotated.jpg
 times, about ±8 px, and placed through the three fits below, each figure by the strip it lies in. The chart draws no
 beast at sea; its figures at sea are roses, ships and the four wind heads of the Atlantic, which are not a kind the page
 draws. Only the ship inside the sheet's extent (README.md, "The curated sheets": 100°W to 20°E, 20°S to 65°N) is listed in
-`scripts/atlas.mjs`; the roses and the rest are kept here and not drawn. Until the ring is read, the sheet draws the
-roses of the network it does draw, at that ring's hub and nodes, so every rose stands where its lines meet.
+`scripts/atlas.mjs`, with the roses of the west ring; the rest are kept here and not drawn. The roses are placed by the
+ring, not by the strip each lies in: a rose is at its ring's hub or a node of it, so it stands where the lines meet.
 
 | | figure | scan px | piece | lon, lat | sprite | note |
 |---|---|---|---|---|---|---|
-| R1 | the west centre's rose, the Virgin and Child | 615, 520 | west | -57.4, 19.7 | stand-in | not drawn: waits on the ring reading |
-| R2 | node rose of the west ring, north | 934, 315 | atlantic | -16.0, 49.0 | stand-in | not drawn: waits on the ring reading |
-| R3 | node rose of the west ring, south | 914, 827 | atlantic | -20.3, -10.5 | stand-in | not drawn: waits on the ring reading |
-| R4 | node rose, the Caribbean | 310, 550 | west | -80.6, 14.3 | stand-in | not drawn: waits on the ring reading |
+| R1 | the west ring's hub, the rose with the Virgin and Child | 670, 563 | ring | -45.9, 21.0 | stand-in | drawn, as the sheet's big rose |
+| R2 | the west ring's north-east node | 931, 320 | ring | -18.0, 44.2 | stand-in | drawn; the Catalan rose every view draws, at 20.2°W 43.5°N, stands 2° from it, so the two touch below about zoom 4 |
+| R3 | the west ring's south-east node | 914, 829 | ring | -18.0, -6.4 | stand-in | drawn |
+| R4 | the west ring's west node, the Caribbean | 311, 552 | ring | -85.3, 21.0 | stand-in | drawn |
+| R5 | the west ring's east node, by the coast of Guinea | 1026, 577 | ring | -6.5, 21.0 | stand-in | drawn |
 | S1 | ship with a red banner, South Atlantic | 1092, 880 | atlantic | 2.8, -17.8 | stand-in | drawn; a sketch about 40 px tall at this size, too faint to cut, so it stands in one of the fleet off India |
 | S2 | ship off the Cape of Good Hope | 1354, 1057 | east | 27.4, -43.8 | none | east and south of the extent |
 | S3 | ship by a red banner, south of Madagascar | 1553, 1012 | east | 55.7, -40.9 | none | east and south of the extent |
@@ -315,10 +316,14 @@ roses of the network it does draw, at that ring's hub and nodes, so every rose s
 | S6 | the fleet off India, south ship | 1645, 714 | east | 72.2, -4.4 | `cosa-ship-c` | east of the extent |
 | S7 | the fleet off India, the upright ship by Ceylon | 1734, 672 | east | 85.1, 0.4 | `cosa-ship-d` | east of the extent |
 
-The roses wait because the table's own numbers do not sit on one ring: computed from them, the node roses R2, R3 and R4 lie at bearings 57°, 136° and 264° from R1, at 379, 429 and 306 px, where a 360 px ring with nodes every 22.5° was expected.
+The five roses' scan px are where their lines meet, within 2 px of one ring of 358.6 px
+([centres.md](centres.md#juan-de-la-cosa-1500) has the fit; R5's lines, crowded by the castle beside it, fall short of the
+bar set there). R1 was first read by eye at 615, 520, which is 70 px from its hub: that one reading was why the four
+roses then known did not sit on a ring. The sheet before and after the reading: [zoom 3.5](cosa-ring/window-z3.5.jpg),
+[the two goldens it moves](cosa-ring/goldens.jpg).
 
-The east ring's node roses (at 1316, 590 and 1406, 844 and further east) lie east of the extent. The four ships off
-India are cut from the Museo Galileo's detail of the chart (`1500_map_by_Juan_de_la_Cosa-India.jpg`, 1287 x 1073, about
+The east ring's roses (its hub at 1677, 605 and its nodes at 1684, 240, 1316, 593, 1412, 856 and 1928, 871) lie east of
+the extent. The four ships off India are cut from the Museo Galileo's detail of the chart (`1500_map_by_Juan_de_la_Cosa-India.jpg`, 1287 x 1073, about
 seven times the full scan's pixels there), so their places in the full scan are read through that detail's rose and
 seated king. Three of the four are drawn west up, masts to the west, as the chart is read: their cuts are turned a
 quarter clockwise so they stand upright, and the upright ship is kept as drawn
