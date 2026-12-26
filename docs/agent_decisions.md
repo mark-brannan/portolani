@@ -891,3 +891,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t201801z
 - The Vermis stands at the middle of its three big loops, 5.1E 60.1N; the middle of its whole length falls ashore in the fit Undo: change the table row and the list entry ([#494](https://github.com/mark-brannan/portolani/pull/494))
+
+### 20261226t201814z
+- The Carta Marina's cropped figures come first in its list, so a sheet short of room draws them before any stand-in Undo: reorder the list in scripts/atlas.mjs ([#494](https://github.com/mark-brannan/portolani/pull/494))
