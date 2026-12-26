@@ -10,13 +10,13 @@
       "kind": "monster",
       "style": "carta-marina",
       "file": "serpent-a.webp",
-      "anchor": [0.536, 0.701],
-      "sizePx": 214,
+      "anchor": [0.498, 0.679],
+      "sizePx": 232,
       "bands": [0, 1],
       "source": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
         "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
-        "crop": [1671, 875, 2064, 1214]
+        "crop": [1670, 830, 2095, 1246]
       },
       "minClearancePx": 160,
       "weight": 3
@@ -26,13 +26,13 @@
       "kind": "monster",
       "style": "carta-marina",
       "file": "whale-b.webp",
-      "anchor": [0.544, 0.567],
-      "sizePx": 223,
+      "anchor": [0.515, 0.574],
+      "sizePx": 248,
       "bands": [0, 1],
       "source": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
         "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
-        "crop": [1997, 357, 2361, 589]
+        "crop": [1987, 311, 2391, 620]
       },
       "minClearancePx": 150,
       "weight": 2
@@ -42,13 +42,13 @@
       "kind": "monster",
       "style": "carta-marina",
       "file": "pistrix-c.webp",
-      "anchor": [0.505, 0.642],
-      "sizePx": 150,
+      "anchor": [0.498, 0.622],
+      "sizePx": 245,
       "bands": [0, 1],
       "source": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
         "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
-        "crop": [373, 1211, 565, 1479]
+        "crop": [314, 1192, 627, 1499]
       },
       "minClearancePx": 130,
       "weight": 2
@@ -58,13 +58,13 @@
       "kind": "monster",
       "style": "carta-marina",
       "file": "cete-e.webp",
-      "anchor": [0.503, 0.592],
-      "sizePx": 200,
+      "anchor": [0.499, 0.596],
+      "sizePx": 252,
       "bands": [0, 1],
       "source": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
         "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
-        "crop": [1773, 573, 2059, 774]
+        "crop": [1737, 528, 2098, 803]
       },
       "minClearancePx": 140,
       "weight": 1
@@ -74,13 +74,13 @@
       "kind": "ship",
       "style": "carta-marina",
       "file": "ship-a.webp",
-      "anchor": [0.517, 0.631],
-      "sizePx": 107,
+      "anchor": [0.533, 0.638],
+      "sizePx": 132,
       "bands": [0, 1],
       "source": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
         "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
-        "crop": [1131, 781, 1334, 1049]
+        "crop": [1144, 746, 1401, 1066]
       },
       "heading": "right"
     },
@@ -89,13 +89,13 @@
       "kind": "ship",
       "style": "carta-marina",
       "file": "ship-b.webp",
-      "anchor": [0.617, 0.591],
-      "sizePx": 80,
+      "anchor": [0.543, 0.561],
+      "sizePx": 94,
       "bands": [0, 1],
       "source": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
         "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
-        "crop": [2051, 691, 2209, 839]
+        "crop": [2047, 682, 2234, 854]
       },
       "heading": "right"
     },
@@ -104,13 +104,13 @@
       "kind": "monster",
       "style": "carta-marina",
       "file": "ziphius.webp",
-      "anchor": [0.529, 0.588],
-      "sizePx": 226,
+      "anchor": [0.507, 0.583],
+      "sizePx": 247,
       "bands": [0, 1],
       "source": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
         "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
-        "crop": [1263, 1479, 1676, 1835]
+        "crop": [1252, 1461, 1705, 1851]
       },
       "minClearancePx": 160,
       "weight": 2
@@ -120,13 +120,13 @@
       "kind": "monster",
       "style": "carta-marina",
       "file": "serpent-spotted.webp",
-      "anchor": [0.441, 0.654],
-      "sizePx": 160,
+      "anchor": [0.475, 0.679],
+      "sizePx": 171,
       "bands": [0, 1],
       "source": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
         "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
-        "crop": [1661, 1241, 1924, 1657]
+        "crop": [1643, 1217, 1925, 1653]
       },
       "minClearancePx": 150,
       "weight": 2
@@ -136,13 +136,13 @@
       "kind": "monster",
       "style": "carta-marina",
       "file": "vermis.webp",
-      "anchor": [0.646, 0.629],
-      "sizePx": 219,
+      "anchor": [0.595, 0.604],
+      "sizePx": 212,
       "bands": [0, 1],
       "source": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
         "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
-        "crop": [1675, 2105, 1942, 2385]
+        "crop": [1694, 2119, 1952, 2387]
       },
       "minClearancePx": 130,
       "weight": 1
@@ -152,13 +152,13 @@
       "kind": "ship",
       "style": "carta-marina",
       "file": "ship-svetica.webp",
-      "anchor": [0.502, 0.571],
-      "sizePx": 87,
+      "anchor": [0.476, 0.556],
+      "sizePx": 106,
       "bands": [0, 1],
       "source": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
         "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
-        "crop": [3141, 2551, 3346, 2861]
+        "crop": [3126, 2540, 3374, 2878]
       },
       "heading": "right"
     },
@@ -167,13 +167,13 @@
       "kind": "ship",
       "style": "carta-marina",
       "file": "ship-gotland.webp",
-      "anchor": [0.478, 0.551],
-      "sizePx": 107,
+      "anchor": [0.503, 0.59],
+      "sizePx": 126,
       "bands": [0, 1],
       "source": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
         "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
-        "crop": [3201, 3031, 3335, 3189]
+        "crop": [3186, 3016, 3343, 3189]
       },
       "heading": "right"
     },
@@ -182,13 +182,13 @@
       "kind": "ship",
       "style": "carta-marina",
       "file": "ship-oland.webp",
-      "anchor": [0.495, 0.617],
-      "sizePx": 133,
+      "anchor": [0.474, 0.614],
+      "sizePx": 135,
       "bands": [0, 1],
       "source": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
         "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
-        "crop": [2894, 3182, 3084, 3321]
+        "crop": [2896, 3175, 3090, 3326]
       },
       "heading": "right"
     },
