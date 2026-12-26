@@ -343,7 +343,7 @@ $('drawer').addEventListener('click', (e) => {
   const b = e.target.closest('.thumb');
   if (!b) return;
   const key = b.dataset.key;
-  if (b === none || CARTOUCHES.includes(key)) { for (const k of CARTOUCHES) selection.delete(k); if (key) selection.add(key); ownCartouche = cartoucheOn(); }
+  if (b === none || CARTOUCHES.includes(key)) { for (const k of CARTOUCHES) selection.delete(k); if (key) selection.add(key); ownCartouche = cartoucheOn(); laid = false; }
   else if (selection.has(key)) selection.delete(key); else selection.add(key);
   changed();
 });
@@ -1055,9 +1055,11 @@ const MOODS = [
 const cartoucheOn = () => CARTOUCHES.filter((k) => selection.has(k));
 const DEFAULT_CARTOUCHE = CARTOUCHES.filter((k) => DEFAULT_SET.has(k));
 let ownCartouche = DEFAULT_CARTOUCHE;
+let laid = false; // the cartouche on the map was laid by a look, not chosen by the reader
 function wear(look) {
-  if (!MOODS.some((m) => !m.all && m.is())) ownCartouche = cartoucheOn();
+  if (!laid) ownCartouche = cartoucheOn();
   const { selection: next, ...styles } = look.set();
+  laid = !sameSet(new Set(CARTOUCHES.filter((k) => next.has(k))), new Set(ownCartouche));
   style = { ...style, ...styles };
   selection = next;
   showPlacement(); changed();
@@ -3827,7 +3829,7 @@ $('compareLine').addEventListener('pointerdown', (e) => {
 });
 let typing = 0; // a typed title is placed when the typing pauses, not on every key: a placement takes up to a few hundred ms
 $('title').addEventListener('input', () => { clearTimeout(typing); typing = setTimeout(readControls, 400); });
-addEventListener('hashchange', () => { dealing = null; hoverOpen = hoverFromHash(); showHover(); setPeopleView(peopleViewFromHash(), false); view = viewFromHash(); style = styleFromHash(); selection = selectionFromHash(); ownCartouche = DEFAULT_CARTOUCHE; showStyle(); showPlacement(); showVoyage(); showPeople(); render(); });
+addEventListener('hashchange', () => { dealing = null; hoverOpen = hoverFromHash(); showHover(); setPeopleView(peopleViewFromHash(), false); view = viewFromHash(); style = styleFromHash(); selection = selectionFromHash(); ownCartouche = DEFAULT_CARTOUCHE; laid = false; showStyle(); showPlacement(); showVoyage(); showPeople(); render(); });
 showPlacement();
 render();
 
