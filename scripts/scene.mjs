@@ -2408,7 +2408,7 @@ export function keptGround(data) {
 function paintWater(g, data) {
   const river = RIVERS[STYLE.rivers], lake = LAKES[STYLE.lakes];
   if (!(river || lake) || !water) return;
-  const paint = { proj: data.proj, palette: { ink: STYLE.ink, pigments: [STYLE.red, STYLE.rose, STYLE.green], seedOf } };
+  const paint = { proj: data.proj, palette: { ink: STYLE.ink, pigments: [STYLE.red, STYLE.rose, STYLE.green], seedOf }, clear: data.clear };
   const kept = keptWater(data);
   if (river) river(g, paint, kept.rivers.filter((r) => !(lake && r.inLake)));
   if (lake) lake(g, paint, kept.lakes);
@@ -2433,10 +2433,11 @@ const paintCoast = (g, data, coast) =>
 
 // Parchment, land, water and coast for any view: what a drag draws each frame. The ornaments and the
 // lattice follow (drawAnchored), with the relief, trees, names and city plans (IN_DRAG); the stop places and draws the scene whole (drawScene).
-function drawGround(g, world, view, bg) {
+// `clear`: the boxes a lozenge keeps off (water.mjs), those of the scene last placed, so none comes or goes at the stop.
+function drawGround(g, world, view, bg, clear = []) {
   const proj = makeProjection(view);
   const f = frameOf(proj, 16 / proj.k / RAD); // 16 px, so strokes at the edge survive
-  const data = { proj, isles: islesLacking(world, view.zoom).filter((i) => nearLL(f, i.lon, i.lat)) };
+  const data = { proj, clear, isles: islesLacking(world, view.zoom).filter((i) => nearLL(f, i.lon, i.lat)) };
   const drawn = drawnAt(view.zoom);
   const land = world.land.filter((l) => drawn(l) && meetsLL(f, l.box)).map((l) => l.poly);
   const coast = world.runs.filter((c) => drawn(c) && meetsLL(f, c.box)).map((c) => c.run);
@@ -3888,6 +3889,9 @@ export async function createScene(environment, opts = {}) {
     continentsEnd: zoomEnd(continentsZoom, CONTINENT_ZOOM_END), regionsEnd: zoomEnd(regionsZoom, REGION_ZOOM_END),
     scaleBar: scale in SCALE_STYLES && view.zoom >= SCALE_MIN_ZOOM && pinned, pinned, cartouchePos, scalePos, peaks: peaksWanted, peakNames, townSize: townBy, seed: legacy ? null : pickedSeed == null ? castSeed(view) : pickedSeed | 0, salt: legacy || pickedSeed == null ? 0 : pickedSeed | 0 }), show, scaleSprite, voyages, overlays, roseReach, roseLines: knobs.roselines === 1, debug, overlap, scalePos: cornerOf(scalePos, DEFAULT_SCALE_CORNER), scaleGap, zoom: view.zoom, turn: knobs.turn, bands: turned.map(({ band }) => band.band) };
   scene.voyages = placeDoubts(scene, data);
+  // what a lake's lozenge keeps off (water.mjs); the page adds its own buttons to it
+  const c = scene.cartouche;
+  data.clear = show.kinds.has('cartouche') ? [{ x0: c.x, y0: c.y, x1: c.x + c.w, y1: c.y + c.h }] : [];
   data.trees = TREES[STYLE.trees] ? plantTrees({ proj: data.proj, isLand: scene.field.isLand, scene, lakes: STYLE.lakes !== 'off' && water ? water.lakes : [], w: W, h: H }) : [];
   data.palms = plantPalms({ proj: data.proj, isLand: scene.field.isLand, scene, w: W, h: H,
     pois: scene.lesser.filter((l) => l.poi).map((l) => ({ x: l.x, y: l.y, palms: POIS.find((p) => p.name === l.name)?.palms ?? 0 })) });

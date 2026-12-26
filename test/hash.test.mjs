@@ -324,7 +324,7 @@ scenario('drawer: Moods sets the existing controls at once, a whole look each', 
 
 // The looks after a named chart, under the moods. Any look or mood worn after any other writes the link a fresh page
 // writes, and lights its own chip alone. All the things takes a new seed at each click, so its seed is masked.
-const LOOKS = ['Catalan Atlas, 1375', 'Genoese, c. 1320–50', 'Plain'];
+const LOOKS = ['Catalan Atlas, 1375', 'Genoese, c. 1320–50', 'Plain', 'Aguiar, 1492'];
 const everyLook = [...MOODS.map(([label]) => label), ...LOOKS];
 const lookChip = (page, label) => page.locator('#drawer :is(.moods, .looks) .preset').filter({ has: page.locator('b', { hasText: new RegExp(`^${label.replaceAll('.', '\\.')}$`) }) });
 const wear = async (page, label) => { await lookChip(page, label).click(); return (await hash(page)).replace(/seed:-?\d+/, 'seed:n'); };
@@ -384,6 +384,38 @@ scenario('looks: a mood opened from its link gives way to the default cartouche,
   assert.equal(await lookChip(page, 'Pilot’s chart').getAttribute('aria-checked'), 'true');
   await wear(page, 'Genoese, c. 1320–50');
   assert.match((await params(page)).get('sprites'), /cartouche/);
+});
+
+// Lozenges keep off the toolbar and the cartouche: under them the map is the one drawn with no lakes at all, on a wide
+// window and on a phone, where the drawer's opening and closing moves the map under the toolbar.
+const LAKES_WIDE = 'map=3.40/42.000/2.000&rivers=off&mountains=off&trees=off&lakes=', LAKES_PHONE = LAKES_WIDE.replace('42.000/2.000', '41.000/28.000');
+scenario('looks: no lozenge stands under the toolbar or the cartouche, on a wide window or a phone', LAKES_WIDE + 'aguiar', async (page) => {
+  // the canvas under each pinned element, and the whole of it in sight, as one number each
+  const drawn = () => page.evaluate(() => {
+    const c = document.getElementById('map'), r = c.getBoundingClientRect(), kx = c.width / r.width, ky = c.height / r.height;
+    const sum = (b) => { const x0 = Math.max(0, b.left), y0 = Math.max(0, b.top); let h = 0; for (const v of c.getContext('2d').getImageData((x0 - r.left) * kx, (y0 - r.top) * ky, (b.right - x0) * kx, (b.bottom - y0) * ky).data) h = (h * 31 + v) | 0; return h; };
+    const pinned = [document.querySelector('#where .row'), document.getElementById('cardCartouche')].map((e) => e.getBoundingClientRect()).filter((b) => b.width > 0);
+    // on a wide window the cartouche is on the canvas itself, in the top right corner: its lower half, through which a lozenge shows
+    if (pinned.length === 1) pinned.push({ left: r.left + 1262 / kx, top: r.top + 100 / ky, right: r.left + 1560 / kx, bottom: r.top + 205 / ky });
+    return { pinned: pinned.map(sum), whole: sum({ left: r.left, top: r.top, right: Math.min(innerWidth, r.right), bottom: Math.min(innerHeight, r.bottom) }) };
+  });
+  const at = async (hash) => {
+    await page.evaluate((h) => { document.getElementById('status').textContent = ''; location.hash = h; }, hash);
+    await placed(page);
+    return drawn();
+  };
+  const same = async (what, view) => {
+    const wet = await drawn(), dry = await at(view + 'off');
+    assert.deepEqual(wet.pinned, dry.pinned, what);
+    assert.notEqual(wet.whole, dry.whole, `${what}: lozenges are drawn elsewhere`);
+  };
+  await same('a wide window', LAKES_WIDE);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await at(LAKES_PHONE + 'aguiar');
+  const redrawn = async () => { await page.evaluate(() => { document.getElementById('status').textContent = ''; }); await openDrawer(page); await placed(page); };
+  await redrawn(); // the drawer opens: the map shrinks above it, and the lozenges are drawn again
+  await redrawn(); // and closes
+  await same('a phone', LAKES_PHONE);
 });
 
 scenario('sprites: a name this site lacks is said in the console; every look names only sprites it has', 'map=5.48/40.265/7.000', async (page) => {

@@ -1,7 +1,7 @@
 # "Draw it as…": presets after named charts (#106 piece 4), a mockup
 
-Five chips, each a whole look after one chart. The Catalan Atlas, Genoese and Plain chips are in the settings drawer,
-under the moods; the Aguiar and the Carta Marina are still mockups, shown beside them at `?ui=presets` alone. The renders
+Five chips, each a whole look after one chart. The Catalan Atlas, Genoese, Plain and Aguiar chips are in the settings
+drawer, under the moods; the Carta Marina is still a mockup, shown beside them at `?ui=presets` alone. The renders
 below are the mockup's.
 
 Each preset's figures come from that chart's own scan where the packs have them; where the packs have none from it
