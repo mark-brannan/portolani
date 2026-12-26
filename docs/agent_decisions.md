@@ -906,3 +906,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t203911z
 - A lozenge lake that would crowd the toolbar or cartouche is left out, not moved or shrunk The rule belongs to the lozenge lake style, so every look that uses it follows it Only the toolbar and the cartouche are kept clear, not the compass, the skull or the scale bar Undo: revert ([#495](https://github.com/mark-brannan/portolani/pull/495))
+
+### 20261226t204013z
+- The Ziphius's row is read at the middle of the pair its patch holds, 3.4W 62.7N, since the map centres a beast on its patch Undo: put the row back at 1378, 1612 ([#494](https://github.com/mark-brannan/portolani/pull/494))
