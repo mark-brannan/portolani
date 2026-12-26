@@ -900,3 +900,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t201834z
 - The beast on the Ziphius, the crab on the worm and the lobster in the serpent's jaws stay in their sprites Undo: a tighter mask ([#494](https://github.com/mark-brannan/portolani/pull/494))
+
+### 20261226t201845z
+- The three new beasts join the Woodcut mood and all six figures join the Carta Marina preset Undo: remove the ids in public/page.js ([#494](https://github.com/mark-brannan/portolani/pull/494))
