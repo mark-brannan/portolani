@@ -897,3 +897,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t201824z
 - Lettering on the six Carta Marina crops is closed over with the sea's own wash Undo: drop clean from the entry in scripts/build-packs.mjs ([#494](https://github.com/mark-brannan/portolani/pull/494))
+
+### 20261226t201834z
+- The beast on the Ziphius, the crab on the worm and the lobster in the serpent's jaws stay in their sprites Undo: a tighter mask ([#494](https://github.com/mark-brannan/portolani/pull/494))
