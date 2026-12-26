@@ -68,7 +68,7 @@ The crop of each sprite is `source.crop` in its `pack.json`. In the raw, absent 
 
 | sprite | absent | why |
 |---|---|---|
-| all six | the water past the outline | the fade: a straight edge of hatching reads as a pasted rectangle |
+| all six, and the six below | the water past the outline | the fade: a straight edge of hatching reads as a pasted rectangle |
 | serpent-a | the ship, the boat, the whirlpool, the islands and coast at the right and the foot | neighbours and land |
 | serpent-a | "GOTHI", "5OOPEDVM", a "D", "HECEST HORRENDA CARIBDIS" | lettering |
 | whale-b | the wreck above, the heads either side, the coast at the lower right | neighbours and land |
@@ -83,6 +83,60 @@ The crop of each sprite is `source.crop` in its `pack.json`. In the raw, absent 
 | ship-b | "QVEDEFIORD", "LANGANES", "GALLEA PEREGRINA" | lettering |
 
 The tiny boat under ship-b's hull stays: it is part of its water.
+
+![Each golden the soft edges change, before at the left](goldens-soft-edges.jpg)
+
+## The figures off Norway and in the Baltic
+
+![Each figure's raw crop, key and cut, then the raw and the cut at the width the map draws them](steps-norway-baltic.png)
+
+Six more figures the Carta Marina sheet draws ([docs/atlas/ornaments.md](../atlas/ornaments.md#carta-marina-1539)), cut as the six
+above are, fade and all (`maskFeather` 6 to 11; the worm lies close along the coast, so its fade is the narrowest).
+`steps-norway-baltic.png` has the columns of `steps.png`. Where a fade runs over the joint between two printed sheets
+(the Ziphius, the spotted serpent, the "Navis Svetica"), the joint shows faintly in the water, as it does on the chart.
+
+| sprite | figure | crop, scan px | drawn at |
+|---|---|---|---|
+| `ziphius` | the Ziphius, and the spotted beast biting its flank | (1252, 1461)-(1705, 1851) | 3.4°W 62.7°N, by the Faroes |
+| `serpent-spotted` | the red-spotted serpent with a lobster in its jaws | (1643, 1217)-(1925, 1653) | 5.8°E 64.2°N, off Trondheim |
+| `vermis` | the worm of "Vermis 40 pe lo", a crab on its back | (1694, 2119)-(1952, 2387) | 5.1°E 60.1°N, off Bergen |
+| `ship-svetica` | the "Navis Svetica", firing | (3126, 2540)-(3374, 2878) | 19.5°E 58.8°N, off Stockholm |
+| `ship-gotland` | the ship east of Gotland, seen from its end | (3186, 3016)-(3343, 3189) | 20.1°E 57.0°N |
+| `ship-oland` | the ship south of Öland | (2896, 3175)-(3090, 3326) | 17.4°E 56.0°N |
+
+The beast on the Ziphius's flank and the crab on the worm's back stay: each overlaps its figure in the drawing, and cutting
+it out would cut the figure too. In the raw, absent from the sprite:
+
+| sprite | absent | why |
+|---|---|---|
+| ziphius | the whale's tail at the top left, the serpent's tail and the ring at the edges | neighbours |
+| ziphius | "ZIPHIVS", a "D", an "E" | lettering |
+| serpent-spotted | the islet "FOSE" and the coast at the right | land |
+| serpent-spotted | "D KANVTVS ALSON", an "E" | lettering |
+| vermis | the coast of Norway and the islet under the tail | land |
+| vermis | "VERMIS 40 PE LO", an "M" | lettering |
+| ship-svetica | the islands at the left, the islet and coast at the top right | land |
+| ship-svetica | "NAVIS SVETICA", "ALANDIA", an "L" | lettering |
+| ship-gotland | the coast of Curland, bottom right | land |
+| ship-gotland | an "H" | lettering |
+| ship-oland | the coast at the foot and the top left | land |
+| ship-oland | "MARE GOTICVM", "VDDE", "VTLEGIA" | lettering |
+
+![The Carta Marina sheet off Norway and in the Baltic, zoom 5.2: before above, after below](window-z5.jpg)
+
+`window-z5.jpg` is the sheet under the overlap rule `smallest` (`#map=5.2/60.4/8&overlap=smallest`). The figures off Norway
+stand where the Norway fit puts them; Bergen's town and name give way to the worm.
+
+![The same sheet as the default overlap rule draws it, zoom 3.7: before above, after below](window-z3.7.jpg)
+
+`window-z3.7.jpg` is the default view of the sheet (`#map=3.7/62/10`). It has room for six beasts there, so it draws the
+Ziphius and the spotted serpent and leaves out the worm and the ships. Four of the chart's beasts lie so close together off
+Norway that they overlap at this zoom.
+
+![Each golden that changes, before at the left](goldens-norway-baltic.jpg)
+
+`goldens-norway-baltic.jpg` is each golden that changes: the new sprites join the default ones, so the seeded beasts and
+ships are drawn from a larger pool.
 
 Still cut by ink, to follow: the Aguiar roses, cartouche, palms, scale, Aguiar towns, Paré monsters and
 Master W ships (`docs/towns-aguiar` for the towns).

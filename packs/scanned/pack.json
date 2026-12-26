@@ -100,6 +100,99 @@
       "heading": "right"
     },
     {
+      "id": "ziphius",
+      "kind": "monster",
+      "style": "carta-marina",
+      "file": "ziphius.webp",
+      "anchor": [0.507, 0.583],
+      "sizePx": 247,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
+        "crop": [1252, 1461, 1705, 1851]
+      },
+      "minClearancePx": 160,
+      "weight": 2
+    },
+    {
+      "id": "serpent-spotted",
+      "kind": "monster",
+      "style": "carta-marina",
+      "file": "serpent-spotted.webp",
+      "anchor": [0.475, 0.679],
+      "sizePx": 171,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
+        "crop": [1643, 1217, 1925, 1653]
+      },
+      "minClearancePx": 150,
+      "weight": 2
+    },
+    {
+      "id": "vermis",
+      "kind": "monster",
+      "style": "carta-marina",
+      "file": "vermis.webp",
+      "anchor": [0.595, 0.604],
+      "sizePx": 212,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
+        "crop": [1694, 2119, 1952, 2387]
+      },
+      "minClearancePx": 130,
+      "weight": 1
+    },
+    {
+      "id": "ship-svetica",
+      "kind": "ship",
+      "style": "carta-marina",
+      "file": "ship-svetica.webp",
+      "anchor": [0.476, 0.556],
+      "sizePx": 106,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
+        "crop": [3126, 2540, 3374, 2878]
+      },
+      "heading": "right"
+    },
+    {
+      "id": "ship-gotland",
+      "kind": "ship",
+      "style": "carta-marina",
+      "file": "ship-gotland.webp",
+      "anchor": [0.503, 0.59],
+      "sizePx": 126,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
+        "crop": [3186, 3016, 3343, 3189]
+      },
+      "heading": "right"
+    },
+    {
+      "id": "ship-oland",
+      "kind": "ship",
+      "style": "carta-marina",
+      "file": "ship-oland.webp",
+      "anchor": [0.474, 0.614],
+      "sizePx": 135,
+      "bands": [0, 1],
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Carta_Marina.jpeg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg",
+        "crop": [2896, 3175, 3090, 3326]
+      },
+      "heading": "right"
+    },
+    {
       "id": "rose-aguiar",
       "kind": "rose",
       "style": "aguiar",

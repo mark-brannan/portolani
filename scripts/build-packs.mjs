@@ -145,6 +145,33 @@ const PACKS = [
       { id: 'ship-b', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [2020, 660, 2260, 870], figure: [2085, 708, 2212, 802], sizePx: 64, heading: 'right',
         mask: [[2072, 730], [2110, 700], [2160, 694], [2200, 712], [2222, 745], [2212, 776], [2176, 798], [2140, 834], [2100, 842], [2066, 820], [2060, 770]], maskFeather: 8,
         clean: [[2140, 664, 2215, 702], [2197, 717, 2260, 735], [2190, 777, 2260, 792]], erase: [[2214, 760, 2260, 800]] },
+      // The Carta Marina's figures off Norway and in the Baltic (docs/atlas/ornaments.md; docs/carta-marina). `clean` closes
+      // lettering over with the sea's own wash, where an erased box would leave a hole of bare paper in the water.
+      // the Ziphius and the spotted beast biting its flank, one drawing; the outline passes
+      // under the whale's tail at top left and fades across the printed sheet's joint at the right
+      { id: 'ziphius', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1230, 1450, 1730, 1870], figure: [1303, 1504, 1660, 1750], sizePx: 195, minClearancePx: 160, weight: 2,
+        mask: [[1340, 1520], [1395, 1484], [1480, 1478], [1580, 1492], [1640, 1540], [1668, 1600], [1686, 1650], [1684, 1720], [1660, 1790], [1580, 1826], [1450, 1832], [1340, 1815], [1282, 1760], [1270, 1690], [1276, 1620], [1300, 1560]], maskFeather: 11,
+        clean: [[1424, 1507, 1562, 1536], [1360, 1732, 1388, 1759], [1517, 1684, 1539, 1711]] },
+      // the red-spotted serpent with the lobster in its jaws; the islets fall outside the outline
+      { id: 'serpent-spotted', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1620, 1200, 1950, 1670], figure: [1674, 1258, 1880, 1598], sizePx: 125, minClearancePx: 150, weight: 2,
+        mask: [[1664, 1330], [1700, 1280], [1760, 1240], [1830, 1232], [1890, 1250], [1908, 1320], [1904, 1420], [1872, 1475], [1862, 1560], [1848, 1620], [1760, 1636], [1684, 1632], [1662, 1590], [1660, 1480], [1662, 1400]], maskFeather: 10,
+        clean: [[1813, 1445, 1835, 1467], [1862, 1562, 1912, 1596]] },
+      // the Vermis off Bergen, with the crab on its back: the outline follows the coast close, so its
+      // fade is the narrowest here
+      { id: 'vermis', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1670, 2100, 1960, 2400], figure: [1750, 2200, 1945, 2308], sizePx: 160, minClearancePx: 130, weight: 1,
+        mask: [[1726, 2180], [1770, 2140], [1830, 2128], [1862, 2146], [1882, 2172], [1876, 2204], [1890, 2214], [1942, 2214], [1942, 2238], [1908, 2256], [1868, 2264], [1858, 2290], [1872, 2316], [1876, 2350], [1830, 2374], [1760, 2376], [1714, 2350], [1704, 2280], [1708, 2220]], maskFeather: 6,
+        clean: [[1690, 2305, 1890, 2328], [1755, 2203, 1778, 2225]], erase: [[1928, 2190, 1960, 2219]] },
+      // the Navis Svetica, the Swedish great ship: the islands on either side fall outside the outline
+      { id: 'ship-svetica', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [3110, 2520, 3400, 2890], figure: [3150, 2572, 3338, 2780], sizePx: 80, heading: 'right',
+        mask: [[3192, 2580], [3214, 2550], [3244, 2554], [3256, 2604], [3310, 2632], [3350, 2670], [3362, 2740], [3356, 2800], [3330, 2850], [3250, 2866], [3180, 2856], [3154, 2815], [3142, 2770], [3136, 2715], [3158, 2682], [3160, 2655], [3182, 2636]], maskFeather: 7,
+        clean: [[3190, 2787, 3322, 2813], [3302, 2696, 3324, 2719], [3270, 2618, 3346, 2645], [3344, 2634, 3385, 2656]] },
+      // the two small ships of the southern Baltic: off Gotland and south of Oland
+      { id: 'ship-gotland', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [3160, 2990, 3370, 3215], figure: [3240, 3061, 3290, 3137], sizePx: 40, heading: 'right',
+        mask: [[3205, 3062], [3230, 3036], [3275, 3028], [3318, 3042], [3330, 3080], [3320, 3108], [3298, 3130], [3290, 3160], [3256, 3176], [3214, 3166], [3198, 3120]], maskFeather: 8,
+        clean: [[3190, 3012, 3208, 3030]] },
+      { id: 'ship-oland', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [2870, 3150, 3110, 3345], figure: [2945, 3192, 3031, 3293], sizePx: 60, heading: 'right',
+        mask: [[2930, 3215], [2960, 3188], [3010, 3186], [3050, 3200], [3078, 3240], [3072, 3290], [3040, 3312], [2980, 3314], [2925, 3302], [2906, 3265], [2912, 3235]], maskFeather: 7,
+        clean: [[2893, 3214, 2915, 3231], [2893, 3181, 2922, 3192], [2930, 3150, 3070, 3182]] },
       // the Aguiar 1492 rose, a patch (#111): the whole disc inside its ring, wind names and petal inscriptions as drawn
       { id: 'rose-aguiar', kind: 'rose', style: 'aguiar', scan: 'aguiar', key: 'patch', paper: AGUIAR_PAPER, crop: [25, 50, 695, 720], figure: [55, 80, 665, 690], sizePx: 300, circle: [335, 331, 308], circleFeather: 4 },
       // the Catalan Atlas rose, a patch (#111), cut from BnF sheet 5 at full size (docs/catalan-rose), as a pair. The ring's
