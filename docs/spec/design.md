@@ -21,7 +21,7 @@ Feature: The cartouche and the scale bar keep to the window
     Then it takes the nearest corner, and the link keeps that corner
 
 Feature: Drawer controls are chips that show their effect
-  Source: repo CLAUDE.md, "No dropdowns in the settings drawer where icons, chips or checkboxes will do."; "Option lists are chips, not dropdowns or plain lists, and each chip shows what it does."; "Every control shows its effect where it can (a swatch, a line sample or a small example), not only a label."
+  Source: repo AGENTS.md, "No dropdowns in the settings drawer where icons, chips or checkboxes will do."; "Option lists are chips, not dropdowns or plain lists, and each chip shows what it does."; "Every control shows its effect where it can (a swatch, a line sample or a small example), not only a label."
   Scenario: an option list in a drawer
     Given any drawer opened
     When the user looks at a control with a set of options
@@ -39,7 +39,7 @@ Feature: A point of interest opens a tile, never lettering
     And the tile sits clear of the point's hit box, covering no part of it, with a small margin between the two
 
 Feature: New decorations ship on; headless scene options stay off
-  Source: repo CLAUDE.md, "A new visual decoration ships on by default: a sprite kind, a style, a drawn feature. Put it in the page's `DEFAULTS` and in `defaultSprites`, unless the user asks otherwise, for example by raising it as a concern on the PR."; "Headless scene options (`relief`, `trees`, `rivers`, `lakes`) stay off by default, so each golden isolates one thing."
+  Source: repo AGENTS.md, "A new visual decoration ships on by default: a sprite kind, a style, a drawn feature. Put it in the page's `DEFAULTS` and in `defaultSprites`, unless the user asks otherwise, for example by raising it as a concern on the PR."; "Headless scene options (`relief`, `trees`, `rivers`, `lakes`) stay off by default, so each golden isolates one thing."
   Tested by: test/styles.test.mjs — 'defaultSprites follows its rule, so a sprite added to a pack joins or stays out by family' (the sprite half only; the headless half has none)
   Scenario: the page and the headless renderer start differently
     Given a decoration added in a PR, with no concern raised on it
@@ -49,7 +49,7 @@ Feature: New decorations ship on; headless scene options stay off
     Then `relief`, `trees`, `rivers` and `lakes` are off
 
 Feature: A scanned sprite is the whole crop, feathered
-  Source: repo CLAUDE.md, "A scanned sprite is a soft-edged patch of the scan, not its ink alone." and "The raw crop is the bar."; docs/decisions.md 2026-10-14, "in all cases (or nearly all) I would rather see the raw image on the portolani map than the one we scanned and filtered"; "I would rather have all of the water and keep all of the monster detail, than trim a little water and loose any monster details." ([#104](https://github.com/mark-brannan/portolani/pull/104), [#111](https://github.com/mark-brannan/portolani/issues/111), [#112](https://github.com/mark-brannan/portolani/pull/112#discussion_r4277791146))
+  Source: repo AGENTS.md, "A scanned sprite is a soft-edged patch of the scan, not its ink alone." and "The raw crop is the bar."; docs/decisions.md 2026-10-14, "in all cases (or nearly all) I would rather see the raw image on the portolani map than the one we scanned and filtered"; "I would rather have all of the water and keep all of the monster detail, than trim a little water and loose any monster details." ([#104](https://github.com/mark-brannan/portolani/pull/104), [#111](https://github.com/mark-brannan/portolani/issues/111), [#112](https://github.com/mark-brannan/portolani/pull/112#discussion_r4277791146))
   Scenario: a ship or a monster cut from a coloured plate
     Given a crop of a ship or a monster from a coloured scan
     When it is drawn on the map, multiplied onto the parchment
