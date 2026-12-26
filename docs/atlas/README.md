@@ -527,7 +527,7 @@ references are to the printed chapter where given.
   south at the top (p. 160): <https://press.uchicago.edu/books/HOC/HOC_V2_B1/HOC_VOLUME2_Book1_chapter7.pdf>.
   Book 1, ch. 14, Svat Soucek: the 1513 map's compass circles (p. 270), the two versions of the
   *Kitab-ı Bahriye* (p. 272), and the shelfmarks (p. 288), where the 1513 map is R. 1633 mük and
-  H. 1824, which Commons and the catalogue give it, is Piri Reis's later map of the north Atlantic:
+  H. 1824, which Commons gives it, is Piri Reis's later map of the north Atlantic:
   <https://press.uchicago.edu/books/HOC/HOC_V2_B1/HOC_VOLUME2_Book1_chapter14.pdf>. Book 2, ch. 3, Cordell
   Yee: the *Wubei zhi* chart (pp. 52–53): <https://press.uchicago.edu/books/HOC/HOC_V2_B2/HOC_VOLUME2_Book2_chapter3.pdf>.
   Book 2, ch. 10, Gari Ledyard: the Kangnido (pp. 244–48):
