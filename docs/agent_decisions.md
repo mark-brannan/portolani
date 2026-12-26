@@ -882,3 +882,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t192219z
 - Landmark peaks on the page stand 47 to 97 px, a quarter of the way from the mockup to the ratio of Tolkien's maps A crowded peak on the page keeps today's ink peak, not the mockup's engraved form The snowline goes by height alone, not latitude Undo: revert, or edit PEAK_SIZE ([#491](https://github.com/mark-brannan/portolani/pull/491))
+
+### 20261226t193319z
+- The moods also reset the region names and the scale bar, and the three looks sit in a row of their own under the moods Undo: revert ([#492](https://github.com/mark-brannan/portolani/pull/492))
