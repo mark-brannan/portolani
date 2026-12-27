@@ -1658,10 +1658,10 @@ function regionMarks(proj, rect) {
   });
 }
 // The ornaments and bare hubs on the map a click at `at` can find (scene.mjs figureHits, hubHits): none where a laid chart's sheet lies on the point,
-// nor one whose middle a sheet covers. Given a list of kinds in place of `at` (and a zoom), those kinds alone, at that zoom.
-const figuresSeen = (proj, at, zoom = placed.zoom) => {
-  const kinds = Array.isArray(at) ? at : [figureHits, hubHits], sheeted = (x, y) => sheetsShown().some((u) => onSheet(u, proj, u.sheet, x, y));
-  return !Array.isArray(at) && at && sheeted(...at) ? [] : kinds.flatMap((hits) => hits(ground?.anchored, proj, FULL, zoom)).filter((m) => !sheeted(m.x, m.y));
+// nor one whose middle a sheet covers. With `at` null, all of them in view; `kinds` and `zoom` narrow it to those kinds, at that zoom.
+const figuresSeen = (proj, at, { kinds = [figureHits, hubHits], zoom = placed.zoom } = {}) => {
+  const sheeted = (x, y) => sheetsShown().some((u) => onSheet(u, proj, u.sheet, x, y));
+  return at && sheeted(...at) ? [] : kinds.flatMap((hits) => hits(ground?.anchored, proj, FULL, zoom)).filter((m) => !sheeted(m.x, m.y));
 };
 // `group`: the marks within a tap's reach of each other (groupMarks) that the one found is among, when it is a drawn mark
 const FULL = { x0: 0, y0: 0, x1: W, y1: H };
@@ -1734,7 +1734,7 @@ function drawLayer(g, proj, zoom, badges = true, now = performance.now()) {
       if (kept) drawNoteMark(g, m);
     }
   });
-  if (p && pulse.all) for (const m of [...(zoom >= POI_ZOOM ? sightsHit(proj, FULL) : []), ...regionMarks(proj, FULL), ...laidNotes(proj, FULL), ...figuresSeen(proj, [hubHits], zoom)]) drawNoteRing(g, m, p.ring, p.alpha, PULSE_LOOK, p.n, p.whole);
+  if (p && pulse.all) for (const m of [...(zoom >= POI_ZOOM ? sightsHit(proj, FULL) : []), ...regionMarks(proj, FULL), ...laidNotes(proj, FULL), ...figuresSeen(proj, null, { kinds: [hubHits], zoom })]) drawNoteRing(g, m, p.ring, p.alpha, PULSE_LOOK, p.n, p.whole);
   if (badges) for (const { marks, lead } of groupMarks(pointMarks(proj, zoom), cssPx(TAP_REACH))) if (marks.length > 1) drawBadge(g, lead, marks.length);
   g.restore();
 }

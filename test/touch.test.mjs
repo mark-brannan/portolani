@@ -26,6 +26,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { DEFAULT_VIEW, panView, viewProjection, W, H } from '../scripts/scene.mjs';
 import { sheetCorners, sheetText } from '../scripts/overlays.mjs';
+import { ROSE as PINNED } from '../scripts/atlas.mjs';
 
 const site = fileURLToPath(new URL('../_site/', import.meta.url));
 const required = process.env.TOUCH_REQUIRED === '1';
@@ -1180,14 +1181,14 @@ test('corner cards: a click opens the card\'s tile; an event showing through the
     assert.equal(await barred.click(at), 'The scale bar', 'the sheet took the click on the scale bar');
     await barred.page.close();
 
-    // a chart laid over half a rose: the half in sight opens it, the half under the sheet does not
-    const ROSE = [230, 670], cosa = JSON.parse(readFileSync(new URL('../packs/overlays/overlays.json', import.meta.url))).overlays.find((o) => o.id === 'de-la-cosa');
-    const seaProj = viewProjection({ ...DEFAULT_VIEW, ...sea, bearing: 0 }), flat = { ...cosa.sheet, turn: 0 };
-    const [tl, tr] = sheetCorners(cosa, seaProj, flat), [slon, slat] = seaProj.invert(ROSE[0] + 8 + (tr[0] - tl[0]) / 2, ROSE[1]); // its left edge 8 px right of the rose's middle
+    // a chart laid over half a rose, the pinned one: the half in sight opens it, the half under the sheet does not
+    const cosa = JSON.parse(readFileSync(new URL('../packs/overlays/overlays.json', import.meta.url))).overlays.find((o) => o.id === 'de-la-cosa');
+    const seaProj = viewProjection({ ...DEFAULT_VIEW, ...sea, bearing: 0 }), ROSE = seaProj.toPx([PINNED.lon, PINNED.lat]), flat = { ...cosa.sheet, turn: 0 };
+    const [tl, tr] = sheetCorners(cosa, seaProj, flat), [slon, slat] = seaProj.invert(ROSE[0] + 4 + (tr[0] - tl[0]) / 2, ROSE[1]); // its left edge 4 px right of the rose's middle
     const half = await open(sea, `overlay=de-la-cosa&sheet=${sheetText({ ...flat, lon: slon, lat: slat })}`);
-    assert.equal(await half.click([ROSE[0] - 16, ROSE[1]]), 'A compass rose', 'no rose beside the sheet here');
-    assert.notEqual(await half.click([ROSE[0] + 24, ROSE[1]]), 'A compass rose', 'the part of the rose under the sheet opened');
-    assert.equal(await half.cursor([ROSE[0] + 24, ROSE[1]]), 'grab', 'no hand over the sheet where a rose lies under it');
+    assert.equal(await half.click([ROSE[0] - 10, ROSE[1]]), 'A compass rose', 'no rose beside the sheet here');
+    assert.notEqual(await half.click([ROSE[0] + 14, ROSE[1]]), 'A compass rose', 'the part of the rose under the sheet opened');
+    assert.equal(await half.cursor([ROSE[0] + 14, ROSE[1]]), 'grab', 'no hand over the sheet where a rose lies under it');
     await half.page.close();
 
     // a picture over the cartouche: its body is looked at, and the card under it opens nothing

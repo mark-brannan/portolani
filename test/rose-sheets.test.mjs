@@ -236,8 +236,8 @@ test('a bare chart keeps its seeded figures, lent and named so in their tiles; w
   assert.ok(mine.length > 0, 'the sheet keeps its seeded ships and monsters');
   for (const f of mine) assert.equal(f.lent, 'Dulcert (1339)', `${f.sprite.id} is lent`);
   const marks = figureHits(anchorScene(scene, data), viewProjection(view), { x0: 0, y0: 0, x1: W, y1: H }, view.zoom);
-  assert.ok(marks.some((m) => /^Dulcert \(1339\) drew no (ships at sea|sea monsters); this one is lent\./.test(m.tile.text)), 'a lent figure\'s tile says so');
-  assert.match(figureTile({ id: 'x', kind: 'ship' }, { lent: 'Vesconte (1311)', unscanned: true }).text, /^No ships at sea are known on Vesconte \(1311\); this one is lent\.$/, 'a chart no scan of which was read');
+  assert.ok(marks.some((m) => /^Dulcert \(1339\) drew no (ships at sea|sea monsters); this one is lent\./.test(m.tile.about)), 'a lent figure\'s tile says so');
+  assert.match(figureTile({ id: 'x', kind: 'ship' }, 'ship', { lent: 'Vesconte (1311)', unscanned: true }).about, /^No ships at sea are known on Vesconte \(1311\); this one is lent\.$/, 'a chart no scan of which was read');
   const off = (await createScene(env, { view, scale: 'off', historical: false })).scene;
   assert.ok([...off.monsters, ...off.ships].every((f) => !f.lent), 'nothing is lent with historical accuracy off');
 });
