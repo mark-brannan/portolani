@@ -1327,7 +1327,8 @@ function growPeaks(stood, blocked, field, data) {
   const lakes = drawnLakes(data);
   const dry = (x0, y0, x1, y1) => [0.25, 0.5, 0.75, 1].every((t) => field.isLand(x0 + (x1 - x0) * t, y0 + (y1 - y0) * t)) && !inLake(lakes, data.proj.invert(x1, y1));
   stood.sort((a, b) => peakHeight(b.peak) - peakHeight(a.peak));
-  const kept = stood.filter((p) => {
+  const gone = new Set(); // the peaks dropped so far: their boxes block no other
+  const grow = (p) => {
     const { peak } = p, [sx, sy] = data.proj.project(peak.lon, peak.lat), body = bodyHull(peak.elevation), most = peakHeight(peak);
     const shores = shoresNear(data, lakes, sx, sy, 2 * most);
     // the tallest it may stand with its middle at x, y, or, given a move, with its middle that share of its height off x, y
@@ -1338,7 +1339,7 @@ function growPeaks(stood, blocked, field, data) {
     const stand = (moves, mx, my, h, over, wide, fits, ink) => {
       const at = ([dx, dy], tall) => {
         const x = mx + dx * tall, y = my + dy * tall, w = tall * wide, box = { x0: x - w / 2, y0: y - tall / 2, x1: x + w / 2, y1: y + tall / 2 };
-        return !blocked(box) && !stood.some((o) => o !== p && meets(box, o.box)) && dry(sx, sy, x, y) && fits(x, y) >= tall - 1e-6 && { ink, x, y, size: w, h: tall, box };
+        return !blocked(box) && !stood.some((o) => o !== p && !gone.has(o) && meets(box, o.box)) && dry(sx, sy, x, y) && fits(x, y) >= tall - 1e-6 && { ink, x, y, size: w, h: tall, box };
       };
       for (const move of moves) {
         let spot = at(move, h);
@@ -1353,7 +1354,8 @@ function growPeaks(stood, blocked, field, data) {
     for (const [i, scale] of PEAK_SCALES.entries()) if (tall * scale >= PEAK_LEAST && stand(moves, sx, sy, tall * scale, tall * (PEAK_SCALES[i - 1] ?? 1), 1, sizeAt, false)) return true;
     const { x, y } = p, small = Math.max(INK_LEAST, inkAt(x, y));
     return !!stand(INK_MOVES, x, y, small, small, (2 * PEAK_INK.w) / PEAK_INK.h, inkAt, true);
-  });
+  };
+  const kept = stood.filter((p) => grow(p) || !gone.add(p));
   stood.splice(0, stood.length, ...kept);
 }
 // The shores within `reach` px of a point, as lines in px: the coast with the island marks, and the drawn lakes' own
