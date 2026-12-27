@@ -37,7 +37,7 @@ named in each section; reading at a library's full resolution would tighten ever
 | Mediterranean, east (Carte Pisane) | 26°E 36°N | 27.4°E 36.8°N, the Dodecanese by Kos | 7.5° | ±0.5° |
 | Levant and Black Sea (Vesconte 1311) | 30°E 40°N | 25.2°E 37.5°N, the Cyclades | 3° | ±0.7°, from a tracing |
 | Europe and the Mediterranean (Dulcert 1339) | 5°E 40°N | 14.5°E 40.0°N, the south Tyrrhenian | 17° | ±1.5° |
-| The known world of 1375 (Catalan Atlas) | 20°W 37°N | rose 20.2°W 43.5°N; network centre 5.4°W 42.3°N | 16° | rose ±1°; centre ±2° |
+| The world of the Catalan Atlas, 1375 | 20°W 37°N | rose 20.2°W 43.5°N; network centre 5.4°W 42.3°N | 16° | rose ±1°; centre ±2° |
 | Scandinavia and the Baltic (Carta Marina) | 22°E 60°N | 19.7°E 61.7°N, the Bothnian Sea | no ring | ±1° |
 | The Atlantic and the Americas (de la Cosa) | 35°W 30°N | 45.9°W 21.0°N, south of the Tropic of Cancer | 36.8° | latitude ±2.5°, longitude ±6°, radius ±3° |
 
@@ -125,15 +125,17 @@ way out. The transfer is fitted to the Canaries, Ireland and the Portuguese coas
 
 The Commons file is credited to a Plymouth Marine Laboratory page and does not say whether it is
 the Munich or the Uppsala copy. The chart has no ring: its four roses (Mare Glaciale, west of the
-Faroes, the North Sea, the Gulf of Bothnia) are hubs of lines with no ring of sixteen nodes. The
+Faroes, the North Sea, the Gulf of Bothnia) are hubs of lines with no ring of sixteen nodes.
+The
 central one, the hub the sheet follows, is read by eye between the Medelpad and Hälsingland coast
 (Middelpadia and Helsingia on the map) and the Ostrobothnian shore, north of where Olaus draws
 Åland.
+The measure of that, each hub with its error, is in [ornaments.md](ornaments.md#where-the-lines-meet).
 
 - **Scan.** [Commons](https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg), 5016 px wide,
   read at 3840.
 - **Position.** **19.7°E 61.7°N**, the Bothnian Sea; no ring.
-- **Error.** ±1°, by eye.
+- **Error.** ±1°, by eye. The hub's own lines, through the Baltic fit, put it at 20.6°E 62.4°N, inside that error.
 
 ## Juan de la Cosa, 1500
 
