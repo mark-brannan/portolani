@@ -933,3 +933,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261227t214603z
 - ci-gate keeps build-preview in needs with allow-skipped true; timeouts 7, 4 and 23 min Undo: drop allow-skipped and remove build-preview from ci-gate needs ([#508](https://github.com/mark-brannan/portolani/pull/508))
+
+### 20261227t230708z
+- The turn is a button in the figure's note, on notes whose figure does not face the sheet's top, never a turn on opening Undo: turn on opening the note, or offer it on every note ([#510](https://github.com/mark-brannan/portolani/pull/510))
