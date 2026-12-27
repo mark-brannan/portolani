@@ -313,8 +313,8 @@ function humpShape({ x, y, w, h, lean }) {
   return { outline: arc, flanks: arc, shadow: [...arc.slice(7), ...crest.slice().reverse().slice(0, -1)], crest, slope: Math.atan2(h, w * 0.4) };
 }
 
-// coast-wright's hatch takes lon/lat; a shape already in px goes through as it is, measured from
-// its own x so no stroke is taken for a seam.
+// coast-wright's hatch takes lon/lat; a shape already in px goes through as it is, with
+// `centralMeridian: null`: px have no antimeridian, so no shape is cut at one.
 const asIs = ([lon, lat]) => [lon, lat];
 
 // After the Middle-earth map (mapeffects.co, "Tolkien mountains"): the shadow a flat ink fill that stops flat
@@ -379,7 +379,7 @@ function penPeak(g, s, { ink, width, paper, hatching, spur, wash }) {
   if (hatching.solid) g.fillRect(s.outline[0][0] - s.w, top - 2, s.w * 3, s.h * hatching.solid + 2);
   // the strokes run from the ridge down the flank and stop short of the foot (hatching.foot of the height)
   g.beginPath(); g.rect(s.outline[0][0] - s.w, top - 2, s.w * 3, s.h * hatching.foot + 2); g.clip();
-  hatch(g, [[s.shadow]], asIs, { angle: s.slope + hatching.turn, gap: hatching.gap, color: ink, width: hatching.width, alpha: hatching.alpha, centralMeridian: s.outline[0][0] });
+  hatch(g, [[s.shadow]], asIs, { angle: s.slope + hatching.turn, gap: hatching.gap, color: ink, width: hatching.width, alpha: hatching.alpha, centralMeridian: null });
   g.restore();
   g.strokeStyle = ink; g.lineWidth = width;
   g.beginPath(); pen(g, [s.flanks]); g.stroke();
@@ -418,7 +418,7 @@ function drawShapes(g, shapes, lookOf) {
     if (penned) { penPeak(g, s, { ink, width, hatching, wash, ...penned }); continue; }
     if (light) { g.beginPath(); pen(g, [s.outline], { close: true }); g.fillStyle = light; g.fill(); }
     if (shade) { g.beginPath(); pen(g, [s.shadow], { close: true }); g.fillStyle = shade; g.fill(); }
-    hatch(g, [[s.shadow]], asIs, { angle: s.slope + 0.35, gap: hatching.gap, color: ink, width: hatching.width, alpha: hatching.alpha, centralMeridian: s.outline[0][0] });
+    hatch(g, [[s.shadow]], asIs, { angle: s.slope + 0.35, gap: hatching.gap, color: ink, width: hatching.width, alpha: hatching.alpha, centralMeridian: null });
     g.strokeStyle = ink; g.lineWidth = width;
     g.beginPath(); pen(g, [s.flanks]); g.stroke();
     g.lineWidth = width * 0.7;
