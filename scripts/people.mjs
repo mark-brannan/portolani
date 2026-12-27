@@ -94,7 +94,7 @@ export function eraYears(name) {
 // A linear scale from `from` to `to`, for the life bars of the rows under a heading: { from, to, x(year) in 0..1
 // clamped, ticks: [[year, label]] }, the ticks on round years, four or fewer between the ends
 export function spanScale(from, to) {
-  const step = [10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000].find((s) => (to - from) / s <= 5) ?? 250000;
+  const step = [10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000].find((s) => (to - from) / s < 5) ?? 250000;
   const ticks = [];
   for (let y = Math.ceil((from + 1) / step) * step; y < to; y += step) ticks.push([y || 1, yearLabel(y || 1)]);
   return { from, to, x: (y) => Math.min(1, Math.max(0, (y - from) / (to - from))), ticks };
