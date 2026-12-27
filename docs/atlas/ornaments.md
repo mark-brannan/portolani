@@ -294,7 +294,7 @@ The three fits cut the scan into three strips, each drawn by its fit, refitted f
 
 ### Where the lines meet
 
-The lines form no ring. They meet in four places only, the middles of the four roses, and those four do not stand as
+The lines form no ring. Many of them converge in four places only, the middles of the four roses, and those four do not stand as
 the nodes of one. Read off the same scan on 2026-12-26: every line inside a rose's disc is fitted to its ink at full
 size, and the hub is the point nearest them all.
 
@@ -305,7 +305,7 @@ size, and the hub is the point nearest them all.
 | R1 | 1523.5, 768.4 | 18 | 0.6 px | 1.2 px | -10.5, 65.8 | 132 px |
 | R2 | 1097.3, 1813.4 | 8 | 1.5 px | 3.5 px | -4.9, 60.7 | 144 px |
 | R3 | 1538.3, 2940.0 | 20 | 1.1 px | 2.6 px | 7.9, 58.3 | 67 px |
-| R4 | 3362.9, 2015.4 | 8 east of the join, 6 west | 1.3 px | 3.1 px | 20.6, 62.4 | 56 px |
+| R4 | 3362.9, 2015.4 | 8, east of the join | 1.3 px | 3.1 px | 20.6, 62.4 | 56 px |
 
 - **How sure.** The hubs are good to about 2 px. The scan is joined from nine sheets, and a join moves what it cuts:
   R4's lines west of the join through it meet 14 px from those east of it, so the hub is read from the east. Between
@@ -316,7 +316,7 @@ size, and the hub is the point nearest them all.
   picture above, runs from one of the four roses. Two lines from one rose never meet again, so away from the roses at
   most four lines cross, one from each; a ring's node has sixteen or more.
 - **What does join.** R1, R2 and R3 are tied by extra lines, drawn besides the sixteen even ones: R1 has one to R2 and
-  one to R3, and R3 has one to each of them, both running on out its far side. The three alone come within 21 px of a ring
+  one to R3, and R3 has one to each of them, both running on out its far side. The three alone come within 30 px (21 px RMS) of a ring
   round R2, but no lines meet at any of that ring's other nodes, and three roses put down at random come as close about
   one time in fifteen.
 

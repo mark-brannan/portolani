@@ -125,11 +125,12 @@ way out. The transfer is fitted to the Canaries, Ireland and the Portuguese coas
 
 The Commons file is credited to a Plymouth Marine Laboratory page and does not say whether it is
 the Munich or the Uppsala copy. The chart has no ring: its four roses (Mare Glaciale, west of the
-Faroes, the North Sea, the Gulf of Bothnia) are hubs of lines with no ring of sixteen nodes. The
-measure of that, each hub with its error, is in [ornaments.md](ornaments.md#where-the-lines-meet). The
+Faroes, the North Sea, the Gulf of Bothnia) are hubs of lines with no ring of sixteen nodes.
+The
 central one, the hub the sheet follows, is read by eye between the Medelpad and Hälsingland coast
 (Middelpadia and Helsingia on the map) and the Ostrobothnian shore, north of where Olaus draws
 Åland.
+The measure of that, each hub with its error, is in [ornaments.md](ornaments.md#where-the-lines-meet).
 
 - **Scan.** [Commons](https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg), 5016 px wide,
   read at 3840.
