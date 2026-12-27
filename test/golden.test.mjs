@@ -8,7 +8,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas';
-import { createScene, drawScene, doubtMarks, SCALE_NAMES, RIVER_STYLES, LAKE_STYLES, TREE_STYLES, RELIEF_STYLES, PROJECTION_NAMES, W, H } from '../scripts/scene.mjs';
+import { createScene, drawScene, doubtMarks, SCALE_NAMES, RIVER_STYLES, LAKE_STYLES, TREE_STYLES, RELIEF_STYLES, PROJECTION_NAMES, W, H, drawnPeaks } from '../scripts/scene.mjs';
 import { VOYAGE_CONTRAST, calendarOf, playedOn } from '../scripts/voyages.mjs';
 import { plantTrees } from '../scripts/trees.mjs';
 import { compare, CHANNEL } from '../scripts/golden-compare.mjs';
@@ -180,6 +180,13 @@ test('cartouche title: automatic from the view by default, or custom', async () 
   assert.equal(await title({ lon: -4, lat: 45.5, zoom: 5.5 }, { autoTitle: true }), 'BAY OF BISCAY');
   assert.equal(await title({ lon: -9.14, lat: 38.7, zoom: 8 }, { autoTitle: true }), 'LISBON');
   assert.equal(await title(VIEWS['region-z5'], { autoTitle: true, regions: 'english' }), 'ITALY');
+});
+
+test('a stood peak opens its whole card: region, and the link named by its id', async () => {
+  const { scene, data } = await createScene(env, { view: VIEWS['puget-z6.8-peaks'] });
+  const { tile } = drawnPeaks(scene, data).find((p) => p.tile.title === 'Mount Rainier');
+  assert.equal(tile.date, '4,392 m (14,409 ft) · North America');
+  assert.equal(tile.cited.title, 'Wikidata Q194057');
 });
 
 test('cartouche takes empty land over a coast', async () => {
