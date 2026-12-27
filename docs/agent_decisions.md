@@ -930,3 +930,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261227t214513z
 - No weekly run of build-preview: dispatch only, as the card asked Undo: add a schedule trigger ([#508](https://github.com/mark-brannan/portolani/pull/508#discussion_r5068584025)) ([#508](https://github.com/mark-brannan/portolani/pull/508))
+
+### 20261227t214603z
+- ci-gate keeps build-preview in needs with allow-skipped true; timeouts 7, 4 and 23 min Undo: drop allow-skipped and remove build-preview from ci-gate needs ([#508](https://github.com/mark-brannan/portolani/pull/508))
