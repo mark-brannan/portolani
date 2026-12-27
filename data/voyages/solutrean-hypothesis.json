@@ -1,0 +1,52 @@
+{
+  "id": "solutrean-hypothesis",
+  "kind": "migration",
+  "title": "The Solutrean hypothesis: Europeans along the Ice Age pack ice, c. 21,000 years ago",
+  "short": "Solutrean hypothesis",
+  "who": ["solutrean-travellers"],
+  "when": "c. 19,000–11,000 BC",
+  "summary": "Fringe, a hypothesis with little support. Dennis Stanford and Bruce Bradley proposed in 2004 that people of the Solutrean culture of France and Iberia crossed the Atlantic along the pack ice of the last Ice Age, about 21,000 years ago, and that their flint-working became the root of the Clovis tools of North America. David Meltzer: few if any archaeologists, geneticists, linguists or physical anthropologists take the idea seriously. There are thousands of years between the Solutrean and Clovis eras, the tools resemble each other only incidentally, no Solutrean seafaring is known, and the genes point to Asia. The standard account has the first Americans come from north-east Asia, so the line is a faint arrow, drawn doubted.",
+  "sources": ["solutrean-hypothesis", "pre-columbian-contact-solutrean"],
+  "legs": [
+    {
+      "from": "the Bay of Biscay (the line begins at the coast; Solutré is marked apart)",
+      "to": "the Delmarva coast, Virginia",
+      "dates": "c. 21,000–13,000 years ago",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "speculative",
+      "reach": [0, 1],
+      "heads": "end",
+      "points": [[-1.2, 45.6], [-12, 48], [-25, 52], [-40, 54], [-55, 50], [-65, 44], [-72, 39.5], [-75.5, 37.3]],
+      "source": "Solutrean hypothesis (Wikipedia): \"Europeans traveling along pack ice in the Atlantic Ocean\"; the line between is drawn by hand",
+      "note": "The hypothesis names the ice, not a course; the line stands for it.",
+      "doubt": "Meltzer: \"[f]ew if any archaeologists—or, for that matter, geneticists, linguists, or physical anthropologists—take seriously the idea of a Solutrean colonization of America\"; genetic evidence points to Asian, not European, origins (Wikipedia)."
+    }
+  ],
+  "events": [
+    {
+      "kind": "waypoint",
+      "lon": 4.71,
+      "lat": 46.3,
+      "date": "c. 21,000 years ago",
+      "label": "Solutré: the culture's namesake",
+      "source": "Solutrean hypothesis (Wikipedia): \"about 21,000 years ago a group of people from the Solutré region of France ... migrated to North America along pack ice\"",
+      "cite": "solutrean-hypothesis",
+      "text": "The Solutrean culture takes its name from the Solutré region of France and spread over France, Spain and Portugal from roughly 21,000 to 17,000 years ago, known for bifacial points flaked by percussion. The hypothesis has a group from here cross to North America.",
+      "confidence": "speculative",
+      "doubt": "The mainstream account has no European crossing; the Solutrean and Clovis eras are thousands of years apart."
+    },
+    {
+      "kind": "waypoint",
+      "lon": -74.5,
+      "lat": 37.3,
+      "date": "1970",
+      "label": "The Cinmar biface, off Virginia",
+      "source": "Solutrean hypothesis (Wikipedia): \"a biface hand axe ... was dredged up by the trawler Cinmar off the east coast of Virginia\"",
+      "cite": "solutrean-hypothesis",
+      "text": "A stone biface dredged up in 1970 by the trawler Cinmar, said to have lain with mastodon remains dated to 22,000 years old, was later suggested by Stanford and Bradley to resemble Solutrean tools. Others contest whether it belongs with the mastodon, and whether it is as old as they say. The mark stands off the Virginia coast, where it was dredged.",
+      "confidence": "inferred",
+      "doubt": "Whether the biface goes with the mastodon, and whether it dates before the glacial maximum, is disputed (Wikipedia)."
+    }
+  ]
+}

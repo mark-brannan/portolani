@@ -1,0 +1,37 @@
+{
+  "id": "sinclair-zichmni-1398",
+  "title": "Henry Sinclair and the Zeno voyage to North America, c. 1398: a legend",
+  "short": "Sinclair and Zeno",
+  "who": ["henry-sinclair-earl-of-orkney"],
+  "when": "c. 1398",
+  "summary": "Fringe, a legend. Letters said to be by the Venetian brothers Nicolò and Antonio Zeno, published with a map in 1558, tell of a voyage about 1398 across the North Atlantic under a prince called Zichmni. In 1784 Johann Reinhold Forster suggested that Zichmni was Henry Sinclair, Earl of Orkney, and later authors, Frederick Pohl above all, have had him reach Nova Scotia. Most historians take the letters for a hoax by the Zenos or their publishers: the Dictionary of Canadian Biography calls the affair 'one of the most preposterous and at the same time one of the most successful fabrications in the history of exploration'. No document of the time shows Sinclair on such a voyage, and the Zichmni of the letters has not been shown to be him. The line is drawn only to show the claim, and is doubted.",
+  "sources": ["henry-i-sinclair", "pre-columbian-contact-european-late"],
+  "legs": [
+    {
+      "from": "off Orkney",
+      "to": "Nova Scotia",
+      "dates": "c. 1398",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "speculative",
+      "points": [[-3.7, 59.2], [-6, 58.9], [-9, 58.5], [-20, 56], [-35, 52], [-50, 47.5], [-58, 45.2], [-61.0, 45.3]],
+      "source": "Henry I Sinclair, Earl of Orkney (Wikipedia): \"the voyage described in the letters as taken by Zichmni around the year 1398 to Greenland actually reached North America and ... Zichmni is Henry Sinclair\"; Crooker \"claimed to have discovered Henry Sinclair's castle in Nova Scotia\"; the line between is drawn by hand",
+      "note": "The letters tell of Greenland, not Nova Scotia; the landing is its later authors' claim, and the way across is drawn by hand.",
+      "doubt": "Most historians take the Zeno letters and map for a hoax and have not accepted Zichmni as Sinclair; no record of the time shows a voyage by him (Wikipedia; Dictionary of Canadian Biography)."
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -3.7,
+      "lat": 59.2,
+      "date": "c. 1398",
+      "label": "Sinclair, Earl of Orkney, said to sail",
+      "source": "Henry I Sinclair, Earl of Orkney (Wikipedia), the doubting line about the letters, not a record of his sailing; the mark stands at his earldom of Orkney: \"There is no evidence for Nicolò spending any time in the North Atlantic; the historical evidence shows him in Venetian public service.\"",
+      "cite": "henry-i-sinclair",
+      "text": "Sinclair held the earldom of Orkney from 1379 and was Lord High Admiral of Scotland, so the legend sets the voyage out from his islands. The mark stands at Orkney. The Zeno letters that tell of it are regarded by most historians as a hoax.",
+      "confidence": "speculative",
+      "doubt": "The one voyage the Zeno letters tell of is not shown to be his, and nothing of the time records his going."
+    }
+  ]
+}

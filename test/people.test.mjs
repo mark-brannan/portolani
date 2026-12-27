@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { peopleOf, yearOf, lifeSpan, eraOf, eraYears, firstYear, yearsText, eraScale, barOn, DRAWER_ERAS, withRightBefore, deepX, deepBands, lensBands, lensX, LENS_SHARE, FAMILY_ORDER, familyOrder, spanScale, voyageYears, parsePictures, picturesText, parsePictureAt, pictureAtText, withPerson, personMarks, picturePlaces, frameOf, pictureName, pictureCredit, DIMMED, PERSON_RED } from '../scripts/people.mjs';
+import { peopleOf, licenceText, LICENCE_TEXTS, yearOf, lifeSpan, eraOf, eraYears, firstYear, yearsText, eraScale, barOn, DRAWER_ERAS, withRightBefore, deepX, deepBands, lensBands, lensX, LENS_SHARE, FAMILY_ORDER, familyOrder, spanScale, voyageYears, parsePictures, picturesText, parsePictureAt, pictureAtText, withPerson, personMarks, picturePlaces, frameOf, pictureName, pictureCredit, DIMMED, PERSON_RED } from '../scripts/people.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
@@ -30,6 +30,14 @@ test('every picture is built for the site (npm run people), under its own name, 
     assert.ok(existsSync(join(ROOT, 'packs', 'overlays', m.src)), m.src);
     assert.ok(pictureCredit(im).includes(im.licence) && !/QS:|T\d\d:/.test(im.date), im.file);
   }
+});
+
+test('a picture under a licence that asks for its text links to that text, shipped beside the pictures', () => {
+  const tim = who('tim-severin').images.find((im) => im.licence === 'GFDL');
+  assert.deepEqual(licenceText(tim), ['The GNU Free Documentation License', 'packs/overlays/people/GFDL-1.2.txt']);
+  assert.equal(licenceText({ licence: 'CC BY-SA 4.0' }), null);
+  for (const [, path] of Object.values(LICENCE_TEXTS)) assert.match(readFileSync(join(ROOT, path), 'utf8'), /GNU Free Documentation License\s+Version 1\.2/);
+  for (const p of people) for (const im of p.images) assert.ok(!/GFDL|GNU/.test(im.licence) || licenceText(im), `${im.file}: ${im.licence} without its text`);
 });
 
 test('years read off their texts, before Christ negative', () => {

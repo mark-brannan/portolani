@@ -115,6 +115,8 @@ A traveller whose road splits into journeys has the whole road in one file and e
 so a course is drawn once. Where the traveller's own dates and a modern chronology differ, a leg's `dates`
 are the modern one, and the journey's `summary` or the leg's `note` gives the traveller's.
 
+Tell a first meeting from both sides where the other side's account survives. Where none was found, say so in the tile.
+
 ### A leg's dates, for the play button
 
 A leg's `dates` are the words its tile shows ("Nov – 29 Nov 1519"). The play button sails a voyage on its own

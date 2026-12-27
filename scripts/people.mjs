@@ -227,6 +227,10 @@ export const commonsPage = (file) => `https://commons.wikimedia.org/wiki/File:${
 // The caption a picture carries on the card: what it is, when it was made, by whom, under what licence.
 const KIND_WORDS = { life: 'from life', near: 'near life', posthumous: 'posthumous', imaginary: 'imagined', modern: 'modern', none: 'no likeness', scene: 'scene', ship: 'ship', map: 'map', artefact: 'artefact', site: 'the place', source: 'the source', photo: 'photograph', air: 'from the air', space: 'from orbit', drawing: 'drawing' };
 export const pictureCredit = (im) => [[KIND_WORDS[im.kind] ?? im.kind, im.date].filter(Boolean).join(', '), im.author, im.licence].filter(Boolean).join(' · ');
+// A licence that asks for its own text to travel with every copy of a picture: [what the link to it says, the text as
+// the site ships it, beside the pictures]. A card's back links to it (backLinks, public/page.js).
+export const LICENCE_TEXTS = { GFDL: ['The GNU Free Documentation License', 'packs/overlays/people/GFDL-1.2.txt'] };
+export const licenceText = (im) => LICENCE_TEXTS[im.licence] ?? null;
 // What a picture shows, in a line: a sight's `caption`, a person's `note`
 export const pictureNote = (im) => im.caption ?? im.note ?? null;
 // The sights with pictures, from pictures.json: { [name]: [image record] }, a record without a file dropped
