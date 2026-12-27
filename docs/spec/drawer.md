@@ -38,6 +38,21 @@ Feature: The skull stays in reach while a drawer is in use  (`#memento`: the sku
     Then the skull itself, drawn large in the middle of the map at about a tenth opacity, fades in and out in about half a second as the cards go, then is gone
     And no broom crosses the map; with reduced motion there is no wipe, and the cards simply go
 
+Feature: The sheets under the view  (`#sheetLine`, one line under Reset and Copy link; source: docs/atlas/README.md, "The drawer")
+  Tested by: test/atlas.test.mjs — 'the drawer names the sheets under the view' (which sheets), test/hash.test.mjs — 'sheets: the drawer names the chart under the view' (the line)
+  Scenario: a chart's sheet
+    Given the chart at `#map=6.14/40.000/7.400`, off Sardinia
+    When the user opens the settings drawer
+    Then the line names the sheet "Mediterranean, west", the Carte Pisane's western circle it follows, and the Bibliothèque nationale de France, a link to the library's own scan
+  Scenario: open ocean
+    Given the chart at `#map=6.50/0.000/-140.000`
+    When the user opens the settings drawer
+    Then the line names the grid sheet that holds most of the window, says how many more there are, and links nothing
+  Scenario: the whole earth
+    Given the chart below zoom 4
+    When the user opens the settings drawer
+    Then the line names the charts seen at that zoom, then the world sheet
+
 Feature: Projection  (hash `projection`, default `mercator`, 7 values: `mercator, plate-carree, miller, equal-area, orthographic, azimuthal-equidistant, stereographic`) [verified page.js:68-71, scene.mjs:222, 312]
   Scenario: chip round-trips
     Given the chart at the default view
@@ -365,6 +380,9 @@ Feature: Lakes  (chips `#lakes`, hash `lakes`, default `marina`, values `off|agu
     When the user clicks "Lozenges"
     Then the hash gains `lakes=aguiar` and Como draws as a diamond, while Maggiore, about 150 px long at this zoom, keeps its true shape (estimated from `LOZENGE_PX = 120`, water.mjs:14; not rendered)
     # lozenge vs true shape switches at 120 px, not a control
+  Scenario: lozenges keep off the toolbar and the cartouche [verified test/hash.test.mjs, test/water.test.mjs]
+    Given the chart at `#map=3.40/42.000/2.000&lakes=aguiar`
+    Then no lozenge, nor the tributaries above it, is drawn under or against the toolbar or the cartouche, at a desktop's width or a phone's
 
 Feature: Reefs  (chips `#reefs`, hash `reefs`, default `crosses`, values `off|crosses|dots`) [verified page.js:120, 203, 419; reefs.mjs] (#337)
   Scenario: red dots

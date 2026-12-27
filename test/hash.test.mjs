@@ -291,7 +291,7 @@ const MOODS = [
   ['Pilot’s chart', { ...PLAIN, sprites: ['p:rose'], density: '0', placement: 'historic', land: 'off', rivers: 'off', lakes: 'off', mountains: 'off', trees: 'off' }],
   ['Tasteful', { ...PLAIN, sprites: ['s:rose-catalan', 's:rose-catalan-small', 'v:rose-catalan', 'v:rose-catalan-small', 'v:cartouche-frame', 'v:merman', 'v:hippocampus', 'v:galley', 'v:caravel', ...HILLS, ...AGUIAR_SCAN],
     density: '0.5', placement: 'historic', islands: '1', seas: '1', mountains: 'off' }],
-  ['Woodcut', { ...PLAIN, sprites: ['p:rose', 's:cartouche-dewit', 's:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:pare-truie', 's:pare-boar', 's:pare-lion', 's:pare-calf', 's:pare-elephant', 's:pare-bear', 's:pare-seaman', 's:pare-bishop', 'd:debry-monster', 's:ship-a', 's:ship-b', 's:ship-w-key', 's:ship-w-buss', 'd:debry-ship-a', 'd:debry-ship-b', 'd:debry-canoe', 'p:tower', 'p:tower-dome', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
+  ['Woodcut', { ...PLAIN, sprites: ['p:rose', 's:cartouche-dewit', 's:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:ziphius', 's:serpent-spotted', 's:vermis', 's:pare-truie', 's:pare-boar', 's:pare-lion', 's:pare-calf', 's:pare-elephant', 's:pare-bear', 's:pare-seaman', 's:pare-bishop', 'd:debry-monster', 's:ship-a', 's:ship-b', 's:ship-svetica', 's:ship-gotland', 's:ship-oland', 's:ship-w-key', 's:ship-w-buss', 'd:debry-ship-a', 'd:debry-ship-b', 'd:debry-canoe', 'p:tower', 'p:tower-dome', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
     density: null, placement: 'historic', land: 'off', rivers: 'marina', mountainwash: '0', trees: 'ink', ink: '1d1913', parchment: 'efe9dc' }], // density 1, lakes marina and the hatched mountains are the defaults
   ['Illuminated', { ...PLAIN, sprites: ['s:rose-aguiar', 's:rose-catalan', 's:rose-catalan-small', 's:rose-prunes', 's:rose-aguiar-b', 'k:rose-kitab', 'v:rose-fleurs', 'v:rose-fleurs-small', 'v:cartouche-frame', 'v:sea-dragon', 'v:sea-lion', 'v:dolphin', 'v:merman', 'v:hippocampus', 'v:walrus', 'v:galleon', 'v:caravel-heraldic', 'v:carrack', 'v:galley', 'v:caravel', ...HILLS, ...AGUIAR_SCAN, ...AGUIAR_DRAWN],
     density: '1.5', placement: 'historic', land: 'gilt', islands: '1', seas: '1', rivers: 'aguiar', lakes: 'aguiar' }],
@@ -324,7 +324,7 @@ scenario('drawer: Moods sets the existing controls at once, a whole look each', 
 
 // The looks after a named chart, under the moods. Any look or mood worn after any other writes the link a fresh page
 // writes, and lights its own chip alone. All the things takes a new seed at each click, so its seed is masked.
-const LOOKS = ['Catalan Atlas, 1375', 'Genoese, c. 1320–50', 'Plain'];
+const LOOKS = ['Catalan Atlas, 1375', 'Genoese, c. 1320–50', 'Plain', 'Aguiar, 1492', 'Carta Marina, 1539'];
 const everyLook = [...MOODS.map(([label]) => label), ...LOOKS];
 const lookChip = (page, label) => page.locator('#drawer :is(.moods, .looks) .preset').filter({ has: page.locator('b', { hasText: new RegExp(`^${label.replaceAll('.', '\\.')}$`) }) });
 const wear = async (page, label) => { await lookChip(page, label).click(); return (await hash(page)).replace(/seed:-?\d+/, 'seed:n'); };
@@ -386,6 +386,38 @@ scenario('looks: a mood opened from its link gives way to the default cartouche,
   assert.match((await params(page)).get('sprites'), /cartouche/);
 });
 
+// Lozenges keep off the toolbar and the cartouche: under them the map is the one drawn with no lakes at all, on a wide
+// window and on a phone, where the drawer's opening and closing moves the map under the toolbar.
+const LAKES_WIDE = 'map=3.40/42.000/2.000&rivers=off&mountains=off&trees=off&lakes=', LAKES_PHONE = LAKES_WIDE.replace('42.000/2.000', '41.000/28.000');
+scenario('looks: no lozenge stands under the toolbar or the cartouche, on a wide window or a phone', LAKES_WIDE + 'aguiar', async (page) => {
+  // the canvas under each pinned element, and the whole of it in sight, as one number each
+  const drawn = () => page.evaluate(() => {
+    const c = document.getElementById('map'), r = c.getBoundingClientRect(), kx = c.width / r.width, ky = c.height / r.height;
+    const sum = (b) => { const x0 = Math.max(0, b.left), y0 = Math.max(0, b.top); let h = 0; for (const v of c.getContext('2d').getImageData((x0 - r.left) * kx, (y0 - r.top) * ky, (b.right - x0) * kx, (b.bottom - y0) * ky).data) h = (h * 31 + v) | 0; return h; };
+    const pinned = [document.querySelector('#where .row'), document.getElementById('cardCartouche')].map((e) => e.getBoundingClientRect()).filter((b) => b.width > 0);
+    // on a wide window the cartouche is on the canvas itself, in the top right corner: its lower half, through which a lozenge shows
+    if (pinned.length === 1) pinned.push({ left: r.left + 1262 / kx, top: r.top + 100 / ky, right: r.left + 1560 / kx, bottom: r.top + 205 / ky });
+    return { pinned: pinned.map(sum), whole: sum({ left: r.left, top: r.top, right: Math.min(innerWidth, r.right), bottom: Math.min(innerHeight, r.bottom) }) };
+  });
+  const at = async (hash) => {
+    await page.evaluate((h) => { document.getElementById('status').textContent = ''; location.hash = h; }, hash);
+    await placed(page);
+    return drawn();
+  };
+  const same = async (what, view) => {
+    const wet = await drawn(), dry = await at(view + 'off');
+    assert.deepEqual(wet.pinned, dry.pinned, what);
+    assert.notEqual(wet.whole, dry.whole, `${what}: lozenges are drawn elsewhere`);
+  };
+  await same('a wide window', LAKES_WIDE);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await at(LAKES_PHONE + 'aguiar');
+  const redrawn = async () => { await page.evaluate(() => { document.getElementById('status').textContent = ''; }); await openDrawer(page); await placed(page); };
+  await redrawn(); // the drawer opens: the map shrinks above it, and the lozenges are drawn again
+  await redrawn(); // and closes
+  await same('a phone', LAKES_PHONE);
+});
+
 scenario('sprites: a name this site lacks is said in the console; every look names only sprites it has', 'map=5.48/40.265/7.000', async (page) => {
   const said = [];
   page.on('console', (m) => { if (/no sprite/.test(m.text())) said.push(m.text()); });
@@ -398,6 +430,19 @@ scenario('sprites: a name this site lacks is said in the console; every look nam
 });
 
 // ---------------------------------------------------------------- overlap, person, voyage line and other traditions
+
+// docs/atlas/README.md, "The drawer"
+scenario('sheets: the drawer names the chart under the view', 'map=6.14/40.000/7.400', async (page) => {
+  const link = page.locator('#sheetLine a');
+  await openDrawer(page);
+  assert.match(await text(page, 'sheetLine'), /Carte Pisane, western circle/);
+  assert.ok(await link.isVisible());
+  assert.equal(await link.getAttribute('href'), 'https://gallica.bnf.fr/ark:/12148/btv1b52503226n');
+  await page.evaluate(() => { document.getElementById('status').textContent = ''; location.hash = 'map=6.50/0.000/-140.000'; });
+  await placed(page);
+  assert.match(await text(page, 'sheetLine'), /PT6/);
+  assert.equal(await link.count(), 0, 'a grid sheet follows no chart');
+});
 
 scenario('overlap: a rule round-trips, the default is left out, an unknown word is the default', 'map=6.14/40.474/7.400&overlap=cut', async (page) => {
   assert.equal(await value(page, 'overlap'), 'cut');

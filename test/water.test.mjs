@@ -124,3 +124,17 @@ test('relief keeps off the lakes drawn, and stands on them where none is drawn',
   assert.equal(on(wet).length, 0, 'a mountain stands on a drawn lake');
   assert.ok(on(dry).length > 0, 'the view has no mountain on the lake to keep off');
 });
+
+// A lozenge stands off the boxes pinned to the window (`clear`): the lake under one, and the lake whose comb alone reaches one.
+test('a lozenge is left out where it or its comb would crowd a pinned box, and drawn elsewhere', async () => {
+  const { LAKES } = await import('../scripts/water.mjs');
+  const lake = (key, x, y) => { const ring = [[x - 15, y - 5], [x + 15, y - 5], [x + 15, y + 5], [x - 15, y + 5], [x - 15, y - 5]]; return { key, polys: [[ring]] }; };
+  const under = lake('under', 150, 30), below = lake('below', 150, 100), away = lake('away', 150, 220);
+  const inked = (clear) => {
+    const c = createCanvas(300, 300), g = c.getContext('2d');
+    LAKES.aguiar(g, { proj: { toPx: (p) => p, seam: {} }, palette: { pigments: ['#c00'], seedOf: () => 1 }, clear }, [under, below, away]);
+    return [30, 100, 220].map((y) => g.getImageData(150, y, 1, 1).data[3] > 0);
+  };
+  assert.deepEqual(inked(undefined), [true, true, true]);
+  assert.deepEqual(inked([{ x0: 100, y0: 10, x1: 200, y1: 60 }]), [false, false, true]); // `below` is 35 px clear of the box, its comb 40 px tall
+});
