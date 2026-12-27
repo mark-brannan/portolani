@@ -125,15 +125,17 @@ way out. The transfer is fitted to the Canaries, Ireland and the Portuguese coas
 
 The Commons file is credited to a Plymouth Marine Laboratory page and does not say whether it is
 the Munich or the Uppsala copy. The chart has no ring: its four roses (Mare Glaciale, west of the
-Faroes, the North Sea, the Gulf of Bothnia) are hubs of lines with no ring of sixteen nodes. The
+Faroes, the North Sea, the Gulf of Bothnia) are hubs of lines with no ring of sixteen nodes.
+The
 central one, the hub the sheet follows, is read by eye between the Medelpad and Hälsingland coast
 (Middelpadia and Helsingia on the map) and the Ostrobothnian shore, north of where Olaus draws
 Åland.
+The measure of that, each hub with its error, is in [ornaments.md](ornaments.md#where-the-lines-meet).
 
 - **Scan.** [Commons](https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg), 5016 px wide,
   read at 3840.
 - **Position.** **19.7°E 61.7°N**, the Bothnian Sea; no ring.
-- **Error.** ±1°, by eye.
+- **Error.** ±1°, by eye. The hub's own lines, through the Baltic fit, put it at 20.6°E 62.4°N, inside that error.
 
 ## Juan de la Cosa, 1500
 
@@ -141,7 +143,7 @@ central one, the hub the sheet follows, is read by eye between the Medelpad and 
 
 The scan is a photograph of the chart, credited to a blog page. The chart has two rings of sixteen
 nodes, side by side and 1007 px apart, each round a hub. The western hub is the rose with the Virgin
-and Child; the eastern is a rose east of Arabia. Below, a white dot is a node of the fitted ring, a
+and Child; the eastern is a rose east of Arabia. In the picture above, a white dot is a node of the fitted ring, a
 red one a meeting point read off the scan, and the thin blue lines join node to node.
 
 A meeting point is read by its lines: the thirty-two winds, 11.25° apart, are laid over the ink
@@ -184,9 +186,10 @@ it, about 21°N.
   the other two are how far the fit moves as each landmark in turn is left out. The reading of the ring
   itself adds less than 0.1°.
 
-## The design doc's three unverified claims
+## Three claims the design doc listed as unverified
 
-The design doc's sources list three claims as unverified. What the scans and sources show:
+The design doc's sources listed three claims as unverified; the first is now read off the scan (above).
+What the scans and sources show:
 
 - **De la Cosa's network.** Two separate rings of nearly one radius, each centred about 2° south of the
   Tropic of Cancer; the rose with the Virgin and Child is the western hub, so it is not on the equator.

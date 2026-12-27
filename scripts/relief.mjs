@@ -281,10 +281,10 @@ export function reliefOf(view) {
 }
 
 // The peaks and humps whose box (x0, y0, x1, y1) is not `blocked`: kept clear of names, towns and
-// the other ornaments.
-export const clearOf = (relief, blocked) => {
-  const free = (p) => !blocked(p.x - p.w / 2, p.y - p.h, p.x + p.w / 2, p.y);
-  return { ...relief, peaks: relief.peaks.filter(free), humps: relief.humps.filter(free) };
+// the other ornaments. `peakBlocked`, when given, is the test for the peaks alone.
+export const clearOf = (relief, blocked, peakBlocked = blocked) => {
+  const free = (stop) => (p) => !stop(p.x - p.w / 2, p.y - p.h, p.x + p.w / 2, p.y);
+  return { ...relief, peaks: relief.peaks.filter(free(peakBlocked)), humps: relief.humps.filter(free(blocked)) };
 };
 
 // ---------------------------------------------------------------- drawing

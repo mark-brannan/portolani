@@ -14,7 +14,7 @@
 // selection those chose, and are written back in the new form.
 // For a while, `debug=sheets[,rings]` and `tune=name:value,...` carry the under-the-hood section
 // (docs/atlas/under-the-hood.md), off by default.
-import { createScene, towerGlyph, REGION_LANGS, REGION_SETS, REGION_STYLES, REGION_SAMPLES, drawScene, drawGround, anchorScene, drawAnchored, panView, zoomView, clampView, viewOfFrame, viewProjection, voyageMarks, doubtMarks, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, covers, DEFAULT_VIEW, RENDERINGS, KINDS, DEFAULT_KINDS, LANDS, SCALE_BORDERS, MAX_ZOOM, OVERLAP_RULES, DEFAULT_OVERLAP, RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, PEAK_STYLES, peakInkSvg, TREE_STYLES, TOWN_SIZES, readManifests, listSprites, defaultSprites, chooseSprites, PROJECTION_NAMES, SCALE_NAMES, parsePlacement, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, W, H, parseTune, parseDebug, TUNE_KNOBS, ROSE_SHARE, SHEET_ROSES, WIDE, VOYAGE_WIDTH, VOYAGE_WIDTHS, VOYAGE_DRAW, voyageDrawSeconds, VOYAGE_PLAY, voyagePlaySeconds, calendarOf, penOn, dayText, vaguer, voyageColours, settleInks, CONFIDENCE_PHRASES, isBroken, legPath, voyageView, CONTINENT_ZOOM_END, readVoyage, chronological, voyageLink, sightMarks, sightHits, figureHits, drawnMarks, drawnPeaks, peakHits, hubHits, SIGHT_TILES, noteMarks, pickMark, markClear, tileSpot, groupMarks, dateSpan, readDate, noteCount, drawNoteMark, drawNoteRing, notePulse, drawBadge, fitLineAt, fitLineMoving, drawFitLine, drawMarkGlyph, ZOOM } from './scene.mjs';
+import { createScene, towerGlyph, REGION_LANGS, REGION_SETS, REGION_STYLES, REGION_SAMPLES, drawScene, drawGround, anchorScene, drawAnchored, panView, zoomView, clampView, viewOfFrame, viewProjection, voyageMarks, doubtMarks, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, covers, DEFAULT_VIEW, RENDERINGS, KINDS, DEFAULT_KINDS, LANDS, SCALE_BORDERS, MAX_ZOOM, OVERLAP_RULES, DEFAULT_OVERLAP, RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, PEAK_STYLES, peakTallSvg, TREE_STYLES, TOWN_SIZES, readManifests, listSprites, defaultSprites, chooseSprites, PROJECTION_NAMES, SCALE_NAMES, parsePlacement, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, cardPapers, W, H, parseTune, parseDebug, TUNE_KNOBS, ROSE_SHARE, SHEET_ROSES, WIDE, VOYAGE_WIDTH, VOYAGE_WIDTHS, VOYAGE_DRAW, voyageDrawSeconds, VOYAGE_PLAY, voyagePlaySeconds, calendarOf, penOn, dayText, vaguer, voyageColours, settleInks, CONFIDENCE_PHRASES, isBroken, legPath, voyageView, CONTINENT_ZOOM_END, readVoyage, chronological, voyageLink, sightMarks, sightHits, figureHits, hubHits, figureTile, drawnMarks, drawnPeaks, peakHits, SIGHT_TILES, noteMarks, pickMark, markClear, tileSpot, groupMarks, dateSpan, readDate, noteCount, drawNoteMark, drawNoteRing, notePulse, NOTE_PULSE_STYLES, drawBadge, fitLineAt, fitLineMoving, drawFitLine, drawMarkGlyph, ZOOM } from './scene.mjs';
 import { playedOn, playDateText, playPace, isLong } from './scene.mjs'; // the play's band and pen (scripts/voyages.mjs)
 import { ORIGINS, sheetsUnder } from './atlas.mjs';
 import { OVERLAY_DEFAULTS, effectiveOpacity, sheetOpacity, overlayFromHash, overlayToHash, sheetCorners, onSheet, sheetView, sameSheet, drawSheet } from './overlays.mjs';
@@ -376,8 +376,8 @@ const MOUNTAIN_GLYPHS = {
   colour: svg('<path d="M3 15 10 4l3 5 4-7 8 13Z" fill="#d2965a" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/><path d="M17 2l3 13h5ZM10 4l2 11h-3Z" fill="rgba(150,70,32,.7)"/>'),
 };
 const HILL_GLYPH = svg('<path d="M3 15c3-9 8-9 11 0M12 15c3-7 7-7 10 0" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><path d="M6 11l1 2M9 11l1 2M16 11l1 2M19 11l1 2" stroke="currentColor" stroke-width=".6"/>');
-// the lone ink peak (peaks.mjs PEAK_INK) the chart stands on each landmark summit
-const PEAK_GLYPH = svg(peakInkSvg());
+// the tall mountain (peaks.mjs) the chart stands on each landmark summit
+const PEAK_GLYPH = svg(peakTallSvg());
 const WIGGLE = (c) => svg(`<path d="M2 9q3-6 6 0t6 0 6 0 6 0" ${stroke(c, 1.2)}/>`);
 const RIVER_GLYPHS = { aguiar: WIGGLE('#3b2a1a'), marina: svg(`<path d="M2 7h24M2 11h24" ${stroke('#3b2a1a', 1)}/>`), plain: lineOf('#4a7fa0', 2) };
 const LAKE_GLYPHS = {
@@ -1302,7 +1302,7 @@ function showCornerIcon(hit) {
 canvas.addEventListener('pointerleave', () => showCornerIcon(null));
 canvas.addEventListener('dblclick', (e) => {
   if (looking != null) return; // a card looked at takes its own double click (lookUp)
-  const hit = sheetHit(toCanvas(e.clientX, e.clientY));
+  const p = toCanvas(e.clientX, e.clientY), hit = pictureHit(p) || cardAt(p) ? null : sheetHit(p);
   if (hit?.kind !== 'turn') return;
   e.preventDefault();
   turnWorld(nearestQuarter(hit.o, view.bearing ?? 0));
@@ -1426,6 +1426,12 @@ $('chartList').addEventListener('click', (e) => {
 // The cartouche and the scale bar are dragged to a corner of the map and stay there (cartouche=, scalepos=
 // in the link). While one is held a dashed frame shows the corner it will take.
 const snap = $('snap');
+const CARD_CLICK = 6; // client px a press on a card may move and still be a click
+// The cartouche or the scale bar as a mark: its whole card the place to click, its tile the ornament's (scene.mjs figureTile)
+function cardMark(key) {
+  const r = key === 'scalePos' ? scaleRect() : ground.cards.cartouche;
+  return { x: r.x + r.w / 2, y: r.y + r.h / 2, h: r.h, hit: [[r.x, r.y], [r.x + r.w, r.y], [r.x + r.w, r.y + r.h], [r.x, r.y + r.h]], area: r.w * r.h, tile: figureTile((key === 'scalePos' ? ground.cards.scaleSprite : ground.cards.cartouche.sprite) ?? {}, key === 'scalePos' ? 'scale' : 'cartouche') };
+}
 let carried = null; // { key: 'cartouchePos' | 'scalePos', w, h, corner } while one is being dragged
 const cardAt = ([x, y]) => {
   if (phone.matches || !ground) return null;
@@ -1446,17 +1452,18 @@ canvas.addEventListener('pointerdown', (e) => {
   takeOver(); // a touch takes over from a flight
   if (looking != null) { lookDown(e); return; } // the map holds still under a card looked at
   if (!pointers.size && e.isPrimary && !held && !holding) {
-    const p = toCanvas(e.clientX, e.clientY), pic = pictureHit(p), hit = pic ? null : sheetHit(p);
+    // what is drawn on top takes the press: a picture, then a card, then a laid sheet
+    const p = toCanvas(e.clientX, e.clientY), pic = pictureHit(p), card = pic ? null : cardAt(p), hit = pic || card ? null : sheetHit(p);
     bodyTap = pic?.kind === 'body' ? pic.i : null;
     showCornerIcon(null);
     if (pic && pic.kind !== 'body') holdPicture(pic, p); else if (hit) { hideTile(); holdSheet(hit, p); sheetTap = p; }
     if ((pic && pic.kind !== 'body') || hit) { canvas.setPointerCapture(e.pointerId); canvas.style.cursor = 'grabbing'; return; }
-  }
-  if (!pointers.size && e.isPrimary && (carried = cardAt(toCanvas(e.clientX, e.clientY)))) {
-    carried.corner = style[carried.key];
-    canvas.setPointerCapture(e.pointerId);
-    showSnap(carried.corner, carried.w, carried.h);
-    return;
+    if (card) {
+      carried = { ...card, corner: style[card.key], from: [e.clientX, e.clientY] };
+      canvas.setPointerCapture(e.pointerId);
+      showSnap(carried.corner, carried.w, carried.h);
+      return;
+    }
   }
   canvas.setPointerCapture(e.pointerId);
   pointers.set(e.pointerId, toCanvas(e.clientX, e.clientY));
@@ -1473,8 +1480,8 @@ canvas.addEventListener('pointermove', (e) => {
   if (!pointers.size) { // a picture over the marks under it, as a press finds it
     const p = toCanvas(e.clientX, e.clientY), pic = pictureHit(p)?.kind;
     if (looking != null) { canvas.style.cursor = pic ? (pic === 'held' ? 'grab' : 'pointer') : 'default'; return; } // off the card a click puts it away: no hand
-    const card = cardAt(p), mark = !card && !pic && markAt(p), hit = card || pic || mark ? null : sheetHit(p);
-    canvas.style.cursor = card ? 'grab' : pic ? ({ move: 'grab', body: 'zoom-in' }[pic] ?? '') : mark ? 'pointer' : { move: 'grab', turn: TURN_CURSOR }[hit?.kind] ?? '';
+    const card = pic ? null : cardAt(p), own = card && cardMark(card.key), mark = pic ? null : markAt(p, own), hit = card || pic || mark ? null : sheetHit(p);
+    canvas.style.cursor = pic ? ({ move: 'grab', body: 'zoom-in' }[pic] ?? '') : card && mark === own ? 'grab' : mark ? 'pointer' : { move: 'grab', turn: TURN_CURSOR }[hit?.kind] ?? '';
     showCornerIcon(hit?.kind === 'turn' ? hit : null);
     return;
   }
@@ -1504,9 +1511,10 @@ const lift = (e) => {
   if (cardPointers.has(e.pointerId)) { lookUp(e); return; }
   if (held) { const at = sheetTap; sheetTap = null; canvas.style.cursor = ''; if (at) { const turn = held.kind === 'turn'; held = null; if (e.type === 'pointerup' && !turn) showTileAt(at); } else dropSheet(); return; } // a tap moved nothing: no render, which would hide the tile
   if (carried) { // dropped: the corner is kept, the sheet placed again
-    const { key, corner } = carried;
+    const { key, corner, from } = carried;
     carried = null; snap.style.display = 'none';
     if (e.type === 'pointerup' && style[key] !== corner) { style = { ...style, [key]: corner }; writeHash(); render(); }
+    else if (e.type === 'pointerup' && Math.hypot(e.clientX - from[0], e.clientY - from[1]) <= CARD_CLICK) showTileAt(toCanvas(e.clientX, e.clientY), cardMark(key)); // a click, not a carry: the card's tile, or that of a mark that shows through it
     return;
   }
   if (!pointers.delete(e.pointerId)) return;
@@ -1572,8 +1580,14 @@ function fillTile(t, back = null) { // back: { label, go } for a story opened fr
     a.href = t.cited.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = t.cited.title;
     more = document.createElement('p'); more.className = 'tile-source'; more.append('Read: ', a);
   }
+  let learn = null;
+  if (t.learn) { // an ornament: the Learn page that says more, opened as the drawer's Learn links are
+    const a = document.createElement('a');
+    a.href = t.learn.url; a.textContent = t.learn.title;
+    learn = document.createElement('p'); learn.className = 'tile-source'; learn.append('Learn more: ', a);
+  }
   const pics = t.sight ? sightPics(t.sight, t.site ?? null) : null; // a sight's pictures, each on the table or off it
-  tileEl.replaceChildren(close, ...[head, sure, doubt, meta, text, about, source, more, pics].filter(Boolean));
+  tileEl.replaceChildren(close, ...[head, sure, doubt, meta, text, about, source, more, learn, pics].filter(Boolean));
   tileEl.setAttribute('aria-label', t.title ?? 'Point of interest');
   if (back) {
     const b = Object.assign(document.createElement('button'), { type: 'button', className: 'tile-back', textContent: `‹ ${back.label}` });
@@ -1643,16 +1657,25 @@ function regionMarks(proj, rect) {
     return [{ x, y, h: 2 * hh, hit, area: 4 * hw * hh, up: 0, tile: o.tile }];
   });
 }
-// The ships, sea monsters and bare hubs on the map (scene.mjs figureHits, hubHits), less those a laid chart's sheet covers
-const figuresSeen = (proj, kinds = [figureHits, hubHits], zoom = placed.zoom) => kinds.flatMap((hits) => hits(ground?.anchored, proj, FULL, zoom))
-  .filter((m) => !(ground?.overlays ?? []).some((u) => u.mode === 'sheet' && u.sheet && onSheet(u, proj, u.sheet, m.x, m.y)));
+// The ornaments and bare hubs on the map a click at `at` can find (scene.mjs figureHits, hubHits): none where a laid chart's sheet lies on the point,
+// nor one whose middle a sheet covers. With `at` null, all of them in view; `kinds` and `zoom` narrow it to those kinds, at that zoom.
+const figuresSeen = (proj, at, { kinds = [figureHits, hubHits], zoom = placed.zoom } = {}) => {
+  const sheeted = (x, y) => sheetsShown().some((u) => onSheet(u, proj, u.sheet, x, y));
+  return at && sheeted(...at) ? [] : kinds.flatMap((hits) => hits(ground?.anchored, proj, FULL, zoom)).filter((m) => !sheeted(m.x, m.y));
+};
 // `group`: the marks within a tap's reach of each other (groupMarks) that the one found is among, when it is a drawn mark
 const FULL = { x0: 0, y0: 0, x1: W, y1: H };
-function markAt(at) { return pickAt(at).best; }
-function pickAt(at) {
-  const proj = viewProjection(placed), reach = cssPx(TAP_REACH), points = pointMarks(proj, placed.zoom);
+// `card`: the corner card's mark (cardMark) when the point is on one. Where a card repaints the paper the card alone is
+// there; where the map shows through it, a mark that shows is taken before the card, and the card before another ornament.
+function markAt(at, card = null) { return pickAt(at, card).best; }
+function pickAt(at, card = null) {
+  const papers = phone.matches || !ground ? [] : cardPapers(ground.cards.cartouche), covered = ([x, y]) => papers.some((r) => x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h);
+  if (card && covered(at)) return { best: card, group: null };
+  const shows = (m) => m.hit || !covered([m.x, m.y]); // a drawn mark under a card's paper is out of reach, from beside the card too
+  const proj = viewProjection(placed), reach = cssPx(TAP_REACH), points = pointMarks(proj, placed.zoom).filter(shows);
   const doubts = (ground?.voyages ?? []).filter((v) => !(v.reveal < 1)).flatMap((v) => doubtMarks(v, proj, FULL));
-  const best = pickMark([...regionMarks(proj, FULL), ...points, ...doubts, ...peakHits(ground?.peaks ?? [], proj, FULL), ...laidNotes(proj, FULL), ...figuresSeen(proj)], at, reach);
+  const marks = [...regionMarks(proj, FULL), ...points, ...doubts, ...peakHits(ground?.peaks ?? [], proj, FULL), ...laidNotes(proj, FULL), ...(card ? [card] : figuresSeen(proj, at))];
+  const best = pickMark(marks.filter(shows), at, reach);
   return { best, group: best && points.includes(best) ? groupMarks(points, reach).find((g) => g.marks.includes(best)) : null };
 }
 // The drawn marks a tap finds, which group and take a badge: the shown voyages' events, and the sights at POI_ZOOM and in
@@ -1664,14 +1687,14 @@ const sightsHit = (proj, rect) => sightHits(sightTiles(), ground?.marks ?? [], p
 const notesOf = (o, i, all, proj, rect = FULL) => noteMarks(o, proj, rect)
   .filter((m) => !all.slice(i + 1).some((u) => u.mode === 'sheet' && u.sheet && onSheet(u, proj, u.sheet, m.x, m.y)));
 const laidNotes = (proj, rect) => (ground?.overlays ?? []).flatMap((o, i, all) => notesOf(o, i, all, proj, rect));
-function showTileAt(at) {
-  const { best, group } = pickAt(at);
+function showTileAt(at, card = null) { // `card`: the corner card's mark, when the click was on one (pickAt)
+  const { best, group } = pickAt(at, card);
   if (!best) return;
   tileShown = best.tile;
   const many = group?.marks.length > 1 ? group.marks : null; // a group of one is the mark's own tile
   if (!many && best.tile.sight) { // the sight becomes the subject: its pictures onto the table, and into the tile once their records are read
     chooseSight(best.tile.sight, DEFAULTS.pictures, best.tile.site ?? null, best.tile);
-    if (!sightData) loadSights().then(() => { if (tileShown === best.tile && !tileEl.hidden) showTileAt(at); }, () => {});
+    if (!sightData) loadSights().then(() => { if (tileShown === best.tile && !tileEl.hidden) showTileAt(at, card); }, () => {});
   }
   if (many) fillGroup(many); else fillTile(best.tile);
   // beside the hit area of the mark, or of every mark of its group (what a tap on it would hit, markClear) and a margin clear
@@ -1697,6 +1720,8 @@ const seen = new Set(); // the charts shown that have announced their notes sinc
 let pulse = null, pulseFrame = 0; // { ids, all, t0 } while the notes of the charts `ids` announce themselves; `all`, Find's: every point of interest in view
 let layerBase = null, layerPlaced = null; // the canvas as last placed, before this layer, and the view placed then
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Mockup (#272): ?pulse=hand|lamp|rhumbs|rings picks the pulse's look; rings, the shipped one, otherwise
+const PULSE_LOOK = NOTE_PULSE_STYLES.find((s) => s === new URLSearchParams(location.search).get('pulse')) ?? 'rings';
 function drawLayer(g, proj, zoom, badges = true, now = performance.now()) {
   const p = pulse && notePulse(now - pulse.t0, reducedMotion());
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
@@ -1705,11 +1730,11 @@ function drawLayer(g, proj, zoom, badges = true, now = performance.now()) {
     const kept = notesKept.has(o.id), on = !!p && pulse.ids.has(o.id);
     if (!kept && !on) return;
     for (const m of notesOf(o, i, all, proj)) {
-      if (on && !pulse.all) drawNoteRing(g, m, p.ring, p.alpha); // the pulse is rings alone: no mark sits on the art
+      if (on && !pulse.all) drawNoteRing(g, m, p.ring, p.alpha, PULSE_LOOK, p.n, p.whole); // the pulse is rings alone: no mark sits on the art
       if (kept) drawNoteMark(g, m);
     }
   });
-  if (p && pulse.all) for (const m of [...(zoom >= POI_ZOOM ? sightsHit(proj, FULL) : []), ...regionMarks(proj, FULL), ...laidNotes(proj, FULL), ...figuresSeen(proj, [hubHits], zoom)]) drawNoteRing(g, m, p.ring, p.alpha);
+  if (p && pulse.all) for (const m of [...(zoom >= POI_ZOOM ? sightsHit(proj, FULL) : []), ...regionMarks(proj, FULL), ...laidNotes(proj, FULL), ...figuresSeen(proj, null, { kinds: [hubHits], zoom })]) drawNoteRing(g, m, p.ring, p.alpha, PULSE_LOOK, p.n, p.whole);
   if (badges) for (const { marks, lead } of groupMarks(pointMarks(proj, zoom), cssPx(TAP_REACH))) if (marks.length > 1) drawBadge(g, lead, marks.length);
   g.restore();
 }
@@ -1770,7 +1795,7 @@ function repaintLayer(now = performance.now()) {
   drawLayer(ctx, viewProjection(placed), placed.zoom, true, now);
 }
 
-// Find's Points of interest: the red rings round every point of interest in view and drawn: the places (at POI_ZOOM, where their marks show), the lettered regions, the laid charts' notes and the bare hubs, which have nothing drawn to show them
+// Find's Points of interest: the red rings round every point of interest in view and drawn: the places (at POI_ZOOM, where their marks show), the lettered regions, the laid charts' notes and the bare hubs, whether a rose is lent to one or none
 $('findPoi').addEventListener('click', () => startPulse([], true));
 
 // ---------------------------------------------------------------- going somewhere
