@@ -1090,3 +1090,52 @@ test('charts: the walk-around buttons step through the chart\'s quarter turns, W
     server.close();
   }
 });
+
+// Points of interest ringed (docs/spec/going-somewhere.md, "Find rings the points of interest"). A ring is the only
+// 2.4 px arc stroked round a mark, so the arcs stroked at that width are read off the canvas by their centres.
+test('points of interest: Find rings a bare hub, which has nothing drawn, and a chart\'s chip rings as many as it counts', { skip, timeout: 240000 }, async () => {
+  const server = serve();
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 1600, height: 1000 }, colorScheme: 'dark' })).newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.addInitScript(() => {
+      window.__rings = [];
+      const arc = CanvasRenderingContext2D.prototype.arc;
+      CanvasRenderingContext2D.prototype.arc = function (x, y, ...rest) {
+        if (Math.abs(this.lineWidth - 2.4) < 1e-6) window.__rings.push([Math.round(x), Math.round(y)]);
+        return arc.call(this, x, y, ...rest);
+      };
+    });
+    const ready = () => page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+    const rung = async (click) => {
+      await page.evaluate(() => { window.__rings = []; });
+      await click();
+      await page.waitForFunction(() => window.__rings.length, null, { timeout: 30000 });
+      await page.waitForTimeout(500); // a few frames of the pulse
+      return page.evaluate(() => [...new Set(window.__rings.map((c) => c.join()))]);
+    };
+
+    // Dulcert's sheet lies on the view: the point where its lines meet is the middle of the map, and no rose stands there
+    await page.goto(`http://localhost:${server.address().port}/#map=5/40/14.5`);
+    await ready();
+    const middle = await page.evaluate(() => { const m = document.getElementById('map'); return `${m.width / 2},${m.height / 2}`; });
+    const found = await rung(() => page.evaluate(() => document.getElementById('findPoi').click()));
+    assert.ok(found.includes(middle), `no ring at the bare hub ${middle}: ${found.join(' ')}`);
+
+    await page.click('#charts');
+    const row = page.locator('#chartList .chart', { hasText: 'Carta Marina' });
+    await row.locator('button').first().click();
+    const chip = row.locator('button[data-notes]');
+    await chip.waitFor({ state: 'visible' });
+    await page.waitForFunction(() => location.hash.includes('overlay=carta-marina'), null, { timeout: 60000 });
+    await page.waitForTimeout(8000); // the flight, and the pulse the chart plays as it arrives
+    const ringed = await rung(() => chip.click());
+    assert.equal(ringed.length, Number(await chip.locator('.count').textContent()), 'rings drawn, against the count on the chip');
+    assert.deepEqual(errors, []);
+  } finally {
+    await browser.close();
+    server.close();
+  }
+});

@@ -1626,7 +1626,7 @@ function regionMarks(proj, rect) {
   });
 }
 // The ships, sea monsters and bare hubs on the map (scene.mjs figureHits, hubHits), less those a laid chart's sheet covers
-const figuresSeen = (proj) => [figureHits, hubHits].flatMap((hits) => hits(ground?.anchored, proj, FULL, placed.zoom))
+const figuresSeen = (proj, kinds = [figureHits, hubHits], zoom = placed.zoom) => kinds.flatMap((hits) => hits(ground?.anchored, proj, FULL, zoom))
   .filter((m) => !(ground?.overlays ?? []).some((u) => u.mode === 'sheet' && u.sheet && onSheet(u, proj, u.sheet, m.x, m.y)));
 // `group`: the marks within a tap's reach of each other (groupMarks) that the one found is among, when it is a drawn mark
 const FULL = { x0: 0, y0: 0, x1: W, y1: H };
@@ -1691,7 +1691,7 @@ function drawLayer(g, proj, zoom, badges = true, now = performance.now()) {
       if (kept) drawNoteMark(g, m);
     }
   });
-  if (p && pulse.all) for (const m of [...(zoom >= POI_ZOOM ? sightsHit(proj, FULL) : []), ...regionMarks(proj, FULL), ...laidNotes(proj, FULL)]) drawNoteRing(g, m, p.ring, p.alpha);
+  if (p && pulse.all) for (const m of [...(zoom >= POI_ZOOM ? sightsHit(proj, FULL) : []), ...regionMarks(proj, FULL), ...laidNotes(proj, FULL), ...figuresSeen(proj, [hubHits], zoom)]) drawNoteRing(g, m, p.ring, p.alpha);
   if (badges) for (const { marks, lead } of groupMarks(pointMarks(proj, zoom), cssPx(TAP_REACH))) if (marks.length > 1) drawBadge(g, lead, marks.length);
   g.restore();
 }
@@ -1752,7 +1752,7 @@ function repaintLayer(now = performance.now()) {
   drawLayer(ctx, viewProjection(placed), placed.zoom, true, now);
 }
 
-// Find's Points of interest: the red rings round every point of interest in view and drawn: the places (at POI_ZOOM, where their marks show), the lettered regions and the laid charts' notes
+// Find's Points of interest: the red rings round every point of interest in view and drawn: the places (at POI_ZOOM, where their marks show), the lettered regions, the laid charts' notes and the bare hubs, which have nothing drawn to show them
 $('findPoi').addEventListener('click', () => startPulse([], true));
 
 // ---------------------------------------------------------------- going somewhere
