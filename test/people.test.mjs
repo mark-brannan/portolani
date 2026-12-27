@@ -108,6 +108,7 @@ test('each era has its own scale for the life bars, with round ticks between its
   assert.deepEqual([modern.from, modern.to], [1901, 2026]);
   assert.equal(eraScale('no such era'), null);
   assert.deepEqual(DRAWER_ERAS.filter(([n]) => !eraScale(n, 2026).ticks.length), [], 'an era too short for any tick, its ruler empty');
+  assert.deepEqual(eraScale('The modern world', 2026).ticks, eraScale('The modern world', 2027).ticks, 'the last era\'s ruler changes with the new year');
   assert.deepEqual(eraScale('Deep history').ticks.map(([y]) => y), [-750000, -500000, -250000]);
   assert.deepEqual(spanScale(-3000, 1300).ticks.map(([, l]) => l), ['2000 BC', '1000 BC', 'AD 1', '1000']);
   // Magellan, c. 1480 to 1521, on the age of discovery's scale: about a seventh of the way in, a fifth wide
