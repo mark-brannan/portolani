@@ -5496,7 +5496,7 @@
         "author": "Ken Lund from Reno, Nevada, USA",
         "date": "2014",
         "licence": "CC BY-SA 2.0",
-        "note": "No likeness is known; the monument to him at Manteo on Roanoke Island."
+        "note": "No likeness is known; a tablet at Manteo on Roanoke Island to Raleigh's colonists, which names him as their friend and guide."
       }
     ],
     "sources": [
@@ -6136,7 +6136,7 @@
         "file": "Francisco_Alvares_'The_Prester_John_of_the_India'_(Ho_Preste_Joam_das_Indias)_(CBL_Rare_Books_AA602,_Title_Page).jpg",
         "kind": "source",
         "author": "Francisco Álvares",
-        "date": "undated",
+        "date": "1540",
         "licence": "Public domain",
         "note": "No likeness is known; the title page of his book on Prester John's land."
       }
@@ -8158,10 +8158,10 @@
       {
         "file": "Rajendra_Chola_(cropped).JPG",
         "kind": "near",
-        "author": "unknown, Chola sculptors",
+        "author": "unknown, Chola sculptors; photograph by David George (CC BY-SA 4.0)",
         "date": "undated",
         "licence": "Public domain",
-        "note": "Rajendra crowned by Shiva, in a carving at Gangaikondacholapuram, the city he founded."
+        "note": "From a carving at Gangaikondacholapuram, the city he founded, of Shiva garlanding a seated figure. Some say it is Rajendra, others the saint Chandesha."
       }
     ],
     "sources": [
@@ -8560,7 +8560,7 @@
         "author": "Robert J. Bingham",
         "date": "c. 1860",
         "licence": "Public domain",
-        "note": "With her daughters, the explorer Alexine Tinne and Jetty, about 1860."
+        "note": "With her daughter, the explorer Alexine Tinne, and Jetty Hora Siccama, about 1860."
       }
     ],
     "sources": [
@@ -9835,7 +9835,7 @@
         "author": "Kerry Raymond",
         "date": "2014",
         "licence": "CC BY 3.0",
-        "note": "The memorial to him at Gilbert's Lookout, Taroom, where he was killed in 1845."
+        "note": "The memorial to him at Gilbert's Lookout, Taroom. He was killed in 1845 far to the north, near the Gulf of Carpentaria."
       }
     ],
     "sources": ["john-gilbert-naturalist", "leichhardt-journal-1847"],
@@ -11007,7 +11007,7 @@
         "file": "Oscar_Frithiof_Nordqvist.png",
         "kind": "life",
         "author": "unknown",
-        "date": "c. 1920",
+        "date": "undated",
         "licence": "Public domain"
       }
     ],
@@ -11702,7 +11702,7 @@
       {
         "file": "01madog07.jpg",
         "kind": "imaginary",
-        "author": "unknown, in \"Prince Madog, Discoverer of America\"",
+        "author": "A. S. Boyd, in \"Prince Madog, Discoverer of America\"",
         "date": "1909",
         "licence": "Public domain",
         "note": "A twentieth-century picture of a prince of legend, who may never have lived."
@@ -12349,9 +12349,9 @@
         "file": "1562-anthony_jenkinson.2.jpg",
         "kind": "map",
         "author": "Anthony Jenkinson",
-        "date": "1562",
+        "date": "1570s",
         "licence": "Public domain",
-        "note": "No likeness is known; his map of Russia, Muscovy and Tartary of 1562."
+        "note": "No likeness is known; his map of Russia, Muscovy and Tartary of 1562, in an edition of the 1570s."
       }
     ],
     "sources": [
@@ -12950,10 +12950,10 @@
       {
         "file": "Itinerario_legazpi.jpg",
         "kind": "map",
-        "author": "unknown",
-        "date": "16th century",
+        "author": "Txo",
+        "date": "2006",
         "licence": "Public domain",
-        "note": "No likeness is known; a map of the Legazpi route to the Philippines, which he sailed."
+        "note": "No likeness is known; a modern map of the Legazpi expedition's route in the Philippines. He sailed with it."
       }
     ],
     "sources": [
@@ -13153,7 +13153,7 @@
       {
         "file": "Wang_ocheonchukguk_jeon_BnF_Pelliot_chinois_3532.jpg",
         "kind": "source",
-        "author": "Hyecho (manuscript from Dunhuang)",
+        "author": "Hyecho (manuscript from Dunhuang); photograph by Marie-Lan Taÿ Pamart (CC BY 4.0)",
         "date": "8th century",
         "licence": "Public domain",
         "note": "No likeness survives; the Dunhuang manuscript of his Wang Ocheonchukguk jeon."
@@ -13462,6 +13462,6 @@
     }
   },
   "solutrean-travellers": {"view": {"lat": 45, "lon": -30, "zoom": 2}, "name": "The Solutrean travellers of the hypothesis", "group": true, "bio": "The people of the Solutrean culture of France and Iberia, about 21,000 to 17,000 years ago, whom Dennis Stanford and Bruce Bradley proposed crossed the Atlantic along the Ice Age pack ice and founded the Clovis tool tradition. Almost no archaeologist, geneticist or linguist accepts it; the Solutreans stand here for the hypothesis, not for a crossing anyone has shown.", "sources": ["solutrean-hypothesis"]},
-  "khashkhash-ibn-saeed": {"view": {"lat": 37, "lon": -8, "zoom": 4}, "name": "Khashkhash ibn Saeed ibn Aswad", "aka": ["Khashkhash", "Khoshkhash"], "bio": "An Andalusian seaman said by al-Masudi, in The Meadows of Gold (947), to have sailed out into the Atlantic with a company of young men from Córdoba and come back after a long time with rich booty. Later writers have him of Delba (Palos de la Frontera) or Pechina, sailing in 889 to an unknown land, Arḍ Majhūlah. Nothing else is known of him.", "images": [{"file": "Al_Masudi's_Map_of_the_World.JPG", "kind": "map", "author": "al-Masudi", "date": "10th century", "licence": "Public domain", "note": "No likeness survives; al-Masudi's map of the world, in which his voyage is told."}], "sources": ["khashkhash-ibn-saeed"]},
-  "henry-sinclair-earl-of-orkney": {"view": {"lat": 59, "lon": -3, "zoom": 4}, "name": "Henry Sinclair, Earl of Orkney", "aka": ["Henry St. Clair"], "bio": "A Scottish nobleman (c. 1345 – c. 1400, or a little after) invested with the earldom of Orkney by the king of Norway in 1379, and Lord High Admiral of Scotland. A modern legend has him cross the Atlantic to North America about 1398; the evidence for it is the Zeno letters of 1558, which most historians take for a hoax.", "images": [{"file": "Henry_Sinclair_Statue.jpg", "kind": "modern", "author": "Steven Wood Collins", "date": "2022", "licence": "CC BY 4.0", "note": "No likeness is known; a statue of him at the lighthouse on Noss, Scotland."}], "sources": ["henry-i-sinclair"]}
+  "khashkhash-ibn-saeed": {"view": {"lat": 37, "lon": -8, "zoom": 4}, "name": "Khashkhash ibn Saeed ibn Aswad", "aka": ["Khashkhash", "Khoshkhash"], "bio": "An Andalusian seaman said by al-Masudi, in The Meadows of Gold (947), to have sailed out into the Atlantic with a company of young men from Córdoba and come back after a long time with rich booty. Later writers have him of Delba (Palos de la Frontera) or Pechina, sailing in 889 to an unknown land, Arḍ Majhūlah. Nothing else is known of him.", "images": [{"file": "Al_Masudi's_Map_of_the_World.JPG", "kind": "map", "author": "after al-Masudi", "date": "undated", "licence": "Public domain", "note": "No likeness survives; a map of the world after al-Masudi, whose book The Meadows of Gold tells of his voyage."}], "sources": ["khashkhash-ibn-saeed"]},
+  "henry-sinclair-earl-of-orkney": {"view": {"lat": 59, "lon": -3, "zoom": 4}, "name": "Henry Sinclair, Earl of Orkney", "aka": ["Henry St. Clair"], "bio": "A Scottish nobleman (c. 1345 – c. 1400, or a little after) invested with the earldom of Orkney by the king of Norway in 1379, and Lord High Admiral of Scotland. A modern legend has him cross the Atlantic to North America about 1398; the evidence for it is the Zeno letters of 1558, which most historians take for a hoax.", "images": [{"file": "Map_by_nicolo_zeno_1558.jpg", "kind": "map", "author": "after Nicolò Zeno, in a book by Heinrich Peter von Eggers", "date": "1793", "licence": "Public domain", "note": "No likeness is known; the Zeno map, first printed in 1558, in a copy of 1793. It came out with the letters that the story of his voyage rests on."}], "sources": ["henry-i-sinclair"]}
 }

@@ -3272,12 +3272,12 @@
       "page": "https://commons.wikimedia.org/wiki/File:Al_Masudi%27s_Map_of_the_World.JPG",
       "sha1": "b934b51fe9de0dc0d632233d492bb1bd9e1d0c45"
     },
-    "Henry_Sinclair_Statue.jpg": {
-      "src": "people/henry-sinclair-statue.jpg",
-      "width": 401,
-      "height": 368,
-      "page": "https://commons.wikimedia.org/wiki/File:Henry_Sinclair_Statue.jpg",
-      "sha1": "c3ac3abc1a8fcecb0f88504d221a449f5cd63874"
+    "Map_by_nicolo_zeno_1558.jpg": {
+      "src": "people/map-by-nicolo-zeno-1558.jpg",
+      "width": 640,
+      "height": 536,
+      "page": "https://commons.wikimedia.org/wiki/File:Map_by_nicolo_zeno_1558.jpg",
+      "sha1": "a529631b1b0135526282558144ef26f82bb6bc58"
     }
   }
 }
