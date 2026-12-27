@@ -924,3 +924,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261227t003208z
 - The drawer's sheet line sits under Reset and Copy link, names every chart in view and one grid sheet with a count of the rest, and in a page turn names the band mostly reached; de la Cosa's link goes to the Factum Foundation's viewer and the Carta Marina's to Munich's copy Undo: move #sheetLine in public/index.html; the other defaults are one line each, named in the PR body ([#501](https://github.com/mark-brannan/portolani/pull/501))
+
+### 20261227t212749z
+- overlay README says 'scale factor' for degrees per px; the stored key stays scale Undo: revert the sentence in docs/overlay/README.md ([#506](https://github.com/mark-brannan/portolani/pull/506))
