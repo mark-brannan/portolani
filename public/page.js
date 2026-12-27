@@ -92,6 +92,12 @@ const SHORT = { vivid: 'v', scanned: 's', plain: 'p', debry: 'd', kitab: 'k' };
 const LONG = Object.fromEntries(Object.entries(SHORT).map(([k, v]) => [v, k]));
 const encodeKey = (key) => { const [pack, id] = key.split('/'); return `${SHORT[pack] ?? pack}:${id}`; };
 const decodeKey = (t) => { const i = t.indexOf(':'); return `${LONG[t.slice(0, i)] ?? t.slice(0, i)}/${t.slice(i + 1)}`; };
+// the sprites a link or a look names; one this site lacks is left out, and the console says which
+const knownKeys = (names, by) => names.filter((t) => {
+  const known = BY_KEY.has(decodeKey(t));
+  if (!known) console.warn(`${by}: no sprite ${t} on this site`);
+  return known;
+}).map(decodeKey);
 
 // ---------------------------------------------------------------- the hash
 
@@ -192,7 +198,7 @@ function voyagesFromHash(q) {
 // The selection a hash names; an older link's rendering, styles and kinds become the selection they drew.
 function selectionFromHash() {
   const q = hashParams();
-  if (q.has('sprites')) return new Set(q.get('sprites').split(',').filter(Boolean).map(decodeKey).filter((k) => BY_KEY.has(k)));
+  if (q.has('sprites')) return new Set(knownKeys(q.get('sprites').split(',').filter(Boolean), 'sprites='));
   if (!LEGACY_KEYS.some((k) => q.has(k))) return new Set(DEFAULT_SET);
   const rendering = RENDERINGS.includes(q.get('rendering')) ? q.get('rendering') : LEGACY_PACK[q.get('pack')] ?? 'vivid';
   const chosen = chooseSprites(MANIFESTS, { rendering, rose: q.get('rose') || undefined, monster: q.get('monster') || undefined, town: q.get('town') || undefined });
@@ -337,7 +343,7 @@ $('drawer').addEventListener('click', (e) => {
   const b = e.target.closest('.thumb');
   if (!b) return;
   const key = b.dataset.key;
-  if (b === none || CARTOUCHES.includes(key)) { for (const k of CARTOUCHES) selection.delete(k); if (key) selection.add(key); }
+  if (b === none || CARTOUCHES.includes(key)) { for (const k of CARTOUCHES) selection.delete(k); if (key) selection.add(key); laid = null; }
   else if (selection.has(key)) selection.delete(key); else selection.add(key);
   changed();
 });
@@ -745,7 +751,7 @@ if (UI) {
       ['everything', 'Everything', 'the default: every figure the chart draws', () => new Set(DEFAULT_SET)],
       ['scans', 'Scans', 'figures cut from the old charts, with the default cartouche', () => ofPack((s) => scan.has(s.pack) || (s.kind === 'cartouche' && s.pack === 'vivid'))],
       ['drawn', 'Drawn', 'the vector redrawings', () => ofPack((s) => s.pack === 'vivid')],
-      ['plain', 'Plain', 'a rose, a cartouche and tower towns, drawn in code', () => new Set(SPRITES.filter((s) => s.pack === 'plain').map((s) => s.key))],
+      ['plain', 'Code-drawn', 'a rose, a cartouche and tower towns, drawn in code', () => new Set(SPRITES.filter((s) => s.pack === 'plain').map((s) => s.key))],
       ['bare', 'Bare chart', 'a rose and a cartouche, no creatures or towns', () => new Set(SPRITES.filter((s) => DEFAULT_SET.has(s.key) && ['rose', 'cartouche'].includes(s.kind) && s.pack === 'vivid').map((s) => s.key))],
     ];
     body.insertAdjacentHTML('beforeend', '<h3>Presets</h3><div class="presets" role="radiogroup" aria-label="Preset"></div><h3>Switches</h3><div class="switches" role="group" aria-label="Decorations"></div>');
@@ -854,7 +860,7 @@ async function render() {
       debug: parseDebug(style.debug).debug, tune: parseTune(style.tune).tune,
     });
     if (me !== run) return; // a newer change or a move superseded this one
-    ground = { world, coarse, bg, voyages: scene.voyages, marks: drawnMarks(scene, data), peaks: drawnPeaks(scene, data), anchored: anchorScene(scene, data), overlays: scene.overlays, cards: { cartouche: kinds.includes('cartouche') ? scene.cartouche : null, scaleSprite: scene.scaleSprite, scale: style.scale, bg } };
+    ground = { world, coarse, bg, clear: data.clear, voyages: scene.voyages, marks: drawnMarks(scene, data), peaks: drawnPeaks(scene, data), anchored: anchorScene(scene, data), overlays: scene.overlays, cards: { cartouche: kinds.includes('cartouche') ? scene.cartouche : null, scaleSprite: scene.scaleSprite, scale: style.scale, bg } };
     if (JSON.stringify(voyageInk()) !== inkKey) { showVoyage(); render(); return; } // the sheet laid or lifted changed which voyages cross it: draw again in their inks
     applyReveal(); applyPulse();
     if (style.autoTitle) $('title').value = scene.cartouche.title; // the box shows what the cartouche letters, and cannot be edited
@@ -865,11 +871,12 @@ async function render() {
     const t1 = performance.now();
     const fading = scene.overlays.find((o) => o.mode === 'sheet' && o.id === fadeIn);
     if (fading) { fadeIn = null; fading.alpha = 0; } // drawn without the sheet, which fades in over it
+    drawCards(); // before the scene, whose lakes keep off the title card
+    data.clear.push(...pinnedBoxes());
     ctx.clearRect(0, 0, W, H);
     drawScene(ctx, scene, data, bg, { scale: 1, x: 0, y: 0 });
     if (fading) fadeSheet(fading, data.proj, me);
     drawPictures(ctx);
-    drawCards();
     placeSheetChips(); showCompass();
     if (!fading || fading.alpha >= 1) placeLayer(); // a sheet fading in places it when whole
     preparePictures().then((fresh) => { if (fresh && me === run) repaint('pictures dealt'); }, () => {}); // the chosen subject's pictures, drawn once loaded
@@ -889,6 +896,12 @@ async function render() {
 // The cards: the cartouche at the top of the window and the scale bar at the foot of the map, each on a
 // canvas of its own, drawn at the sheet's size and shown at 1.1 times the sheet's scale on the page.
 const cardCartouche = $('cardCartouche'), cardScale = $('cardScale');
+// The toolbar and, on a phone, the title card, as boxes in canvas px: a lake's lozenge keeps off them (water.mjs)
+function pinnedBoxes() {
+  const c = canvas.getBoundingClientRect(), kx = W / c.width, ky = H / c.height;
+  return [document.querySelector('#where .row'), cardCartouche].map((el) => el.getBoundingClientRect()).filter((r) => r.width > 0)
+    .map((r) => ({ x0: (r.left - c.left) * kx, y0: (r.top - c.top) * ky, x1: (r.right - c.left) * kx, y1: (r.bottom - c.top) * ky }));
+}
 function drawCards(scaleOnly = false) { // scaleOnly: a moving frame, where only the scale bar depends on the view
   const c = ground?.cards, on = phone.matches && c;
   cardCartouche.hidden = !(on && c.cartouche);
@@ -910,12 +923,19 @@ addEventListener('resize', () => { drawCards(); hideTile(); $('cornerTurn').hidd
 // keep to the window's edges
 addEventListener('resize', () => { if (scrollX || scrollY) scrollTo(0, 0); });
 phone.addEventListener('change', () => { drawCards(); if (ground) render(); }); // the sheet is placed again with or without them
+// The toolbar covers another part of the map once the canvas changes size, with the window or, on a phone, with a drawer
+// opening or closing: the lozenges that keep off it are drawn again, any tile left up. A flight draws them when it lands.
+let resized = 0;
+new ResizeObserver(() => {
+  clearTimeout(resized);
+  if (ground && style.lakes === 'aguiar') resized = setTimeout(() => { if (!flightTo) { keepTile = true; render(); } }, 200);
+}).observe(canvas);
 
 // ---------------------------------------------------------------- the drawers
 
-// Six buttons in the row, left to right, and their drawers: the rose the configuration, the compass Find, the astrolabe
+// Seven buttons in the row, left to right, and their drawers: the rose the configuration, the compass Find, the astrolabe
 // the locations, the dividers the voyages and the medallion the people (each a vertical timeline), the chart the charts.
-// The anchor's button is hidden for now, its anchorages among the locations.
+// The anchor the anchorages, which the locations hold too.
 // At most one is open. A click on a button opens its drawer and a second click shuts it; a click on another
 // button shuts it and opens that one; Esc, or a
 // click or a focus outside the row and the drawer, shuts it. A choice in it leaves it open, and the map does what
@@ -1014,18 +1034,18 @@ const LEADS = new Map([...document.querySelectorAll('#drawer [data-lead-for]')].
 
 // Moods: five whole looks at a click, sparse to dense, and every control in the tabs below. A mood sets the
 // density, the placement, the figures and every style of the land, the water and the colours, each at its default
-// where the mood does not depart from it, so a mood replaces the whole look another left. Figures are named as the
-// hash names them (v:merman). All the things: every figure of every kind (the cartouche as chosen), the density at
-// the top, a new seed.
+// where the mood does not depart from it, the region names and the scale bar with them, so a mood replaces the whole
+// look another left. Figures are named as the hash names them (v:merman). All the things: every figure of every kind
+// (the cartouche as chosen), the density at the top, a new seed.
 const FIGURES = SPRITES.filter((s) => FIGURE_KINDS.includes(s.kind)).map((s) => s.key);
-const MOOD_STYLES = ['land', 'islands', 'seaTint', 'rivers', 'lakes', 'reefs', 'playas', 'peaks', 'mountains', 'mountainWash', 'trees', 'ink', 'parchment'];
+const MOOD_STYLES = ['land', 'islands', 'seaTint', 'rivers', 'lakes', 'reefs', 'playas', 'peaks', 'mountains', 'mountainWash', 'trees', 'ink', 'parchment', 'regionSet', 'regionStyle', 'scale', 'scaleBorder'];
 const PLAIN_LOOK = Object.fromEntries(MOOD_STYLES.map((k) => [k, DEFAULTS[k]]));
 const HILLS = ['v:mountains-a', 'v:mountains-b', 'v:mountains-c'];
 const AGUIAR_SCAN = ['venice', 'genoa', 'lisbon', 'lake', 'lake-moat', 'smina', 'jerusalem', 'ceuta', 'avignon'].map((t) => `s:town-aguiar-${t}`);
 const AGUIAR_DRAWN = ['walled', 'walled-2', 'walled-3', 'hall', 'hall-2', 'hall-3', 'towers', 'towers-2', 'towers-3', 'hill', 'hill-2', 'hill-3', 'church', 'church-2', 'church-3', 'gate', 'gate-2', 'gate-3', 'venice', 'moat'].map((t) => `v:town-aguiar-${t}`);
 // a look with fixed figures, at the charts' own places; its chip shows the first of its figures of each of `kinds`
 const fixedMood = (label, note, kinds, figures, styles) => {
-  const look = { ...PLAIN_LOOK, placement: 'historic', ...styles }, keys = figures.map(decodeKey).filter((k) => BY_KEY.has(k));
+  const look = { ...PLAIN_LOOK, placement: 'historic', ...styles }, keys = knownKeys(figures, label);
   return { label, note, kinds, keys, set: () => ({ ...look, selection: new Set(keys) }),
     is: () => Object.entries(look).every(([k, v]) => style[k] === v) && sameSet(selection, new Set(keys)) };
 };
@@ -1036,18 +1056,40 @@ const MOODS = [
     ['s:rose-catalan', 's:rose-catalan-small', 'v:rose-catalan', 'v:rose-catalan-small', 'v:cartouche-frame', 'v:merman', 'v:hippocampus', 'v:galley', 'v:caravel', ...HILLS, ...AGUIAR_SCAN],
     { density: 0.5, islands: true, seaTint: true, mountains: 'off' }), // the Catalan hills carry the relief
   fixedMood('Woodcut', 'printed: ink on paper, the Carta Marina’s and Paré’s creatures, hatched mountains', ['monster', 'ship'],
-    ['p:rose', 's:cartouche-dewit', 's:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:pare-truie', 's:pare-boar', 's:pare-lion', 's:pare-calf', 's:pare-elephant', 's:pare-bear', 's:pare-seaman', 's:pare-bishop', 'd:debry-monster', 's:ship-a', 's:ship-b', 's:ship-w-key', 's:ship-w-buss', 'd:debry-ship-a', 'd:debry-ship-b', 'd:debry-canoe', 'p:tower', 'p:tower-dome', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
+    ['p:rose', 's:cartouche-dewit', 's:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:ziphius', 's:serpent-spotted', 's:vermis', 's:pare-truie', 's:pare-boar', 's:pare-lion', 's:pare-calf', 's:pare-elephant', 's:pare-bear', 's:pare-seaman', 's:pare-bishop', 'd:debry-monster', 's:ship-a', 's:ship-b', 's:ship-svetica', 's:ship-gotland', 's:ship-oland', 's:ship-w-key', 's:ship-w-buss', 'd:debry-ship-a', 'd:debry-ship-b', 'd:debry-canoe', 'p:tower', 'p:tower-dome', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
     { density: 1, land: 'off', rivers: 'marina', lakes: 'marina', mountains: 'ink', mountainWash: false, trees: 'ink', ink: '#1d1913', parchment: '#efe9dc' }),
   fixedMood('Illuminated', 'gilt land, blue rivers, coloured islands, the scanned roses, every Aguiar town', ['rose', 'monster', 'town'],
     ['s:rose-aguiar', 's:rose-catalan', 's:rose-catalan-small', 's:rose-prunes', 's:rose-aguiar-b', 'k:rose-kitab', 'v:rose-fleurs', 'v:rose-fleurs-small', 'v:cartouche-frame', 'v:sea-dragon', 'v:sea-lion', 'v:dolphin', 'v:merman', 'v:hippocampus', 'v:walrus', 'v:galleon', 'v:caravel-heraldic', 'v:carrack', 'v:galley', 'v:caravel', ...HILLS, ...AGUIAR_SCAN, ...AGUIAR_DRAWN],
     { density: 1.5, land: 'gilt', islands: true, seaTint: true, rivers: 'aguiar', lakes: 'aguiar', trees: 'marina' }),
   { label: 'All the things', note: 'density 2, re-rolled, every figure on, the styles at their defaults', kinds: FIGURE_KINDS, keys: FIGURES, all: true,
-    set: () => {
-      const cartouche = CARTOUCHES.filter((k) => selection.has(k));
-      return { ...PLAIN_LOOK, density: 2, placement: `seed:${(Math.random() * 2 ** 31) | 0}`, selection: new Set([...FIGURES, ...(cartouche.length ? cartouche : CARTOUCHES.filter((k) => DEFAULT_SET.has(k)))]) };
-    },
+    set: () => ({ ...PLAIN_LOOK, density: 2, placement: `seed:${(Math.random() * 2 ** 31) | 0}`, selection: new Set([...FIGURES, ...ownCartouche]) }),
     is: () => style.density === 2 && style.placement.startsWith('seed:') && FIGURES.every((k) => selection.has(k)) && MOOD_STYLES.every((k) => style[k] === PLAIN_LOOK[k]) },
 ];
+// The reader's own cartouche, None included: a look without one of its own keeps it, also after a mood that laid its own.
+// `laid` is the cartouche the last look or mood put on the map, null once the reader picks one; any other on the map is the
+// reader's. A link holds one cartouche: a mood's link reads as the mood's own, with the default the reader's.
+const cartoucheOn = () => CARTOUCHES.filter((k) => selection.has(k));
+const DEFAULT_CARTOUCHE = CARTOUCHES.filter((k) => DEFAULT_SET.has(k));
+let ownCartouche, laid;
+function linkCartouche() {
+  ownCartouche = DEFAULT_CARTOUCHE;
+  laid = MOODS.some((m) => !m.all && m.is()) ? String(cartoucheOn()) : null;
+}
+linkCartouche();
+function wear(look) {
+  if (String(cartoucheOn()) !== laid) ownCartouche = cartoucheOn();
+  const { selection: next, ...styles } = look.set();
+  style = { ...style, ...styles };
+  selection = next;
+  laid = String(cartoucheOn());
+  showPlacement(); changed();
+}
+const lookChip = (look, strip) => {
+  const b = chipButton('radio', strip, Object.assign(document.createElement('b'), { textContent: look.label }), Object.assign(document.createElement('small'), { textContent: look.note }));
+  b.classList.add('preset'); b.title = `${look.label}: ${look.note}`;
+  b.addEventListener('click', () => wear(look));
+  return b;
+};
 const moods = Object.assign(document.createElement('div'), { className: 'presets moods' });
 moods.setAttribute('role', 'radiogroup'); moods.setAttribute('aria-label', 'Mood');
 for (const m of MOODS) {
@@ -1060,17 +1102,46 @@ for (const m of MOODS) {
     const of = m.keys.map((k) => BY_KEY.get(k)).filter((s) => s.kind === kind), pick = (m.all ? of.filter((s) => !DEFAULT_SET.has(s.key)) : []).concat(of)[0];
     if (pick) strip.append(...sampleOf(pick).children);
   }
-  const b = chipButton('radio', strip, Object.assign(document.createElement('b'), { textContent: m.label }), Object.assign(document.createElement('small'), { textContent: m.note }));
-  b.classList.add('preset'); if (m.all) b.classList.add('all'); b.title = `${m.label}: ${m.note}`;
-  b.addEventListener('click', () => {
-    const { selection: next, ...look } = m.set();
-    style = { ...style, ...look };
-    selection = next;
-    showPlacement(); changed();
-  });
+  const b = lookChip(m, strip);
+  if (m.all) b.classList.add('all');
   moods.append(b);
 }
-showMoods = () => { MOODS.forEach((m, i) => moods.children[i].setAttribute('aria-checked', String(m.is()))); };
+
+// Draw it as…: a look after a named chart, its figures cut from that chart's own scan where the packs have them, its
+// paper and ink sampled from the scan (docs/mockups/presets). It sets what a mood sets, but the cartouche stays the
+// reader's.
+const chartLook = (label, note, kinds, figures, styles) => {
+  const look = { ...PLAIN_LOOK, density: DEFAULTS.density, placement: '', ...styles }, keys = knownKeys(figures, label);
+  return { label, note, kinds, keys, set: () => ({ ...look, selection: new Set([...keys, ...ownCartouche]) }),
+    is: () => Object.entries(look).every(([k, v]) => style[k] === v) && sameSet(new Set([...selection].filter((k) => !CARTOUCHES.includes(k))), new Set(keys)) };
+};
+const LOOKS = [
+  chartLook('Catalan Atlas, 1375', 'Cresques’s gilt roses, coloured islands and a red Red Sea, the realms it names in red and blue', ['rose', 'ship', 'monster'],
+    ['s:rose-catalan', 's:rose-catalan-small', 's:catalan-ship', 's:catalan-junk', 's:catalan-siren', ...HILLS, 'p:tower', 'p:tower-dome', 'p:tent'],
+    { density: 0.5, placement: 'seeded', land: 'off', islands: true, seaTint: true, rivers: 'plain', lakes: 'plain', mountains: 'off', trees: 'off', regionSet: 'catalan-1375', regionStyle: 'combination', ink: '#6a5b53', parchment: '#ccc4b5' }),
+  chartLook('Genoese, c. 1320–50', 'the working chart: coasts, names, coloured islets and the rhumb web, no roses and nothing on the sea', [],
+    [], { density: 0, land: 'off', islands: true, rivers: 'off', lakes: 'off', mountains: 'off', trees: 'off', peaks: 'off', scale: 'chevron', ink: '#716751', parchment: '#c1b6a6' }),
+  chartLook('Plain', 'no chart’s hand: the rose, towers and lines drawn in code, no washes or relief', ['rose', 'town'],
+    ['p:rose', ...SPRITES.filter((s) => s.pack === 'plain' && s.kind === 'town').map((s) => encodeKey(s.key))],
+    { land: 'off', rivers: 'plain', lakes: 'plain', mountains: 'off', trees: 'off', peaks: 'off' }),
+  chartLook('Aguiar, 1492', 'the oldest dated Portuguese chart: its roses and walled towns, wiggled rivers, lakes as lozenges, no creatures', ['rose', 'town'],
+    ['s:rose-aguiar', 's:rose-aguiar-b', ...AGUIAR_SCAN, ...AGUIAR_DRAWN, ...HILLS],
+    { density: 0.5, land: 'off', seaTint: true, rivers: 'aguiar', lakes: 'aguiar', mountains: 'off', trees: 'off', ink: '#596456', parchment: '#eae9db' }),
+  chartLook('Carta Marina, 1539', 'Olaus Magnus’s woodcut: a crowded sea of monsters and ships, coloured hills and woods, hatched lakes', ['monster', 'ship'],
+    ['s:serpent-a', 's:whale-b', 's:pistrix-c', 's:cete-e', 's:ziphius', 's:serpent-spotted', 's:vermis', 's:ship-a', 's:ship-b', 's:ship-svetica', 's:ship-gotland', 's:ship-oland', 'p:rose', 'p:house', 'p:church', 'p:castle', 'p:round-tower', 'p:tent'],
+    { density: 1.5, placement: 'seeded', land: 'off', islands: true, rivers: 'marina', lakes: 'marina', playas: 'ruled', mountains: 'ink', mountainWash: true, trees: 'marina', ink: '#313428', parchment: '#ded2af' }),
+];
+const looks = Object.assign(document.createElement('div'), { className: 'presets looks' });
+looks.setAttribute('role', 'radiogroup'); looks.setAttribute('aria-labelledby', 'h-looks');
+for (const l of LOOKS) {
+  const strip = Object.assign(document.createElement('span'), { className: 'sample' }), { parchment, ink, scale } = l.set();
+  for (const kind of l.kinds) { const s = l.keys.map((k) => BY_KEY.get(k)).find((x) => x.kind === kind); if (s) strip.append(...sampleOf(s).children); }
+  if (scale !== DEFAULTS.scale) strip.insertAdjacentHTML('beforeend', SCALE_GLYPHS[scale]);
+  strip.append(Object.assign(document.createElement('span'), { className: 'paper', style: `background:${parchment};box-shadow:inset 0 0 0 3px ${ink}` }));
+  looks.append(lookChip(l, strip));
+}
+showMoods = () => { for (const [row, all] of [[moods, MOODS], [looks, LOOKS]]) all.forEach((l, i) => row.children[i].setAttribute('aria-checked', String(l.is()))); };
+
 let tab = 0;
 function buildDrawer() {
   const box = $('layoutGroups'), tabs = document.createElement('div');
@@ -1093,7 +1164,8 @@ function buildDrawer() {
   };
   [...tabs.children].forEach((b, i) => b.addEventListener('click', () => show(i)));
   const heading = Object.assign(document.createElement('h2'), { id: 'h-mood', textContent: 'Mood' });
-  box.append(heading, Object.assign(document.createElement('p'), { className: 'lead', textContent: 'None lit is Default. A mood sets the whole look; every control below still moves.' }), moods, tabs, ...panes);
+  box.append(heading, Object.assign(document.createElement('p'), { className: 'lead', textContent: 'None lit is Default. A mood sets the whole look; every control below still moves.' }), moods,
+    Object.assign(document.createElement('h2'), { id: 'h-looks', textContent: 'Draw it as…' }), looks, tabs, ...panes);
   for (const s of document.querySelectorAll('#drawer section.home')) s.hidden = true;
   box.hidden = false;
   show(tab);
@@ -1116,7 +1188,7 @@ function moved(next, flying = false) {
 function paintFrame(doing) {
   const t = performance.now();
   // the 10m cells placed last while they cover the view; 50m otherwise, until it stops and is placed again
-  drawGround(ctx, covers(ground.world, view) ? ground.world : ground.coarse, view, ground.bg);
+  drawGround(ctx, covers(ground.world, view) ? ground.world : ground.coarse, view, ground.bg, ground.clear);
   // the placed ornaments, held to the earth; a flight leaves them out once it is more than fly.hold zoom levels from
   // where they were placed, since shrunk they crowd into a blot and grown they smear, and the coast keeps the place
   const anchored = !flightTo || Math.abs(Math.log2(viewProjection(view).k / ground.anchored.k)) <= fly.hold;
@@ -1568,10 +1640,10 @@ function regionMarks(proj, rect) {
   });
 }
 // The ornaments and bare hubs on the map a click at `at` can find (scene.mjs figureHits, hubHits): none where a laid chart's sheet lies on the point,
-// nor one whose middle a sheet covers
-const figuresSeen = (proj, at) => {
-  const sheeted = (x, y) => sheetsShown().some((u) => onSheet(u, proj, u.sheet, x, y));
-  return sheeted(...at) ? [] : [figureHits, hubHits].flatMap((hits) => hits(ground?.anchored, proj, FULL, placed.zoom)).filter((m) => !sheeted(m.x, m.y));
+// nor one whose middle a sheet covers. Given a list of kinds in place of `at` (and a zoom), those kinds alone, at that zoom.
+const figuresSeen = (proj, at, zoom = placed.zoom) => {
+  const kinds = Array.isArray(at) ? at : [figureHits, hubHits], sheeted = (x, y) => sheetsShown().some((u) => onSheet(u, proj, u.sheet, x, y));
+  return !Array.isArray(at) && at && sheeted(...at) ? [] : kinds.flatMap((hits) => hits(ground?.anchored, proj, FULL, zoom)).filter((m) => !sheeted(m.x, m.y));
 };
 // `group`: the marks within a tap's reach of each other (groupMarks) that the one found is among, when it is a drawn mark
 const FULL = { x0: 0, y0: 0, x1: W, y1: H };
@@ -1642,7 +1714,7 @@ function drawLayer(g, proj, zoom, badges = true, now = performance.now()) {
       if (kept) drawNoteMark(g, m);
     }
   });
-  if (p && pulse.all) for (const m of [...(zoom >= POI_ZOOM ? sightsHit(proj, FULL) : []), ...regionMarks(proj, FULL), ...laidNotes(proj, FULL)]) drawNoteRing(g, m, p.ring, p.alpha);
+  if (p && pulse.all) for (const m of [...(zoom >= POI_ZOOM ? sightsHit(proj, FULL) : []), ...regionMarks(proj, FULL), ...laidNotes(proj, FULL), ...figuresSeen(proj, [hubHits], zoom)]) drawNoteRing(g, m, p.ring, p.alpha);
   if (badges) for (const { marks, lead } of groupMarks(pointMarks(proj, zoom), cssPx(TAP_REACH))) if (marks.length > 1) drawBadge(g, lead, marks.length);
   g.restore();
 }
@@ -1703,7 +1775,7 @@ function repaintLayer(now = performance.now()) {
   drawLayer(ctx, viewProjection(placed), placed.zoom, true, now);
 }
 
-// Find's Points of interest: the red rings round every point of interest in view and drawn: the places (at POI_ZOOM, where their marks show), the lettered regions and the laid charts' notes
+// Find's Points of interest: the red rings round every point of interest in view and drawn: the places (at POI_ZOOM, where their marks show), the lettered regions, the laid charts' notes and the bare hubs, which have nothing drawn to show them
 $('findPoi').addEventListener('click', () => startPulse([], true));
 
 // ---------------------------------------------------------------- going somewhere
@@ -1722,7 +1794,7 @@ const CAPTION = 'notes to come'; // the line under an entry until its caption is
 // else the first; an era's span of years shows beside its heading with its count;
 // a row: [name, view, title, text], the title the cartouche's when it differs from the name. A row with a tile
 // in SIGHT_TILES takes the line under its name (the tile's date) and its caption (the tile's text) from it.
-const ANCHORAGES = [ // the anchor's drawer is hidden for now; its home rows and groups head and close the Locations list (LOCATIONS)
+const ANCHORAGES = [ // the anchor's drawer; its home rows and groups also head and close the Locations list (LOCATIONS)
   ['', [
     ['Home: the Mediterranean', DEFAULT_VIEW, 'The Mediterranean'],
     ['The world', at(10, 25, 0), 'The World'],
@@ -2898,6 +2970,7 @@ function dealRect() {
   let { x0, x1, y0, y1 } = r;
   const row = document.querySelector('#where .row')?.getBoundingClientRect();
   if (row) y0 = Math.max(y0, toY(row.bottom + gap));
+  if (!cardCartouche.hidden) y0 = Math.max(y0, toY(cardCartouche.getBoundingClientRect().bottom + gap)); // and under the title card, which sits below the row
   const d = openDrawer()?.getBoundingClientRect?.();
   if (d && d.width >= innerWidth * 0.9) y1 = Math.min(y1, toY(d.top - gap));
   else if (d && d.left < innerWidth / 2) x0 = Math.max(x0, toX(d.right + gap));
@@ -3306,21 +3379,26 @@ const caption = (text) => `<span class="notes">${text ?? CAPTION}</span>`;
 const placeInfo = new Map(); // a listed place's details, by name: { title, date, text }
 const SIGHT_NAMES = new Set(SIGHTS.flatMap(([, items]) => items.map(([name]) => name))); // the eras' ports, which carry a details card
 {
-  const list = $('sightsList'), groups = LOCATIONS;
   const rows = (items) => items.map(([name, v, title, text, tag]) => { const tile = SIGHT_TILES[name];
     if (SIGHT_NAMES.has(name)) placeInfo.set(name, { title: title ?? name, date: [tile?.date, tag].filter(Boolean).join(' · '), text: text ?? tile?.text ?? CAPTION });
-    return `<li><button type="button" data-place="${places.push({ name, view: { ...v, title: title ?? name } }) - 1}">${title?.startsWith(`${name} (`) ? title : name}${tile?.date ? `<small>${[tile.date, tag].filter(Boolean).join(' · ')}</small>` : ''}</button>${caption(text ?? tile?.text)}</li>`; }).join('');
-  const first = groups.findIndex(([group, , open]) => group && open), opened = first >= 0 ? first : groups.findIndex(([group]) => group);
-  list.innerHTML = groups.map(([group, items, , span], i) => (group ? `<li class="group${i === opened ? ' open' : ''}"><button type="button" class="fold" aria-expanded="${i === opened}">${group}<small>${[items.length, span].filter(Boolean).join(' · ')}</small></button><div class="rows"><div${i === opened ? '' : ' inert'}><ul class="places">${rows(items)}</ul></div></div></li>` : rows(items))).join('');
-  list.addEventListener('click', (e) => {
-    const b = e.target.closest('[data-place]');
-    if (!b) return;
-    const { name, view: to } = places[b.dataset.place];
-    clearSheetFor(to);
-    if (handheld()) hideTile(); // a phone shows the one card, the drawer's, under the row: no tile on the map over the sheet
-    if (SIGHT_NAMES.has(name)) chooseSight(name, DEFAULTS.pictures, null, null, to); else goTo(to); // a place with pictures deals them as the map arrives
-    if (placeInfo.has(name)) { placeShown = name; showSightCard(); $('sightCard').scrollIntoView({ block: 'nearest' }); }
-  });
+    let k = places.findIndex((p) => p.name === name); // a place in both lists is one place
+    if (k < 0) k = places.push({ name, view: { ...v, title: title ?? name } }) - 1;
+    return `<li><button type="button" data-place="${k}">${title?.startsWith(`${name} (`) ? title : name}${tile?.date ? `<small>${[tile.date, tag].filter(Boolean).join(' · ')}</small>` : ''}</button>${caption(text ?? tile?.text)}</li>`; }).join('');
+  const fill = (list, groups) => {
+    const first = groups.findIndex(([group, , open]) => group && open), opened = first >= 0 ? first : groups.findIndex(([group]) => group);
+    list.innerHTML = groups.map(([group, items, , span], i) => (group ? `<li class="group${i === opened ? ' open' : ''}"><button type="button" class="fold" aria-expanded="${i === opened}">${group}<small>${[items.length, span].filter(Boolean).join(' · ')}</small></button><div class="rows"><div${i === opened ? '' : ' inert'}><ul class="places">${rows(items)}</ul></div></div></li>` : rows(items))).join('');
+    list.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-place]');
+      if (!b) return;
+      const { name, view: to } = places[b.dataset.place];
+      clearSheetFor(to);
+      if (handheld()) hideTile(); // a phone shows the one card, the drawer's, under the row: no tile on the map over the sheet
+      if (SIGHT_NAMES.has(name)) chooseSight(name, DEFAULTS.pictures, null, null, to); else goTo(to); // a place with pictures deals them as the map arrives
+      if (placeInfo.has(name)) { placeShown = name; showSightCard(); $('sightCard').scrollIntoView({ block: 'nearest' }); }
+    });
+  };
+  fill($('sightsList'), LOCATIONS);
+  fill($('anchorages'), ANCHORAGES);
 }
 // The Points of interest drawer's details of the place last clicked in it, at the drawer's foot, as the person card shows
 // a person: its name and date, its tile's text, and its pictures as thumbnails, each putting its picture on the table or
@@ -3794,7 +3872,7 @@ $('compareLine').addEventListener('pointerdown', (e) => {
 });
 let typing = 0; // a typed title is placed when the typing pauses, not on every key: a placement takes up to a few hundred ms
 $('title').addEventListener('input', () => { clearTimeout(typing); typing = setTimeout(readControls, 400); });
-addEventListener('hashchange', () => { dealing = null; hoverOpen = hoverFromHash(); showHover(); setPeopleView(peopleViewFromHash(), false); view = viewFromHash(); style = styleFromHash(); selection = selectionFromHash(); showStyle(); showPlacement(); showVoyage(); showPeople(); render(); });
+addEventListener('hashchange', () => { dealing = null; hoverOpen = hoverFromHash(); showHover(); setPeopleView(peopleViewFromHash(), false); view = viewFromHash(); style = styleFromHash(); selection = selectionFromHash(); linkCartouche(); showStyle(); showPlacement(); showVoyage(); showPeople(); render(); });
 showPlacement();
 render();
 

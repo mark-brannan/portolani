@@ -1503,10 +1503,10 @@ function placeSheetRoses(data, world, { bigSizePx, smallSize, roses }) {
     // what is kept is decided in the frame; the page's projection only says where it falls and whether it is seen
     const put = (sprite, n) => { held[sh.id] = (held[sh.id] ?? 0) + 1; if (shows(data.proj, n.lon, n.lat)) { const [fx, fy] = fp.project(n.lon, n.lat); roseDraws.push({ sprite, ...at(n), lon: n.lon, lat: n.lat, fx, fy, size: sprite.sizePx, sheet: sh.name, sheetId: sh.id, band: sh.inked }); } };
     // a rose is the hub of the lines drawn, so a chart's own roses replace the network's only where its set lists
-    // them; a set with no rose (de la Cosa's, whose ring is not yet read) keeps the roses of the network it draws
+    // them; a set with no rose keeps the roses of the network it draws. One at the sheet's own hub is its big rose
     if (ownSet(world, sh) && ownFigures(sh, 'rose').length) {
       // a chart's own roses are inside the sheet's allotment, like every other ornament of it
-      for (const f of ownFigures(sh, 'rose').slice(0, allotment(sh))) { const r = figureSprite(sh, roses, ring, f); put({ ...r, sizePx: capBig(r.sizePx) }, f); }
+      for (const f of ownFigures(sh, 'rose').slice(0, allotment(sh))) { const r = figureSprite(sh, roses, f.lon === c.lon && f.lat === c.lat ? [big] : ring, f); put({ ...r, sizePx: capBig(r.sizePx) }, f); }
       continue;
     }
     // a smaller kept sheet's ground is its own: no rose of this sheet is placed there
@@ -2408,7 +2408,7 @@ export function keptGround(data) {
 function paintWater(g, data) {
   const river = RIVERS[STYLE.rivers], lake = LAKES[STYLE.lakes];
   if (!(river || lake) || !water) return;
-  const paint = { proj: data.proj, palette: { ink: STYLE.ink, pigments: [STYLE.red, STYLE.rose, STYLE.green], seedOf } };
+  const paint = { proj: data.proj, palette: { ink: STYLE.ink, pigments: [STYLE.red, STYLE.rose, STYLE.green], seedOf }, clear: data.clear };
   const kept = keptWater(data);
   if (river) river(g, paint, kept.rivers.filter((r) => !(lake && r.inLake)));
   if (lake) lake(g, paint, kept.lakes);
@@ -2433,10 +2433,11 @@ const paintCoast = (g, data, coast) =>
 
 // Parchment, land, water and coast for any view: what a drag draws each frame. The ornaments and the
 // lattice follow (drawAnchored), with the relief, trees, names and city plans (IN_DRAG); the stop places and draws the scene whole (drawScene).
-function drawGround(g, world, view, bg) {
+// `clear`: the boxes a lozenge keeps off (water.mjs), those of the scene last placed, so none comes or goes at the stop.
+function drawGround(g, world, view, bg, clear = []) {
   const proj = makeProjection(view);
   const f = frameOf(proj, 16 / proj.k / RAD); // 16 px, so strokes at the edge survive
-  const data = { proj, isles: islesLacking(world, view.zoom).filter((i) => nearLL(f, i.lon, i.lat)) };
+  const data = { proj, clear, isles: islesLacking(world, view.zoom).filter((i) => nearLL(f, i.lon, i.lat)) };
   const drawn = drawnAt(view.zoom);
   const land = world.land.filter((l) => drawn(l) && meetsLL(f, l.box)).map((l) => l.poly);
   const coast = world.runs.filter((c) => drawn(c) && meetsLL(f, c.box)).map((c) => c.run);
@@ -3598,7 +3599,8 @@ const EVERY_ZOOM = Array.from({ length: 31 }, (_, z) => z);
 const IN_DRAG = { relief: new Set(EVERY_ZOOM), trees: new Set(EVERY_ZOOM), worldNames: new Set(EVERY_ZOOM), cities: new Set(EVERY_ZOOM) };
 function lateOf(scene, data, ll) {
   return {
-    relief: scene.relief && { peaks: scene.relief.peaks.map(ll), humps: scene.relief.humps.map(ll) },
+    // the peaks alone: a hump is never drawn as a shape, only stood on by a Catalan sprite, one of the ornaments
+    relief: scene.relief && { peaks: scene.relief.peaks.map(ll) },
     trees: [...(data.trees ?? []), ...(data.palms ?? [])].map((s) => ({ s, at: [s.lon, s.lat] })),
     worldNames: scene.worldNames.map(ll),
     // a city's plan is in the px of the view it was placed in; a frame draws it there, moved and grown about its centre
@@ -3620,9 +3622,9 @@ function drawLate(g, a, view, layers = LATE.filter((l) => IN_DRAG[l].has(Math.fl
   const { proj, at, scaled } = fr, late = a.late, palette = { ink: STYLE.ink, parchment: STYLE.parchment, land: STYLE.land, wash: STYLE.reliefWash };
   if (layers.includes('relief') && late.relief) {
     const s = scaled('mountain'), live = { peaks: [], humps: [] };
-    for (const kind of ['peaks', 'humps']) for (const { o, at: ll } of late.relief[kind]) {
+    for (const { o, at: ll } of late.relief.peaks) {
       const p = at(ll, o.w * s);
-      if (p) live[kind].push({ ...o, x: p[0], y: p[1], w: o.w * s, h: o.h * s });
+      if (p) live.peaks.push({ ...o, x: p[0], y: p[1], w: o.w * s, h: o.h * s });
     }
     drawRelief(g, { proj, palette }, live);
   }
@@ -3912,6 +3914,9 @@ export async function createScene(environment, opts = {}) {
     continentsEnd: zoomEnd(continentsZoom, CONTINENT_ZOOM_END), regionsEnd: zoomEnd(regionsZoom, REGION_ZOOM_END),
     scaleBar: scale in SCALE_STYLES && view.zoom >= SCALE_MIN_ZOOM && pinned, pinned, cartouchePos, scalePos, peaks: peaksWanted, peakNames, townSize: townBy, seed: legacy ? null : pickedSeed == null ? castSeed(view) : pickedSeed | 0, salt: legacy || pickedSeed == null ? 0 : pickedSeed | 0 }), show, scaleSprite, voyages, overlays, roseReach, roseLines: knobs.roselines === 1, debug, overlap, scalePos: cornerOf(scalePos, DEFAULT_SCALE_CORNER), scaleGap, zoom: view.zoom, turn: knobs.turn, bands: turned.map(({ band }) => band.band) };
   scene.voyages = placeDoubts(scene, data);
+  // what a lake's lozenge keeps off (water.mjs); the page adds its own buttons to it
+  const c = scene.cartouche;
+  data.clear = show.kinds.has('cartouche') ? [{ x0: c.x, y0: c.y, x1: c.x + c.w, y1: c.y + c.h }] : [];
   data.trees = TREES[STYLE.trees] ? plantTrees({ proj: data.proj, isLand: scene.field.isLand, scene, lakes: STYLE.lakes !== 'off' && water ? water.lakes : [], w: W, h: H }) : [];
   data.palms = plantPalms({ proj: data.proj, isLand: scene.field.isLand, scene, w: W, h: H,
     pois: scene.lesser.filter((l) => l.poi).map((l) => ({ x: l.x, y: l.y, palms: POIS.find((p) => p.name === l.name)?.palms ?? 0 })) });

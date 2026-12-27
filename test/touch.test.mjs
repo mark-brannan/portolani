@@ -180,6 +180,8 @@ for (const width of [360, 412]) {
       // sheet shut: the map has the window; both cards are shown and clear of it
       assert.equal(await page.evaluate(() => getComputedStyle(document.getElementById('drawer')).visibility), 'hidden');
       assert.ok(await visible('cardCartouche') && await visible('cardScale'), 'the cartouche and scale cards are not shown');
+      const row = await box('#where .row'), title = await box('#cardCartouche');
+      assert.ok(row.x >= 0 && (title.y >= row.y + row.height || title.x + title.width <= row.x), `the row runs off the window or covers the title card: row ${JSON.stringify(row)}, card ${JSON.stringify(title)}`);
       let map = await box('#map');
       assert.ok(map.x <= 0 && map.y <= 0 && map.x + map.width >= width && map.y + map.height >= height, `the map does not fill the window: ${JSON.stringify(map)}`);
       await shot('closed');
@@ -224,6 +226,26 @@ for (const width of [360, 412]) {
       map = await box('#map');
       assert.ok(Math.abs(map.y + map.height / 2 - height / 2) <= 2, 'the map did not come back to the middle of the window');
       assert.ok(map.y <= 0 && map.y + map.height >= height, `the map does not fill the window again: ${JSON.stringify(map)}`);
+
+      // the timelines are full-width sheets too, and a long voyage name leaves its eye beside it
+      for (const [b, id] of [['#people', '#peoplePanel'], ['#voyages', '#voyagesPanel']]) {
+        await page.tap(b);
+        await page.waitForTimeout(400);
+        assert.ok(Math.abs((await box(id)).width - width) <= 1, `${id} is not the window's width`);
+      }
+      await page.waitForSelector('#voyageList li[data-row]', { timeout: 60000 });
+      const orphaned = await page.$$eval('#voyageList li[data-row]', (rows) => rows.filter((li) => li.querySelector('.eye').getBoundingClientRect().top >= li.querySelector('.vname').getBoundingClientRect().bottom - 1).map((li) => li.dataset.row));
+      assert.deepEqual(orphaned, []);
+
+      // turned to landscape, the drawers styled by id open on the window too, at the docked width
+      await page.tap('#voyages');
+      await page.setViewportSize({ width: height, height: width });
+      for (const [b, id] of [['#go', '#goPanel'], ['#voyages', '#voyagesPanel'], ['#people', '#peoplePanel']]) {
+        await page.tap(b);
+        await page.waitForTimeout(400);
+        const docked = await box(id);
+        assert.ok(docked.x >= 0 && docked.width <= 420 && docked.height > width * 0.9, `${id} is not docked on the window: ${JSON.stringify(docked)}`);
+      }
       assert.deepEqual(errors, []);
     } finally {
       await browser.close();
@@ -254,7 +276,7 @@ test('mouse: the drawers open on a click, not a hover, one at a time below the r
 
     // each button opens its own drawer and shuts the one before; the row stays put and the drawer clear of it
     const row0 = await row();
-    for (const [b, d] of [['#open', 'drawer'], ['#go', 'goPanel'], ['#sights', 'sightsPanel'], ['#voyages', 'voyagesPanel'], ['#people', 'peoplePanel'], ['#charts', 'chartsDrawer']]) {
+    for (const [b, d] of [['#open', 'drawer'], ['#go', 'goPanel'], ['#sights', 'sightsPanel'], ['#voyages', 'voyagesPanel'], ['#people', 'peoplePanel'], ['#anchor', 'anchorPanel'], ['#charts', 'chartsDrawer']]) {
       await page.click(b);
       await page.waitForTimeout(400);
       assert.equal(await opened(d), true, `${b} did not open ${d}`);
@@ -264,6 +286,7 @@ test('mouse: the drawers open on a click, not a hover, one at a time below the r
       const box = await page.locator(`#${d}`).boundingBox();
       assert.ok(apart(box, row0), `${d} covers the row: ${JSON.stringify(box)}, row ${JSON.stringify(row0)}`);
     }
+    assert.ok(await page.locator('#anchorages [data-place]').count() > 0, 'the anchor\'s drawer is empty');
     assert.equal(await page.locator('.drawer .close, #close').count(), 0, 'a close button is back');
     // what can be tapped is 44 px: the row, the compass, the skull and the quarter turns
     for (const sel of ['#where .row button:not([hidden])', '#compass', '#sweep', '#walkLeft', '#walkRight']) {
@@ -959,6 +982,63 @@ test('phone: a tap looks, a pinch on the card zooms the map with it; a finger dr
   }
 });
 
+// (docs/spec/design.md, "a phone turned to landscape": "clear of the row of instruments and of the compass and the skull")
+for (const [width, height] of [[568, 320], [667, 375], [740, 360], [844, 390]]) {
+  test(`phone turned, ${width} by ${height}: every drawer opens clear of the row of instruments, the compass and the skull, and nothing in it runs off its side`, { skip, timeout: 240000 }, async () => {
+    const server = serve();
+    const browser = await chromium.launch();
+    try {
+      const ctx = await browser.newContext({ viewport: { width, height }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
+      const page = await ctx.newPage();
+      await page.goto(`http://localhost:${server.address().port}/#map=7/40/12`);
+      await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+      const buttons = await page.$$eval('#where .row button', (bs) => bs.map((b) => [b.id, b.getAttribute('aria-controls')]));
+      assert.equal(buttons.length, 7);
+      for (const [button, drawer] of buttons) {
+        await page.tap(`#${button}`); // the drawer before it is still open: a covered button would not take the tap
+        await page.waitForTimeout(400);
+        const { box, covered, over } = await page.evaluate((id) => {
+          const d = document.getElementById(id), r = d.getBoundingClientRect();
+          const covered = [...document.querySelectorAll('#where .row button, #compass, #sweep')].filter((e) => { const b = e.getBoundingClientRect(); return b.left < r.right && b.right > r.left && b.top < r.bottom && b.bottom > r.top; }).map((e) => e.id);
+          return { box: { left: r.left, width: r.width, height: r.height }, covered, over: d.scrollWidth - d.clientWidth };
+        }, drawer);
+        assert.deepEqual(covered, [], `${drawer} covers ${covered}`);
+        assert.ok(box.left >= 0 && box.width >= 300 && box.height >= height - 20, `${drawer} is not docked: ${JSON.stringify(box)}`);
+        assert.ok(over <= 0, `${drawer} runs ${over} px off its side`);
+      }
+    } finally {
+      await browser.close();
+      server.close();
+    }
+  });
+}
+
+test('phone, 390 by 844: the Voyages sheet opens at the height it has once its list is loaded', { skip, timeout: 240000 }, async () => {
+  const server = serve();
+  const browser = await chromium.launch();
+  try {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
+    const page = await ctx.newPage();
+    let release;
+    const held = new Promise((r) => { release = r; });
+    await page.route('**/data/voyages/index.json', async (route) => { await held; await route.continue(); });
+    await page.goto(`http://localhost:${server.address().port}/#map=7/40/12`);
+    await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+    const tall = () => page.$eval('#voyagesPanel', (d) => d.getBoundingClientRect().height);
+    await page.tap('#voyages');
+    await page.waitForTimeout(400);
+    assert.equal(await page.locator('#voyageList li').count(), 0, 'the list was not held back');
+    const loading = await tall();
+    release();
+    await page.waitForSelector('#voyageList li[data-row]', { timeout: 60000 });
+    assert.equal(loading, await tall());
+    assert.ok(Math.abs(loading - 422) <= 1, `the sheet is ${loading} px, not half the window`);
+  } finally {
+    await browser.close();
+    server.close();
+  }
+});
+
 // Every chart turns a quarter at a time (docs/spec/design.md, "Every chart turns, a quarter at a time"): the walk-around
 // buttons beside the compass step de la Cosa through its own quarter turns, so West up (its drawn bearing, 270) lights exactly there and the up chip
 // is pressed only then; and the eye shows or hides a sheet without moving the view or turning the world.
@@ -1118,6 +1198,55 @@ test('corner cards: a click opens the card\'s tile; an event showing through the
     assert.equal(await dealt.cursor(panel), 'zoom-in', 'the card under the picture has the pointer');
     assert.equal(await dealt.click(panel), null, 'the covered cartouche opened its tile');
     assert.equal(await dealt.page.$eval('#pictureKeys [data-look="0"]', (b) => b.getAttribute('aria-pressed')), 'true', 'the picture was not looked at');
+    assert.deepEqual(errors, []);
+  } finally {
+    await browser.close();
+    server.close();
+  }
+});
+
+// Points of interest ringed (docs/spec/going-somewhere.md, "Find rings the points of interest"). A ring is the only
+// 2.4 px arc stroked round a mark, so the arcs stroked at that width are read off the canvas by their centres.
+test('points of interest: Find rings a bare hub, which has nothing drawn, and a chart\'s chip rings as many as it counts', { skip, timeout: 240000 }, async () => {
+  const server = serve();
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 1600, height: 1000 }, colorScheme: 'dark' })).newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.addInitScript(() => {
+      window.__rings = [];
+      const arc = CanvasRenderingContext2D.prototype.arc;
+      CanvasRenderingContext2D.prototype.arc = function (x, y, ...rest) {
+        if (Math.abs(this.lineWidth - 2.4) < 1e-6) window.__rings.push([Math.round(x), Math.round(y)]);
+        return arc.call(this, x, y, ...rest);
+      };
+    });
+    const ready = () => page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+    const rung = async (click) => {
+      await page.evaluate(() => { window.__rings = []; });
+      await click();
+      await page.waitForFunction(() => window.__rings.length, null, { timeout: 30000 });
+      await page.waitForTimeout(500); // a few frames of the pulse
+      return page.evaluate(() => [...new Set(window.__rings.map((c) => c.join()))]);
+    };
+
+    // Dulcert's sheet lies on the view: the point where its lines meet is the middle of the map, and no rose stands there
+    await page.goto(`http://localhost:${server.address().port}/#map=5/40/14.5`);
+    await ready();
+    const middle = await page.evaluate(() => { const m = document.getElementById('map'); return `${m.width / 2},${m.height / 2}`; });
+    const found = await rung(() => page.evaluate(() => document.getElementById('findPoi').click()));
+    assert.ok(found.includes(middle), `no ring at the bare hub ${middle}: ${found.join(' ')}`);
+
+    await page.click('#charts');
+    const row = page.locator('#chartList .chart', { hasText: 'Carta Marina' });
+    await row.locator('button').first().click();
+    const chip = row.locator('button[data-notes]');
+    await chip.waitFor({ state: 'visible' });
+    await page.waitForFunction(() => location.hash.includes('overlay=carta-marina'), null, { timeout: 60000 });
+    await page.waitForTimeout(8000); // the flight, and the pulse the chart plays as it arrives
+    const ringed = await rung(() => chip.click());
+    assert.equal(ringed.length, Number(await chip.locator('.count').textContent()), 'rings drawn, against the count on the chip');
     assert.deepEqual(errors, []);
   } finally {
     await browser.close();
