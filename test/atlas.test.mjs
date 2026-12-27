@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { sheetsFor, roseSheet, cutOut, bandFor, bandsAt, TURN, WORLD_BAND, BANDS, hiddenCircle, ROSE, ORIGINS, CURATED, PAGE_EDGE, WORLD_SHEET, OVERLAP_RULES } from '../scripts/atlas.mjs';
+import { figureRows } from '../scripts/build-overlays.mjs';
 import { readFileSync } from 'node:fs';
 
 const bounds = (zoom, west, south, east, north) => ({ zoom, west, south, east, north });
@@ -241,12 +242,30 @@ test('a curated sheet\'s extent holds its cropped figures', () => {
     assert.ok(f.lon >= e.west && f.lon <= e.east && f.lat >= e.south && f.lat <= e.north, `${c.source}: ${f.sprite} at ${f.lon}, ${f.lat} is off the sheet`);
   }
   const marina = CURATED.find((c) => c.source === 'Carta Marina, 1539').ornaments.filter((f) => f.sprite).map((f) => f.sprite);
-  assert.deepEqual(marina.sort(), ['cete-e', 'pistrix-c', 'serpent-a', 'ship-a', 'ship-b', 'whale-b']);
+  assert.deepEqual(marina.sort(), ['cete-e', 'pistrix-c', 'serpent-a', 'serpent-spotted', 'ship-a', 'ship-b', 'ship-gotland', 'ship-oland', 'ship-svetica', 'vermis', 'whale-b', 'ziphius']);
   const catalan = CURATED.find((c) => c.source === 'Catalan Atlas').ornaments.filter((f) => f.sprite).map((f) => f.sprite);
   assert.deepEqual(catalan.sort(), ['catalan-junk', 'catalan-ship', 'catalan-siren', 'rose-catalan']);
-  // de la Cosa's cropped ships lie off India, east of the sheet: on it, its one ship takes a stand-in, its roses wait on the ring reading, and it draws no beast
+  // de la Cosa's cropped ships lie off India, east of the sheet: on it, its one ship takes a stand-in, and it draws no beast
   const cosa = CURATED.find((c) => c.source === 'Juan de la Cosa, 1500').ornaments;
-  assert.deepEqual([...new Set(cosa.map((f) => f.kind))].sort(), ['ship']);
+  assert.deepEqual([...new Set(cosa.map((f) => f.kind))].sort(), ['rose', 'ship']);
+});
+
+test('de la Cosa\'s roses stand at his ring\'s hub and nodes, where the table in ornaments.md puts them', () => {
+  const md = readFileSync(new URL('../docs/atlas/ornaments.md', import.meta.url), 'utf8'), from = md.indexOf('## Juan de la Cosa, 1500');
+  const rows = md.slice(from, md.indexOf('###', from)).split('\n').map((l) => l.split('|').map((c) => c.trim())).filter((c) => /^R\d$/.test(c[1]) && c[7].startsWith('drawn'));
+  const [sheet] = sheetsFor({ lon: -45, lat: 20, zoom: 4.3 }, { curated: true }).filter((s) => s.source === 'Juan de la Cosa, 1500');
+  const roses = sheet.ornaments.filter((f) => f.kind === 'rose'), sites = [sheet.circle, ...sheet.circle.nodes];
+  assert.ok(roses.length > 1);
+  assert.deepEqual(roses.map((f) => `${f.lon.toFixed(1)}, ${f.lat.toFixed(1)}`), rows.map((c) => c[5]));
+  for (const f of roses) assert.ok(sites.some((q) => q.lon === f.lon && q.lat === f.lat), `${f.lon}, ${f.lat} is where the ring's lines meet`);
+});
+
+// The fits put each figure where ornaments.md's table says (overlays.test.mjs), so the sheet's own list has to say the same.
+test('the Carta Marina\'s figures stand where the table in ornaments.md puts them', () => {
+  const table = figureRows(readFileSync(new URL('../docs/atlas/ornaments.md', import.meta.url), 'utf8'));
+  const kinds = { R: 'rose', M: 'monster', S: 'ship' }, line = (kind, lon, lat) => `${kind} ${lon}, ${lat}`;
+  assert.deepEqual(CURATED.find((c) => c.source === 'Carta Marina, 1539').ornaments.map((f) => line(f.kind, f.lon, f.lat)).sort(),
+    table.map((r) => line(kinds[r.id[0]], ...r.ll)).sort());
 });
 
 test('a ray across the antimeridian is cut at the meridian, not swept across a sheet it never crosses', () => {

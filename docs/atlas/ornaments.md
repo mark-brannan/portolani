@@ -2,9 +2,11 @@
 
 A curated sheet whose chart has been read draws that chart's own roses, beasts and ships, each where the
 chart puts it, in place of the seeded ones ([#146](https://github.com/mark-brannan/portolani/issues/146)),
-unless the reader turns historical accuracy off. The figures live in `CURATED` in
-`scripts/atlas.mjs` as `{ kind, sprite, lon, lat }`. A figure is drawn on its sheet's own ground: inside
-the sheet's extent and out of a smaller sheet's shadow (the frame rule in [README.md](README.md)).
+unless the reader turns historical accuracy off. A chart read and found to draw none at sea is `bare`: its sheet
+keeps the seeded figures, and their tiles say they are lent. A chart with beasts or ships listed but no rose keeps the
+roses of the lines it draws. The figures live in `CURATED` in `scripts/atlas.mjs` as `{ kind, sprite, lon, lat }`.
+A figure is drawn on its sheet's own ground: inside the sheet's extent and out of a smaller sheet's shadow (the frame
+rule in [README.md](README.md)); a beast or a ship that its fit puts on land is left out.
 
 A figure with no cropped sprite takes a **stand-in**: a sprite of the same kind in the sheet's style
 (the Carta Marina's crops for the Carta Marina), chosen by the figure's place in its chart's list, so it
@@ -250,37 +252,43 @@ Lofoten is drawn by the Baltic fit. See [the coast under each fit](carta-marina-
 
 | | figure | scan px | fit | lon, lat | sprite | on the map |
 |---|---|---|---|---|---|---|
-| R1 | Mare Glaciale | 1521, 767 | west | -10.5, 65.8 | stand-in | off the sheet: west of its 5°W edge |
-| R2 | "D", west of the Faroes | 1098, 1826 | west | -4.7, 60.7 | stand-in | not drawn: waits on the ring reading |
+| R1 | Mare Glaciale | 1521, 767 | west | -10.5, 65.8 | stand-in | drawn |
+| R2 | "D", west of the Faroes | 1098, 1826 | west | -4.7, 60.7 | stand-in | drawn |
 | R3 | North Sea | 1530, 2931 | west | 7.8, 58.3 | stand-in | lands on southern Norway in the fit; drawn, as a rose may stand on land |
-| R4 | Bothnian Sea | 3361, 2006 | baltic | 20.6, 62.4 | stand-in | not drawn: waits on the ring reading |
+| R4 | Bothnian Sea | 3361, 2006 | baltic | 20.6, 62.4 | stand-in | drawn |
 | M1 | serpent-a | 1882, 1042 | norway | 7.6, 66.0 | `serpent-a` | drawn |
 | M2 | whale-b | 2200, 436 | norway | 11.8, 68.3 | `whale-b` | drawn |
 | M3 | cete-e | 1926, 654 | norway | 8.6, 67.6 | `cete-e` | drawn |
-| M4 | pistrix-c | 455, 1350 | west | -13.6, 59.7 | `pistrix-c` | off the sheet: west of its 5°W edge |
-| M5 | Balena and Orcha | 429, 1859 | west | -9.5, 57.6 | stand-in | off the sheet: west of its 5°W edge |
-| M6 | spiny fish (K) | 351, 1547 | west | -12.7, 58.5 | stand-in | off the sheet: west of its 5°W edge |
-| M7 | Ziphius | 1378, 1612 | west | -4.5, 62.5 | stand-in | drawn |
-| M8 | whale by the Mare Glaciale rose | 1417, 1001 | west | -9.3, 64.7 | stand-in | off the sheet: west of its 5°W edge |
-| M9 | spotted serpent | 1755, 1443 | norway | 5.8, 64.2 | stand-in | drawn |
-| M10 | lobster | 408, 2163 | west | -7.1, 56.3 | stand-in | off the sheet: west of its 5°W edge |
-| M11 | Vermis 40 pe lo | 1807, 2808 | norway | 4.6, 57.2 | stand-in | drawn |
-| S1 | ship-a | 1260, 881 | west | -11.5, 64.5 | `ship-a` | off the sheet: west of its 5°W edge |
+| M4 | pistrix-c | 455, 1350 | west | -13.6, 59.7 | `pistrix-c` | drawn |
+| M5 | Balena and Orcha | 429, 1859 | west | -9.5, 57.6 | stand-in | drawn |
+| M6 | spiny fish (K) | 351, 1547 | west | -12.7, 58.5 | stand-in | drawn |
+| M7 | Ziphius | 1469, 1657 | west | -3.4, 62.7 | `ziphius` | drawn |
+| M8 | whale by the Mare Glaciale rose | 1417, 1001 | west | -9.3, 64.7 | stand-in | drawn |
+| M9 | spotted serpent | 1755, 1443 | norway | 5.8, 64.2 | `serpent-spotted` | drawn |
+| M10 | lobster | 408, 2163 | west | -7.1, 56.3 | stand-in | drawn |
+| M11 | Vermis 40 pe lo | 1796, 2268 | norway | 5.1, 60.1 | `vermis` | drawn |
+| S1 | ship-a | 1260, 881 | west | -11.5, 64.5 | `ship-a` | drawn |
 | S2 | ship-b | 2150, 758 | norway | 10.8, 67.0 | `ship-b` | drawn |
-| S3 | ship | 214, 858 | west | -19.6, 60.6 | stand-in | off the sheet: west of its 5°W edge |
-| S4 | ship | 429, 910 | west | -17.5, 61.3 | stand-in | off the sheet: west of its 5°W edge |
-| S5 | ship | 845, 949 | west | -14.1, 62.8 | stand-in | off the sheet: west of its 5°W edge |
-| S6 | ship | 617, 1332 | west | -12.5, 60.5 | stand-in | off the sheet: west of its 5°W edge |
-| S7 | ship | 377, 650 | west | -20.1, 62.0 | stand-in | off the sheet: west of its 5°W edge |
-| S8 | ship | 1001, 754 | west | -14.5, 64.0 | stand-in | off the sheet: west of its 5°W edge |
+| S3 | ship | 214, 858 | west | -19.6, 60.6 | stand-in | drawn |
+| S4 | ship | 429, 910 | west | -17.5, 61.3 | stand-in | drawn |
+| S5 | ship | 845, 949 | west | -14.1, 62.8 | stand-in | drawn |
+| S6 | ship | 617, 1332 | west | -12.5, 60.5 | stand-in | drawn |
+| S7 | ship | 377, 650 | west | -20.1, 62.0 | stand-in | drawn |
+| S8 | ship | 1001, 754 | west | -14.5, 64.0 | stand-in | drawn |
 | S9 | ship, North Sea | 1191, 3339 | west | 8.7, 55.1 | stand-in | lands on Norway or Jutland in the fit; left out |
-| S10 | Navis Svetica | 3210, 2727 | baltic | 19.5, 58.8 | stand-in | drawn |
-| S11 | ship, Baltic | 3260, 3076 | baltic | 20.1, 57.0 | stand-in | drawn |
-| S12 | ship, Baltic | 2974, 3234 | baltic | 17.4, 56.0 | stand-in | drawn |
+| S10 | Navis Svetica | 3210, 2727 | baltic | 19.5, 58.8 | `ship-svetica` | drawn |
+| S11 | ship, Baltic | 3260, 3076 | baltic | 20.1, 57.0 | `ship-gotland` | drawn |
+| S12 | ship, Baltic | 2974, 3234 | baltic | 17.4, 56.0 | `ship-oland` | drawn |
 
-Lake Vänern's ships are inland and left out. The sheet's extent (README.md, "The curated sheets") stops at
-5°W, so 13 of its 27 figures lie off it and are not drawn until that
-edge moves west to take in Iceland.
+The Ziphius, the spotted serpent, the Vermis and the three Baltic ships were cut on 2026-12-26 ([docs/carta-marina](../carta-marina/README.md#the-figures-off-norway-and-in-the-baltic)).
+The Vermis was read again then: the first reading, 1807, 2808, is the Dutch ship lettered "Hollandi", 540 px south of the worm.
+Its place is the middle of its three big loops; the middle of its whole length, thin tail and all, falls ashore at Bergen in the fit.
+The Ziphius was read again too, from 1378, 1612 on its shoulder to the middle of the pair it makes with the beast on its flank, since the map centres a beast on its crop.
+
+Lake Vänern's ships are inland and left out. Every figure of the table lies on the sheet, whose extent runs from 25°W to
+45°E (README.md, "The curated sheets"). Where the charts overlap, the default rule draws this sheet only from zoom 3.65
+to 3.95; there it has room for its four roses and six beasts, the cropped ones first, so the Vermis and the ships wait for
+zoom 5, where the overlap rules `smallest`, `cut` and `uncut` draw the sheet with every figure but S9.
 
 The three fits cut the scan into three strips, each drawn by its fit, refitted from this table: [docs/overlay/README.md](../overlay/README.md#warped-pieces).
 
@@ -290,15 +298,16 @@ Read off the Commons scan (2127 x 1163, `1500_map_by_Juan_de_la_Cosa_rotated.jpg
 times, about ±8 px, and placed through the three fits below, each figure by the strip it lies in. The chart draws no
 beast at sea; its figures at sea are roses, ships and the four wind heads of the Atlantic, which are not a kind the page
 draws. Only the ship inside the sheet's extent (README.md, "The curated sheets": 100°W to 20°E, 20°S to 65°N) is listed in
-`scripts/atlas.mjs`; the roses and the rest are kept here and not drawn. Until the ring is read, the sheet draws the
-roses of the network it does draw, at that ring's hub and nodes, so every rose stands where its lines meet.
+`scripts/atlas.mjs`, with the roses of the west ring; the rest are kept here and not drawn. The roses are placed by the
+ring, not by the strip each lies in: a rose is at its ring's hub or a node of it, so it stands where the lines meet.
 
 | | figure | scan px | piece | lon, lat | sprite | note |
 |---|---|---|---|---|---|---|
-| R1 | the west centre's rose, the Virgin and Child | 615, 520 | west | -57.4, 19.7 | stand-in | not drawn: waits on the ring reading |
-| R2 | node rose of the west ring, north | 934, 315 | atlantic | -16.0, 49.0 | stand-in | not drawn: waits on the ring reading |
-| R3 | node rose of the west ring, south | 914, 827 | atlantic | -20.3, -10.5 | stand-in | not drawn: waits on the ring reading |
-| R4 | node rose, the Caribbean | 310, 550 | west | -80.6, 14.3 | stand-in | not drawn: waits on the ring reading |
+| R1 | the west ring's hub, the rose with the Virgin and Child | 670, 563 | ring | -45.9, 21.0 | stand-in | drawn, as the sheet's big rose |
+| R2 | the west ring's north-east node | 931, 320 | ring | -18.0, 44.2 | stand-in | drawn; the Catalan rose every view draws, at 20.2°W 43.5°N, stands 2° from it, so the two touch below about zoom 4 |
+| R3 | the west ring's south-east node | 914, 829 | ring | -18.0, -6.4 | stand-in | drawn |
+| R4 | the west ring's west node, the Caribbean | 311, 552 | ring | -85.3, 21.0 | stand-in | drawn |
+| R5 | the west ring's east node, by the coast of Guinea | 1026, 577 | ring | -6.5, 21.0 | stand-in | drawn |
 | S1 | ship with a red banner, South Atlantic | 1092, 880 | atlantic | 2.8, -17.8 | stand-in | drawn; a sketch about 40 px tall at this size, too faint to cut, so it stands in one of the fleet off India |
 | S2 | ship off the Cape of Good Hope | 1354, 1057 | east | 27.4, -43.8 | none | east and south of the extent |
 | S3 | ship by a red banner, south of Madagascar | 1553, 1012 | east | 55.7, -40.9 | none | east and south of the extent |
@@ -307,10 +316,14 @@ roses of the network it does draw, at that ring's hub and nodes, so every rose s
 | S6 | the fleet off India, south ship | 1645, 714 | east | 72.2, -4.4 | `cosa-ship-c` | east of the extent |
 | S7 | the fleet off India, the upright ship by Ceylon | 1734, 672 | east | 85.1, 0.4 | `cosa-ship-d` | east of the extent |
 
-The roses wait because the table's own numbers do not sit on one ring: computed from them, the node roses R2, R3 and R4 lie at bearings 57°, 136° and 264° from R1, at 379, 429 and 306 px, where a 360 px ring with nodes every 22.5° was expected.
+The five roses' scan px are where their lines meet, within 2 px of one ring of 358.6 px
+([centres.md](centres.md#juan-de-la-cosa-1500) has the fit; R5's lines, crowded by the castle beside it, fall short of the
+bar set there). R1 was first read by eye at 615, 520, which is 70 px from its hub: that one reading was why the four
+roses then known did not sit on a ring. The sheet before and after the reading: [zoom 3.5](cosa-ring/window-z3.5.jpg),
+[the two goldens it moves](cosa-ring/goldens.jpg).
 
-The east ring's node roses (at 1316, 590 and 1406, 844 and further east) lie east of the extent. The four ships off
-India are cut from the Museo Galileo's detail of the chart (`1500_map_by_Juan_de_la_Cosa-India.jpg`, 1287 x 1073, about
+The east ring's roses (its hub at 1677, 605 and its nodes at 1684, 240, 1316, 593, 1412, 856 and 1928, 871) lie east of
+the extent. The four ships off India are cut from the Museo Galileo's detail of the chart (`1500_map_by_Juan_de_la_Cosa-India.jpg`, 1287 x 1073, about
 seven times the full scan's pixels there), so their places in the full scan are read through that detail's rose and
 seated king. Three of the four are drawn west up, masts to the west, as the chart is read: their cuts are turned a
 quarter clockwise so they stand upright, and the upright ship is kept as drawn
