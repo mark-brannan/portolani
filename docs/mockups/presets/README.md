@@ -9,7 +9,7 @@ Paper and ink are sampled from the scan by `sample-colours.mjs`, but for the Car
 
 Each preset's figures and styles are the `LOOKS` list in `public/page.js`.
 
-| Preset | Scan | Paper, ink (sampled) |
+| Preset | Scan | Paper, ink |
 |---|---|---|
 | Carta Marina, 1539 | [Carta_Marina.jpeg](https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg) | `#ded2af`, `#313428` |
 | Catalan Atlas, 1375 | [sheet 5](https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF,_sheet_5.jpg) | `#ccc4b5`, `#6a5b53` |
