@@ -431,6 +431,19 @@ scenario('sprites: a name this site lacks is said in the console; every look nam
 
 // ---------------------------------------------------------------- overlap, person, voyage line and other traditions
 
+// docs/atlas/README.md, "The drawer"
+scenario('sheets: the drawer names the chart under the view', 'map=6.14/40.000/7.400', async (page) => {
+  const link = page.locator('#sheetLine a');
+  await openDrawer(page);
+  assert.match(await text(page, 'sheetLine'), /Carte Pisane, western circle/);
+  assert.ok(await link.isVisible());
+  assert.equal(await link.getAttribute('href'), 'https://gallica.bnf.fr/ark:/12148/btv1b52503226n');
+  await page.evaluate(() => { document.getElementById('status').textContent = ''; location.hash = 'map=6.50/0.000/-140.000'; });
+  await placed(page);
+  assert.match(await text(page, 'sheetLine'), /PT6/);
+  assert.equal(await link.count(), 0, 'a grid sheet follows no chart');
+});
+
 scenario('overlap: a rule round-trips, the default is left out, an unknown word is the default', 'map=6.14/40.474/7.400&overlap=cut', async (page) => {
   assert.equal(await value(page, 'overlap'), 'cut');
   await slide(page, 'density', 1.5);

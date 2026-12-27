@@ -482,6 +482,8 @@
 
   .lead { margin: 0 0 8px; font-size: 13px; line-height: 1.4; color: var(--muted); }
   .lead a { color: var(--accent); white-space: nowrap; }
+  #sheetLine { margin: 10px 0 0; }
+  #sheetLine:empty { display: none; }
 
   .family { padding: 6px 0 8px; border-bottom: 1px solid var(--line); }
   .family:last-child { border-bottom: none; }
@@ -869,6 +871,7 @@
     <output id="shareNote" role="status"></output>
     <input id="shareUrl" type="text" readonly hidden aria-label="Link to this view and style">
   </div>
+  <p id="sheetLine" class="lead"></p>
 
   <!-- ?ui=presets and ?ui=grid: another way to choose the figures, built by page.js; the default drawer has none of it -->
   <section id="ui" aria-labelledby="h-ui" hidden>
