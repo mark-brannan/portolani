@@ -18,9 +18,11 @@ round the skin by eye, see the mask section below), and the placements below.
 
 ## Where the sheet lies
 
-A placement is one similarity: the scan's centre at a longitude and latitude, a scale in Mercator degrees
-per scan px, and a turn in degrees clockwise. The sheet's page size comes from the view's zoom alone, so it
-keeps its size and its turn in every projection, its centre pinned; only the map under it changes.
+A placement is one similarity: the scan's centre at a longitude and latitude, a scale factor in Mercator
+degrees per scan px, and a turn in degrees clockwise. The factor (`scale` in overlays.json and in the link)
+runs opposite to a map's scale: a chart drawn at a larger scale has fewer degrees to the px. The sheet's page
+size comes from the view's zoom alone, so it keeps its size and its turn in every projection, its centre
+pinned; only the map under it changes.
 
 A chart's own placement (`sheet` in overlays.json) comes from its drawn parallels where it has them: Juan de
 la Cosa's chart carries the Tropic of Cancer and the equator as two long red lines across the whole skin (the
