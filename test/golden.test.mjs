@@ -43,7 +43,8 @@ const VIEWS = {
   'old-world-z2.6-1375': { lon: 62, lat: 33, zoom: 2.6 }, // the regions in the Catalan Atlas's names, read in English (docs/period-names)
   'red-sea-z6-reefs': { lon: 38.5, lat: 20, zoom: 6 }, // the Red Sea's reefs, a row of crosses along each (scripts/reefs.mjs)
   'uyuni-z6-playas': { lon: -67.5, lat: -20.5, zoom: 6 }, // Salar de Uyuni and its neighbours, pale salt on the land (scripts/playas.mjs)
-  'puget-z6.8-peaks': { lon: -122.4, lat: 47.8, zoom: 6.8 }, // Rainier, Baker and Olympus stood as landmark peaks, each a lone Catalan mountain (scripts/peaks.mjs)
+  'puget-z6.8-peaks': { lon: -122.4, lat: 47.8, zoom: 6.8 }, // Rainier, Baker and Olympus stood as landmark peaks, each one tall mountain (scripts/peaks.mjs)
+  'alps-z6.5-wash': { lon: 9.5, lat: 46.3, zoom: 6.5 }, // the four drawn mountain styles, a range each, under the ochre wash (scripts/relief.mjs)
 };
 // settings a golden draws with beyond the defaults; region-z5 is the README's picture, lettered PORTOLANI
 const OPTS = { 'region-z5': { autoTitle: false }, 'world-z2-voyage': { voyages: [{ id: 'magellan' }] },
@@ -56,7 +57,8 @@ const OPTS = { 'region-z5': { autoTitle: false }, 'world-z2-voyage': { voyages: 
   'ostia-z7-ruin': { sights: [{ name: 'Ostia', lon: 12.29, lat: 41.76, ruin: true }] },
   'sheet-z3-voyage': { overlays: [{ id: 'de-la-cosa', mode: 'sheet' }], voyages: [{ id: 'columbus', colour: VOYAGE_CONTRAST[0], width: 3.2 }] },
   'pieces-z3.2-wipe': { overlays: [{ id: 'de-la-cosa', mode: 'pieces', opacity: 0.8, clip: 0.5 }] },
-  'old-world-z2.6-1375': { regions: 'english', regionSet: 'catalan-1375' } };
+  'old-world-z2.6-1375': { regions: 'english', regionSet: 'catalan-1375' },
+  'alps-z6.5-wash': { relief: ['engraved', 'shadow', 'me1937', 'me1954'], reliefWash: true } };
 // and its full-size render is kept for the README, so `npm run golden` refreshes both together
 const README_IMAGE = join(ROOT, 'docs', 'readme.jpg');
 
@@ -220,6 +222,16 @@ test('hills and mountains: every drawn style draws, the styles mix per range, an
   assert.equal((await createScene(env, { view: alps, scale: 'off', relief: [], kinds: ['rose', 'cartouche'] })).scene.relief, null, 'nothing selected: nothing seeded');
 });
 
+// The ochre wash is a toggle over every drawn style: the hatched style washed is the Carta Marina's own ('marina'),
+// and each of the others takes it where it leaves the paper showing.
+test('hills and mountains: the ochre wash lays over every drawn style', async () => {
+  const alps = { lon: 9, lat: 46.5, zoom: 7 };
+  assert.ok(!differs(await renderView(alps, 'off', { relief: 'engraved', reliefWash: true }), await renderView(alps, 'off', { relief: 'marina' })), 'hatched and washed is the Carta Marina');
+  for (const relief of ['engraved', 'shadow', 'me1937', 'me1954']) {
+    assert.ok(differs(await renderView(alps, 'off', { relief, reliefWash: true }), await renderView(alps, 'off', { relief })), `relief ${relief}: the wash draws nothing`);
+  }
+});
+
 // Every projection places a scene with the hills on; relief once read a view's top row past the pole and never ended.
 test('hills and mountains: every projection places and ends', async () => {
   for (const projection of PROJECTION_NAMES) {
@@ -316,4 +328,21 @@ test('a doubted leg has a cloud on empty ground of its medium, and the cloud car
   const d = Math.hypot(m.to[0] - m.x, m.to[1] - m.y);
   assert.ok(d >= 100 && d <= 400, `the cloud is ${d.toFixed(0)} px from its leg`);
   assert.ok(scene.names.every((n) => Math.abs(n.box.cx - m.x) > n.box.hw + 40 || Math.abs(n.box.cy - m.y) > n.box.hh + 30), 'the cloud sits on a name');
+});
+
+// The tall mountains: clear of the towns, the names and each other, so none is drawn over them (the coast: peak-coast.test.mjs)
+test('a tall mountain stands on land, over no town, no name and no other mountain', async () => {
+  const { scene } = await createScene(env, { view: { lon: 14.5, lat: 40, zoom: 6 } }); // Etna by Catania, Vesuvius by Naples
+  const peaks = scene.mountains.filter((m) => m.peak), box = (p) => ({ cx: p.x, cy: p.y, hw: p.size / 2, hh: p.h / 2 });
+  const tall = peaks.filter((p) => !p.ink);
+  assert.ok(tall.length > 4, `${tall.length} of ${peaks.length} tall`);
+  const corners = ({ cx, cy, hw, hh }) => [[-1, -1], [1, -1], [1, 1], [-1, 1], [0, 0]].map(([i, j]) => [cx + i * hw, cy + j * hh]);
+  const inside = ([x, y], b) => Math.abs(x - b.cx) < b.hw && Math.abs(y - b.cy) < b.hh;
+  for (const p of tall) {
+    const b = box(p);
+    assert.ok(scene.field.isLand(p.x, p.y + 0.45 * p.h), `${p.peak.name} has its foot at sea`);
+    for (const o of peaks) if (o !== p) assert.ok(!corners(box(o)).some((c) => inside(c, b)), `${p.peak.name} over ${o.peak.name}`);
+    for (const t of scene.towns.filter((q) => !q.city)) assert.ok(!inside([t.x, t.y - t.h / 2], b), `${p.peak.name} over ${t.name}`);
+    for (const n of scene.names) assert.ok(!inside([n.box.cx, n.box.cy], b), `${p.peak.name} over the name ${n.text}`);
+  }
 });

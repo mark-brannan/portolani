@@ -6,7 +6,7 @@
 //          -> one view, optionally with a chart's sheet laid over it, or its warped pieces at an opacity
 //             (docs/overlay/README.md), as .png or .jpg; --voyages magellan,drake:1f4e8c draws those voyages,
 //             a picked colour after an id; `--notes` outlines the laid chart's notes (docs/notes); `--debug sheets,rings`
-//             draws the atlas's sheets or rings in red, as the page's `debug=` does; `--relief marina[,engraved,shadow,me1937,me1954]` draws the mountains in those styles
+//             draws the atlas's sheets or rings in red, as the page's `debug=` does; `--relief marina[,engraved,shadow,me1937,me1954]` draws the mountains in those styles, `--wash` with the ochre wash over each
 
 import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
@@ -92,7 +92,7 @@ if (arg('view')) {
   const at = (arg('sheet') ?? '').split(',').map(Number), sheet = at.length === 4 && at.every(Number.isFinite) ? { lon: at[0], lat: at[1], scale: at[2], turn: at[3] } : null;
   const one = await createScene(env, { view: { lon: +lon, lat: +lat, zoom: +zoom, projection }, overlay: id ? { id, mode: opacity ? 'pieces' : 'sheet', sheet, ...(opacity && { opacity }) } : null,
     voyages: (arg('voyages') ?? '').split(',').filter(Boolean).map((v) => { const [id, c] = v.split(':'); return { id, ...(c && { colour: `#${c}` }) }; }),
-    debug: (arg('debug') ?? '').split(',').filter(Boolean), relief: (arg('relief') ?? '').split(',').filter(Boolean) });
+    debug: (arg('debug') ?? '').split(',').filter(Boolean), relief: (arg('relief') ?? '').split(',').filter(Boolean), reliefWash: process.argv.includes('--wash') });
   const canvas = createCanvas(W, H), out = arg('out') ?? join(ROOT, 'out', 'view.png');
   drawScene(canvas.getContext('2d'), one.scene, one.data, one.bg, { scale: 1, x: 0, y: 0 });
   if (process.argv.includes('--notes')) drawNoteBoxes(canvas.getContext('2d'), one.scene.overlays[0], one.proj);

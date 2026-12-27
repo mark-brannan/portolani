@@ -69,7 +69,7 @@ export function zoomRange(cat, width, height) {
 // view's own water (`atlas: 'roses'`), since the sheets' sea is the world's, not the cells'. The scale bar stands as far
 // from the bottom edge as from the left (`scaleGap`), the cartouche's corner margin
 export const MOUNTAINS = ['me1937'];
-export const CHART_OPTIONS = { kinds: ['rose', 'cartouche', 'monster', 'mountain'], names: true, land: 'off', islands: false, depth: true, relief: MOUNTAINS, peaks: true, peakNames: true, atlas: 'roses', scaleGap: 22, autoTitle: false, title: 'PORTOLANI' };
+export const CHART_OPTIONS = { kinds: ['rose', 'cartouche', 'monster', 'mountain'], names: true, land: 'off', islands: false, depth: true, relief: MOUNTAINS, peaks: 'ink', peakNames: true, atlas: 'roses', scaleGap: 22, autoTitle: false, title: 'PORTOLANI' };
 
 // The scene options for the drawer's settings, `list` the scene's sprite list, `cells` the cells' own options
 // (enc-provider.js cellData): their built-up areas stand towns only while a Towns chip is on, so all off is none
@@ -77,7 +77,7 @@ export function chartOptions(settings, list, cells = {}) {
   // a kind turned off is left out, so the scene draws none (no rose sprite chosen would draw its plain rose)
   const on = { rose: ROSES.includes(settings.rose), cartouche: settings.cartouche, monster: settings.monster in MONSTERS, mountain: true };
   const kinds = CHART_OPTIONS.kinds.filter((k) => on[k]);
-  return { ...CHART_OPTIONS, ...cells, places: settings.towns.length ? cells.places ?? [] : [], kinds, sprites: spritesFor(settings, list), depth: settings.depth, relief: settings.mountains ? MOUNTAINS : [], peaks: settings.peaks === true };
+  return { ...CHART_OPTIONS, ...cells, places: settings.towns.length ? cells.places ?? [] : [], kinds, sprites: spritesFor(settings, list), depth: settings.depth, relief: settings.mountains ? MOUNTAINS : [], peaks: settings.peaks === true && 'ink' };
 }
 // Saved settings read over the defaults
 export function readSettings(saved) {
