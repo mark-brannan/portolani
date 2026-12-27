@@ -32,7 +32,7 @@ The picture has no buttons in it, which also answers the list's "clean frame". A
 
 ![an A3 sheet: the chart inside a double rule with degrees along it](print.jpg)
 
-A3 on its side at about 310 dots to the inch: 4800 × 3000, 13.6 MB, under a second to make. SVG or PDF would need every drawing call written a second time, so it is not costed here.
+A3 on its side at about 310 dots to the inch: 5143 × 3637 with its margins, 14.2 MB, about a second to make. SVG or PDF would need every drawing call written a second time, so it is not costed here.
 
 ### 4. Distance and course
 
@@ -56,7 +56,7 @@ The league here is the later one of three nautical miles. The Genoese mile is le
 
 ![the eastern Mediterranean with town names in Arabic, Greek and Hebrew](scripts.jpg)
 
-- **Data:** Natural Earth has the names. For ten languages they add 5 KB to the towns file, compressed.
+- **Data:** Natural Earth has the names. For ten languages (Arabic, Greek, Hebrew, Russian, Ukrainian, Chinese, Japanese, Korean, Hindi, Persian) they add 5 KB to the towns file, compressed.
 - **Fonts:** IM Fell English has none of these letters. Arabic adds 108 KB; Greek, Hebrew and Cyrillic 6 to 14 KB each.
 - **Disputed names:** one name per town takes a side in places such as Nicosia, shown here in Greek alone. The names are Natural Earth's, unchecked.
 
@@ -80,4 +80,4 @@ The league here is the later one of three nautical miles. The Genoese mile is le
 
 ## Making the pictures
 
-`node docs/mockups/features-220/render.mjs <served page> docs/mockups/features-220`, with the page served by `npm run dev`. It prints the picture sizes and times above.
+`node docs/mockups/features-220/render.mjs <served page> docs/mockups/features-220`, with the page served by `npm run dev`. It prints every size and time above.

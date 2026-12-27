@@ -7,6 +7,7 @@
 import { chromium } from 'playwright-core';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
+import { gzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
 const [base, out, only] = process.argv.slice(2);
@@ -20,6 +21,7 @@ const SCRIPT_FONTS = [
   ['old-standard-tt/files/old-standard-tt-cyrillic-400-normal.woff2', 'U+0400-04FF'],
 ];
 const TOWNS = path.join(path.dirname(fileURLToPath(import.meta.resolve('coastlines/data/ne-land-50m'))), 'ne-populated-places-50m.geojson');
+const TEN = { ZH: 'CHN', JA: 'JPN', KO: 'KOR PRK', HI: 'IND', FA: 'IRN' }; // with NAME_IN's five, the ten languages the towns file is sized for
 const NAME_IN = { AR: 'DZA EGY IRQ JOR KWT LBN LBY MAR MRT OMN PSX QAT SAU SDN SYR TUN ARE YEM', EL: 'GRC CYP', HE: 'ISR', RU: 'RUS', UK: 'UKR' };
 
 const browser = await chromium.launch();
@@ -64,12 +66,14 @@ const redraw = (page, scale, sheet) => page.evaluate(async ([scale, sheet, view]
   const made = await createScene(env, { view, continents: true, regions: 'latin', land: 'ochre', rivers: 'plain', lakes: 'marina', relief: ['engraved'], reliefWash: true, trees: 'marina', scale: 'off', title: 'IONIAN SEA' });
   const t0 = performance.now(), c = env.createCanvas(W * scale, H * scale);
   drawScene(c.getContext('2d'), made.scene, made.data, made.bg, { scale, x: 0, y: 0 });
-  const t1 = performance.now(), blob = await new Promise((ok) => c.toBlob(ok, 'image/png'));
-  const said = { px: `${c.width} x ${c.height}`, drawMs: Math.round(t1 - t0), encodeMs: Math.round(performance.now() - t1), MB: +(blob.size / 1e6).toFixed(1) };
-  if (!sheet) return said;
-  // the sheet: A3 on its side at `mm` px to the millimetre, the map 392 mm wide inside a double rule and a scale of degrees
-  const mm = 4, p = env.createCanvas(420 * mm, 297 * mm), g = p.getContext('2d'), mw = 392 * mm, mh = (mw * H) / W, x0 = 14 * mm, y0 = 22 * mm, ink = '#3b2a1a';
-  g.fillStyle = '#e9d8b4'; g.fillRect(0, 0, p.width, p.height);
+  const saved = async (of) => {
+    const t1 = performance.now(), blob = await new Promise((ok) => of.toBlob(ok, 'image/png'));
+    return { px: `${of.width} x ${of.height}`, drawMs: Math.round(t1 - t0), encodeMs: Math.round(performance.now() - t1), MB: +(blob.size / 1e6).toFixed(1) };
+  };
+  if (!sheet) return saved(c);
+  // the sheet: A3 on its side laid out at `mm` units to the millimetre and drawn `u` times larger, so the map keeps its own pixels: 392 mm wide inside a double rule and a scale of degrees
+  const mm = 4, u = c.width / (392 * mm), p = env.createCanvas(Math.round(420 * mm * u), Math.round(297 * mm * u)), g = p.getContext('2d'), mw = 392 * mm, mh = (mw * H) / W, x0 = 14 * mm, y0 = 22 * mm, ink = '#3b2a1a';
+  g.fillStyle = '#e9d8b4'; g.fillRect(0, 0, p.width, p.height); g.scale(u, u);
   g.drawImage(c, x0, y0, mw, mh);
   const from = document.getElementById('map'), b = window.bar, k = mw / W; // the page's own scale bar: drawScene does not scale it with the chart
   g.drawImage(from, b.x, b.y, b.w, b.h, x0 + b.x * k, y0 + b.y * k, b.w * k, b.h * k);
@@ -88,12 +92,12 @@ const redraw = (page, scale, sheet) => page.evaluate(async ([scale, sheet, view]
   g.textAlign = 'right'; g.font = 'italic 24px "IM Fell English"'; g.fillText('portolani.app', x0 + mw + band, y0 + mh + band + 40);
   p.id = 'sheet'; Object.assign(p.style, { position: 'fixed', inset: '0', zIndex: 99, width: '1260px' });
   document.body.append(p);
-  return said;
+  return saved(p);
 }, [scale, sheet, { zoom: 5.6, lat: 38.4, lon: 18.5 }]);
 if (wanted('print')) {
   const page = await open(VIEW, { width: 1260, height: 891 });
   for (const scale of [1, 2]) console.log(`picture at ${scale}x`, JSON.stringify(await redraw(page, scale, false)));
-  console.log('print sheet, 3x', JSON.stringify(await redraw(page, 3, true)));
+  console.log('A3 sheet, the map in it at 3x', JSON.stringify(await redraw(page, 3, true)));
   await shot(page, 'print');
   await page.context().close();
 }
@@ -175,6 +179,17 @@ if (wanted('night')) {
   await page.addStyleTag({ content: '#map{filter:invert(1) hue-rotate(180deg) brightness(.72) sepia(.35)} #where .row button,#turns button,#sweep{filter:brightness(.45)}' });
   await shot(page, 'night');
   await page.context().close();
+}
+
+// What local names would add to the towns file the site serves (build-preview.mjs keeps four fields of it), and what their fonts weigh
+if (wanted('sizes')) {
+  const { features } = JSON.parse(readFileSync(TOWNS, 'utf8')), countries = Object.entries({ ...NAME_IN, ...TEN });
+  const size = (local) => gzipSync(JSON.stringify(features.map(({ type, properties: q, geometry }) => {
+    const lang = local && countries.find(([, of]) => of.split(' ').includes(q.ADM0_A3))?.[0];
+    return { type, properties: { NAME: q.NAME, SCALERANK: q.SCALERANK, POP_MAX: q.POP_MAX, MAX_AREAKM: q.MAX_AREAKM, ...(lang && { LOCAL: q[`NAME_${lang}`] }) }, geometry };
+  }))).length;
+  console.log('towns file, gzipped bytes', JSON.stringify({ today: size(false), withLocalNames: size(true) }));
+  for (const [file] of SCRIPT_FONTS) console.log('font bytes', file, (await (await fetch(FONT + file)).arrayBuffer()).byteLength);
 }
 
 await browser.close();
