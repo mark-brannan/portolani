@@ -1,0 +1,37 @@
+{
+  "id": "khashkhash-889",
+  "title": "Khashkhash's voyage into the Atlantic, 889",
+  "short": "Khashkhash",
+  "who": ["khashkhash-ibn-saeed"],
+  "when": "889",
+  "summary": "Debated. The Baghdad historian al-Masudi wrote in 947 that a young man of Córdoba named Khashkhash gathered other young men, sailed out into the ocean of fogs, and came back after a long time with rich booty: 'Every Spaniard knows this story.' Later writers date the voyage 889, give his home as Delba (Palos de la Frontera) and call the land he found Arḍ Majhūlah, 'the unknown land', and some have taken it for the Americas. Al-Masudi names no land, and a translation of 1841 reads him as telling a fanciful tale. Where he went is not known, so the line is drawn a short way into the open sea and stops.",
+  "sources": ["khashkhash-ibn-saeed", "pre-columbian-contact-arab"],
+  "legs": [
+    {
+      "from": "Palos de la Frontera, Delba",
+      "to": "the open Atlantic, end unknown",
+      "dates": "889",
+      "mode": "sea",
+      "line": "spline",
+      "confidence": "speculative",
+      "points": [[-6.85, 37.1], [-7.4, 36.6], [-9, 36.2], [-13, 35.8], [-18, 35.5]],
+      "source": "Khashkhash Ibn Saeed Ibn Aswad (Wikipedia): al-Masudi \"writes that Khashkhash ... from Delba (Palos de la Frontera) sailed into the Atlantic Ocean in 889\"",
+      "note": "Al-Masudi names neither a heading nor a landfall, so the line stops a few hundred kilometres off the coast; its end is not a place anyone has claimed.",
+      "doubt": "A passage in Sprenger's 1841 translation reads as if al-Masudi thought the story fanciful, and the Atlantic crossing rests on that one line of his; the reading of Arḍ Majhūlah as the Americas is a later one (Wikipedia)."
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "lon": -6.85,
+      "lat": 37.1,
+      "date": "889",
+      "label": "Khashkhash sails from Delba",
+      "source": "al-Masudi, The Meadows of Gold, as quoted in Khashkhash Ibn Saeed Ibn Aswad (Wikipedia): \"a certain inhabitant of Cordoba, Khashkhash by name, assembled a group of young men ... and went on a voyage on this ocean. After a long time he returned with booty.\"",
+      "cite": "khashkhash-ibn-saeed",
+      "text": "Al-Masudi gives Córdoba as his city and no port; a later reading has him sail from Delba, taken to be Palos de la Frontera, which is where the mark stands. He is said to have come back with a shipload of valuable treasures.",
+      "confidence": "speculative",
+      "doubt": "No other source tells of the voyage, and nothing says where he went; Delba and the year 889 come from later retellings, not from al-Masudi's words."
+    }
+  ]
+}

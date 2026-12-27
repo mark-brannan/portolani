@@ -1,6 +1,6 @@
 # Going somewhere
 
-Feature: Places to fly to  (the compass `#go`, Find; the astrolabe `#sights`, Locations: Home and The world, then seven groups; the anchor `#anchor`, hidden for now, its anchorages among the Locations; the chart `#charts`, 11 charts, each a row with its name, its eye and the city it was made in; each a drawer in the `#where` row) [verified against main, 2026-11-02]
+Feature: Places to fly to  (the compass `#go`, Find; the astrolabe `#sights`, Locations: Home and The world, then seven groups; the anchor `#anchor`, its anchorages also among the Locations; the chart `#charts`, 11 charts, each a row with its name, its eye and the city it was made in; each a drawer in the `#where` row) [verified against main, 2026-11-02]
   # The audit at ab47ea7 read one anchor button `#places` with a `#flyout` of 24 `ORIGINS`; #206 and #209 split it into these three drawers. Their contents are not yet specified here.
   Scenario: noteworthy ports by era
     Given the astrolabe drawer open

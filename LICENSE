@@ -28,4 +28,6 @@ is LGPL-3.0-or-later, cut into cells by the build, with its copyright and
 permission notice at geo/gshhg-licence.txt and the licence text at
 geo/gshhg-copying-lesser.txt beside them. The package's SPDX expression,
 `MIT AND LGPL-3.0-or-later`, names both. The scans and the font are
-credited in ASSETS.md.
+credited in ASSETS.md. Each person's picture carries its own licence on the
+back of its card; one is under the GNU Free Documentation License, whose
+text is at packs/overlays/people/GFDL-1.2.txt.

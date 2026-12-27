@@ -38,6 +38,25 @@ Feature: The skull stays in reach while a drawer is in use  (`#memento`: the sku
     Then the skull itself, drawn large in the middle of the map at about a tenth opacity, fades in and out in about half a second as the cards go, then is gone
     And no broom crosses the map; with reduced motion there is no wipe, and the cards simply go
 
+Feature: The sheets under the view  (`#sheetLine`, one line under Reset and Copy link; source: docs/atlas/README.md, "The drawer")
+  Tested by: test/atlas.test.mjs — 'the drawer names the sheets under the view' (which sheets), test/hash.test.mjs — 'sheets: the drawer names the chart under the view' (the line)
+  Scenario: a chart's sheet
+    Given the chart at `#map=6.14/40.000/7.400`, off Sardinia
+    When the user opens the settings drawer
+    Then the line names the sheet "Mediterranean, west", the Carte Pisane's western circle it follows, and the Bibliothèque nationale de France, a link to the library's own scan
+  Scenario: a sheet named for its chart
+    Given the chart at `#map=2.82/38.430/-25.468`, off the Azores
+    When the user opens the settings drawer
+    Then the line names the sheet "The world of the Catalan Atlas, 1375" and its holder, without naming the chart a second time
+  Scenario: open ocean
+    Given the chart at `#map=6.50/0.000/-140.000`
+    When the user opens the settings drawer
+    Then the line names the grid sheet that holds most of the window, says how many more there are, and links nothing
+  Scenario: the whole earth
+    Given the chart below zoom 4
+    When the user opens the settings drawer
+    Then the line names the charts seen at that zoom, then the world sheet
+
 Feature: Projection  (hash `projection`, default `mercator`, 7 values: `mercator, plate-carree, miller, equal-area, orthographic, azimuthal-equidistant, stereographic`) [verified page.js:68-71, scene.mjs:222, 312]
   Scenario: chip round-trips
     Given the chart at the default view
@@ -365,6 +384,9 @@ Feature: Lakes  (chips `#lakes`, hash `lakes`, default `marina`, values `off|agu
     When the user clicks "Lozenges"
     Then the hash gains `lakes=aguiar` and Como draws as a diamond, while Maggiore, about 150 px long at this zoom, keeps its true shape (estimated from `LOZENGE_PX = 120`, water.mjs:14; not rendered)
     # lozenge vs true shape switches at 120 px, not a control
+  Scenario: lozenges keep off the toolbar and the cartouche [verified test/hash.test.mjs, test/water.test.mjs]
+    Given the chart at `#map=3.40/42.000/2.000&lakes=aguiar`
+    Then no lozenge, nor the tributaries above it, is drawn under or against the toolbar or the cartouche, at a desktop's width or a phone's
 
 Feature: Reefs  (chips `#reefs`, hash `reefs`, default `crosses`, values `off|crosses|dots`) [verified page.js:120, 203, 419; reefs.mjs] (#337)
   Scenario: red dots
@@ -387,7 +409,18 @@ Feature: Landmark peaks  (chips `#peaks`, hash `peaks`, default `catalan`, value
   Scenario: the peaks seen from the water
     Given the chart at `#map=6.80/47.800/-122.400`
     When the page loads
-    Then Mount Rainier and Mount Baker each stand as a lone Catalan mountain, larger than the hills, and no name is lettered beside either
+    Then Mount Rainier and Mount Baker each stand as one tall white-capped mountain in the hills' ochre, larger than the hills, Rainier the taller, and no name is lettered beside either
+    # 26 to 120 px tall by height and topographic prominence alike (`peakHeight`), Rainier 97, white above a snowline from 1,500 m up; the sizes and how they were set: docs/tall-mountains/README.md
+  Scenario: only the white cap crosses a coast [verified test/peak-coast.test.mjs]
+    Given the chart at `#map=6.20/37.755/14.995`
+    When the page loads
+    Then Etna stands about 60 px tall, its white cap over Sicily's north coast, with land showing between the rest of it, its grass foot too, and the coast's line
+    # a peak near a coast shrinks until all of it below the snow is clear of the line (`bodyHull`); one with no snow, and any by a drawn lake, until it is clear whole
+  Scenario: an island too small for a mountain
+    Given the chart at `#map=6.20/14.800/-61.200`
+    When the page loads
+    Then Martinique shows its whole coast and no Montagne Pelée, which comes in closer, by zoom 8
+    # under 20 px a peak is the lone ink peak, down to 12 px; an island with no room for that has none until closer in
   Scenario: a click on a peak
     Given the same view
     When the user clicks anywhere on Rainier's drawing
@@ -397,7 +430,7 @@ Feature: Landmark peaks  (chips `#peaks`, hash `peaks`, default `catalan`, value
     When the user clicks "Off" in Landmark peaks
     Then the hash gains `peaks=off` and the peaks are gone; the hills stay
     # which peaks: Natural Earth's 10m named summits, each from its own min_zoom (in 256 px tiles, water.mjs `shown`); the mountain sprites must be selected (the Hills chip), as the peaks are drawn with them
-    # a peak whose sprite finds no ground (a town on the summit) stands smaller, then as a lone mountain in ink, with the same tile; it is never dropped for a town alone
+    # a peak with no room at its size (a town on the summit) stands beside it, then smaller, then as the lone ink peak (`PEAK_INK`), with the same tile
     # a site without geo/peaks-10m.json stands no peaks and draws the rest of the map as before
 
 Feature: Scale bar  (chips `#scale`, hash `scale`, default `genoese`, values `off|chequer|chevron|ribbon|beads|ruled|genoese`) [verified page.js:96, 286; scene.mjs:2077-2170]
