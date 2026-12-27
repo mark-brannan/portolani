@@ -292,6 +292,38 @@ zoom 5, where the overlap rules `smallest`, `cut` and `uncut` draw the sheet wit
 
 The three fits cut the scan into three strips, each drawn by its fit, refitted from this table: [docs/overlay/README.md](../overlay/README.md#warped-pieces).
 
+### Where the lines meet
+
+The lines form no ring. Many of them converge in four places only, the middles of the four roses, and those four do not stand as
+the nodes of one. Read off the same scan on 2026-12-26: every line inside a rose's disc is fitted to its ink at full
+size, and the hub is the point nearest them all.
+
+![The Carta Marina with the lines of each rose run out over the scan, and the nearest ring to the four dashed in black](carta-marina-lines.jpg)
+
+| | hub, scan px | lines | they miss the hub by, RMS | worst | the fit puts it at | from the nearest ring's node |
+|---|---|---|---|---|---|---|
+| R1 | 1523.5, 768.4 | 18 | 0.6 px | 1.2 px | -10.5, 65.8 | 132 px |
+| R2 | 1097.3, 1813.4 | 8 | 1.5 px | 3.5 px | -4.9, 60.7 | 144 px |
+| R3 | 1538.3, 2940.0 | 20 | 1.1 px | 2.6 px | 7.9, 58.3 | 67 px |
+| R4 | 3362.9, 2015.4 | 8, east of the join | 1.3 px | 3.1 px | 20.6, 62.4 | 56 px |
+
+- **How sure.** The hubs are good to about 2 px. The scan is joined from nine sheets, and a join moves what it cuts:
+  R4's lines west of the join through it meet 14 px from those east of it, so the hub is read from the east. Between
+  roses the joins come to as much as 35 px: the lines R1 and R3 send to another rose pass its hub by 11 to 35 px.
+- **No ring through the four.** The nearest ring of sixteen equal nodes misses them by 107 px RMS, three times the
+  worst join. The nearest plain circle, whatever its nodes, misses them by 73 px RMS.
+- **No other hub.** Every long straight line found at sea, by a line detector over the whole scan and by eye against the
+  picture above, runs from one of the four roses. Two lines from one rose never meet again, so away from the roses at
+  most four lines cross, one from each; a ring's node has sixteen or more.
+- **What does join.** R1, R2 and R3 are tied by extra lines, drawn besides the sixteen even ones: R1 has one to R2 and
+  one to R3, and R3 has one to each of them, both running on out its far side. The three alone come within 30 px (21 px RMS) of a ring
+  round R2, but no lines meet at any of that ring's other nodes, and three roses put down at random come as close about
+  one time in fifteen.
+
+The map draws all four roses where the chart has them, but not the chart's lines. The sheet's lines run from a hub and
+nodes of its own (the summary in [centres.md](centres.md)), and each rose stands off them: R4 by 1.7° on the map's page,
+R3 by 3.1°, R2 by 8.5° and R1 by 15.5°. The table of figures keeps the by-eye places, which lie within 13 px of the hubs.
+
 ## Juan de la Cosa, 1500
 
 Read off the Commons scan (2127 x 1163, `1500_map_by_Juan_de_la_Cosa_rotated.jpg`) on 2026-11-04, by eye at 2 to 5
