@@ -64,8 +64,10 @@ export const DRAWER_ERAS = [
   ['The ancient world', -1200],
   ['The medieval world', 500],
   ['The age of discovery', 1450],
-  ['The age of Enlightenment', 1650],
-  ['The modern world', 1800],
+  ['The age of reason', 1650],
+  ['The industrial revolution', 1800],
+  ['The Victorian era', 1837],
+  ['The modern world', 1901],
 ];
 // The era a year falls in, by name: the first era for anything before it; null for no year
 export function eraOf(year) {
@@ -92,7 +94,7 @@ export function eraYears(name) {
 // A linear scale from `from` to `to`, for the life bars of the rows under a heading: { from, to, x(year) in 0..1
 // clamped, ticks: [[year, label]] }, the ticks on round years, four or fewer between the ends
 export function spanScale(from, to) {
-  const step = [50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000].find((s) => (to - from) / s <= 5) ?? 250000;
+  const step = [10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000].find((s) => (to - from) / s < 5) ?? 250000;
   const ticks = [];
   for (let y = Math.ceil((from + 1) / step) * step; y < to; y += step) ticks.push([y || 1, yearLabel(y || 1)]);
   return { from, to, x: (y) => Math.min(1, Math.max(0, (y - from) / (to - from))), ticks };
@@ -106,7 +108,7 @@ export function eraScale(name, now = new Date().getFullYear()) {
 
 // The People drawer's heading bar: one faded bar under every heading, from 1,000,000 BC (TIMELINE_EARLIEST) to today,
 // on which each era is a band and the rows under an open heading are ticks. Its scale is log10(years ago + 500), which
-// gives deep history about 72% of the bar and the modern world about 5%; x in 0..1, clamped.
+// gives deep history about 68% of the bar and the modern world about 3%; x in 0..1, clamped.
 export const DEEP_OFFSET = 500;
 export function deepX(year, now = new Date().getFullYear()) {
   const l = (y) => Math.log10(Math.max(0, now - y) + DEEP_OFFSET), top = l(TIMELINE_EARLIEST), end = l(now);

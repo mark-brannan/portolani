@@ -56,22 +56,22 @@ test('a life open at an end runs from the voyages and fades there', () => {
 });
 
 test('a row\'s era is the one its year falls in, and the headings carry the eras\' years, BC and AD alike', () => {
-  assert.deepEqual([-1500, -1201, -1200, 499, 500, 1449, 1450, 1649, 1650, 1799, 1800, 2026].map(eraOf),
-    ['The Bronze Age', 'The Bronze Age', 'The ancient world', 'The ancient world', 'The medieval world', 'The medieval world', 'The age of discovery', 'The age of discovery', 'The age of Enlightenment', 'The age of Enlightenment', 'The modern world', 'The modern world']);
+  assert.deepEqual([-1500, -1201, -1200, 499, 500, 1449, 1450, 1649, 1650, 1799, 1800, 1836, 1837, 1900, 1901, 2026].map(eraOf),
+    ['The Bronze Age', 'The Bronze Age', 'The ancient world', 'The ancient world', 'The medieval world', 'The medieval world', 'The age of discovery', 'The age of discovery', 'The age of reason', 'The age of reason', 'The industrial revolution', 'The industrial revolution', 'The Victorian era', 'The Victorian era', 'The modern world', 'The modern world']);
   assert.deepEqual([-1000000, -50000, -3301].map(eraOf), ['Deep history', 'Deep history', 'Deep history'], 'anything before the Bronze Age is deep history');
   assert.equal(eraOf(-2000000), 'Deep history');
   assert.equal(eraOf(NaN), null);
-  assert.deepEqual(DRAWER_ERAS.map(([n]) => eraYears(n)), ['1,000,000 – 3300 BC', '3300 – 1200 BC', '1200 BC – AD 500', '500 – 1450', '1450 – 1650', '1650 – 1800', 'from 1800']);
+  assert.deepEqual(DRAWER_ERAS.map(([n]) => eraYears(n)), ['1,000,000 – 3300 BC', '3300 – 1200 BC', '1200 BC – AD 500', '500 – 1450', '1450 – 1650', '1650 – 1800', '1800 – 1837', '1837 – 1901', 'from 1901']);
 });
 
-test('the heading bar runs from 1,000,000 BC to today on log10(years ago + 500): deep history about 68% of it, the modern world about 5%', () => {
+test('the heading bar runs from 1,000,000 BC to today on log10(years ago + 500): deep history about 68% of it, the modern world about 3%', () => {
   assert.equal(deepX(-1000000, 2026), 0);
   assert.equal(deepX(2026, 2026), 1);
   const years = [-1000000, -700000, -50000, -20000, -3000, -1500, 1, 500, 1450, 1800, 1950, 2026];
   years.forEach((y, i) => { if (i) assert.ok(deepX(y, 2026) > deepX(years[i - 1], 2026), `not monotonic at ${y}`); });
   const share = Object.fromEntries(deepBands(2026).map(([n, a, b]) => [n, b - a]));
   assert.ok(Math.abs(share['Deep history'] - 0.68) < 0.02, `deep history takes ${share['Deep history']}`);
-  assert.ok(Math.abs(share['The modern world'] - 0.05) < 0.01, `the modern world takes ${share['The modern world']}`);
+  assert.ok(Math.abs(share['The modern world'] - 0.03) < 0.01, `the modern world takes ${share['The modern world']}`);
   const bands = deepBands(2026);
   assert.equal(bands[0][1], 0);
   assert.equal(bands.at(-1)[2], 1);
@@ -105,8 +105,10 @@ test('each era has its own scale for the life bars, with round ticks between its
   assert.deepEqual(ancient.ticks.map(([, l]) => l), ['1000 BC', '500 BC', 'AD 1']);
   assert.deepEqual(eraScale('The medieval world').ticks.map(([y]) => y), [750, 1000, 1250]);
   assert.deepEqual(discovery.ticks.map(([y]) => y), [1500, 1550, 1600]);
-  assert.deepEqual([modern.from, modern.to], [1800, 2026]);
+  assert.deepEqual([modern.from, modern.to], [1901, 2026]);
   assert.equal(eraScale('no such era'), null);
+  assert.deepEqual(DRAWER_ERAS.filter(([n]) => !eraScale(n, 2026).ticks.length), [], 'an era too short for any tick, its ruler empty');
+  assert.deepEqual(eraScale('The modern world', 2026).ticks, eraScale('The modern world', 2027).ticks, 'the last era\'s ruler changes with the new year');
   assert.deepEqual(eraScale('Deep history').ticks.map(([y]) => y), [-750000, -500000, -250000]);
   assert.deepEqual(spanScale(-3000, 1300).ticks.map(([, l]) => l), ['2000 BC', '1000 BC', 'AD 1', '1000']);
   // Magellan, c. 1480 to 1521, on the age of discovery's scale: about a seventh of the way in, a fifth wide
