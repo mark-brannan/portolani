@@ -32,7 +32,7 @@ The picture has no buttons in it, which also answers the list's "clean frame". A
 
 ![an A3 sheet: the chart inside a double rule with degrees along it](print.jpg)
 
-A3 on its side at about 310 dots to the inch: 4800 × 3000, 13.6 MB, under a second to make. SVG or PDF would need every drawing call written a second time, so it is not costed here.
+A3 on its side. The map inside the sheet, at about 310 dots to the inch, is 4800 × 3000, 13.6 MB, under a second to make; the whole sheet, with its rules and degrees, was not measured at that size. SVG or PDF would need every drawing call written a second time, so it is not costed here.
 
 ### 4. Distance and course
 
