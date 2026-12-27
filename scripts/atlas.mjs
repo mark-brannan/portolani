@@ -147,7 +147,8 @@ export const CURATED = [
   { name: 'Mediterranean, east', source: 'Carte Pisane, eastern circle', held: HELD.pisane, extent: { west: PISANE_SEAM, east: 42, south: 30, north: 48 }, lon: 27.4, lat: 36.8, radius: 7.5, bare: true },
   { name: 'Levant and Black Sea', source: 'Vesconte, 1311', held: HELD.vesconte, extent: { west: 20, east: 42, south: 30, north: 48 }, lon: 25.2, lat: 37.5, radius: 3, bare: true, unscanned: true },
   { name: 'Europe and the Mediterranean', source: 'Dulcert, 1339', held: HELD.dulcert, extent: { west: -25, east: 42, south: 28, north: 60 }, lon: 14.5, lat: 40.0, radius: 17, bare: true },
-  { name: 'The known world of 1375', source: 'Catalan Atlas', held: HELD.catalan, extent: { west: -25, east: 120, south: 10, north: 60 }, lon: -5.4, lat: 42.3, radius: 16, ornaments: CATALAN, style: 'catalan' },
+  // `place`: the name this sheet's seeded figures have been picked by since before it was renamed (sheetPlace)
+  { name: 'The world of the Catalan Atlas, 1375', place: 'The known world of 1375', source: 'Catalan Atlas', held: HELD.catalan, extent: { west: -25, east: 120, south: 10, north: 60 }, lon: -5.4, lat: 42.3, radius: 16, ornaments: CATALAN, style: 'catalan' },
   { name: 'Scandinavia and the Baltic', source: 'Carta Marina, 1539', held: HELD.marina, extent: { west: -25, east: 45, south: 53, north: 72 }, lon: 19.7, lat: 61.7, radius: RULE, ornaments: CARTA_MARINA, style: 'carta-marina' },
   { name: 'The Atlantic and the Americas', source: 'Juan de la Cosa, 1500', held: HELD.cosa, extent: { west: -100, east: 20, south: -20, north: 65 }, ...COSA_RING, ornaments: DE_LA_COSA, style: 'de-la-cosa' },
 ].map((c) => ({ ...c, bands: servedBands(c.extent), area: (c.extent.east - c.extent.west) * (c.extent.north - c.extent.south) }));
@@ -292,7 +293,7 @@ function curatedFor(band, b, zoom, rule) {
   const serving = keptIn(band, zoom, rule);
   const shadowOf = (c) => (rule === 'uncut' ? [] : serving.filter((o) => o.area < c.area && overlaps(o.extent, c.extent)).map((o) => o.extent));
   return serving.filter((c) => overlaps(c.extent, b)).map((c) => ({
-    name: c.name, source: c.source, held: c.held, curated: true, band: band.band, bandName: band.name, extent: c.extent,
+    name: c.name, ...(c.place && { place: c.place }), source: c.source, held: c.held, curated: true, band: band.band, bandName: band.name, extent: c.extent,
     circle: curatedCircle(c),
     ...(c.ornaments && { ornaments: c.ornaments, style: c.style }),
     ...(c.bare && { bare: true }),
@@ -321,9 +322,10 @@ export const WORLD_SHEET = (() => {
 
 // A sheet's place on the earth, which its ornaments are picked by (docs/atlas/README.md, "Which beasts, which ships"):
 // a grid sheet's extent, to a millionth of a degree, which the band's number and the sheet's name do not enter; a
-// curated sheet's or the world sheet's own name, the chart it is.
+// curated sheet's or the world sheet's own name, the chart it is. A renamed sheet keeps its old name as `place`, so
+// a link that carries a placement seed still draws the same figures.
 const fix6 = (v) => v.toFixed(6);
-export const sheetPlace = (sh) => (sh.curated || sh.band === WORLD_BAND.band ? sh.name : [sh.extent.west, sh.extent.south, sh.extent.east, sh.extent.north].map(fix6).join(','));
+export const sheetPlace = (sh) => (sh.curated || sh.band === WORLD_BAND.band ? sh.place ?? sh.name : [sh.extent.west, sh.extent.south, sh.extent.east, sh.extent.north].map(fix6).join(','));
 
 // The page turn (docs/atlas/README.md, "The page turn"): over a span of `turn` zoom levels centred on each band edge
 // from 4 up, the outgoing band's sheets fade out as the incoming band's fade in. The bands a zoom draws, each with
