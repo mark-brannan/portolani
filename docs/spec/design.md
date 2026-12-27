@@ -57,6 +57,31 @@ Feature: A scanned sprite is the whole crop, feathered
     And its feathered edge sits outside the ink, never across a tail tip or a yard
     And nothing is keyed out by darkness levels
     And the sprite PR shows the raw crop beside the sprite at map size, naming with a reason anything the raw has that the sprite lacks
+  Scenario: a chart whose sea is hatched from edge to edge
+    Source: the user on [#497](https://github.com/mark-brannan/portolani/pull/497), 2026-12-26: "497 is an improvement and I like the soft edge instead of the blocky water"; that it holds for hatched seas only is the recorder's reading.
+    Given a crop whose sea is hatched from edge to edge, so that the whole crop shows as a pasted block (the Carta Marina's figures)
+    When it is drawn on the map
+    Then its outer water fades out along a soft, uneven outline in open water
+    And no monster detail is lost
+
+Feature: It is a map first, especially of coastlines
+  Source: the user on [#491](https://github.com/mark-brannan/portolani/pull/491), 2026-12-26: "it is fine to use the bigger ones for cases like rainier where it is far inland and part of a big range but it is NOT fine for Etna or cases near coast line where the mountain ends up drawn off the edge of the land, or obscures the shape of the coast line.   Those should be scaled back to appropriate proportions.  It's a map first,. especially of costs lines, with decorative elements not hiding that"
+  Scenario: any decorative element on the map
+    Given a view with decorative elements drawn, of any kind
+    Then none of them hides the map, the coastlines above all
+  Scenario: a tall mountain
+    Given a mountain far inland and part of a big range (Rainier)
+    Then it may be drawn at the bigger size
+    Given a mountain near the coast (Etna) that would end up drawn off the edge of the land, or obscure the shape of the coastline
+    Then it is scaled back to appropriate proportions
+
+Feature: Toolbar icons look like items from antiquity
+  Source: the user on [#489](https://github.com/mark-brannan/portolani/pull/489), 2026-12-26: "I don't like some of the "fuller" icons at all, a few are better (the ship) but the map pin should stay all gold, for example.   They are supposed to look like items from antiquity and this makes them look too "cutesy" and clashes with the aesthetics.   It needs scrutiny on every icon now and must not merge without my eyes on each."
+  Scenario: a PR that changes an icon
+    Given a PR that changes one or more toolbar icons
+    Then each looks like an item from antiquity, not "cutesy", and the map pin is all gold
+    And the PR shows each icon it changes
+    And it merges only after the user has looked at each one; an agent's review does not stand in for the user's look, and the default that a finished PR merges by itself does not apply
 
 Feature: No icon removed, no section gone, until the reorg
   Source: docs/decisions.md 2026-10-20, "No icons may be removed right now. No section may "go". I intend to do a larger reorg of the sections and drawers at some point because the rose drawer has too much random stuff and the others are not well defined or divided." ([#225](https://github.com/mark-brannan/portolani/issues/225))
