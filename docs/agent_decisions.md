@@ -921,3 +921,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t224042z
 - Under 669 px wide, held sideways, the row of buttons wraps to two lines so the drawer keeps its width Held sideways, the gap between buttons is 2 px, as upright The Configuration drawer's introduction keeps the system's sans; only the Charts one changes Undo: revert the PR ([#499](https://github.com/mark-brannan/portolani/pull/499))
+
+### 20261227t003208z
+- The drawer's sheet line sits under Reset and Copy link, names every chart in view and one grid sheet with a count of the rest, and in a page turn names the band mostly reached; de la Cosa's link goes to the Factum Foundation's viewer and the Carta Marina's to Munich's copy Undo: move #sheetLine in public/index.html; the other defaults are one line each, named in the PR body ([#501](https://github.com/mark-brannan/portolani/pull/501))
