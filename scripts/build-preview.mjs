@@ -128,7 +128,7 @@ if (JSON.stringify(JSON.parse(await readFile(path.join(root, 'test', 'fixtures',
 await writeFile(path.join(out, 'geo', 'playas-10m.json'), JSON.stringify(playas));
 console.log(`urban footprints: ${(urban.length / 1e6).toFixed(2)} MB`);
 // the landmark peaks (scripts/peaks.mjs): the named summits, read off coastlines' elevation points
-const peaks = JSON.stringify(slimPeaks(JSON.parse(await readGeo('ne-10m-geography-regions-elevation-points'))));
+const peaks = JSON.stringify(slimPeaks(JSON.parse(await readGeo('ne-10m-geography-regions-elevation-points')), JSON.parse(await readFile(path.join(root, 'data', 'peaks', 'prominence.json'), 'utf8')).peaks));
 if (JSON.stringify(JSON.parse(await readFile(path.join(root, 'test', 'fixtures', 'peaks-10m.json'), 'utf8'))) !== peaks) throw new Error('test/fixtures/peaks-10m.json is stale: write slimPeaks() of the coastlines files to it');
 await writeFile(path.join(out, 'geo', 'peaks-10m.json'), peaks);
 console.log(`landmark peaks: ${JSON.parse(peaks).features.length} peaks, ${Buffer.byteLength(peaks)} bytes (geo/peaks-10m.json)`);

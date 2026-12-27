@@ -22,7 +22,8 @@ Recorded verbatim before the spec was written; the Features below are their spec
 Answers to the questions (the user, 2026-11-04): the inked 1937 ranges stay; the plugin letters names
 on the map, unlike the page's tap-only tiles; the monsters are a choice of Paré or heraldic. The peak icon (nit 5) is the lone ink peak, `PEAK_INK` in
 `scripts/peaks.mjs`. The triangle was rejected as gross, and the main page's peaks change to the same
-drawing.
+drawing. Superseded for the page on 2026-12-26 ([decisions.md](../decisions.md)): the page draws a tall
+mountain ([drawer.md](drawer.md), Landmark peaks); the plugin keeps the ink peak.
 
 ## Nits on the nits, as given (the user, 2026-11-04)
 
@@ -92,8 +93,8 @@ Feature: No Catalan mountain sprites
     And the 1937 inked ranges are drawn along the mountain ranges
 
 Feature: The landmark peak is the lone ink peak
-  Scenario: plugin and page
-    Given Peaks on, in the plugin or on the main page
+  Scenario: the plugin
+    Given Peaks on in the plugin
     When the chart is drawn
     Then every landmark peak is the lone ink peak (`PEAK_INK`): a parchment-filled pointed mountain outlined and hatched in ink
     And no Catalan peak sprite stands, and a tap still opens the peak's tile
