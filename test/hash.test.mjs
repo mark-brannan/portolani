@@ -444,6 +444,11 @@ scenario('sheets: the drawer names the chart under the view', 'map=6.14/40.000/7
   assert.equal(await link.count(), 0, 'a grid sheet follows no chart');
 });
 
+scenario('sheets: a sheet named for its chart does not name it twice', 'map=2.82/38.430/-25.468', async (page) => {
+  await openDrawer(page);
+  assert.match(await text(page, 'sheetLine'), /The world of the Catalan Atlas, 1375 \(Bibliothèque nationale de France\)/);
+});
+
 scenario('overlap: a rule round-trips, the default is left out, an unknown word is the default', 'map=6.14/40.474/7.400&overlap=cut', async (page) => {
   assert.equal(await value(page, 'overlap'), 'cut');
   await slide(page, 'density', 1.5);
