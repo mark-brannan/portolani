@@ -1,6 +1,6 @@
 // Landmark peaks: Natural Earth's 10m named summits (its geography regions' elevation points), each
-// stood as one tall mountain, snow-capped where high, sized so it hides no coast (`peakSize`), or as PEAK_INK where
-// there is no room or a chart asks for ink, with a tile on a click that gives its name and height.
+// stood as one tall mountain, snow-capped where high, sized by its height and its prominence (`peakHeight`) and kept to
+// what the coast leaves it (`bodyHull`), or as PEAK_INK where there is no room or a chart asks for ink, with a tile on a click that gives its name and height.
 // The page letters nothing beside it; the Signal K webapp letters its name (scene.mjs `peakNames`).
 //
 // Which peaks: every summit (`mountain` or `spot elevation`; not a pass, a depression or a plateau)
@@ -12,26 +12,26 @@ export const PEAK_STYLES = ['off', 'catalan']; // the page's chip: none, or a pe
 const SUMMITS = new Set(['mountain', 'spot elevation']);
 
 // The peaks the site ships, from Natural Earth's elevation points (GeoJSON): the named summits, as a
-// FeatureCollection of points carrying only what the page reads (name, elevation in metres,
-// min_zoom), in the file's order. build-preview.mjs writes it to geo/peaks-10m.json and checks
+// FeatureCollection of points carrying only what the page reads (name, elevation in metres, min_zoom,
+// and the prominence in metres where `known`, data/peaks/prominence.json's list, has it), in the file's order. build-preview.mjs writes it to geo/peaks-10m.json and checks
 // test/fixtures/peaks-10m.json against it.
-export function slimPeaks(points) {
+export function slimPeaks(points, known = []) {
+  const at = (name, [lon, lat]) => [name, lon, lat].join('|'), prominence = new Map(known.map((p) => [at(p.name, [p.lon, p.lat]), p.prominence]));
   const summits = points.features.filter((f) => SUMMITS.has(f.properties.featurecla) && f.properties.name && f.properties.elevation > 0);
   return {
     type: 'FeatureCollection',
-    features: summits.map((f) => ({
-      type: 'Feature',
-      properties: { name: f.properties.name, elevation: f.properties.elevation, min_zoom: f.properties.min_zoom },
-      geometry: { type: 'Point', coordinates: f.geometry.coordinates.map((v) => Math.round(v * 1e4) / 1e4) },
-    })),
+    features: summits.map((f) => {
+      const { name, elevation, min_zoom } = f.properties, coordinates = f.geometry.coordinates.map((v) => Math.round(v * 1e4) / 1e4), stands = prominence.get(at(name, coordinates));
+      return { type: 'Feature', properties: { name, elevation, min_zoom, ...(stands && { prominence: stands }) }, geometry: { type: 'Point', coordinates } };
+    }),
   };
 }
 
-// The peaks from slimPeaks's file: { name, lon, lat, elevation, minZoom }.
+// The peaks from slimPeaks's file: { name, lon, lat, elevation, prominence, minZoom }, `prominence` undefined where none is known.
 export function peaksOf(geo) {
   return (geo?.features ?? []).map((f) => ({
     name: f.properties.name, lon: f.geometry.coordinates[0], lat: f.geometry.coordinates[1],
-    elevation: f.properties.elevation, minZoom: f.properties.min_zoom ?? 0,
+    elevation: f.properties.elevation, prominence: f.properties.prominence, minZoom: f.properties.min_zoom ?? 0,
   }));
 }
 
@@ -57,12 +57,15 @@ export const peakInkSvg = (paper = '#e9d8b4') => `<g transform="translate(14 17)
 // multiplied onto the land as the sprites are would vanish. It is layers of { pts, closed, fill, stroke, alpha, width,
 // curve } in a box PEAK_BOX units square: x from -32 to 32, the summit at y = -60, the foot at 0 and a little ground below.
 
-// A peak's full height on the chart, px, by its height in metres, straight between the two ends and flat past them.
-// How the ends compare with a named peak beside its range on Tolkien's maps: docs/tall-mountains/README.md.
-export const PEAK_SIZE = { low: 1000, high: 4400, min: 47, max: 97 };
-export function peakHeight(metres) {
-  const { low, high, min, max } = PEAK_SIZE;
-  return min + (max - min) * Math.max(0, Math.min(1, (metres - low) / (high - low)));
+// How tall a peak is drawn where nothing is in its way, px: by its height above the sea and how far it stands above the
+// ground round it (its topographic prominence) alike, their geometric mean, so Rainier stands out and the Matterhorn, a
+// shoulder of Monte Rosa, does not. Set by Rainier: `px` tall at its own height and prominence, held between `min` and
+// `max`. A peak of unknown prominence is given the median share of its height, PROMINENCE_SHARE.
+export const PEAK_SIZE = { elevation: 4392, prominence: 4030, px: 97, min: 26, max: 120 };
+export const PROMINENCE_SHARE = 0.8;
+export function peakHeight({ elevation, prominence = PROMINENCE_SHARE * elevation }) {
+  const s = PEAK_SIZE;
+  return Math.max(s.min, Math.min(s.max, s.px * Math.sqrt((elevation / s.elevation) * (prominence / s.prominence))));
 }
 const PEAK_BOX = 64;
 const FOOT = 60, SUMMIT = [1, -60];
@@ -157,8 +160,18 @@ function hullOf(pts) {
 }
 // points in a drawing's own units as shares of its height, `foot` units from its box's middle down to y = 0, grown by half its line
 const shares = (pts, units, foot, line) => pts.flatMap(([x, y]) => [[-1, 0], [1, 0], [0, -1], [0, 1]].map(([i, j]) => [(x + i * line / 2) / units, (y + foot + j * line / 2) / units]));
-export const TALL_HULL = hullOf(shares(tallLayers(0, '').flatMap((l) => l.pts), PEAK_BOX, FOOT - PEAK_BOX / 2, 1.1));
+const tallHull = (pts) => hullOf(shares(pts, PEAK_BOX, FOOT - PEAK_BOX / 2, 1.1));
+export const TALL_HULL = tallHull(tallLayers(0, '').flatMap((l) => l.pts));
+// The outline of all of a mountain `metres` high but its white cap: what may not cross a coast. The snowline is never
+// under the box's middle, so the middle is always inside it, as roomFor needs.
+export function bodyHull(metres) {
+  const line = -60 * (1 - snowShare(metres)), pts = tallLayers(0, '').flatMap((l) => l.pts);
+  return tallHull([...pts.filter(([, y]) => y >= line), [xAt(LEFT, line), line], [xAt(RIGHT, line), line]]);
+}
 export const INK_HULL = hullOf(shares(PEAK_INK.layers.flatMap(([, d]) => [...d.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)].map((m) => [Number(m[1]), Number(m[2])])), PEAK_INK.h, PEAK_INK.h / 2, 1.1));
+
+// A hull whose drawing has its middle dx, dy (shares of its height) off the point it is sized from. The point must lie in the hull.
+export const moved = (hull, [dx, dy] = [0, 0]) => hull.map(([nx, ny, s]) => [nx, ny, s + nx * dx + ny * dy]);
 
 // The tallest a drawing of outline `hull` may stand with its middle at x, y and stay `clear` px off every one of
 // `lines` (shores, in px), up to `most`. Each line is read every WALK px, well inside any `clear`.
@@ -181,14 +194,4 @@ export function roomFor(hull, x, y, lines, clear, most = Infinity) {
   return room;
 }
 
-// How tall a peak is drawn, px. Its full height needs both a great range round it and the coast INLAND times as far off
-// as the drawing itself would reach. Every other peak is at most SMALL of that, and shrinks until it is clear of the
-// coast. `room` is roomFor's; it grows with the zoom as the ground does, so the size never jumps.
-const SMALL = 0.6, INLAND = 1.5;
 export const PEAK_LEAST = 20; // px, the smallest that still reads as a mountain; under it a peak is drawn in ink
-export function peakSize(metres, room, inGreatRange) {
-  const full = peakHeight(metres), small = Math.min(SMALL * full, room);
-  return inGreatRange ? Math.max(small, Math.min(full, room / INLAND)) : small;
-}
-// how much room decides anything
-export const peakReach = (metres) => peakHeight(metres) * INLAND;

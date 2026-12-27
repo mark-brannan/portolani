@@ -410,12 +410,12 @@ Feature: Landmark peaks  (chips `#peaks`, hash `peaks`, default `catalan`, value
     Given the chart at `#map=6.80/47.800/-122.400`
     When the page loads
     Then Mount Rainier and Mount Baker each stand as one tall white-capped mountain in the hills' ochre, larger than the hills, Rainier the taller, and no name is lettered beside either
-    # at full size 47 to 97 px tall by height in metres (`PEAK_SIZE`), white above a snowline from 1,500 m up; the sizes and how they were set: docs/tall-mountains/README.md
-  Scenario: a mountain hides no coast [verified test/peak-coast.test.mjs]
-    Given the chart at `#map=6.50/38.000/14.500`
+    # 26 to 120 px tall by height and topographic prominence alike (`peakHeight`), Rainier 97, white above a snowline from 1,500 m up; the sizes and how they were set: docs/tall-mountains/README.md
+  Scenario: only the white cap crosses a coast [verified test/peak-coast.test.mjs]
+    Given the chart at `#map=6.20/37.755/14.995`
     When the page loads
-    Then Etna stands whole on Sicily, its grass foot too, with land showing between it and the coast's line
-    # a peak takes its full size only in a great range (Natural Earth's scalerank 1 to 3) and well inland; any other is at most 0.6 of it and shrinks clear of the coast and of drawn lakes (`peakSize`)
+    Then Etna stands about 60 px tall, its white cap over Sicily's north coast, with land showing between the rest of it, its grass foot too, and the coast's line
+    # a peak near a coast shrinks until all of it below the snow is clear of the line (`bodyHull`); one with no snow, and any by a drawn lake, until it is clear whole
   Scenario: an island too small for a mountain
     Given the chart at `#map=6.20/14.800/-61.200`
     When the page loads
