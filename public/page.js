@@ -895,12 +895,13 @@ async function render() {
 }
 
 // The settings drawer's line under the view (docs/atlas/README.md, "The drawer"): the sheets the map is placed on, each
-// curated one with the chart it follows and its holder, linked to the holder's own scan where there is one.
+// curated one with the chart it follows (unless the sheet's name already says it) and its holder, linked to the
+// holder's own scan where there is one.
 function showSheets(sheets, at) {
   const { charts, world, grid } = sheetsUnder(sheets, at), line = $('sheetLine'), parts = [];
   for (const { name, source, held } of charts) {
     const by = held.copy ? Object.assign(document.createElement('a'), { href: held.copy, textContent: held.by, title: `${source}: the digitised chart`, target: '_blank', rel: 'noopener noreferrer' }) : held.by;
-    parts.push([Object.assign(document.createElement('b'), { textContent: name }), `, after ${source} (`, by, ')']);
+    parts.push([Object.assign(document.createElement('b'), { textContent: name }), name.includes(source) ? ' (' : `, after ${source} (`, by, ')']);
   }
   if (world) parts.push([Object.assign(document.createElement('b'), { textContent: 'The world' })]);
   if (grid.length) {
