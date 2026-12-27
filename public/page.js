@@ -14,9 +14,9 @@
 // selection those chose, and are written back in the new form.
 // For a while, `debug=sheets[,rings]` and `tune=name:value,...` carry the under-the-hood section
 // (docs/atlas/under-the-hood.md), off by default.
-import { createScene, towerGlyph, REGION_LANGS, REGION_SETS, REGION_STYLES, REGION_SAMPLES, drawScene, drawGround, anchorScene, drawAnchored, panView, zoomView, clampView, viewOfFrame, viewProjection, voyageMarks, doubtMarks, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, covers, DEFAULT_VIEW, RENDERINGS, KINDS, DEFAULT_KINDS, LANDS, SCALE_BORDERS, MAX_ZOOM, OVERLAP_RULES, DEFAULT_OVERLAP, RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, PEAK_STYLES, peakInkSvg, TREE_STYLES, TOWN_SIZES, readManifests, listSprites, defaultSprites, chooseSprites, PROJECTION_NAMES, SCALE_NAMES, parsePlacement, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, cardPapers, W, H, parseTune, parseDebug, TUNE_KNOBS, ROSE_SHARE, SHEET_ROSES, WIDE, VOYAGE_WIDTH, VOYAGE_WIDTHS, VOYAGE_DRAW, voyageDrawSeconds, VOYAGE_PLAY, voyagePlaySeconds, calendarOf, penOn, dayText, vaguer, voyageColours, settleInks, CONFIDENCE_PHRASES, isBroken, legPath, voyageView, CONTINENT_ZOOM_END, readVoyage, chronological, voyageLink, sightMarks, sightHits, figureHits, hubHits, figureTile, drawnMarks, drawnPeaks, peakHits, SIGHT_TILES, noteMarks, pickMark, markClear, tileSpot, groupMarks, dateSpan, readDate, noteCount, drawNoteMark, drawNoteRing, notePulse, drawBadge, fitLineAt, fitLineMoving, drawFitLine, drawMarkGlyph, ZOOM } from './scene.mjs';
+import { createScene, towerGlyph, REGION_LANGS, REGION_SETS, REGION_STYLES, REGION_SAMPLES, drawScene, drawGround, anchorScene, drawAnchored, panView, zoomView, clampView, viewOfFrame, viewProjection, voyageMarks, doubtMarks, SCALE_CARD_W, SCALE_CARD_H, drawCartoucheCard, drawScaleCard, covers, DEFAULT_VIEW, RENDERINGS, KINDS, DEFAULT_KINDS, LANDS, SCALE_BORDERS, MAX_ZOOM, OVERLAP_RULES, DEFAULT_OVERLAP, RIVER_STYLES, LAKE_STYLES, REEF_STYLES, PLAYA_STYLES, PEAK_STYLES, peakInkSvg, TREE_STYLES, TOWN_SIZES, readManifests, listSprites, defaultSprites, chooseSprites, PROJECTION_NAMES, SCALE_NAMES, parsePlacement, CORNERS, DEFAULT_CARTOUCHE_CORNER, DEFAULT_SCALE_CORNER, scaleRect, cardPapers, W, H, parseTune, parseDebug, TUNE_KNOBS, ROSE_SHARE, SHEET_ROSES, WIDE, VOYAGE_WIDTH, VOYAGE_WIDTHS, VOYAGE_DRAW, voyageDrawSeconds, VOYAGE_PLAY, voyagePlaySeconds, calendarOf, penOn, dayText, vaguer, voyageColours, settleInks, CONFIDENCE_PHRASES, isBroken, legPath, voyageView, CONTINENT_ZOOM_END, readVoyage, chronological, voyageLink, sightMarks, sightHits, figureHits, hubHits, figureTile, drawnMarks, drawnPeaks, peakHits, SIGHT_TILES, noteMarks, pickMark, markClear, tileSpot, groupMarks, dateSpan, readDate, noteCount, drawNoteMark, drawNoteRing, notePulse, NOTE_PULSE_STYLES, drawBadge, fitLineAt, fitLineMoving, drawFitLine, drawMarkGlyph, ZOOM } from './scene.mjs';
 import { playedOn, playDateText, playPace, isLong } from './scene.mjs'; // the play's band and pen (scripts/voyages.mjs)
-import { ORIGINS } from './atlas.mjs';
+import { ORIGINS, sheetsUnder } from './atlas.mjs';
 import { OVERLAY_DEFAULTS, effectiveOpacity, sheetOpacity, overlayFromHash, overlayToHash, sheetCorners, onSheet, sheetView, sameSheet, drawSheet } from './overlays.mjs';
 import { POIS, POI_ZOOM } from './pois.mjs';
 import { PEOPLE_FILE, PICTURES_FILE, SIGHT_PICTURES_FILE, SIGHT_MANIFEST_FILE, SIGHT_DEAL, sightDeal, eraOf, eraYears, eraScale, DRAWER_ERAS, deepBands, lensBands, lensX, familyOrder, withRightBefore, barOn, lifeSpan, firstYear, yearsText, PERSON_RED, pictureCredit, pictureNote, licenceText, commonsPage, voyageYears, parsePictures, parsePictureAt, pictureAtText, picturePlaces, frameOf, sightFrame, viewContaining, withPictures, peopleOf, whoOf, deathOf, sightPicturesOf, MEMENTO, MEMENTO_EN, mementoNext, mementoLines } from './people.mjs';
@@ -863,6 +863,7 @@ async function render() {
     ground = { world, coarse, bg, clear: data.clear, voyages: scene.voyages, marks: drawnMarks(scene, data), peaks: drawnPeaks(scene, data), anchored: anchorScene(scene, data), overlays: scene.overlays, cards: { cartouche: kinds.includes('cartouche') ? scene.cartouche : null, scaleSprite: scene.scaleSprite, scale: style.scale, bg } };
     if (JSON.stringify(voyageInk()) !== inkKey) { showVoyage(); render(); return; } // the sheet laid or lifted changed which voyages cross it: draw again in their inks
     applyReveal(); applyPulse();
+    showSheets(scene.sheets, view);
     if (style.autoTitle) $('title').value = scene.cartouche.title; // the box shows what the cartouche letters, and cannot be edited
     placed = view;
     if (keepTile) keepTile = false; else hideTile(); // its mark may be gone: another voyage, or none; a sight's tile just opened stays
@@ -891,6 +892,23 @@ async function render() {
     document.body.append($('status')); document.documentElement.classList.add('failed'); // a failure is read on the map, not in a shut drawer (index.html)
     throw e;
   }
+}
+
+// The settings drawer's line under the view (docs/atlas/README.md, "The drawer"): the sheets the map is placed on, each
+// curated one with the chart it follows (unless the sheet's name already says it) and its holder, linked to the
+// holder's own scan where there is one.
+function showSheets(sheets, at) {
+  const { charts, world, grid } = sheetsUnder(sheets, at), line = $('sheetLine'), parts = [];
+  for (const { name, source, held } of charts) {
+    const by = held.copy ? Object.assign(document.createElement('a'), { href: held.copy, textContent: held.by, title: `${source}: the digitised chart`, target: '_blank', rel: 'noopener noreferrer' }) : held.by;
+    parts.push([Object.assign(document.createElement('b'), { textContent: name }), name.includes(source) ? ' (' : `, after ${source} (`, by, ')']);
+  }
+  if (world) parts.push([Object.assign(document.createElement('b'), { textContent: 'The world' })]);
+  if (grid.length) {
+    const more = grid.length - 1;
+    parts.push([Object.assign(document.createElement('span'), { title: grid.join(', '), textContent: `grid sheet ${grid[0]}${more ? ` and ${more} more` : ''}` })]);
+  }
+  line.replaceChildren('Under the view: ', ...parts.flatMap((p, i) => (i ? ['; ', ...p] : p)), charts.length ? '.' : ', modelled on no old chart.');
 }
 
 // The cards: the cartouche at the top of the window and the scale bar at the foot of the map, each on a
@@ -1702,6 +1720,8 @@ const seen = new Set(); // the charts shown that have announced their notes sinc
 let pulse = null, pulseFrame = 0; // { ids, all, t0 } while the notes of the charts `ids` announce themselves; `all`, Find's: every point of interest in view
 let layerBase = null, layerPlaced = null; // the canvas as last placed, before this layer, and the view placed then
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Mockup (#272): ?pulse=hand|lamp|rhumbs|rings picks the pulse's look; rings, the shipped one, otherwise
+const PULSE_LOOK = NOTE_PULSE_STYLES.find((s) => s === new URLSearchParams(location.search).get('pulse')) ?? 'rings';
 function drawLayer(g, proj, zoom, badges = true, now = performance.now()) {
   const p = pulse && notePulse(now - pulse.t0, reducedMotion());
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
@@ -1710,11 +1730,11 @@ function drawLayer(g, proj, zoom, badges = true, now = performance.now()) {
     const kept = notesKept.has(o.id), on = !!p && pulse.ids.has(o.id);
     if (!kept && !on) return;
     for (const m of notesOf(o, i, all, proj)) {
-      if (on && !pulse.all) drawNoteRing(g, m, p.ring, p.alpha); // the pulse is rings alone: no mark sits on the art
+      if (on && !pulse.all) drawNoteRing(g, m, p.ring, p.alpha, PULSE_LOOK, p.n, p.whole); // the pulse is rings alone: no mark sits on the art
       if (kept) drawNoteMark(g, m);
     }
   });
-  if (p && pulse.all) for (const m of [...(zoom >= POI_ZOOM ? sightsHit(proj, FULL) : []), ...regionMarks(proj, FULL), ...laidNotes(proj, FULL), ...figuresSeen(proj, [hubHits], zoom)]) drawNoteRing(g, m, p.ring, p.alpha);
+  if (p && pulse.all) for (const m of [...(zoom >= POI_ZOOM ? sightsHit(proj, FULL) : []), ...regionMarks(proj, FULL), ...laidNotes(proj, FULL), ...figuresSeen(proj, [hubHits], zoom)]) drawNoteRing(g, m, p.ring, p.alpha, PULSE_LOOK, p.n, p.whole);
   if (badges) for (const { marks, lead } of groupMarks(pointMarks(proj, zoom), cssPx(TAP_REACH))) if (marks.length > 1) drawBadge(g, lead, marks.length);
   g.restore();
 }
