@@ -1,11 +1,11 @@
 // Buildings after Olaus Magnus's Carta Marina (1539), drawn in code: the little house, church,
-// castle, round tower and Lapp tent that mark every place on that chart, in red and ink on the
+// castle, round tower and Lapp tent that mark every place on that map, in red and ink on the
 // parchment. Each is a shape in the form of scene.mjs's TOWERS: SVG path data (absolute M L H V Q Z
 // only) in layers painted in order, `p` filled with parchment, `r` with the wind red, `k` with ink,
 // `s` stroked only; every layer but `k` is stroked in ink. Foot at y = 0, the drawing at most 16.5
 // units tall (TOWER_H) and `w` half-wide, so the same table draws them as town icons and as the
 // page's picker glyphs. `top` is how tall a shape stands, where it is short of the full height.
-// Each stands on an ink ground line, as the chart's buildings do.
+// Each stands on an ink ground line, as the map's buildings do.
 
 // a crenellated wall from x0 to x1, from `base` up to y, its n merlons rising d above it
 const crenel = (x0, x1, y, n, d, base = 0) => {
