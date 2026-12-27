@@ -4,7 +4,7 @@
   "short": "Cook 3",
   "who": ["james-cook", "charles-clerke", "mai", "kalaniopuu", "te-weherua", "koa"],
   "when": "1776–1780",
-  "summary": "Cook took Mai home and then went north to look for a passage round the top of America. He found Hawaiʻi and the Northwest Coast, was turned back by ice off Alaska, and was killed at Kealakekua Bay; Clerke, then Gore, took the ships to Kamchatka, the Bering Strait again and home.",
+  "summary": "Cook took Mai home and then went north to look for a passage round the top of America. He reached Hawaiʻi and the Northwest Coast, was turned back by ice off Alaska, and was killed at Kealakekua Bay; Clerke, then Gore, took the ships to Kamchatka, the Bering Strait again and home.",
   "sources": ["third-voyage-of-james-cook", "death-of-james-cook", "charles-clerke", "te-ara-maori-overseas", "cook-landing-site-waimea", "yuquot-national-historic-site"],
   "legs": [
     {"sameAs": "cook-2/plymouth-cape-town", "dates": "12 Jul – 18 Oct 1776"},

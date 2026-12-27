@@ -4,7 +4,7 @@
   "short": "Choe Bu",
   "who": ["choe-bu"],
   "when": "1488",
-  "summary": "Choe Bu, a Joseon official checking the registers of escaped slaves on Jeju, learned on 12 February 1488 that his father had died, and sailed at once for the mainland to mourn him, with a party of 43. A storm of fourteen days blew the ship across the sea; pirates among islands robbed them and threw away their oars and anchor. On 28 February they sighted the coast of Zhejiang near Taizhou, where villagers and soldiers took them for Japanese pirates and nearly killed them; Choe, who spoke no Chinese, argued for their lives in written Chinese. The Ming courier service carried them north by Ningbo and Hangzhou, then up the Grand Canal by Suzhou, the Lüliang rapids, Linqing and Dezhou, to Beijing on 9 May. The court gave them fine clothes, and on 3 June they left by land for Liaodong, crossing the Yalu into Korea on 12 July. His diary, written for King Seongjong, is a rare outsider's view of Ming China; Choe was executed in a purge in 1504.",
+  "summary": "Choe Bu, a Joseon official checking the registers on Jeju of people who had escaped slavery, learned on 12 February 1488 that his father had died, and sailed at once for the mainland to mourn him, with a party of 43. A storm of fourteen days blew the ship across the sea; pirates among islands robbed them and threw away their oars and anchor. On 28 February they sighted the coast of Zhejiang near Taizhou, where villagers and soldiers took them for Japanese pirates and nearly killed them; Choe, who spoke no Chinese, argued for their lives in written Chinese. The Ming courier service carried them north by Ningbo and Hangzhou, then up the Grand Canal by Suzhou, the Lüliang rapids, Linqing and Dezhou, to Beijing on 9 May. The court gave them fine clothes, and on 3 June they left by land for Liaodong, crossing the Yalu into Korea on 12 July. His diary, written for King Seongjong, is a rare outsider's view of Ming China; Choe was executed in a purge in 1504.",
   "sources": ["wp-choe-bu"],
   "legs": [
     {
@@ -69,7 +69,7 @@
       "label": "Jeju: news of his father's death",
       "source": "Choe Bu (Wikipedia)",
       "cite": "wp-choe-bu",
-      "text": "A family slave from Naju came with word that Choe's father had died. As his Confucian duty required, he left his post at once to begin the mourning, and sailed for the mainland with a crew of 43 Koreans.",
+      "text": "A person enslaved in the Choe household came from Naju with word that Choe's father had died. As his Confucian duty required, he left his post at once to begin the mourning, and sailed for the mainland with a crew of 43 Koreans.",
       "confidence": "attested"
     },
     {
@@ -80,7 +80,7 @@
       "label": "Zhejiang: taken for Japanese pirates",
       "source": "Choe Bu (Wikipedia)",
       "cite": "wp-choe-bu",
-      "text": "Six Chinese boats surrounded them and their crews robbed the ship, sure the Koreans were Japanese pirates. In heavy rain the Koreans made a dash for the shore and walked for days looking for the courier road, until soldiers found them and nearly killed them too. Choe, who could not speak Chinese, made his case in 'brush conversations', writing in Chinese, until they were taken to Taizhou Battalion. The mark stands on the coast near Sanmen Bay; the page does not give the place.",
+      "text": "Six Chinese boats surrounded them and their crews robbed the ship, sure the Koreans were Japanese pirates. In heavy rain the Koreans made a dash for the shore and walked for days looking for the courier road, until soldiers found them and nearly killed them too. Choe, who could not speak Chinese, made his case in 'brush conversations', writing in Chinese, until they were taken to Taizhou Battalion. The mark stands on the coast near Sanmen Bay; the source does not give the place.",
       "confidence": "inferred"
     },
     {

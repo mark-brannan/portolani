@@ -4,7 +4,7 @@
   "short": "Mamiya Rinzō",
   "who": ["mamiya-rinzo"],
   "when": "1808 – 1809",
-  "summary": "A surveyor in the shogunate's service, sent north in 1808 to chart Sakhalin. He took the east shore while Matsuda Denjūrō took the west, crossed the mountains to join him, and showed that Sakhalin was an island, as La Pérouse had in 1787. In 1809 he joined a trading party across the strait to the mainland, hauled a boat over a pass into Lake Kizi, and went up the Amur to Deleng, a Qing trading post where about 500 indigenous traders camped. The coasts are sailed, the Amur leg is by land and river; the way home, back to Soya in November 1809, is not drawn.",
+  "summary": "A surveyor in the shogunate's service, sent north in 1808 to chart Sakhalin. He took the east shore while Matsuda Denjūrō took the west, crossed the mountains to join him, and showed that Sakhalin was an island, as La Pérouse had in 1787. In 1809 he joined a trading party across the strait to the mainland, hauled a boat over a pass into Lake Kizi, and went up the Amur to Deleng, a Qing trading post where about 500 Indigenous traders camped. The coasts are sailed, the Amur leg is by land and river; the way home, back to Soya in November 1809, is not drawn.",
   "sources": ["mamiya-rinzo", "mamiya-nippon", "mamiya-eajrs"],
   "legs": [
     {
@@ -73,7 +73,7 @@
       "cite": "mamiya-nippon",
       "confidence": "inferred",
       "doubt": "The EAJRS paper spells the name Deren, and the post's site rests on one scholar's reading, Sasaki Shirō's, of Mamiya's description.",
-      "text": "By Mamiya's record the post was a square about 25 metres to a side inside a double palisade, with huts where Qing officials collected furs; about 500 indigenous traders camped around it. Mamiya returned to Soya in November 1809."
+      "text": "By Mamiya's record the post was a square about 25 metres to a side inside a double palisade, with huts where Qing officials collected furs; about 500 Indigenous traders camped around it. Mamiya returned to Soya in November 1809."
     },
     {
       "kind": "event",

@@ -15,7 +15,7 @@
       "line": "spline",
       "confidence": "inferred",
       "source": "Abd al-Razzaq Samarqandi (Wikipedia and a search summary): overland through Kohistan and Kerman to the port of Hormuz; the stages are the usual road, not a list",
-      "doubt": "Wikipedia names only Calicut and Vijayanagara; that he started from Herat and went by Kohistan, Kerman and Hormuz comes from search summaries of his account, not a page read in full. Hormuz is drawn at the mainland port opposite the island.",
+      "doubt": "Wikipedia names only Calicut and Vijayanagara; that he started from Herat and went by Kohistan, Kerman and Hormuz rests on summaries of his account, not on the account itself. Hormuz is drawn at the mainland port opposite the island.",
       "points": [[62.2, 34.35], [59.2, 33.0], [57.07, 30.28], [56.3, 27.2]]
     },
     {
@@ -51,7 +51,7 @@
       "cite": "abd-al-razzaq-samarqandi",
       "text": "He left Vijayanagara in December 1443 and returned towards Hormuz, ending his Indian mission in early 1445.",
       "confidence": "inferred",
-      "doubt": "The December 1443 date and the return come from a search summary; sources differ on the end of the mission, 1444 or 1445."
+      "doubt": "The December 1443 date and the return rest on a summary of his account; sources differ on the end of the mission, 1444 or 1445."
     }
   ],
   "kind": "voyage"

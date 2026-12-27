@@ -5,7 +5,7 @@
   "short": "Yijing 671",
   "who": ["yijing"],
   "when": "671–695",
-  "summary": "The monk Yijing, an admirer of Faxian and Xuanzang, went to India by the sea road Faxian had come home by. He sailed from Guangzhou in the eleventh month of 671 as the first monsoon began to blow and in under twenty days reached Bhoga, the capital of Srivijaya on Sumatra, where he stayed six months learning Sanskrit grammar. The king sent him on to Malayu and Ka-cha, and on the king's ship he sailed north past the islands of the Naked People, the Nicobars, to Tamralipti, the port of eastern India, in 673. He walked to Nalanda with hundreds of merchants, was robbed and stripped in the hills on the way, and studied there for about ten years. In 685 he turned for home, sailed by Ka-cha, and stayed in Srivijaya from about 688 to 695 copying and translating, with one unplanned trip to Guangzhou in 689 to fetch paper and ink. He came back to China for good in 695 and was welcomed at Luoyang by the Empress Wu Zetian, after twenty-five years abroad, with some four hundred texts. His record is a main source for early Srivijaya.",
+  "summary": "The monk Yijing, an admirer of Faxian and Xuanzang, went to India by the sea road Faxian had come home by. He sailed from Guangzhou in the eleventh month of 671 as the first monsoon began to blow and in under twenty days reached Bhoga, the capital of Srivijaya on Sumatra, where he stayed six months learning Sanskrit grammar. The king sent him on to Malayu and Ka-cha, and on the king's ship he sailed north past the country of the 'Naked People', as he calls them, the Nicobars, to Tamralipti, the port of eastern India, in 673. He walked to Nalanda with hundreds of merchants, was robbed and stripped in the hills on the way, and studied there for about ten years. In 685 he turned for home, sailed by Ka-cha, and stayed in Srivijaya from about 688 to 695 copying and translating, with one unplanned trip to Guangzhou in 689 to fetch paper and ink. He came back to China for good in 695 and was welcomed at Luoyang by the Empress Wu Zetian, after twenty-five years abroad, with some four hundred texts. His record is a main source for early Srivijaya.",
   "sources": ["wp-yijing", "takakusu-yijing", "wp-srivijaya"],
   "legs": [
     {
@@ -147,7 +147,7 @@
       "lon": 92.8,
       "lat": 9.2,
       "date": "12th month 672",
-      "label": "The country of the Naked People",
+      "label": "The country of the 'Naked People'",
       "source": "Takakusu, A Record of the Buddhist Religion, introduction",
       "cite": "takakusu-yijing",
       "text": "About a hundred little boats came out to the ship with coconuts, bananas and rattan work to trade, and what the islanders wanted was iron: 'for a piece of iron as large as two fingers, one gets from them five to ten cocoa-nuts.'",
