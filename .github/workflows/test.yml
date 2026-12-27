@@ -134,5 +134,5 @@ jobs:
     uses: mark-brannan/.github/.github/workflows/ci-gate.yml@main
     with:
       results: ${{ toJSON(needs) }}
-      # build-preview is skipped except on dispatch, where its failure still turns the gate red
+      # build-preview is skipped except on dispatch; a failure there reddens that run's gate, and may not hold the PR
       allow-skipped: true
