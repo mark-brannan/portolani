@@ -391,7 +391,8 @@ test('the drawer names the sheets under the view', () => {
   assert.deepEqual(under(-150, 0, 3.5), { charts: [], world: true, grid: [] });
 
   // inside a page turn two bands are placed: one is named, the band the turn has reached
-  assert.ok(under(-140, 0, 6.9).grid.every((n) => n.startsWith('PT6')) && under(-140, 0, 7.1).grid.every((n) => n.startsWith('PT7')));
+  const turn = (z) => under(-140, 0, z).grid;
+  assert.ok(turn(6.9).length && turn(6.9).every((n) => n.startsWith('PT6')) && turn(7.1).length && turn(7.1).every((n) => n.startsWith('PT7')));
   for (const z of [3.95, 4.05]) assert.equal(sources(under(-45, 21, z, 'cut')).filter((s) => s === 'Juan de la Cosa, 1500').length, 1, `a chart both bands carry is named once at ${z}`);
   for (const c of CURATED) assert.ok(c.held?.by, `${c.source} says who holds it`);
 });
