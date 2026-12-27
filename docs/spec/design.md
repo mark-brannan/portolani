@@ -65,13 +65,14 @@ Feature: A scanned sprite is the whole crop, feathered
     And no monster detail is lost
 
 Feature: It is a map first, especially of coastlines
-  Source: the user on [#491](https://github.com/mark-brannan/portolani/pull/491), 2026-12-26: "it is fine to use the bigger ones for cases like rainier where it is far inland and part of a big range but it is NOT fine for Etna or cases near coast line where the mountain ends up drawn off the edge of the land, or obscures the shape of the coast line.   Those should be scaled back to appropriate proportions.  It's a map first,. especially of costs lines, with decorative elements not hiding that"
+  Source: the user on [#491](https://github.com/mark-brannan/portolani/pull/491), 2026-12-26: "it is fine to use the bigger ones for cases like rainier where it is far inland and part of a big range but it is NOT fine for Etna or cases near coast line where the mountain ends up drawn off the edge of the land, or obscures the shape of the coast line.   Those should be scaled back to appropriate proportions.  It's a map first,. especially of costs lines, with decorative elements not hiding that"; and in chat, 2026-12-27, on the wording of this rule ([#503](https://github.com/mark-brannan/portolani/pull/503)): "I think I want you to think about RFC-style 'should' language here, rather than exhaustive lists of exceptions. It "SHOULD" avoid covering coastlines, but MAY cover coastlines where appropriate or necessary". SHOULD and MAY carry their [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) meanings here.
   Scenario: any decorative element on the map
     Given a view with decorative elements drawn, of any kind
-    Then none of them hides the map, the coastlines above all
+    Then each SHOULD avoid covering a coastline
+    And one MAY cover a coastline where appropriate or necessary
   Scenario: a tall mountain
     Given a mountain far inland and part of a big range (Rainier)
-    Then it may be drawn at the bigger size
+    Then it MAY be drawn at the bigger size
     Given a mountain near the coast (Etna) that would end up drawn off the edge of the land, or obscure the shape of the coastline
     Then it is scaled back to appropriate proportions
 

@@ -1,7 +1,7 @@
 # Portolani
 
 - **A new visual decoration ships on by default**: a sprite kind, a style, a drawn feature. Put it in the page's `DEFAULTS` and in `defaultSprites`, unless the user asks otherwise, for example by raising it as a concern on the PR.
-- **It is a map first, especially of coastlines.** No decorative element hides that. A mountain far inland in a big range, like Rainier, may be drawn big; one near the coast, like Etna, that would end up drawn off the edge of the land, or obscure the shape of the coastline, is scaled back to appropriate proportions.
+- **It is a map first, especially of coastlines.** A decorative element SHOULD avoid covering a coastline, but MAY cover one where appropriate or necessary. A mountain far inland in a big range, like Rainier, MAY be drawn big; one near the coast, like Etna, that would end up drawn off the edge of the land, or obscure the shape of the coastline, is scaled back to appropriate proportions. SHOULD and MAY carry their [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) meanings here.
 - **A headless golden isolates one thing**: an option it is not testing stays off. Reefs and playas are ground, not an option; they are on everywhere, page and headless.
 - **No dropdowns** in the settings drawer where icons, chips or checkboxes will do.
 - **Option lists are chips**, not dropdowns or plain lists, and each chip shows what it does.
