@@ -410,7 +410,17 @@ Feature: Landmark peaks  (chips `#peaks`, hash `peaks`, default `catalan`, value
     Given the chart at `#map=6.80/47.800/-122.400`
     When the page loads
     Then Mount Rainier and Mount Baker each stand as one tall white-capped mountain in the hills' ochre, larger than the hills, Rainier the taller, and no name is lettered beside either
-    # 47 to 97 px tall by height in metres (`PEAK_SIZE`), white above a snowline from 1,500 m up; how the sizes compare with Tolkien's maps: docs/tall-mountains/README.md
+    # at full size 47 to 97 px tall by height in metres (`PEAK_SIZE`), white above a snowline from 1,500 m up; the sizes and how they were set: docs/tall-mountains/README.md
+  Scenario: a mountain hides no coast [verified test/peak-coast.test.mjs]
+    Given the chart at `#map=6.50/38.000/14.500`
+    When the page loads
+    Then Etna stands whole on Sicily, its grass foot too, with land showing between it and the coast's line
+    # a peak takes its full size only in a great range (Natural Earth's scalerank 1 to 3) and well inland; any other is at most 0.6 of it and shrinks clear of the coast and of drawn lakes (`peakSize`)
+  Scenario: an island too small for a mountain
+    Given the chart at `#map=6.20/14.800/-61.200`
+    When the page loads
+    Then Martinique shows its whole coast and no Montagne Pelée, which comes in closer, by zoom 8
+    # under 20 px a peak is the lone ink peak, down to 12 px; an island with no room for that has none until closer in
   Scenario: a click on a peak
     Given the same view
     When the user clicks anywhere on Rainier's drawing
@@ -420,7 +430,7 @@ Feature: Landmark peaks  (chips `#peaks`, hash `peaks`, default `catalan`, value
     When the user clicks "Off" in Landmark peaks
     Then the hash gains `peaks=off` and the peaks are gone; the hills stay
     # which peaks: Natural Earth's 10m named summits, each from its own min_zoom (in 256 px tiles, water.mjs `shown`); the mountain sprites must be selected (the Hills chip), as the peaks are drawn with them
-    # a peak with no room at full size (a town on the summit) stands smaller, then as the lone ink peak (`PEAK_INK`), with the same tile; it is never dropped for a town alone
+    # a peak with no room at its size (a town on the summit) stands beside it, then smaller, then as the lone ink peak (`PEAK_INK`), with the same tile
     # a site without geo/peaks-10m.json stands no peaks and draws the rest of the map as before
 
 Feature: Scale bar  (chips `#scale`, hash `scale`, default `genoese`, values `off|chequer|chevron|ribbon|beads|ruled|genoese`) [verified page.js:96, 286; scene.mjs:2077-2170]

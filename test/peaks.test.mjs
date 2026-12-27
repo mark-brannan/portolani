@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { slimPeaks, peaksOf, peakTile, peakHeight, snowShare, PEAK_SIZE } from '../scripts/peaks.mjs';
+import { slimPeaks, peaksOf, peakTile, peakHeight, peakSize, roomFor, snowShare, PEAK_SIZE, TALL_HULL } from '../scripts/peaks.mjs';
 import { peakHits } from '../scripts/scene.mjs';
 
 const read = (u) => JSON.parse(readFileSync(fileURLToPath(u), 'utf8'));
@@ -43,4 +43,22 @@ test('a higher mountain stands taller, within the two ends, and only a high one 
   assert.deepEqual([peakHeight(300), peakHeight(low), peakHeight(high), peakHeight(8848)], [min, min, max, max]);
   assert.equal(snowShare(1281), 0);
   assert.ok(snowShare(4392) > snowShare(2429) && snowShare(8848) <= 0.5);
+});
+
+test('a peak is big only well inland in a great range; the rest are held smaller and shrink clear of the coast', () => {
+  const full = peakHeight(4400), far = 1000;
+  assert.equal(peakSize(4400, far, true), full);
+  assert.ok(peakSize(4400, far, false) < 0.7 * full); // no great range round it
+  assert.ok(peakSize(4400, 1.1 * full, true) < full); // it would fit, but the coast is close
+  for (const room of [0, 15, 30, 60, 90, 140]) for (const great of [true, false]) assert.ok(peakSize(4400, room, great) <= room);
+  // no jump as the room grows with the zoom
+  for (let room = 0; room < 200; room++) assert.ok(peakSize(4400, room + 1, true) - peakSize(4400, room, true) <= 1);
+});
+
+test('the room for a mountain is what its outline leaves to the nearest shore, the gap kept', () => {
+  const south = [[[-500, 60], [500, 60]]], h = roomFor(TALL_HULL, 0, 0, south, 0);
+  assert.ok(h > 100 && h < 140, `${h.toFixed(0)} px over a shore 60 px south`); // the foot is a little under half the height below the middle
+  assert.ok(roomFor(TALL_HULL, 0, 0, south, 5) < h);
+  assert.ok(roomFor(TALL_HULL, 0, 0, [[[-500, -500], [500, 500]]], 0) < 1); // a shore through the middle leaves none
+  assert.equal(roomFor(TALL_HULL, 0, 0, [], 5, 97), 97);
 });

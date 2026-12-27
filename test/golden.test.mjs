@@ -330,12 +330,12 @@ test('a doubted leg has a cloud on empty ground of its medium, and the cloud car
   assert.ok(scene.names.every((n) => Math.abs(n.box.cx - m.x) > n.box.hw + 40 || Math.abs(n.box.cy - m.y) > n.box.hh + 30), 'the cloud sits on a name');
 });
 
-// The landmark peaks at full size: clear of the towns, the names and each other, so none is drawn over them
+// The tall mountains: clear of the towns, the names and each other, so none is drawn over them (the coast: peak-coast.test.mjs)
 test('a tall mountain stands on land, over no town, no name and no other mountain', async () => {
   const { scene } = await createScene(env, { view: { lon: 14.5, lat: 40, zoom: 6 } }); // Etna by Catania, Vesuvius by Naples
   const peaks = scene.mountains.filter((m) => m.peak), box = (p) => ({ cx: p.x, cy: p.y, hw: p.size / 2, hh: p.h / 2 });
   const tall = peaks.filter((p) => !p.ink);
-  assert.ok(tall.some((p) => p.peak.name === 'Monte Etna') && tall.length > 4, `${tall.length} of ${peaks.length} at full size`);
+  assert.ok(tall.length > 4, `${tall.length} of ${peaks.length} tall`);
   const corners = ({ cx, cy, hw, hh }) => [[-1, -1], [1, -1], [1, 1], [-1, 1], [0, 0]].map(([i, j]) => [cx + i * hw, cy + j * hh]);
   const inside = ([x, y], b) => Math.abs(x - b.cx) < b.hw && Math.abs(y - b.cy) < b.hh;
   for (const p of tall) {

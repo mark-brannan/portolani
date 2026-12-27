@@ -1,6 +1,6 @@
 // Landmark peaks: Natural Earth's 10m named summits (its geography regions' elevation points), each
-// stood as one tall mountain, snow-capped where high, or as PEAK_INK where there is no room or a chart asks for ink,
-// with a tile on a click that gives its name and height.
+// stood as one tall mountain, snow-capped where high, sized so it hides no coast (`peakSize`), or as PEAK_INK where
+// there is no room or a chart asks for ink, with a tile on a click that gives its name and height.
 // The page letters nothing beside it; the Signal K webapp letters its name (scene.mjs `peakNames`).
 //
 // Which peaks: every summit (`mountain` or `spot elevation`; not a pass, a depression or a plateau)
@@ -57,8 +57,8 @@ export const peakInkSvg = (paper = '#e9d8b4') => `<g transform="translate(14 17)
 // multiplied onto the land as the sprites are would vanish. It is layers of { pts, closed, fill, stroke, alpha, width,
 // curve } in a box PEAK_BOX units square: x from -32 to 32, the summit at y = -60, the foot at 0 and a little ground below.
 
-// A peak's height on the chart, px, by its height in metres, straight between the two ends and flat past them. How the
-// ends compare with a named peak beside its range on Tolkien's maps: docs/tall-mountains/README.md.
+// A peak's full height on the chart, px, by its height in metres, straight between the two ends and flat past them.
+// How the ends compare with a named peak beside its range on Tolkien's maps: docs/tall-mountains/README.md.
 export const PEAK_SIZE = { low: 1000, high: 4400, min: 47, max: 97 };
 export function peakHeight(metres) {
   const { low, high, min, max } = PEAK_SIZE;
@@ -137,3 +137,58 @@ export function peakTallSvg() {
   });
   return `<g transform="translate(14 17) scale(0.27)" stroke-linejoin="round" stroke-linecap="round">${paths.join('')}</g>`;
 }
+
+// ---------------------------------------------------------------- the room a drawing has
+
+// A drawing's outline, foot and stroke with it, as the half planes of its convex hull: [nx, ny, s], where a point is
+// off a drawing `h` px tall when nx * dx + ny * dy > s * h for one of them, dx and dy from its box's middle.
+// It is read off the drawing's own layers, so a redrawn mountain needs no new outline.
+function hullOf(pts) {
+  const sorted = pts.slice().sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const half = (list) => list.reduce((out, p) => {
+    while (out.length > 1 && (out.at(-1)[0] - out.at(-2)[0]) * (p[1] - out.at(-2)[1]) - (out.at(-1)[1] - out.at(-2)[1]) * (p[0] - out.at(-2)[0]) <= 0) out.pop();
+    return [...out, p];
+  }, []).slice(0, -1);
+  const ring = [...half(sorted), ...half(sorted.reverse())];
+  return ring.map((a, i) => {
+    const b = ring[(i + 1) % ring.length], l = Math.hypot(b[0] - a[0], b[1] - a[1]), n = [(b[1] - a[1]) / l, (a[0] - b[0]) / l];
+    return [...n, n[0] * a[0] + n[1] * a[1]];
+  });
+}
+// points in a drawing's own units as shares of its height, `foot` units from its box's middle down to y = 0, grown by half its line
+const shares = (pts, units, foot, line) => pts.flatMap(([x, y]) => [[-1, 0], [1, 0], [0, -1], [0, 1]].map(([i, j]) => [(x + i * line / 2) / units, (y + foot + j * line / 2) / units]));
+export const TALL_HULL = hullOf(shares(tallLayers(0, '').flatMap((l) => l.pts), PEAK_BOX, FOOT - PEAK_BOX / 2, 1.1));
+export const INK_HULL = hullOf(shares(PEAK_INK.layers.flatMap(([, d]) => [...d.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)].map((m) => [Number(m[1]), Number(m[2])])), PEAK_INK.h, PEAK_INK.h / 2, 1.1));
+
+// The tallest a drawing of outline `hull` may stand with its middle at x, y and stay `clear` px off every one of
+// `lines` (shores, in px), up to `most`. Each line is read every WALK px, well inside any `clear`.
+const WALK = 2;
+export function roomFor(hull, x, y, lines, clear, most = Infinity) {
+  let room = most;
+  const read = (dx, dy) => {
+    let off = -Infinity;
+    for (const [nx, ny, s] of hull) off = Math.max(off, (nx * dx + ny * dy - clear) / s);
+    room = Math.min(room, Math.max(0, off));
+  };
+  for (const line of lines) {
+    for (let i = 1; i < line.length; i++) {
+      const ax = line[i - 1][0] - x, ay = line[i - 1][1] - y, bx = line[i][0] - x, by = line[i][1] - y, far = room + clear;
+      if ((ax > far && bx > far) || (ax < -far && bx < -far) || (ay > far && by > far) || (ay < -far && by < -far)) continue;
+      const n = Math.ceil(Math.hypot(bx - ax, by - ay) / WALK) || 1;
+      for (let k = 0; k <= n; k++) read(ax + ((bx - ax) * k) / n, ay + ((by - ay) * k) / n);
+    }
+  }
+  return room;
+}
+
+// How tall a peak is drawn, px. Its full height needs both a great range round it and the coast INLAND times as far off
+// as the drawing itself would reach. Every other peak is at most SMALL of that, and shrinks until it is clear of the
+// coast. `room` is roomFor's; it grows with the zoom as the ground does, so the size never jumps.
+const SMALL = 0.6, INLAND = 1.5;
+export const PEAK_LEAST = 20; // px, the smallest that still reads as a mountain; under it a peak is drawn in ink
+export function peakSize(metres, room, inGreatRange) {
+  const full = peakHeight(metres), small = Math.min(SMALL * full, room);
+  return inGreatRange ? Math.max(small, Math.min(full, room / INLAND)) : small;
+}
+// how much room decides anything
+export const peakReach = (metres) => peakHeight(metres) * INLAND;
