@@ -119,8 +119,9 @@ const PACKS = [
       // Carta Marina figures are patches (#111): the whole crop, sea and swell and all. The plate's sea is hatched from
       // coast to coast, so a patch of it ends in the wide fade of `maskFeather` along an uneven outline, drawn in the open
       // water between the figure and its neighbours: a straight or a narrow edge reads as a pasted rectangle.
-      // `figure` is a tight box round the subject: the sprite is drawn so the figure keeps its sizePx
-      // and its anchor, with the extra water round it. `clean` takes lettering off the water and leaves its wash.
+      // `figure` is a tight box round the subject: the manifest's sizePx and anchor are the figure's, with the extra
+      // water round it; the map then sizes a monster or ship by its inked box, water included (`normalized`,
+      // scripts/scene.mjs). `clean` takes lettering off the water and leaves its wash.
       // the sea serpent with the ship it coils round; the ship, boat and coast beside it fall outside the outline
       { id: 'serpent-a', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1640, 820, 2110, 1260], figure: [1698, 880, 2065, 1190], sizePx: 200, minClearancePx: 160, weight: 3,
         mask: [[1692, 900], [1755, 856], [1850, 848], [1915, 880], [1948, 950], [1952, 1050], [1975, 1112], [2050, 1122], [2080, 1146], [2064, 1170], [1990, 1206], [1900, 1226], [1780, 1222], [1704, 1190], [1690, 1100], [1692, 1000]], maskFeather: 12,

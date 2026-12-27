@@ -1772,7 +1772,7 @@ function repaintLayer(now = performance.now()) {
   drawLayer(ctx, viewProjection(placed), placed.zoom, true, now);
 }
 
-// Find's Points of interest: the red rings round every point of interest in view and drawn: the places (at POI_ZOOM, where their marks show), the lettered regions, the laid charts' notes and the bare hubs, which have nothing drawn to show them
+// Find's Points of interest: the red rings round every point of interest in view and drawn: the places (at POI_ZOOM, where their marks show), the lettered regions, the laid charts' notes and the bare hubs, whether a rose is lent to one or none
 $('findPoi').addEventListener('click', () => startPulse([], true));
 
 // ---------------------------------------------------------------- going somewhere

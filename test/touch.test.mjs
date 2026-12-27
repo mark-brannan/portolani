@@ -981,7 +981,7 @@ test('phone: a tap looks, a pinch on the card zooms the map with it; a finger dr
 });
 
 // (docs/spec/design.md, "a phone turned to landscape": "clear of the row of instruments and of the compass and the skull")
-for (const [width, height] of [[568, 320], [667, 375], [740, 360], [844, 390]]) {
+for (const [width, height] of [[568, 320], [667, 375], [669, 375], [740, 360], [844, 390]]) {
   test(`phone turned, ${width} by ${height}: every drawer opens clear of the row of instruments, the compass and the skull, and nothing in it runs off its side`, { skip, timeout: 240000 }, async () => {
     const server = serve();
     const browser = await chromium.launch();
@@ -1104,33 +1104,37 @@ test('points of interest: Find rings a bare hub, which has nothing drawn, and a 
       window.__rings = [];
       const arc = CanvasRenderingContext2D.prototype.arc;
       CanvasRenderingContext2D.prototype.arc = function (x, y, ...rest) {
-        if (Math.abs(this.lineWidth - 2.4) < 1e-6) window.__rings.push([Math.round(x), Math.round(y)]);
+        if (Math.abs(this.lineWidth - 2.4) < 1e-6) { window.__rings.push([Math.round(x), Math.round(y)]); window.__rungAt = performance.now(); }
         return arc.call(this, x, y, ...rest);
       };
     });
     const ready = () => page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+    // a pulse strokes its rings every frame, so it has played once rings were drawn and then none for a while
+    const played = () => page.waitForFunction(() => window.__rings.length && performance.now() - window.__rungAt > 400, null, { timeout: 30000 });
     const rung = async (click) => {
       await page.evaluate(() => { window.__rings = []; });
       await click();
-      await page.waitForFunction(() => window.__rings.length, null, { timeout: 30000 });
-      await page.waitForTimeout(500); // a few frames of the pulse
+      await played();
       return page.evaluate(() => [...new Set(window.__rings.map((c) => c.join()))]);
     };
 
     // Dulcert's sheet lies on the view: the point where its lines meet is the middle of the map, and no rose stands there
     await page.goto(`http://localhost:${server.address().port}/#map=5/40/14.5`);
     await ready();
+    await page.evaluate(async () => { (await import('./scene.mjs')).NOTE_PULSE.ms = 1000; }); // a shorter pulse, the same rings
     const middle = await page.evaluate(() => { const m = document.getElementById('map'); return `${m.width / 2},${m.height / 2}`; });
     const found = await rung(() => page.evaluate(() => document.getElementById('findPoi').click()));
     assert.ok(found.includes(middle), `no ring at the bare hub ${middle}: ${found.join(' ')}`);
 
     await page.click('#charts');
     const row = page.locator('#chartList .chart', { hasText: 'Carta Marina' });
+    await page.evaluate(() => { window.__rings = []; document.getElementById('status').textContent = ''; });
     await row.locator('button').first().click();
     const chip = row.locator('button[data-notes]');
     await chip.waitFor({ state: 'visible' });
     await page.waitForFunction(() => location.hash.includes('overlay=carta-marina'), null, { timeout: 60000 });
-    await page.waitForTimeout(8000); // the flight, and the pulse the chart plays as it arrives
+    await ready(); // the flight has landed
+    await played(); // the pulse the chart plays as it arrives
     const ringed = await rung(() => chip.click());
     assert.equal(ringed.length, Number(await chip.locator('.count').textContent()), 'rings drawn, against the count on the chip');
     assert.deepEqual(errors, []);
