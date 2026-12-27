@@ -131,14 +131,25 @@ const DE_LA_COSA = figures({
   rose: [COSA_RING, ...[2, 6, 12, 4].map((i) => ringNodes(COSA_RING)[i])].map((n) => [null, n.lon, n.lat]),
   ship: [[null, 2.8, -17.8]],
 });
+// Where each chart is held, and the holder's digitised copy, which the settings drawer links. Vesconte's of 1311 has no
+// `copy`: the Archivio's page for it is gone, and no other copy of its own was found.
+const BNF = 'Bibliothèque nationale de France';
+const HELD = {
+  pisane: { by: BNF, copy: 'https://gallica.bnf.fr/ark:/12148/btv1b52503226n' },
+  vesconte: { by: 'Archivio di Stato di Firenze' },
+  dulcert: { by: BNF, copy: 'https://gallica.bnf.fr/ark:/12148/btv1b52503220z' },
+  catalan: { by: BNF, copy: 'https://gallica.bnf.fr/ark:/12148/btv1b55002481n' },
+  marina: { by: 'Bayerische Staatsbibliothek, Munich', copy: 'https://www.digitale-sammlungen.de/en/view/bsb00002967' },
+  cosa: { by: 'Museo Naval, Madrid', copy: 'https://highres.factum-arte.org/Chart_Juan_de_la_Cosa/shared/viewer.html' },
+};
 export const CURATED = [
-  { name: 'Mediterranean, west', source: 'Carte Pisane, western circle', extent: { west: -10, east: PISANE_SEAM, south: 30, north: 48 }, lon: 7.4, lat: 40.0, radius: 8.0, bare: true },
-  { name: 'Mediterranean, east', source: 'Carte Pisane, eastern circle', extent: { west: PISANE_SEAM, east: 42, south: 30, north: 48 }, lon: 27.4, lat: 36.8, radius: 7.5, bare: true },
-  { name: 'Levant and Black Sea', source: 'Vesconte, 1311', extent: { west: 20, east: 42, south: 30, north: 48 }, lon: 25.2, lat: 37.5, radius: 3, bare: true, unscanned: true },
-  { name: 'Europe and the Mediterranean', source: 'Dulcert, 1339', extent: { west: -25, east: 42, south: 28, north: 60 }, lon: 14.5, lat: 40.0, radius: 17, bare: true },
-  { name: 'The known world of 1375', source: 'Catalan Atlas', extent: { west: -25, east: 120, south: 10, north: 60 }, lon: -5.4, lat: 42.3, radius: 16, ornaments: CATALAN, style: 'catalan' },
-  { name: 'Scandinavia and the Baltic', source: 'Carta Marina, 1539', extent: { west: -25, east: 45, south: 53, north: 72 }, lon: 19.7, lat: 61.7, radius: RULE, ornaments: CARTA_MARINA, style: 'carta-marina' },
-  { name: 'The Atlantic and the Americas', source: 'Juan de la Cosa, 1500', extent: { west: -100, east: 20, south: -20, north: 65 }, ...COSA_RING, ornaments: DE_LA_COSA, style: 'de-la-cosa' },
+  { name: 'Mediterranean, west', source: 'Carte Pisane, western circle', held: HELD.pisane, extent: { west: -10, east: PISANE_SEAM, south: 30, north: 48 }, lon: 7.4, lat: 40.0, radius: 8.0, bare: true },
+  { name: 'Mediterranean, east', source: 'Carte Pisane, eastern circle', held: HELD.pisane, extent: { west: PISANE_SEAM, east: 42, south: 30, north: 48 }, lon: 27.4, lat: 36.8, radius: 7.5, bare: true },
+  { name: 'Levant and Black Sea', source: 'Vesconte, 1311', held: HELD.vesconte, extent: { west: 20, east: 42, south: 30, north: 48 }, lon: 25.2, lat: 37.5, radius: 3, bare: true, unscanned: true },
+  { name: 'Europe and the Mediterranean', source: 'Dulcert, 1339', held: HELD.dulcert, extent: { west: -25, east: 42, south: 28, north: 60 }, lon: 14.5, lat: 40.0, radius: 17, bare: true },
+  { name: 'The known world of 1375', source: 'Catalan Atlas', held: HELD.catalan, extent: { west: -25, east: 120, south: 10, north: 60 }, lon: -5.4, lat: 42.3, radius: 16, ornaments: CATALAN, style: 'catalan' },
+  { name: 'Scandinavia and the Baltic', source: 'Carta Marina, 1539', held: HELD.marina, extent: { west: -25, east: 45, south: 53, north: 72 }, lon: 19.7, lat: 61.7, radius: RULE, ornaments: CARTA_MARINA, style: 'carta-marina' },
+  { name: 'The Atlantic and the Americas', source: 'Juan de la Cosa, 1500', held: HELD.cosa, extent: { west: -100, east: 20, south: -20, north: 65 }, ...COSA_RING, ornaments: DE_LA_COSA, style: 'de-la-cosa' },
 ].map((c) => ({ ...c, bands: servedBands(c.extent), area: (c.extent.east - c.extent.west) * (c.extent.north - c.extent.south) }));
 const within = (e, lon, lat) => lon >= e.west && lon <= e.east && lat >= e.south && lat <= e.north;
 const overlaps = (a, b) => a.west < b.east && b.west < a.east && a.south < b.north && b.south < a.north;
@@ -281,7 +292,7 @@ function curatedFor(band, b, zoom, rule) {
   const serving = keptIn(band, zoom, rule);
   const shadowOf = (c) => (rule === 'uncut' ? [] : serving.filter((o) => o.area < c.area && overlaps(o.extent, c.extent)).map((o) => o.extent));
   return serving.filter((c) => overlaps(c.extent, b)).map((c) => ({
-    name: c.name, source: c.source, curated: true, band: band.band, bandName: band.name, extent: c.extent,
+    name: c.name, source: c.source, held: c.held, curated: true, band: band.band, bandName: band.name, extent: c.extent,
     circle: curatedCircle(c),
     ...(c.ornaments && { ornaments: c.ornaments, style: c.style }),
     ...(c.bare && { bare: true }),
@@ -372,6 +383,21 @@ export function sheetsFor(view, { radius = 0.4, curated = false, overlap = DEFAU
     }
   }
   return [...cur, ...out];
+}
+
+// What the settings drawer names under a view (docs/atlas/README.md, "The drawer"), from the sheets placed for it:
+// { charts, world, grid }, the curated sheets and the grid sheets' names, each the most of the window first, and whether
+// the world sheet is there. In a page turn the band past its middle speaks for both, with a chart both carry.
+export function sheetsUnder(sheets, view) {
+  const lead = view.zoom < BANDS[0].from ? WORLD_BAND.band : bandFor(view.zoom).band, b = viewBounds(view);
+  const lap = (lo, hi, lo2, hi2) => Math.max(0, Math.min(hi, hi2) - Math.max(lo, lo2));
+  const share = ({ extent: e }) => lap(e.west, e.east, b.west, b.east) * lap(mercDeg(e.south), mercDeg(e.north), mercDeg(b.south), mercDeg(b.north));
+  const under = sheets.filter((sh) => sh.band === lead || (sh.curated && sh.inked === undefined)).sort((p, q) => share(q) - share(p));
+  return {
+    charts: under.filter((sh) => sh.curated).map(({ name, source, held }) => ({ name, source, held })),
+    world: under.some((sh) => !sh.curated && sh.band === WORLD_BAND.band),
+    grid: under.filter((sh) => !sh.curated && sh.band !== WORLD_BAND.band).map((sh) => sh.name),
+  };
 }
 
 // The sheet that holds the Catalan Atlas rose at a zoom, whatever the view: the curated sheet over it whose

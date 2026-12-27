@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sheetsFor, roseSheet, cutOut, bandFor, bandsAt, TURN, WORLD_BAND, BANDS, hiddenCircle, ROSE, ORIGINS, CURATED, PAGE_EDGE, WORLD_SHEET, OVERLAP_RULES } from '../scripts/atlas.mjs';
+import { sheetsFor, sheetsUnder, roseSheet, cutOut, bandFor, bandsAt, TURN, WORLD_BAND, BANDS, hiddenCircle, ROSE, ORIGINS, CURATED, PAGE_EDGE, WORLD_SHEET, OVERLAP_RULES } from '../scripts/atlas.mjs';
+import { placedSheets, tuneOf } from '../scripts/scene.mjs';
 import { figureRows } from '../scripts/build-overlays.mjs';
 import { readFileSync } from 'node:fs';
 
@@ -368,6 +369,31 @@ test('the Carte Pisane\'s two sheets meet at the seam, each ring whole on its ow
   assert.ok(!e.shadow.some((x) => x === w.extent) && !w.shadow.some((x) => x === e.extent), 'neither shadows the other');
   for (const s of [w, e]) for (const n of s.circle.nodes) assert.ok(n.lon >= s.extent.west && n.lon <= s.extent.east, `${s.source} node at ${n.lon.toFixed(2)}E`);
   assert.deepEqual(pisane(6.2, 'fit').map((s) => s.source), ['Carte Pisane, western circle']);
+});
+
+// docs/atlas/README.md, "The drawer": the settings drawer names the sheets under the view and the chart each follows.
+test('the drawer names the sheets under the view', () => {
+  const under = (lon, lat, zoom, rule = 'fit') => { const view = { lon, lat, zoom }; return sheetsUnder(placedSheets(view, bandsAt(zoom), tuneOf(), rule), view); };
+  const sources = (u) => u.charts.map((c) => c.source);
+
+  const sardinia = under(7.4, 40, 6.14);
+  assert.deepEqual(sources(sardinia), ['Carte Pisane, western circle']);
+  assert.match(sardinia.charts[0].held.copy, /^https:\/\/gallica\.bnf\.fr\//);
+
+  const pacific = under(-140, 0, 6.5);
+  assert.deepEqual([pacific.charts, pacific.world], [[], false], 'open Pacific: no chart followed');
+  assert.ok(pacific.grid.length && pacific.grid.every((n) => /^PT6[NS]\d+[EW]\d+$/.test(n)), 'grid sheets of band 6');
+  const at = sheetsFor({ lon: -140, lat: 0, zoom: 6.5 }).find((s) => s.name === pacific.grid[0]).extent;
+  assert.ok(at.west <= -140 && at.east >= -140 && at.south <= 0 && at.north >= 0, 'the sheet at the middle first');
+
+  const world = under(10, 40, 3.5);
+  assert.deepEqual([sources(world), world.world, world.grid], [['Juan de la Cosa, 1500'], true, []], 'below 4: a chart, on the world sheet');
+  assert.deepEqual(under(-150, 0, 3.5), { charts: [], world: true, grid: [] });
+
+  // inside a page turn two bands are placed: one is named, the band the turn has reached
+  assert.ok(under(-140, 0, 6.9).grid.every((n) => n.startsWith('PT6')) && under(-140, 0, 7.1).grid.every((n) => n.startsWith('PT7')));
+  for (const z of [3.95, 4.05]) assert.equal(sources(under(-45, 21, z, 'cut')).filter((s) => s === 'Juan de la Cosa, 1500').length, 1, `a chart both bands carry is named once at ${z}`);
+  for (const c of CURATED) assert.ok(c.held?.by, `${c.source} says who holds it`);
 });
 
 // docs/atlas/README.md, "The page turn": over 0.3 of a zoom level centred on each band edge from 4 up, the outgoing band
