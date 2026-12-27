@@ -82,7 +82,7 @@ the top (Lemnos or Thasos), with the tracing's own scale of miles as a cross-che
 
 ![Dulcert's chart with its fitted circle](centres/dulcert-1339.jpg)
 
-One great circle, its hub at (1305, 968) px. Five sure nodes (west, east, the two north-west and
+One large circle, its hub at (1305, 968) px. Five sure nodes (west, east, the two north-west and
 north-east, south-west) lie 1025 to 1128 px out, so the radius is 1070 ± 50 px; the east node falls
 just beyond the Levant coast, the west in the Atlantic off Iberia.
 
