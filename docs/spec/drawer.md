@@ -38,6 +38,25 @@ Feature: The skull stays in reach while a drawer is in use  (`#memento`: the sku
     Then the skull itself, drawn large in the middle of the map at about a tenth opacity, fades in and out in about half a second as the cards go, then is gone
     And no broom crosses the map; with reduced motion there is no wipe, and the cards simply go
 
+Feature: The sheets under the view  (`#sheetLine`, one line under Reset and Copy link; source: docs/atlas/README.md, "The drawer")
+  Tested by: test/atlas.test.mjs — 'the drawer names the sheets under the view' (which sheets), test/hash.test.mjs — 'sheets: the drawer names the chart under the view' (the line)
+  Scenario: a chart's sheet
+    Given the chart at `#map=6.14/40.000/7.400`, off Sardinia
+    When the user opens the settings drawer
+    Then the line names the sheet "Mediterranean, west", the Carte Pisane's western circle it follows, and the Bibliothèque nationale de France, a link to the library's own scan
+  Scenario: a sheet named for its chart
+    Given the chart at `#map=2.82/38.430/-25.468`, off the Azores
+    When the user opens the settings drawer
+    Then the line names the sheet "The world of the Catalan Atlas, 1375" and its holder, without naming the chart a second time
+  Scenario: open ocean
+    Given the chart at `#map=6.50/0.000/-140.000`
+    When the user opens the settings drawer
+    Then the line names the grid sheet that holds most of the window, says how many more there are, and links nothing
+  Scenario: the whole earth
+    Given the chart below zoom 4
+    When the user opens the settings drawer
+    Then the line names the charts seen at that zoom, then the world sheet
+
 Feature: Projection  (hash `projection`, default `mercator`, 7 values: `mercator, plate-carree, miller, equal-area, orthographic, azimuthal-equidistant, stereographic`) [verified page.js:68-71, scene.mjs:222, 312]
   Scenario: chip round-trips
     Given the chart at the default view

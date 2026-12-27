@@ -37,12 +37,11 @@ named in each section; reading at a library's full resolution would tighten ever
 | Mediterranean, east (Carte Pisane) | 26°E 36°N | 27.4°E 36.8°N, the Dodecanese by Kos | 7.5° | ±0.5° |
 | Levant and Black Sea (Vesconte 1311) | 30°E 40°N | 25.2°E 37.5°N, the Cyclades | 3° | ±0.7°, from a tracing |
 | Europe and the Mediterranean (Dulcert 1339) | 5°E 40°N | 14.5°E 40.0°N, the south Tyrrhenian | 17° | ±1.5° |
-| The known world of 1375 (Catalan Atlas) | 20°W 37°N | rose 20.2°W 43.5°N; network centre 5.4°W 42.3°N | 16° | rose ±1°; centre ±2° |
+| The world of the Catalan Atlas, 1375 | 20°W 37°N | rose 20.2°W 43.5°N; network centre 5.4°W 42.3°N | 16° | rose ±1°; centre ±2° |
 | Scandinavia and the Baltic (Carta Marina) | 22°E 60°N | 19.7°E 61.7°N, the Bothnian Sea | no ring | ±1° |
-| The Atlantic and the Americas (de la Cosa) | 35°W 30°N | 45°W 23.4°N, on the Tropic of Cancer | 360 px, not in degrees | latitude ±0.5°, longitude ±10° |
+| The Atlantic and the Americas (de la Cosa) | 35°W 30°N | 45.9°W 21.0°N, south of the Tropic of Cancer | 36.8° | latitude ±2.5°, longitude ±6°, radius ±3° |
 
-The radius is in degrees of a great circle on the modern earth, from the same transform; de la Cosa's
-stays in pixels (see its section).
+The radius is in degrees of a great circle on the modern earth, from the same transform.
 
 ## Carte Pisane: two circles
 
@@ -141,33 +140,57 @@ central one, the hub the sheet follows, is read by eye between the Medelpad and 
 
 ![De la Cosa's chart with its two fitted circles](centres/de-la-cosa.jpg)
 
-The scan is a photograph of the chart, credited to a blog page. Two rings of the same radius on
-the chart, about 360 px, each run through four drawn roses at its nodes. The rings are separate,
-their centres about 1000 px apart, and both centres sit on the red line of the Tropic of Cancer.
-The western centre is the rose with the Virgin and Child; the eastern is a plain hub east of
-Arabia.
+The scan is a photograph of the chart, credited to a blog page. The chart has two rings of sixteen
+nodes, side by side and 1007 px apart, each round a hub. The western hub is the rose with the Virgin
+and Child; the eastern is a rose east of Arabia. Below, a white dot is a node of the fitted ring, a
+red one a meeting point read off the scan, and the thin blue lines join node to node.
 
-Latitude comes off the chart's own two lines, the Tropic of Cancer and the equator below it. The
-western longitude is by eye, carrying the Old World's scale (Cape Blanco to the Red Sea) west; the
-eastern is a by-eye placement east of Arabia, not measured. The chart's scale is not uniform
-between the rings (the New World is drawn at a larger scale than the Old), so 1000 px, 2.8 radii,
-spans the 110° of longitude between the two centres, and no one radius in degrees fits both rings.
-The radius is given in pixels; each ring's radius in degrees waits on a fit to its own coasts.
+A meeting point is read by its lines: the thirty-two winds, 11.25° apart, are laid over the ink
+round each place a node should be, and moved until they cover the most of it. The same search at
+sixty places with no node sets the bar a reading has to pass (19 in 20 of those fall below it). The
+ring is then one circle, one radius and one turn, fitted by least squares to every meeting point
+that passes.
+
+| ring | centre, scan px | radius | turned clockwise | read | they miss it by, RMS | worst |
+|---|---|---|---|---|---|---|
+| west | 669.5, 564.6 (±0.4) | 358.6 px (±0.4) | 2.0° | the hub and 9 nodes | 1.5 px | 3.0 px, NNE |
+| east | 1676.0, 604.3 (±0.9) | 363.7 px (±0.9) | 1.3° | the hub and 11 nodes | 3.9 px | 6.2 px, NE |
+
+Each meeting point against its node, in px on the scan; `·` is a node whose lines did not pass the
+bar, most of them under painted land or a painted figure:
+
+| | hub | N | NNE | NE | ENE | E | ESE | SE | SSE | S | SSW | SW | WSW | W | WNW | NW | NNW |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| west | 1.7 | 0.4 | 3.0 | 0.4 | 1.2 | · | 1.4 | 1.6 | · | · | · | · | · | 0.2 | · | 1.7 | 0.9 |
+| east | 0.9 | 0.9 | · | 6.2 | 6.1 | 2.3 | 2.0 | 3.9 | 3.4 | 2.5 | 2.1 | · | · | · | 6.1 | 5.0 | · |
+
+A drawn rose stands on each hub and on four nodes of each ring: NE, SE, E and W on the west ring, N,
+W, SW and SE on the east. The west ring's turn is the skin's: the red line of the Tropic of Cancer
+runs at 2.2° across the same half of the scan.
+
+The west ring is carried to the modern earth whole, by one similarity fitted to the eleven landmarks
+that lie in or beside it (L1 to L11 in [ornaments.md](ornaments.md#landmarks-1500)). The chart draws
+the New World larger than the Old, so they fit loosely: 702 km RMS, Cape Santo Agostinho 1776 km. The
+chart's own two parallels check the latitude: the western centre lies 19 px below the Tropic's line,
+of the 200 px between the Tropic and the equator, which is 21.2°N. The eastern lies 20 to 24 px below
+it, about 21°N.
 
 - **Scan.** Museo Naval, Madrid, via
   [Commons](https://commons.wikimedia.org/wiki/File:1500_map_by_Juan_de_la_Cosa_rotated.jpg),
   2127 px wide.
-- **West.** **45°W 23.4°N**, mid-Atlantic on the Tropic of Cancer.
-- **East.** About **65°E 23.4°N**, the Arabian Sea; its longitude by eye, not measured.
-- **Radius.** About 360 px on the chart for both rings; not converted to degrees.
-- **Error.** Latitude ±0.5°; the western longitude ±10°.
+- **West.** **45.9°W 21.0°N**, mid-Atlantic, south of the Tropic of Cancer; radius 36.8°.
+- **East.** About **65°E 21°N**, the Arabian Sea; its longitude by eye, not measured, and its radius
+  not converted to degrees.
+- **Error.** West: longitude ±6°, latitude ±2.5°, radius ±3°. The longitude's is the landmarks' RMS;
+  the other two are how far the fit moves as each landmark in turn is left out. The reading of the ring
+  itself adds less than 0.1°.
 
 ## The design doc's three unverified claims
 
 The design doc's sources list three claims as unverified. What the scans and sources show:
 
-- **De la Cosa's network.** Two equal, separate rings, each centred on the Tropic of Cancer; the
-  rose with the Virgin and Child sits on the Tropic too, not the equator.
+- **De la Cosa's network.** Two separate rings of nearly one radius, each centred about 2° south of the
+  Tropic of Cancer; the rose with the Virgin and Child is the western hub, so it is not on the equator.
 - **The Catalan Atlas's rose.** On the Atlantic panel, which Gallica labels "Feuille 5" of 12.
 - **Pujades on Vesconte.** Wikipedia's sentence gives no page and is tagged "[clarification needed]".
 

@@ -44,71 +44,83 @@ The drawn views are rendered with the continents and Latin regions on and rivers
 
 ## Monster and ship sprites as patches (#111)
 
-The six Carta Marina sprites of the `scanned` pack are cut as patches: the whole crop, sea and swell
-and ripples with it, its edge feathered, the paper divided out so the renderer's multiply sinks it
-into the parchment. The paper divided out is the plate's own (a bright land patch, `#ded2af`), not the
-mean of the crop's surroundings: a crop of open sea holds no paper, and dividing the sea out would take its
-wash with it. They were cut by ink coverage, which dropped the sea round each figure. Every
-crop box now reaches well below the figure so the bottom edge keeps the most water.
+The six Carta Marina sprites of the `scanned` pack are cut as patches: the figure with the sea and swell and
+ripples round it, the paper divided out so the renderer's multiply sinks it into the parchment. The paper divided
+out is the plate's own (a bright land patch, `#ded2af`), not the mean of the crop's surroundings: a crop of open
+sea holds no paper, and dividing the sea out would take its wash with it.
 
-Rebuild everything here (the other sprites in the pack are untouched and rebuild byte-identical) with:
+The plate's sea is hatched from coast to coast, so a crop of it has no bare paper at its rim and shows as a pasted
+rectangle however light the water. Each patch therefore ends in a wide fade (`maskFeather`, 8 to 12 scan px) along an
+uneven outline (`mask`) drawn in the open water between the figure and its neighbours, and its crop box is wide enough
+for the fade to fall outside the figure. Lettering on the water is closed away (`clean`), which leaves the sea's wash
+where a hole would show the parchment.
+
+Rebuild everything here (the other sprites in the pack rebuild byte-identical) with:
 
     node scripts/build-packs.mjs --only scanned --keep docs/carta-marina
 
-`steps.png` is a row per sprite: the raw crop, the key (white where the sprite is opaque), the cut
-multiplied onto parchment at 1:1, and the cut at the width the map draws it. `<id>.raw.png`,
-`<id>.key.png` and `<id>.cut.png` are the three images behind it. The monster or ship keeps the size
-and anchor it had; the extra water is drawn round it (`figure` in the build script is the old tight box).
+`steps.png` is a row per sprite: the raw crop, the key (white where the sprite is opaque), the cut multiplied onto
+parchment at 1:1, and the raw and the cut at the width the map draws them. `<id>.raw.png`, `<id>.key.png` and
+`<id>.cut.png` are the three images behind it. The map sizes a monster or ship by its inked box, hatched water
+included (`normalized`, `scripts/scene.mjs`), so more water draws the figure a little smaller.
 
 The crop of each sprite is `source.crop` in its `pack.json`. In the raw, absent from the sprite:
 
 | sprite | absent | why |
 |---|---|---|
-| serpent-a | the ship and boat at the top right | neighbouring figures; the cut fades into the sea |
-| serpent-a | "GOTHI", "SOOPEDVM", a "D" | lettering |
-| serpent-a | the coast corner at the foot | land |
-| whale-b | the coast house, bottom right | a neighbour |
-| pistrix-c | two letters of "STR&SIVE", left edge | lettering |
-| cete-e | a "C" and the end of "CETE" | lettering |
-| ship-a | an "L" by the foremast, "ANGLI" under the hull | lettering |
-| ship-b | the islet "HUST" at the foot | land |
-| ship-b | the end of "QUEDEFIORD", and "NA" | lettering |
+| all six, and the six below | the water past the outline | the fade: a straight edge of hatching reads as a pasted rectangle |
+| serpent-a | the ship, the boat, the whirlpool, the islands and coast at the right and the foot | neighbours and land |
+| serpent-a | "GOTHI", "5OOPEDVM", a "D", "HECEST HORRENDA CARIBDIS" | lettering |
+| whale-b | the wreck above, the heads either side, the coast at the lower right | neighbours and land |
+| whale-b | a "B", the end of "CETE" | lettering |
+| pistrix-c | the ship at the right, the beast at the foot | neighbours |
+| pistrix-c | "PISTR & SIVE PHISET", an "O", a "K", "NORVEGI" | lettering |
+| cete-e | the fish below, the whale's tail above, the ship at the right | neighbours |
+| cete-e | a "C", "CETE", "DANI" | lettering |
+| ship-a | the compass rose at the top right, the beast it is moored to and the far end of its cable | neighbours |
+| ship-a | two "L"s, "ANGLI" | lettering |
+| ship-b | the islet "ROST", the coast, the galley above, the whirlpool below | land and neighbours |
+| ship-b | "QVEDEFIORD", "LANGANES", "GALLEA PEREGRINA" | lettering |
 
 The tiny boat under ship-b's hull stays: it is part of its water.
 
+![Each golden the soft edges change, before at the left](goldens-soft-edges.jpg)
+
 ## The figures off Norway and in the Baltic
 
-![Each figure's raw crop beside the sprite multiplied onto parchment, at twice the width the map draws it and at that width](steps-norway-baltic.png)
+![Each figure's raw crop, key and cut, then the raw and the cut at the width the map draws them](steps-norway-baltic.png)
 
 Six more figures the Carta Marina sheet draws ([docs/atlas/ornaments.md](../atlas/ornaments.md#carta-marina-1539)), cut as the six
-above are. `steps-norway-baltic.png` is a row per sprite: the raw crop and the sprite multiplied onto parchment, at twice
-the width the map draws it, then both at that width. Lettering is closed over with the sea's own wash (`clean` in the build
-script), which takes the few water lines behind the letters with it and leaves the water whole.
+above are, fade and all (`maskFeather` 6 to 11; the worm lies close along the coast, so its fade is the narrowest).
+`steps-norway-baltic.png` has the columns of `steps.png`. Where a fade runs over the joint between two printed sheets
+(the Ziphius, the spotted serpent, the "Navis Svetica"), the joint shows faintly in the water, as it does on the chart.
 
 | sprite | figure | crop, scan px | drawn at |
 |---|---|---|---|
-| `ziphius` | the Ziphius, and the spotted beast biting its flank | (1262, 1478)-(1677, 1836) | 3.4°W 62.7°N, by the Faroes |
-| `serpent-spotted` | the red-spotted serpent with a lobster in its jaws | (1660, 1240)-(1925, 1658) | 5.8°E 64.2°N, off Trondheim |
-| `vermis` | the worm of "Vermis 40 pe lo", a crab on its back | (1674, 2104)-(1946, 2386) | 5.1°E 60.1°N, off Bergen |
-| `ship-svetica` | the "Navis Svetica", firing | (3140, 2550)-(3347, 2862) | 19.5°E 58.8°N, off Stockholm |
-| `ship-gotland` | the ship east of Gotland, seen from its end | (3200, 3030)-(3336, 3190) | 20.1°E 57.0°N |
-| `ship-oland` | the ship south of Öland | (2893, 3181)-(3085, 3322) | 17.4°E 56.0°N |
+| `ziphius` | the Ziphius, and the spotted beast biting its flank | (1252, 1461)-(1705, 1851) | 3.4°W 62.7°N, by the Faroes |
+| `serpent-spotted` | the red-spotted serpent with a lobster in its jaws | (1643, 1217)-(1925, 1653) | 5.8°E 64.2°N, off Trondheim |
+| `vermis` | the worm of "Vermis 40 pe lo", a crab on its back | (1694, 2119)-(1952, 2387) | 5.1°E 60.1°N, off Bergen |
+| `ship-svetica` | the "Navis Svetica", firing | (3126, 2540)-(3374, 2878) | 19.5°E 58.8°N, off Stockholm |
+| `ship-gotland` | the ship east of Gotland, seen from its end | (3186, 3016)-(3343, 3189) | 20.1°E 57.0°N |
+| `ship-oland` | the ship south of Öland | (2896, 3175)-(3090, 3326) | 17.4°E 56.0°N |
 
 The beast on the Ziphius's flank and the crab on the worm's back stay: each overlaps its figure in the drawing, and cutting
 it out would cut the figure too. In the raw, absent from the sprite:
 
 | sprite | absent | why |
 |---|---|---|
-| ziphius | the whale's tail at the top left | a neighbour |
+| ziphius | the whale's tail at the top left, the serpent's tail and the ring at the edges | neighbours |
 | ziphius | "ZIPHIVS", a "D", an "E" | lettering |
-| serpent-spotted | the islet "FOSE" at the right | land |
+| serpent-spotted | the islet "FOSE" and the coast at the right | land |
 | serpent-spotted | "D KANVTVS ALSON", an "E" | lettering |
 | vermis | the coast of Norway and the islet under the tail | land |
 | vermis | "VERMIS 40 PE LO", an "M" | lettering |
 | ship-svetica | the islands at the left, the islet and coast at the top right | land |
-| ship-svetica | "NAVIS SVETICA", "ALAN", an "L" | lettering |
+| ship-svetica | "NAVIS SVETICA", "ALANDIA", an "L" | lettering |
 | ship-gotland | the coast of Curland, bottom right | land |
-| ship-oland | the ends of "VDDE" and "VTLEGIA", left edge | lettering |
+| ship-gotland | an "H" | lettering |
+| ship-oland | the coast at the foot and the top left | land |
+| ship-oland | "MARE GOTICVM", "VDDE", "VTLEGIA" | lettering |
 
 ![The Carta Marina sheet off Norway and in the Baltic, zoom 5.2: before above, after below](window-z5.jpg)
 

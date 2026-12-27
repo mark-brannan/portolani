@@ -324,7 +324,7 @@ scenario('drawer: Moods sets the existing controls at once, a whole look each', 
 
 // The looks after a named chart, under the moods. Any look or mood worn after any other writes the link a fresh page
 // writes, and lights its own chip alone. All the things takes a new seed at each click, so its seed is masked.
-const LOOKS = ['Catalan Atlas, 1375', 'Genoese, c. 1320–50', 'Plain', 'Aguiar, 1492'];
+const LOOKS = ['Catalan Atlas, 1375', 'Genoese, c. 1320–50', 'Plain', 'Aguiar, 1492', 'Carta Marina, 1539'];
 const everyLook = [...MOODS.map(([label]) => label), ...LOOKS];
 const lookChip = (page, label) => page.locator('#drawer :is(.moods, .looks) .preset').filter({ has: page.locator('b', { hasText: new RegExp(`^${label.replaceAll('.', '\\.')}$`) }) });
 const wear = async (page, label) => { await lookChip(page, label).click(); return (await hash(page)).replace(/seed:-?\d+/, 'seed:n'); };
@@ -430,6 +430,24 @@ scenario('sprites: a name this site lacks is said in the console; every look nam
 });
 
 // ---------------------------------------------------------------- overlap, person, voyage line and other traditions
+
+// docs/atlas/README.md, "The drawer"
+scenario('sheets: the drawer names the chart under the view', 'map=6.14/40.000/7.400', async (page) => {
+  const link = page.locator('#sheetLine a');
+  await openDrawer(page);
+  assert.match(await text(page, 'sheetLine'), /Carte Pisane, western circle/);
+  assert.ok(await link.isVisible());
+  assert.equal(await link.getAttribute('href'), 'https://gallica.bnf.fr/ark:/12148/btv1b52503226n');
+  await page.evaluate(() => { document.getElementById('status').textContent = ''; location.hash = 'map=6.50/0.000/-140.000'; });
+  await placed(page);
+  assert.match(await text(page, 'sheetLine'), /PT6/);
+  assert.equal(await link.count(), 0, 'a grid sheet follows no chart');
+});
+
+scenario('sheets: a sheet named for its chart does not name it twice', 'map=2.82/38.430/-25.468', async (page) => {
+  await openDrawer(page);
+  assert.match(await text(page, 'sheetLine'), /The world of the Catalan Atlas, 1375 \(Bibliothèque nationale de France\)/);
+});
 
 scenario('overlap: a rule round-trips, the default is left out, an unknown word is the default', 'map=6.14/40.474/7.400&overlap=cut', async (page) => {
   assert.equal(await value(page, 'overlap'), 'cut');
