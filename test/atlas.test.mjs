@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sheetsFor, sheetsUnder, roseSheet, cutOut, bandFor, bandsAt, TURN, WORLD_BAND, BANDS, hiddenCircle, ROSE, ORIGINS, CURATED, PAGE_EDGE, WORLD_SHEET, OVERLAP_RULES } from '../scripts/atlas.mjs';
+import { sheetsFor, sheetsUnder, roseSheet, cutOut, bandFor, bandsAt, TURN, WORLD_BAND, BANDS, hiddenCircle, ROSE, ORIGINS, CURATED, PAGE_EDGE, WORLD_SHEET, OVERLAP_RULES, sheetPlace } from '../scripts/atlas.mjs';
 import { placedSheets, tuneOf } from '../scripts/scene.mjs';
 import { figureRows } from '../scripts/build-overlays.mjs';
 import { readFileSync } from 'node:fs';
@@ -290,9 +290,9 @@ test('overlap rules: smallest, fit, all cut and all uncut each keep their own ch
   const kept = (view, overlap) => sheetsFor(view, { curated: true, overlap }).map((s) => [s.name, (s.shadow ?? []).length]);
   assert.deepEqual(OVERLAP_RULES, ['smallest', 'fit', 'cut', 'uncut']);
   assert.deepEqual(kept(azores, 'smallest'), [['The world', 0]], 'smallest: the world band is the planisphere alone');
-  assert.deepEqual(kept(azores, 'fit'), [['The known world of 1375', 0], ['The world', 1]], 'fit: the Catalan Atlas is 0.9 windows wide at 2.82, and shadows the world ring');
-  assert.deepEqual(kept(azores, 'cut'), [['Scandinavia and the Baltic', 0], ['Europe and the Mediterranean', 1], ['The known world of 1375', 2], ['The Atlantic and the Americas', 3], ['The world', 4]], 'cut: every chart seen, each shadowed by the smaller ones over it');
-  assert.deepEqual(kept(azores, 'uncut'), [['Scandinavia and the Baltic', 0], ['Europe and the Mediterranean', 0], ['The known world of 1375', 0], ['The Atlantic and the Americas', 0], ['The world', 0]], 'uncut: every chart in full');
+  assert.deepEqual(kept(azores, 'fit'), [['The world of the Catalan Atlas, 1375', 0], ['The world', 1]], 'fit: the Catalan Atlas is 0.9 windows wide at 2.82, and shadows the world ring');
+  assert.deepEqual(kept(azores, 'cut'), [['Scandinavia and the Baltic', 0], ['Europe and the Mediterranean', 1], ['The world of the Catalan Atlas, 1375', 2], ['The Atlantic and the Americas', 3], ['The world', 4]], 'cut: every chart seen, each shadowed by the smaller ones over it');
+  assert.deepEqual(kept(azores, 'uncut'), [['Scandinavia and the Baltic', 0], ['Europe and the Mediterranean', 0], ['The world of the Catalan Atlas, 1375', 0], ['The Atlantic and the Americas', 0], ['The world', 0]], 'uncut: every chart in full');
   assert.deepEqual(sheetsFor(azores, { curated: true }), sheetsFor(azores, { curated: true, overlap: 'fit' }), 'fit is the default');
   assert.deepEqual(sheetsFor(azores, { curated: true, overlap: 'nonsense' }), sheetsFor(azores, { curated: true, overlap: 'fit' }), 'an unknown rule reads as the default');
   const curated = (view, overlap) => kept(view, overlap).filter(([name]) => name !== 'The world' && !name.startsWith('PT')).map(([name]) => name);
@@ -300,7 +300,7 @@ test('overlap rules: smallest, fit, all cut and all uncut each keep their own ch
   assert.deepEqual(curated(view2, 'fit'), ['The Atlantic and the Americas']);
   assert.deepEqual(curated(view2, 'cut').sort(), curated(view2, 'uncut').sort());
   assert.deepEqual(curated({ zoom: 5.3, lat: 55, lon: 10 }, 'cut').sort(), ['Europe and the Mediterranean', 'Scandinavia and the Baltic'], 'band 5 under cut: both its charts');
-  assert.equal(roseSheet(2.82, { overlap: 'fit' }).name, 'The known world of 1375');
+  assert.equal(roseSheet(2.82, { overlap: 'fit' }).name, 'The world of the Catalan Atlas, 1375');
   assert.equal(roseSheet(2.82, { overlap: 'smallest' }).name, 'The world');
   assert.equal(roseSheet(5.3, { overlap: 'uncut' }).name, 'Europe and the Mediterranean', 'of the charts over the rose, the smallest');
 });
@@ -416,4 +416,9 @@ test('the page turn: two bands inside the span, their inks summing to one, one b
   const out = sheetsFor({ zoom: 9, lon: 8.93, lat: 44.41 }, { band: bandFor(8.5) });
   assert.ok(out.length && out.every((s) => s.band === 8));
   assert.deepEqual(sheetsFor({ zoom: 3.95, lon: 0, lat: 30 }, { band: WORLD_BAND, curated: true }).at(-1), sheetsFor({ zoom: 3.95, lon: 0, lat: 30 }, { curated: true }).at(-1));
+});
+
+test('a renamed sheet keeps its seeded figures: a link that carries a placement seed draws as it did', () => {
+  const sheet = sheetsFor({ zoom: 2.82, lat: 38.43, lon: -25.468 }, { curated: true }).find((s) => s.source === 'Catalan Atlas');
+  assert.equal(sheetPlace(sheet), 'The known world of 1375');
 });

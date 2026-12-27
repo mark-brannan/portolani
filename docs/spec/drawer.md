@@ -44,6 +44,10 @@ Feature: The sheets under the view  (`#sheetLine`, one line under Reset and Copy
     Given the chart at `#map=6.14/40.000/7.400`, off Sardinia
     When the user opens the settings drawer
     Then the line names the sheet "Mediterranean, west", the Carte Pisane's western circle it follows, and the Bibliothèque nationale de France, a link to the library's own scan
+  Scenario: a sheet named for its chart
+    Given the chart at `#map=2.82/38.430/-25.468`, off the Azores
+    When the user opens the settings drawer
+    Then the line names the sheet "The world of the Catalan Atlas, 1375" and its holder, without naming the chart a second time
   Scenario: open ocean
     Given the chart at `#map=6.50/0.000/-140.000`
     When the user opens the settings drawer
