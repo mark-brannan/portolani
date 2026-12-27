@@ -927,3 +927,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261227t212749z
 - overlay README says 'scale factor' for degrees per px; the stored key stays scale Undo: revert the sentence in docs/overlay/README.md ([#506](https://github.com/mark-brannan/portolani/pull/506))
+
+### 20261227t214513z
+- No weekly run of build-preview: dispatch only, as the card asked Undo: add a schedule trigger ([#508](https://github.com/mark-brannan/portolani/pull/508#discussion_r5068584025)) ([#508](https://github.com/mark-brannan/portolani/pull/508))
