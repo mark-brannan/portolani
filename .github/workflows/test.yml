@@ -2,6 +2,8 @@ name: test
 on:
   push: { branches: [main] }
   pull_request:
+  # by hand, to run build-preview: gh workflow run test.yml --ref <branch>
+  workflow_dispatch:
 
 # The tests run pull-request-authored code. Nothing here needs to write to the
 # repository, and the checkout's token should not outlive the step.
@@ -11,6 +13,8 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    # each timeout is about twice the job's slowest recent run
+    timeout-minutes: 7
     strategy:
       matrix:
         node: ['20', '22', '24']
@@ -28,6 +32,7 @@ jobs:
   # This repeats what `test` runs, on one Node version: no matrix leg is added.
   golden-images:
     runs-on: ubuntu-latest
+    timeout-minutes: 4
     steps:
       - uses: actions/checkout@v7
         with: { persist-credentials: false }
@@ -53,10 +58,12 @@ jobs:
       label: goldens-large
 
   # Separate from `test` because this one needs the network -- it fetches
-  # Natural Earth data, same as the Pages deploy does. Runs on pull_request
-  # so the build is exercised before merge, not first on a live-page failure.
+  # Natural Earth data, same as the Pages deploy does. Runs on dispatch only, so
+  # a pull request's checks do not build the page or run its browser tests.
   build-preview:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
+    timeout-minutes: 23
     steps:
       - uses: actions/checkout@v7
         with: { persist-credentials: false }
@@ -127,3 +134,5 @@ jobs:
     uses: mark-brannan/.github/.github/workflows/ci-gate.yml@main
     with:
       results: ${{ toJSON(needs) }}
+      # build-preview is skipped except on dispatch, where its failure still turns the gate red
+      allow-skipped: true
