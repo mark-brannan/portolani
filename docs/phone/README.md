@@ -24,6 +24,13 @@ An account of what broke on a phone ([#109](https://github.com/mark-brannan/port
 - **Turned, the drawer stays clear of the row**: it had covered up to three of the buttons under 784 px wide. Under 669 px the row stands in two lines, so the drawer keeps its width.
 - **The Voyages sheet opens at half the window** instead of growing to it as its list loads.
 - **The Charts introduction is in the chart's own lettering**, as the rows under it are; it had been in the system's sans.
+- **The scale bar rides above every open sheet**, not only the settings and the charts.
+
+Every drawer before and after that last change, closed first, then settings, Find, locations, voyages, people, charts and anchorages:
+
+![every drawer at 360 px, before and after](sheets-360.jpg)
+
+![every drawer at 412 px, before and after](sheets-412.jpg)
 
 ![before and after: the Charts drawer at 740 by 360, the settings at 568 by 320, the Voyages sheet at 390 by 844](turned-and-voyages-before-after.png)
 
