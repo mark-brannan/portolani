@@ -7,7 +7,7 @@
 // page's toolbar), { x0, y0, x1, y1 } in canvas px, that a lozenge keeps off. 'off' maps to null. A later
 // ground layer (mountains, forests) follows the same shape: a table of styles, a loader, and a pick by zoom.
 
-import { fill, limn, runs, pen, simplify, meander, boundingBox, lozenge, hatch, geojsonRings, geojsonPolygons } from 'coast-wright';
+import { fill, limn, runs, pen, simplify, meander, boundingBox, lozenge, hatch, geojsonLines, geojsonPolygons } from 'coast-wright';
 
 const RIVER_INK = '#26355a'; // blue-black, as the Aguiar rivers are drawn
 const RIVER_BLUE = '#2f5f8f', RIVER_DARK_BLUE = '#14284f'; // the plain line's blue; the Carta Marina pair's dark blue
@@ -35,7 +35,7 @@ export function waterOf(riversGeo, lakesGeo) {
   // a lake without a name is keyed by where it is, so it too keeps its colour
   const keyOf = (p, ring) => p.name || `${ring[0][0].toFixed(2)},${ring[0][1].toFixed(2)}`;
   const rivers = (riversGeo?.features ?? []).map((f) => {
-    const rings = geojsonRings(f.geometry);
+    const rings = geojsonLines(f.geometry);
     // a lake's centreline is the water a lake drawn over it stands for
     return { id: f.id, rings, box: boxOf(rings.flat()), minZoom: f.properties.min_zoom, inLake: f.properties.featurecla === 'Lake Centerline', key: keyOf(f.properties, rings[0]) };
   });

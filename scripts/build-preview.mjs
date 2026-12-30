@@ -24,7 +24,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import * as coastlines from 'coastlines';
-import { geojsonPolygons, geojsonRings } from 'coast-wright';
+import { geojsonPolygons, geojsonLines } from 'coast-wright';
 import { band } from 'coastlines/catalogue';
 import { cutCells, cutLakes, cutWater, dbfRecords, gshhgLakes, joinWater, WATER_FILES } from './detail-cells.mjs';
 import { seaNames, coastNames, joinNames, tintedSeas } from './names.mjs';
@@ -159,7 +159,7 @@ console.log(`10m water: ${waterCells.size} cells of ${WATER_CELL_DEG} degree, ${
 // 10m coast is the coastline file plus the minor islands' outlines, which 10m land fills but the
 // coastline file mostly leaves out.
 const [land10, coast10, minor10] = await Promise.all(GEO_10M.map(async (id) => JSON.parse(await readGeo(id))));
-await writeBand(LAND_10M.dir, LAND_10M.cell, { land: geojsonPolygons(land10), coast: [...geojsonRings(coast10), ...geojsonPolygons(minor10).map((p) => p[0])] });
+await writeBand(LAND_10M.dir, LAND_10M.cell, { land: geojsonPolygons(land10), coast: [...geojsonLines(coast10), ...geojsonPolygons(minor10).map((p) => p[0])] });
 // the remote islands 50m drops, as 10m outlines the coarse land draws (scripts/isles.mjs isleLand)
 const isleLandJson = JSON.stringify(isleLand(geojsonPolygons(land10), geojsonPolygons(JSON.parse(await readGeo('ne-50m-land')))));
 await writeFile(path.join(out, 'geo', 'isles-land.json'), isleLandJson);
