@@ -150,6 +150,17 @@ export const FAMILY_ORDER = { austronesian: ['austronesian-voyagers', 'marianas-
 // A record that sits right before another in the People drawer, whatever its own year: the mansa before Musa, whose
 // voyage is the reason Musa came to the throne (the user's on #399)
 export const RIGHT_BEFORE = { 'abu-bakr-ii': 'mansa-musa' };
+// A record that sits right after another, whatever its own year: the Gulf traders after the user's three of #399, so
+// no row of an earlier date splits their order
+export const RIGHT_AFTER = { 'gulf-traders': 'lapita-people' };
+// A sorted list of [person, year] with each RIGHT_AFTER record moved to just after its partner, left where it is when
+// the partner is not listed
+export function withRightAfter(rows) {
+  const ids = new Set(rows.map(([p]) => p.id)), moves = (p) => ids.has(RIGHT_AFTER[p.id]);
+  const out = rows.filter(([p]) => !moves(p));
+  for (const row of rows.filter(([p]) => moves(p))) out.splice(out.findIndex(([q]) => q.id === RIGHT_AFTER[row[0].id]) + 1, 0, row);
+  return out;
+}
 // A sorted list of [person, year] with each RIGHT_BEFORE record moved to just before its partner
 export function withRightBefore(rows) {
   const out = rows.filter(([p]) => !RIGHT_BEFORE[p.id]);
