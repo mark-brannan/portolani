@@ -24,7 +24,7 @@ the parchment.
 | `dulcert-red-sea` | the Red Sea | (12480, 8470)-(13520, 11330) | 200 px |
 | `dulcert-musa` | the king of Mali, Rex Melly | (4960, 10580)-(6080, 11610) | 200 px |
 | `dulcert-camel` | a man leading a camel, by Organa | (7080, 9725)-(8060, 10580) | 200 px |
-| `dulcert-elephant` | the elephant with a castle | (11290, 9760)-(11880, 10390) | 159 px |
+| `dulcert-elephant` | the elephant with a castle | (11445, 9620)-(12120, 10480) | 182 px |
 | `dulcert-nubia` | the banner of Nubia over its city | (9620, 10330)-(10178, 11200) | 151 px |
 | `dulcert-sheba` | the queen of Sheba, Regina Sabba | (14770, 9470)-(15520, 10500) | 200 px |
 
@@ -83,8 +83,10 @@ His own label "Rex Melly" and the gloss over his sceptre stay: the line over it 
 
 `dulcert-camel`: the ORGENA heading under the camel: lettering, erased.
 
-`dulcert-elephant`: nothing. The faint red ring under the trunk is a library stamp on the skin; it stays, since
-erasing it would take the trunk.
+`dulcert-elephant`: the start of "hic sunt elefantes" off the castle's right: lettering clear of the figure, erased with
+the bare skin above it; the rest of the line is past the crop. The end of the scale bar at the top left: not the
+figure, erased. The whole beast is in, trunk to tail, with every tower of the castle. The red library
+stamp on the skin in front of it is past the crop's left edge.
 
 `dulcert-nubia`: nothing in the crop. The NUBIA heading starts at the banner's tail, so the crop stops there.
 

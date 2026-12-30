@@ -21,7 +21,7 @@ Feature: The cartouche and the scale bar keep to the window
     Then it takes the nearest corner, and the link keeps that corner
 
 Feature: Drawer controls are chips that show their effect
-  Source: repo CLAUDE.md, "No dropdowns in the settings drawer where icons, chips or checkboxes will do."; "Option lists are chips, not dropdowns or plain lists, and each chip shows what it does."; "Every control shows its effect where it can (a swatch, a line sample or a small example), not only a label."
+  Source: repo AGENTS.md, "No dropdowns in the settings drawer where icons, chips or checkboxes will do."; "Option lists are chips, not dropdowns or plain lists, and each chip shows what it does."; "Every control shows its effect where it can (a swatch, a line sample or a small example), not only a label."
   Scenario: an option list in a drawer
     Given any drawer opened
     When the user looks at a control with a set of options
@@ -39,7 +39,7 @@ Feature: A point of interest opens a tile, never lettering
     And the tile sits clear of the point's hit box, covering no part of it, with a small margin between the two
 
 Feature: New decorations ship on; headless scene options stay off
-  Source: repo CLAUDE.md, "A new visual decoration ships on by default: a sprite kind, a style, a drawn feature. Put it in the page's `DEFAULTS` and in `defaultSprites`, unless the user asks otherwise, for example by raising it as a concern on the PR."; "Headless scene options (`relief`, `trees`, `rivers`, `lakes`) stay off by default, so each golden isolates one thing."
+  Source: repo AGENTS.md, "A new visual decoration ships on by default: a sprite kind, a style, a drawn feature. Put it in the page's `DEFAULTS` and in `defaultSprites`, unless the user asks otherwise, for example by raising it as a concern on the PR."; "Headless scene options (`relief`, `trees`, `rivers`, `lakes`) stay off by default, so each golden isolates one thing."
   Tested by: test/styles.test.mjs — 'defaultSprites follows its rule, so a sprite added to a pack joins or stays out by family' (the sprite half only; the headless half has none)
   Scenario: the page and the headless renderer start differently
     Given a decoration added in a PR, with no concern raised on it
@@ -49,7 +49,7 @@ Feature: New decorations ship on; headless scene options stay off
     Then `relief`, `trees`, `rivers` and `lakes` are off
 
 Feature: A scanned sprite is the whole crop, feathered
-  Source: repo CLAUDE.md, "A scanned sprite is a soft-edged patch of the scan, not its ink alone." and "The raw crop is the bar."; docs/decisions.md 2026-10-14, "in all cases (or nearly all) I would rather see the raw image on the portolani map than the one we scanned and filtered"; "I would rather have all of the water and keep all of the monster detail, than trim a little water and loose any monster details." ([#104](https://github.com/mark-brannan/portolani/pull/104), [#111](https://github.com/mark-brannan/portolani/issues/111), [#112](https://github.com/mark-brannan/portolani/pull/112#discussion_r4277791146))
+  Source: repo AGENTS.md, "A scanned sprite is a soft-edged patch of the scan, not its ink alone." and "The raw crop is the bar."; docs/decisions.md 2026-10-14, "in all cases (or nearly all) I would rather see the raw image on the portolani map than the one we scanned and filtered"; "I would rather have all of the water and keep all of the monster detail, than trim a little water and loose any monster details." ([#104](https://github.com/mark-brannan/portolani/pull/104), [#111](https://github.com/mark-brannan/portolani/issues/111), [#112](https://github.com/mark-brannan/portolani/pull/112#discussion_r4277791146))
   Scenario: a ship or a monster cut from a coloured plate
     Given a crop of a ship or a monster from a coloured scan
     When it is drawn on the map, multiplied onto the parchment
@@ -912,13 +912,13 @@ Feature: People and voyages, each a vertical timeline
     Given either drawer
     When the user looks down it
     Then the rows run earliest first down a thin rail: a person by their birth, else by their first voyage; a voyage by the year it set out
-    And the eras head the rows that fall in them, as small italic headings with the era's years, slices of time apart from the Sights groups: deep history (`1,000,000 – 3300 BC`), the Bronze Age (`3300 – 1200 BC`), the ancient world (`1200 BC – AD 500`), the medieval world (`500 – 1450`), the age of discovery (`1450 – 1650`), the age of Enlightenment (`1650 – 1800`) and the modern world (`from 1800`); a year before Christ reads `BC`
+    And the eras head the rows that fall in them, as small italic headings with the era's years, slices of time apart from the Sights groups: deep history (`1,000,000 – 3300 BC`), the Bronze Age (`3300 – 1200 BC`), the ancient world (`1200 BC – AD 500`), the medieval world (`500 – 1450`), the age of discovery (`1450 – 1650`), the age of reason (`1650 – 1800`), the industrial revolution (`1800 – 1837`), the Victorian era (`1837 – 1901`) and the modern world (`from 1901`); a year before Christ reads `BC`
     And a person's row is the name and the years as the record writes them (`24 Feb 1304 – c. 1369`, `born c. 350 BC`, `died 1510`); a people's row carries the years of their voyage (`c. 1500–800 BC`)
   Scenario: the People drawer's eras start shut, each over a bar of all time
     Given the People drawer just opened
     Then every era heading is shut, deep history first, and no row shows; a click or a tap on a heading, or Enter on it, opens it and shows its rows, and again shuts it
     And under each heading runs a faded grey bar from 1,000,000 BC to today, every era a pale grey band on it and the heading's own era darker; while the heading is open its rows are thin ticks on the bar at their years
-    And the bar's scale is log10(years ago + 500), so deep history takes about 68% of it, the Bronze Age 6%, the ancient world 8%, the medieval world 8%, the age of discovery 3%, the age of Enlightenment 2% and the modern world 5%
+    And the bar's scale is log10(years ago + 500), so deep history takes about 68% of it, the Bronze Age 6%, the ancient world 8%, the medieval world 8%, the age of discovery 3%, the age of reason 2%, the industrial revolution 1%, the Victorian era 1% and the modern world 3%
     And an open heading's rows keep their life bars, on that era's own scale under its ruler
     And a person chosen from the link or the map opens the headings over their row
     And the Voyages drawer's headings are the same eras, open always

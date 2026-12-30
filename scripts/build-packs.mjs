@@ -117,29 +117,63 @@ const PACKS = [
     licence: 'Public domain (PD-Art); scans via Wikimedia Commons (James Ford Bell Library; Beinecke Library, Yale; BnF Gallica btv1b55002481n; Library of Congress 2003630429; Royal Museums Greenwich). The pare-* sprites: Wellcome Collection, CC BY 4.0. Ships ship-w-*: Art Institute of Chicago 27881 (CC0) and Rijksmuseum RP-P-2014-30 (Public Domain Mark). The oliva sprites: Barry Lawrence Ruderman Antique Maps via Commons (PD-Art); the plancius sprites: National Library of Israel, Eran Laor Cartographic Collection (public domain); the cosa sprites: Museo Naval, Madrid, through the Museo Galileo facsimile (PD-Art); the dulcert sprites: BnF, Cartes et plans, GE B-696 (Gallica btv1b52503220z), public domain',
     ink: '#3b2a1a',
     sprites: [
-      // Carta Marina figures are patches (#111): the whole crop, sea and swell and all, its edge feathered.
-      // `figure` is the old tight box round the subject: the sprite is drawn so the figure keeps its sizePx
-      // and its anchor, with the extra water round it. `erase` cuts only lettering and neighbouring figures.
-      // the sea serpent with the ship it coils round; the ship, boat and coast beside it, and lettering, erased
-      { id: 'serpent-a', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1670, 874, 2065, 1215], figure: [1698, 880, 2065, 1190], sizePx: 200, minClearancePx: 160, weight: 3,
-        // the polygon cuts the neighbouring ship and boat at the top right and fades into the sea (the tail runs on beneath them)
-        mask: [[1670, 874], [1990, 874], [1990, 1124], [2065, 1124], [2065, 1215], [1670, 1215]], maskFeather: 12,
-        erase: [[1715, 1108, 1845, 1146], [1900, 927, 1918, 945], [1676, 1008, 1727, 1030], [2010, 1178, 2070, 1215]] },
-      // the whale with its swell and the sea below; the crop stops short of the monster heads either side and the wreck above
-      { id: 'whale-b', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1996, 356, 2362, 590], figure: [2040, 358, 2350, 532], sizePx: 190, minClearancePx: 150, weight: 2,
-        erase: [[2328, 550, 2362, 590]] }, // the coast house in the corner
-      // the spiny sea-beast in its swell, with the water below; the lettering at its left edge erased
-      { id: 'pistrix-c', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [372, 1210, 566, 1480], figure: [374, 1236, 566, 1432], sizePx: 150, minClearancePx: 130, weight: 2,
-        erase: [[370, 1236, 386, 1256], [370, 1334, 386, 1352]] },
-      // the whale that has seized a ship, with its ripples and the sea below; "C" and the "CETE" lettering erased
-      { id: 'cete-e', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1772, 572, 2060, 775], figure: [1788, 572, 2046, 732], sizePx: 180, minClearancePx: 140, weight: 1,
-        erase: [[1960, 590, 1985, 612], [2036, 618, 2062, 640]] },
-      // the three-master with the water round and under the hull; the "L" and "ANGLI" lettering erased
-      { id: 'ship-a', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1130, 780, 1335, 1050], figure: [1160, 800, 1312, 1000], sizePx: 80, heading: 'right',
-        erase: [[1210, 824, 1224, 838], [1232, 962, 1300, 990]] },
-      // the smaller ship under sail; the coast lettering, the islet and the letters above erased
-      { id: 'ship-b', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [2050, 690, 2210, 840], figure: [2085, 708, 2212, 802], sizePx: 64, heading: 'right',
-        erase: [[2198, 706, 2212, 738], [2170, 690, 2212, 705], [2168, 808, 2212, 842]] },
+      // Carta Marina figures are patches (#111): the whole crop, sea and swell and all. The plate's sea is hatched from
+      // coast to coast, so a patch of it ends in the wide fade of `maskFeather` along an uneven outline, drawn in the open
+      // water between the figure and its neighbours: a straight or a narrow edge reads as a pasted rectangle.
+      // `figure` is a tight box round the subject: the manifest's sizePx and anchor are the figure's, with the extra
+      // water round it; the map then sizes a monster or ship by its inked box, water included (`normalized`,
+      // scripts/scene.mjs). `clean` takes lettering off the water and leaves its wash.
+      // the sea serpent with the ship it coils round; the ship, boat and coast beside it fall outside the outline
+      { id: 'serpent-a', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1640, 820, 2110, 1260], figure: [1698, 880, 2065, 1190], sizePx: 200, minClearancePx: 160, weight: 3,
+        mask: [[1692, 900], [1755, 856], [1850, 848], [1915, 880], [1948, 950], [1952, 1050], [1975, 1112], [2050, 1122], [2080, 1146], [2064, 1170], [1990, 1206], [1900, 1226], [1780, 1222], [1704, 1190], [1690, 1100], [1692, 1000]], maskFeather: 12,
+        clean: [[1748, 1121, 1828, 1142], [1676, 1005, 1722, 1025], [1896, 922, 1914, 942]], erase: [[2018, 1184, 2110, 1260], [2064, 1168, 2110, 1190]] },
+      // the whale with its swell and the sea below; the heads either side, the wreck above and the coast fall outside the outline
+      { id: 'whale-b', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1970, 300, 2410, 630], figure: [2040, 358, 2350, 532], sizePx: 190, minClearancePx: 150, weight: 2,
+        mask: [[2016, 460], [2070, 415], [2140, 385], [2200, 345], [2270, 328], [2330, 338], [2368, 375], [2372, 440], [2362, 500], [2330, 548], [2290, 588], [2200, 602], [2090, 598], [2025, 575], [2004, 520]], maskFeather: 11,
+        clean: [[2256, 337, 2278, 357]] },
+      // the spiny sea-beast in its swell, with the water below; the lettering at its back cleaned off
+      { id: 'pistrix-c', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [300, 1180, 650, 1510], figure: [374, 1236, 566, 1432], sizePx: 150, minClearancePx: 130, weight: 2,
+        mask: [[376, 1262], [430, 1216], [520, 1208], [596, 1222], [612, 1262], [600, 1290], [560, 1306], [556, 1380], [574, 1430], [556, 1468], [470, 1482], [380, 1476], [334, 1450], [330, 1390], [350, 1320]], maskFeather: 10,
+        clean: [[300, 1325, 391, 1353], [300, 1353, 373, 1379], [362, 1284, 384, 1309], [556, 1395, 640, 1413]], erase: [[600, 1278, 650, 1340]] },
+      // the whale that has seized a ship, with its ripples and the sea below; the lettering round it cleaned off
+      { id: 'cete-e', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1710, 510, 2120, 830], figure: [1788, 572, 2046, 732], sizePx: 180, minClearancePx: 140, weight: 1,
+        mask: [[1762, 640], [1800, 585], [1870, 548], [1950, 546], [2010, 575], [2064, 612], [2080, 670], [2066, 730], [2020, 772], [1980, 766], [1885, 764], [1850, 784], [1790, 780], [1754, 720]], maskFeather: 11,
+        clean: [[1734, 666, 1776, 684], [1958, 590, 1978, 612], [2032, 613, 2075, 632]], erase: [[1890, 778, 1990, 830]] },
+      // the three-master, bow and all, with the water round and under the hull; its lettering cleaned off
+      { id: 'ship-a', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1120, 730, 1420, 1090], figure: [1203, 800, 1359, 1000], sizePx: 80, heading: 'right',
+        mask: [[1172, 800], [1220, 766], [1300, 762], [1350, 790], [1380, 835], [1384, 900], [1366, 945], [1338, 975], [1326, 1030], [1270, 1050], [1200, 1040], [1165, 990], [1160, 890]], maskFeather: 10,
+        clean: [[1206, 824, 1224, 842], [1241, 962, 1293, 980]] },
+      // the smaller ship under sail and its tiny boat; the islet, the coast and the galley above fall outside the outline
+      { id: 'ship-b', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [2020, 660, 2260, 870], figure: [2085, 708, 2212, 802], sizePx: 64, heading: 'right',
+        mask: [[2072, 730], [2110, 700], [2160, 694], [2200, 712], [2222, 745], [2212, 776], [2176, 798], [2140, 834], [2100, 842], [2066, 820], [2060, 770]], maskFeather: 8,
+        clean: [[2140, 664, 2215, 702], [2197, 717, 2260, 735], [2190, 777, 2260, 792]], erase: [[2214, 760, 2260, 800]] },
+      // The Carta Marina's figures off Norway and in the Baltic (docs/atlas/ornaments.md; docs/carta-marina). `clean` closes
+      // lettering over with the sea's own wash, where an erased box would leave a hole of bare paper in the water.
+      // the Ziphius and the spotted beast biting its flank, one drawing; the outline passes
+      // under the whale's tail at top left and fades across the printed sheet's joint at the right
+      { id: 'ziphius', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1230, 1450, 1730, 1870], figure: [1303, 1504, 1660, 1750], sizePx: 195, minClearancePx: 160, weight: 2,
+        mask: [[1340, 1520], [1395, 1484], [1480, 1478], [1580, 1492], [1640, 1540], [1668, 1600], [1686, 1650], [1684, 1720], [1660, 1790], [1580, 1826], [1450, 1832], [1340, 1815], [1282, 1760], [1270, 1690], [1276, 1620], [1300, 1560]], maskFeather: 11,
+        clean: [[1424, 1507, 1562, 1536], [1360, 1732, 1388, 1759], [1517, 1684, 1539, 1711]] },
+      // the red-spotted serpent with the lobster in its jaws; the islets fall outside the outline
+      { id: 'serpent-spotted', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1620, 1200, 1950, 1670], figure: [1674, 1258, 1880, 1598], sizePx: 125, minClearancePx: 150, weight: 2,
+        mask: [[1664, 1330], [1700, 1280], [1760, 1240], [1830, 1232], [1890, 1250], [1908, 1320], [1904, 1420], [1872, 1475], [1862, 1560], [1848, 1620], [1760, 1636], [1684, 1632], [1662, 1590], [1660, 1480], [1662, 1400]], maskFeather: 10,
+        clean: [[1813, 1445, 1835, 1467], [1862, 1562, 1912, 1596]] },
+      // the Vermis off Bergen, with the crab on its back: the outline follows the coast close, so its
+      // fade is the narrowest here
+      { id: 'vermis', kind: 'monster', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [1670, 2100, 1960, 2400], figure: [1750, 2200, 1945, 2308], sizePx: 160, minClearancePx: 130, weight: 1,
+        mask: [[1726, 2180], [1770, 2140], [1830, 2128], [1862, 2146], [1882, 2172], [1876, 2204], [1890, 2214], [1942, 2214], [1942, 2238], [1908, 2256], [1868, 2264], [1858, 2290], [1872, 2316], [1876, 2350], [1830, 2374], [1760, 2376], [1714, 2350], [1704, 2280], [1708, 2220]], maskFeather: 6,
+        clean: [[1690, 2305, 1890, 2328], [1755, 2203, 1778, 2225]], erase: [[1928, 2190, 1960, 2219]] },
+      // the Navis Svetica, the Swedish great ship: the islands on either side fall outside the outline
+      { id: 'ship-svetica', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [3110, 2520, 3400, 2890], figure: [3150, 2572, 3338, 2780], sizePx: 80, heading: 'right',
+        mask: [[3192, 2580], [3214, 2550], [3244, 2554], [3256, 2604], [3310, 2632], [3350, 2670], [3362, 2740], [3356, 2800], [3330, 2850], [3250, 2866], [3180, 2856], [3154, 2815], [3142, 2770], [3136, 2715], [3158, 2682], [3160, 2655], [3182, 2636]], maskFeather: 7,
+        clean: [[3190, 2787, 3322, 2813], [3302, 2696, 3324, 2719], [3270, 2618, 3346, 2645], [3344, 2634, 3385, 2656]] },
+      // the two small ships of the southern Baltic: off Gotland and south of Oland
+      { id: 'ship-gotland', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [3160, 2990, 3370, 3215], figure: [3240, 3061, 3290, 3137], sizePx: 40, heading: 'right',
+        mask: [[3205, 3062], [3230, 3036], [3275, 3028], [3318, 3042], [3330, 3080], [3320, 3108], [3298, 3130], [3290, 3160], [3256, 3176], [3214, 3166], [3198, 3120]], maskFeather: 8,
+        clean: [[3190, 3012, 3208, 3030]] },
+      { id: 'ship-oland', kind: 'ship', style: 'carta-marina', scan: 'carta-marina', key: 'patch', paper: CARTA_PAPER, crop: [2870, 3150, 3110, 3345], figure: [2945, 3192, 3031, 3293], sizePx: 60, heading: 'right',
+        mask: [[2930, 3215], [2960, 3188], [3010, 3186], [3050, 3200], [3078, 3240], [3072, 3290], [3040, 3312], [2980, 3314], [2925, 3302], [2906, 3265], [2912, 3235]], maskFeather: 7,
+        clean: [[2893, 3214, 2915, 3231], [2893, 3181, 2922, 3192], [2930, 3150, 3070, 3182]] },
       // the Aguiar 1492 rose, a patch (#111): the whole disc inside its ring, wind names and petal inscriptions as drawn
       { id: 'rose-aguiar', kind: 'rose', style: 'aguiar', scan: 'aguiar', key: 'patch', paper: AGUIAR_PAPER, crop: [25, 50, 695, 720], figure: [55, 80, 665, 690], sizePx: 300, circle: [335, 331, 308], circleFeather: 4 },
       // the Catalan Atlas rose, a patch (#111), cut from BnF sheet 5 at full size (docs/catalan-rose), as a pair. The ring's
@@ -203,8 +237,11 @@ const PACKS = [
       // a man leading a camel by Organa, under the Atlas: the ORGENA heading below the camel erased
       { id: 'dulcert-camel', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [7080, 9725, 8060, 10580], sizePx: 200,
         erase: [[7230, 10522, 7710, 10580]] },
-      // the elephant with a castle on its back, in Nubia
-      { id: 'dulcert-elephant', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [11290, 9760, 11880, 10390], sizePx: 159 },
+      // the elephant with a castle on its back, in Nubia, whole from trunk to tail; the crop starts past the library stamp at
+      // its left, and the lettering off the castle's right ("hic sunt elefantes") and the end of the scale bar above
+      // the trunk are erased
+      { id: 'dulcert-elephant', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [11445, 9620, 12120, 10480], sizePx: 182,
+        erase: [[11950, 9620, 12120, 9900], [11445, 9620, 11545, 9668]] },
       // the crescent banner of Nubia over its city; the crop stops at the NUBIA heading by the banner's tail
       { id: 'dulcert-nubia', kind: 'figure', style: 'dulcert', scan: 'dulcert-1339', key: 'patch', paper: DULCERT_PAPER, crop: [9620, 10330, 10178, 11200], sizePx: 151 },
       // the Red Sea, painted red, its mouth dark: the polygon runs round the sea and cuts the towns and lettering along its shores

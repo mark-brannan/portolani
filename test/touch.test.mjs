@@ -24,6 +24,9 @@ import { existsSync, readFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { DEFAULT_VIEW, panView, viewProjection, W, H } from '../scripts/scene.mjs';
+import { sheetCorners, sheetText } from '../scripts/overlays.mjs';
+import { ROSE as PINNED } from '../scripts/atlas.mjs';
 
 const site = fileURLToPath(new URL('../_site/', import.meta.url));
 const required = process.env.TOUCH_REQUIRED === '1';
@@ -242,7 +245,7 @@ for (const width of [360, 412]) {
         await page.tap(b);
         await page.waitForTimeout(400);
         const docked = await box(id);
-        assert.ok(docked.x >= 0 && Math.abs(docked.width - Math.min(420, height * 0.55)) <= 1, `${id} is not docked on the window: ${JSON.stringify(docked)}`);
+        assert.ok(docked.x >= 0 && docked.width <= 420 && docked.height > width * 0.9, `${id} is not docked on the window: ${JSON.stringify(docked)}`);
       }
       assert.deepEqual(errors, []);
     } finally {
@@ -649,9 +652,9 @@ test('people and voyages: two vertical drawers no wider than the charts, earlies
     const visibleRows = () => page.$$eval('#peopleList li[data-row]:not([hidden]) > [data-person]', (bs) => bs.map((b) => b.dataset.person));
     const head = (key) => `#peopleList .head[data-head="${key}"]`;
     assert.deepEqual(await visibleRows(), [], 'a row shown before its heading was opened');
-    assert.deepEqual(await page.$$eval('#peopleList > li.era:not([hidden])', (es) => es.map((e) => e.dataset.era)), ['Deep history', 'The Bronze Age', 'The ancient world', 'The medieval world', 'The age of discovery', 'The age of Enlightenment', 'The modern world'], 'the era headings');
+    assert.deepEqual(await page.$$eval('#peopleList > li.era:not([hidden])', (es) => es.map((e) => e.dataset.era)), ['Deep history', 'The Bronze Age', 'The ancient world', 'The medieval world', 'The age of discovery', 'The age of reason', 'The industrial revolution', 'The Victorian era', 'The modern world'], 'the era headings');
     assert.ok(await page.$$eval('#peopleList .head', (hs) => hs.every((h) => h.getAttribute('aria-expanded') === 'false')), 'a heading open on opening');
-    assert.ok(await page.$$eval('#peopleList > li.era:not([hidden])', (es) => es.every((e) => e.querySelectorAll('.deep .band').length === 7 && e.querySelector('.deep .band.own').getBoundingClientRect().width > 0)), 'a heading without its bar or its own stretch');
+    assert.ok(await page.$$eval('#peopleList > li.era:not([hidden])', (es) => es.every((e) => e.querySelectorAll('.deep .band').length === 9 && e.querySelector('.deep .band.own').getBoundingClientRect().width > 0)), 'a heading without its bar or its own stretch');
     assert.equal(await page.$$eval('#peopleList .deep .tick', (ts) => ts.filter((t) => t.getBoundingClientRect().width > 0).length), 0, 'ticks on a shut heading\'s bar');
     // one level of headings: no family heading. The Bronze Age opened: the Austronesian-speaking voyagers, the Gulf
     // traders of Sumer, the Marianas and Micronesia, then the Lapita (earliest first, the order on #399), each a tick on its bar
@@ -665,7 +668,7 @@ test('people and voyages: two vertical drawers no wider than the charts, earlies
     assert.equal(await page.$eval('#peopleList li.era[data-era="The Bronze Age"]', (e) => [...e.querySelectorAll('.deep .tick')].filter((t) => t.getBoundingClientRect().width > 0).length), bronze.length, 'a Bronze Age row is not a tick on its bar');
     // one era open at a time: each opened in turn, every person shown once, earliest first, the mansa before Musa right before him
     const shownPeople = [];
-    for (const era of ['Deep history', 'The Bronze Age', 'The ancient world', 'The medieval world', 'The age of discovery', 'The age of Enlightenment', 'The modern world']) {
+    for (const era of ['Deep history', 'The Bronze Age', 'The ancient world', 'The medieval world', 'The age of discovery', 'The age of reason', 'The industrial revolution', 'The Victorian era', 'The modern world']) {
       if (await page.getAttribute(head(era), 'aria-expanded') !== 'true') await page.click(head(era));
       shownPeople.push(...await visibleRows());
     }
@@ -754,7 +757,7 @@ test('people and voyages: two vertical drawers no wider than the charts, earlies
     const shownVoyages = await page.$$eval('#voyageList [data-voyage]', (bs) => bs.map((b) => b.dataset.voyage));
     assert.deepEqual([...shownVoyages].sort(), [...index].sort(), 'a voyage missing or twice');
     assert.equal(shownVoyages[0], 'wallacea-crossing');
-    assert.deepEqual(await page.$$eval('#voyageList .era', (es) => es.map((e) => e.dataset.era)), ['Deep history', 'The Bronze Age', 'The ancient world', 'The medieval world', 'The age of discovery', 'The age of Enlightenment', 'The modern world']);
+    assert.deepEqual(await page.$$eval('#voyageList .era', (es) => es.map((e) => e.dataset.era)), ['Deep history', 'The Bronze Age', 'The ancient world', 'The medieval world', 'The age of discovery', 'The age of reason', 'The industrial revolution', 'The Victorian era', 'The modern world']);
     assert.ok(await page.$$eval('#voyageList li[data-row]', (ls) => ls.every((l) => l.querySelector('[data-eye]') && l.querySelector('[data-ink]') && l.querySelector('path'))), 'a voyage row without its eye, swatch or line sample');
     const tools = await box('#voyagesPanel .vtools'), list = await box('#voyageList');
     assert.ok(tools.y + tools.height <= list.y + 1, 'the tools do not head the list');
@@ -980,6 +983,63 @@ test('phone: a tap looks, a pinch on the card zooms the map with it; a finger dr
   }
 });
 
+// (docs/spec/design.md, "a phone turned to landscape": "clear of the row of instruments and of the compass and the skull")
+for (const [width, height] of [[568, 320], [667, 375], [669, 375], [740, 360], [844, 390]]) {
+  test(`phone turned, ${width} by ${height}: every drawer opens clear of the row of instruments, the compass and the skull, and nothing in it runs off its side`, { skip, timeout: 240000 }, async () => {
+    const server = serve();
+    const browser = await chromium.launch();
+    try {
+      const ctx = await browser.newContext({ viewport: { width, height }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
+      const page = await ctx.newPage();
+      await page.goto(`http://localhost:${server.address().port}/#map=7/40/12`);
+      await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+      const buttons = await page.$$eval('#where .row button', (bs) => bs.map((b) => [b.id, b.getAttribute('aria-controls')]));
+      assert.equal(buttons.length, 7);
+      for (const [button, drawer] of buttons) {
+        await page.tap(`#${button}`); // the drawer before it is still open: a covered button would not take the tap
+        await page.waitForTimeout(400);
+        const { box, covered, over } = await page.evaluate((id) => {
+          const d = document.getElementById(id), r = d.getBoundingClientRect();
+          const covered = [...document.querySelectorAll('#where .row button, #compass, #sweep')].filter((e) => { const b = e.getBoundingClientRect(); return b.left < r.right && b.right > r.left && b.top < r.bottom && b.bottom > r.top; }).map((e) => e.id);
+          return { box: { left: r.left, width: r.width, height: r.height }, covered, over: d.scrollWidth - d.clientWidth };
+        }, drawer);
+        assert.deepEqual(covered, [], `${drawer} covers ${covered}`);
+        assert.ok(box.left >= 0 && box.width >= 300 && box.height >= height - 20, `${drawer} is not docked: ${JSON.stringify(box)}`);
+        assert.ok(over <= 0, `${drawer} runs ${over} px off its side`);
+      }
+    } finally {
+      await browser.close();
+      server.close();
+    }
+  });
+}
+
+test('phone, 390 by 844: the Voyages sheet opens at the height it has once its list is loaded', { skip, timeout: 240000 }, async () => {
+  const server = serve();
+  const browser = await chromium.launch();
+  try {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
+    const page = await ctx.newPage();
+    let release;
+    const held = new Promise((r) => { release = r; });
+    await page.route('**/data/voyages/index.json', async (route) => { await held; await route.continue(); });
+    await page.goto(`http://localhost:${server.address().port}/#map=7/40/12`);
+    await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+    const tall = () => page.$eval('#voyagesPanel', (d) => d.getBoundingClientRect().height);
+    await page.tap('#voyages');
+    await page.waitForTimeout(400);
+    assert.equal(await page.locator('#voyageList li').count(), 0, 'the list was not held back');
+    const loading = await tall();
+    release();
+    await page.waitForSelector('#voyageList li[data-row]', { timeout: 60000 });
+    assert.equal(loading, await tall());
+    assert.ok(Math.abs(loading - 422) <= 1, `the sheet is ${loading} px, not half the window`);
+  } finally {
+    await browser.close();
+    server.close();
+  }
+});
+
 // Every chart turns a quarter at a time (docs/spec/design.md, "Every chart turns, a quarter at a time"): the walk-around
 // buttons beside the compass step de la Cosa through its own quarter turns, so West up (its drawn bearing, 270) lights exactly there and the up chip
 // is pressed only then; and the eye shows or hides a sheet without moving the view or turning the world.
@@ -1027,6 +1087,171 @@ test('charts: the walk-around buttons step through the chart\'s quarter turns, W
     await cosa.locator('.eye').click();
     await page.waitForFunction(() => /[#&]overlay=de-la-cosa(&|$)/.test(location.hash), null, { timeout: 30000 });
     assert.equal(await view(), before, 'the eye showed the sheet and moved the view');
+    assert.deepEqual(errors, []);
+  } finally {
+    await browser.close();
+    server.close();
+  }
+});
+
+// What is drawn on top takes the click, and a card gives way only where the map shows through it
+test('corner cards: a click opens the card\'s tile; an event showing through the card wins, one under its paper stays hidden; a card is taken before the sheet under it, a picture before the card', { skip, timeout: 240000 }, async () => {
+  const server = serve();
+  const browser = await chromium.launch();
+  try {
+    const ctx = await browser.newContext({ viewport: { width: 1600, height: 1000 } });
+    const errors = [];
+    const LANDFALL = { lon: -59.8, lat: 46, zoom: 5 }; // Cabot's one event (data/voyages/cabot-1497.json)
+    // a fresh page at `view`, and what a click, or a pointer at rest, at canvas px (x, y) finds
+    const open = async (view, rest) => {
+      const page = await ctx.newPage();
+      page.on('pageerror', (e) => errors.push(e.message));
+      await page.goto(`http://localhost:${server.address().port}/#map=${view.zoom}/${view.lat}/${view.lon}&${rest}`);
+      await page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+      const c = await page.locator('#map').boundingBox(), px = ([x, y]) => [c.x + (x * c.width) / W, c.y + (y * c.height) / H];
+      return {
+        page,
+        bar: () => page.evaluate(async () => (await import('./scene.mjs')).scaleRect()),
+        cursor: (at) => cursorAt(page, ...px(at)),
+        click: async (at) => {
+          await page.keyboard.press('Escape');
+          await page.mouse.click(...px(at));
+          return page.evaluate(() => (document.getElementById('tile').hidden ? null : document.querySelector('#tile .tile-title').textContent));
+        },
+      };
+    };
+    // the view that puts the landfall at canvas px (x, y)
+    const landfallAt = ([x, y]) => panView({ ...DEFAULT_VIEW, ...LANDFALL, bearing: 0 }, x - W / 2, y - H / 2);
+
+    // the cartouche, held top left, clear of the row of instruments: 340 px wide, its panel the lower part of its box (packs/vivid/pack.json, cartouche-frame)
+    const above = [200, 50], panel = [200, 150];
+    const shows = await open(landfallAt(above), 'voyages=cabot-1497&cartouche=tl');
+    assert.equal(await shows.cursor(above), 'pointer', 'no pointer over an event that shows through the cartouche');
+    assert.match(await shows.click(above), /landfall/, 'the event that shows through the cartouche did not open');
+    assert.equal(await shows.click(panel), 'The cartouche');
+    assert.equal(await shows.cursor(panel), 'grab', 'no hand over the cartouche\'s panel');
+    await shows.page.close();
+    const under = await open(landfallAt([200, 108]), 'voyages=cabot-1497&cartouche=tl'); // just inside the panel, within a tap's reach of its edge
+    assert.equal(await under.click([200, 108]), 'The cartouche', 'an event under the cartouche\'s panel opened');
+    assert.equal(await under.click([200, 96]), 'The cartouche', 'an event under the cartouche\'s panel opened from beside it');
+    await under.page.close();
+
+    // the scale bar: the paper of the default card hides the map, a transparent one does not
+    const at = [120, 940];
+    for (const [border, want] of [['bordered', /^The scale bar$/], ['transparent', /landfall/]]) {
+      const p = await open(landfallAt(at), `voyages=cabot-1497&scaleborder=${border}`), r = await p.bar();
+      assert.ok(at[0] > r.x && at[0] < r.x + r.w && at[1] > r.y && at[1] < r.y + r.h, `the point is off the scale bar: ${JSON.stringify(r)}`);
+      assert.match(await p.click(at), want, `the ${border} scale bar`);
+      await p.page.close();
+    }
+
+    // just outside the bar: an event under its paper stays hidden from beside it, and is not counted with a visible one
+    const [channel, malibu] = JSON.parse(readFileSync(new URL('../data/voyages/chumash-tomol.json', import.meta.url))).events.map((e) => [e.lon, e.lat]);
+    const beside = async (view, voyage, border, inside, outside) => { // `inside`, `outside`: lon/lat to stand either side of the bar's right edge
+      const near = (r) => Math.abs(r.x + r.w - mid[0]) < 3;
+      let v = { ...DEFAULT_VIEW, ...view, bearing: 0 }, mid = [-W, 0], p, r;
+      for (let i = 0; i < 5; i++) { // the bar's length follows the view, so the view is brought to it in steps
+        p = await open(v, `voyages=${voyage}&scaleborder=${border}`); r = await p.bar();
+        const q = viewProjection(v), a = q.toPx(inside), b = outside && q.toPx(outside);
+        mid = b ? [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2] : [a[0] + 4, a[1]];
+        if (near(r) && mid[1] > r.y && mid[1] < r.y + r.h) break;
+        await p.page.close();
+        v = panView(v, r.x + r.w - mid[0], r.y + r.h / 2 - mid[1]);
+      }
+      const seen = viewProjection(v), hidden = seen.toPx(inside), at = outside ? seen.toPx(outside) : [r.x + r.w + 6, hidden[1]];
+      assert.ok(hidden[0] < r.x + r.w && hidden[1] > r.y && at[0] > r.x + r.w && Math.hypot(at[0] - hidden[0], at[1] - hidden[1]) < 22, `not either side of the bar's edge within reach: ${hidden}, ${at}, ${JSON.stringify(r)}`);
+      const title = await p.click(at);
+      await p.page.close();
+      return title;
+    };
+    const cabot = [LANDFALL.lon, LANDFALL.lat];
+    assert.match(await beside(LANDFALL, 'cabot-1497', 'transparent', cabot) ?? '', /landfall/, 'an event beside the click, in plain sight, did not open');
+    assert.doesNotMatch(await beside(LANDFALL, 'cabot-1497', 'bordered', cabot) ?? '', /landfall/, 'an event under the scale bar opened from beside it');
+    const socal = { lon: malibu[0], lat: malibu[1], zoom: 3.5 };
+    assert.match(await beside(socal, 'chumash-tomol', 'transparent', channel, malibu) ?? '', /^2 here/, 'the two events are not one group in plain sight');
+    assert.match(await beside(socal, 'chumash-tomol', 'bordered', channel, malibu) ?? '', /^Malibu/, 'the event under the scale bar was listed with the visible one');
+
+    // a laid chart under the scale bar: the bar takes the press; with no bar the sheet is there to be held
+    const sea = { zoom: 4, lat: 30, lon: -20 };
+    const sheet = await open(sea, 'overlay=de-la-cosa&scale=off');
+    assert.equal(await sheet.cursor(at), 'grab', 'the chart does not lie under the scale bar here');
+    assert.equal(await sheet.click(at), null, 'a note of the chart is at the point tested');
+    await sheet.page.close();
+    const barred = await open(sea, 'overlay=de-la-cosa');
+    assert.equal(await barred.click(at), 'The scale bar', 'the sheet took the click on the scale bar');
+    await barred.page.close();
+
+    // a chart laid over half a rose, the pinned one: the half in sight opens it, the half under the sheet does not
+    const cosa = JSON.parse(readFileSync(new URL('../packs/overlays/overlays.json', import.meta.url))).overlays.find((o) => o.id === 'de-la-cosa');
+    const seaProj = viewProjection({ ...DEFAULT_VIEW, ...sea, bearing: 0 }), ROSE = seaProj.toPx([PINNED.lon, PINNED.lat]), flat = { ...cosa.sheet, turn: 0 };
+    const [tl, tr] = sheetCorners(cosa, seaProj, flat), [slon, slat] = seaProj.invert(ROSE[0] + 4 + (tr[0] - tl[0]) / 2, ROSE[1]); // its left edge 4 px right of the rose's middle
+    const half = await open(sea, `overlay=de-la-cosa&sheet=${sheetText({ ...flat, lon: slon, lat: slat })}`);
+    assert.equal(await half.click([ROSE[0] - 10, ROSE[1]]), 'A compass rose', 'no rose beside the sheet here');
+    assert.notEqual(await half.click([ROSE[0] + 14, ROSE[1]]), 'A compass rose', 'the part of the rose under the sheet opened');
+    assert.equal(await half.cursor([ROSE[0] + 14, ROSE[1]]), 'grab', 'no hand over the sheet where a rose lies under it');
+    await half.page.close();
+
+    // a picture over the cartouche: its body is looked at, and the card under it opens nothing
+    const v = { zoom: 4, lat: -50, lon: -30 }, [lon, lat] = viewProjection({ ...DEFAULT_VIEW, ...v, bearing: 0 }).invert(...panel);
+    const dealt = await open(v, `cartouche=tl&person=christopher-columbus&pictures=0&pictureat=0:${lon},${lat},0.015`);
+    await dealt.page.waitForFunction(() => document.querySelectorAll('#pictureKeys li').length === 1, null, { timeout: 60000 });
+    await dealt.page.waitForTimeout(1200); // dealt in
+    assert.equal(await dealt.cursor(panel), 'zoom-in', 'the card under the picture has the pointer');
+    assert.equal(await dealt.click(panel), null, 'the covered cartouche opened its tile');
+    assert.equal(await dealt.page.$eval('#pictureKeys [data-look="0"]', (b) => b.getAttribute('aria-pressed')), 'true', 'the picture was not looked at');
+    assert.deepEqual(errors, []);
+  } finally {
+    await browser.close();
+    server.close();
+  }
+});
+
+// Points of interest ringed (docs/spec/going-somewhere.md, "Find rings the points of interest"). A ring is the only
+// 2.4 px arc stroked round a mark, so the arcs stroked at that width are read off the canvas by their centres.
+test('points of interest: Find rings a bare hub, which has nothing drawn, and a chart\'s chip rings as many as it counts', { skip, timeout: 240000 }, async () => {
+  const server = serve();
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 1600, height: 1000 }, colorScheme: 'dark' })).newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.addInitScript(() => {
+      window.__rings = [];
+      const arc = CanvasRenderingContext2D.prototype.arc;
+      CanvasRenderingContext2D.prototype.arc = function (x, y, ...rest) {
+        if (Math.abs(this.lineWidth - 2.4) < 1e-6) { window.__rings.push([Math.round(x), Math.round(y)]); window.__rungAt = performance.now(); }
+        return arc.call(this, x, y, ...rest);
+      };
+    });
+    const ready = () => page.waitForFunction(() => document.getElementById('status').textContent.includes('total'), null, { timeout: 90000 });
+    // a pulse strokes its rings every frame, so it has played once rings were drawn and then none for a while
+    const played = () => page.waitForFunction(() => window.__rings.length && performance.now() - window.__rungAt > 400, null, { timeout: 30000 });
+    const rung = async (click) => {
+      await page.evaluate(() => { window.__rings = []; });
+      await click();
+      await played();
+      return page.evaluate(() => [...new Set(window.__rings.map((c) => c.join()))]);
+    };
+
+    // Dulcert's sheet lies on the view: the point where its lines meet is the middle of the map, and no rose stands there
+    await page.goto(`http://localhost:${server.address().port}/#map=5/40/14.5`);
+    await ready();
+    await page.evaluate(async () => { (await import('./scene.mjs')).NOTE_PULSE.ms = 1000; }); // a shorter pulse, the same rings
+    const middle = await page.evaluate(() => { const m = document.getElementById('map'); return `${m.width / 2},${m.height / 2}`; });
+    const found = await rung(() => page.evaluate(() => document.getElementById('findPoi').click()));
+    assert.ok(found.includes(middle), `no ring at the bare hub ${middle}: ${found.join(' ')}`);
+
+    await page.click('#charts');
+    const row = page.locator('#chartList .chart', { hasText: 'Carta Marina' });
+    await page.evaluate(() => { window.__rings = []; document.getElementById('status').textContent = ''; });
+    await row.locator('button').first().click();
+    const chip = row.locator('button[data-notes]');
+    await chip.waitFor({ state: 'visible' });
+    await page.waitForFunction(() => location.hash.includes('overlay=carta-marina'), null, { timeout: 60000 });
+    await ready(); // the flight has landed
+    await played(); // the pulse the chart plays as it arrives
+    const ringed = await rung(() => chip.click());
+    assert.equal(ringed.length, Number(await chip.locator('.count').textContent()), 'rings drawn, against the count on the chip');
     assert.deepEqual(errors, []);
   } finally {
     await browser.close();

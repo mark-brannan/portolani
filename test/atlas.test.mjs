@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sheetsFor, roseSheet, cutOut, bandFor, bandsAt, TURN, WORLD_BAND, BANDS, hiddenCircle, ROSE, ORIGINS, CURATED, PAGE_EDGE, WORLD_SHEET, OVERLAP_RULES } from '../scripts/atlas.mjs';
+import { sheetsFor, sheetsUnder, roseSheet, cutOut, bandFor, bandsAt, TURN, WORLD_BAND, BANDS, hiddenCircle, ROSE, ORIGINS, CURATED, PAGE_EDGE, WORLD_SHEET, OVERLAP_RULES, sheetPlace } from '../scripts/atlas.mjs';
+import { placedSheets, tuneOf } from '../scripts/scene.mjs';
+import { figureRows } from '../scripts/build-overlays.mjs';
 import { readFileSync } from 'node:fs';
 
 const bounds = (zoom, west, south, east, north) => ({ zoom, west, south, east, north });
@@ -244,12 +246,30 @@ test('a curated sheet\'s extent holds its cropped figures', () => {
     assert.ok(f.lon >= e.west && f.lon <= e.east && f.lat >= e.south && f.lat <= e.north, `${c.source}: ${f.sprite} at ${f.lon}, ${f.lat} is off the sheet`);
   }
   const marina = CURATED.find((c) => c.source === 'Carta Marina, 1539').ornaments.filter((f) => f.sprite).map((f) => f.sprite);
-  assert.deepEqual(marina.sort(), ['cete-e', 'pistrix-c', 'serpent-a', 'ship-a', 'ship-b', 'whale-b']);
+  assert.deepEqual(marina.sort(), ['cete-e', 'pistrix-c', 'serpent-a', 'serpent-spotted', 'ship-a', 'ship-b', 'ship-gotland', 'ship-oland', 'ship-svetica', 'vermis', 'whale-b', 'ziphius']);
   const catalan = CURATED.find((c) => c.source === 'Catalan Atlas').ornaments.filter((f) => f.sprite).map((f) => f.sprite);
   assert.deepEqual(catalan.sort(), ['catalan-junk', 'catalan-ship', 'catalan-siren', 'rose-catalan']);
-  // de la Cosa's cropped ships lie off India, east of the sheet: on it, its one ship takes a stand-in, its roses wait on the ring reading, and it draws no beast
+  // de la Cosa's cropped ships lie off India, east of the sheet: on it, its one ship takes a stand-in, and it draws no beast
   const cosa = CURATED.find((c) => c.source === 'Juan de la Cosa, 1500').ornaments;
-  assert.deepEqual([...new Set(cosa.map((f) => f.kind))].sort(), ['ship']);
+  assert.deepEqual([...new Set(cosa.map((f) => f.kind))].sort(), ['rose', 'ship']);
+});
+
+test('de la Cosa\'s roses stand at his ring\'s hub and nodes, where the table in ornaments.md puts them', () => {
+  const md = readFileSync(new URL('../docs/atlas/ornaments.md', import.meta.url), 'utf8'), from = md.indexOf('## Juan de la Cosa, 1500');
+  const rows = md.slice(from, md.indexOf('###', from)).split('\n').map((l) => l.split('|').map((c) => c.trim())).filter((c) => /^R\d$/.test(c[1]) && c[7].startsWith('drawn'));
+  const [sheet] = sheetsFor({ lon: -45, lat: 20, zoom: 4.3 }, { curated: true }).filter((s) => s.source === 'Juan de la Cosa, 1500');
+  const roses = sheet.ornaments.filter((f) => f.kind === 'rose'), sites = [sheet.circle, ...sheet.circle.nodes];
+  assert.ok(roses.length > 1);
+  assert.deepEqual(roses.map((f) => `${f.lon.toFixed(1)}, ${f.lat.toFixed(1)}`), rows.map((c) => c[5]));
+  for (const f of roses) assert.ok(sites.some((q) => q.lon === f.lon && q.lat === f.lat), `${f.lon}, ${f.lat} is where the ring's lines meet`);
+});
+
+// The fits put each figure where ornaments.md's table says (overlays.test.mjs), so the sheet's own list has to say the same.
+test('the Carta Marina\'s figures stand where the table in ornaments.md puts them', () => {
+  const table = figureRows(readFileSync(new URL('../docs/atlas/ornaments.md', import.meta.url), 'utf8'));
+  const kinds = { R: 'rose', M: 'monster', S: 'ship' }, line = (kind, lon, lat) => `${kind} ${lon}, ${lat}`;
+  assert.deepEqual(CURATED.find((c) => c.source === 'Carta Marina, 1539').ornaments.map((f) => line(f.kind, f.lon, f.lat)).sort(),
+    table.map((r) => line(kinds[r.id[0]], ...r.ll)).sort());
 });
 
 test('a ray across the antimeridian is cut at the meridian, not swept across a sheet it never crosses', () => {
@@ -273,9 +293,9 @@ test('overlap rules: smallest, fit, all cut and all uncut each keep their own ch
   const kept = (view, overlap) => sheetsFor(view, { curated: true, overlap }).map((s) => [s.name, (s.shadow ?? []).length]);
   assert.deepEqual(OVERLAP_RULES, ['smallest', 'fit', 'cut', 'uncut']);
   assert.deepEqual(kept(azores, 'smallest'), [['The world', 0]], 'smallest: the world band is the planisphere alone');
-  assert.deepEqual(kept(azores, 'fit'), [['The known world of 1375', 0], ['The world', 1]], 'fit: the Catalan Atlas is 0.9 windows wide at 2.82, and shadows the world ring');
-  assert.deepEqual(kept(azores, 'cut'), [['Scandinavia and the Baltic', 0], ['Europe and the Mediterranean', 1], ['The known world of 1375', 2], ['The Atlantic and the Americas', 3], ['The world', 4]], 'cut: every chart seen, each shadowed by the smaller ones over it');
-  assert.deepEqual(kept(azores, 'uncut'), [['Scandinavia and the Baltic', 0], ['Europe and the Mediterranean', 0], ['The known world of 1375', 0], ['The Atlantic and the Americas', 0], ['The world', 0]], 'uncut: every chart in full');
+  assert.deepEqual(kept(azores, 'fit'), [['The world of the Catalan Atlas, 1375', 0], ['The world', 1]], 'fit: the Catalan Atlas is 0.9 windows wide at 2.82, and shadows the world ring');
+  assert.deepEqual(kept(azores, 'cut'), [['Scandinavia and the Baltic', 0], ['Europe and the Mediterranean', 1], ['The world of the Catalan Atlas, 1375', 2], ['The Atlantic and the Americas', 3], ['The world', 4]], 'cut: every chart seen, each shadowed by the smaller ones over it');
+  assert.deepEqual(kept(azores, 'uncut'), [['Scandinavia and the Baltic', 0], ['Europe and the Mediterranean', 0], ['The world of the Catalan Atlas, 1375', 0], ['The Atlantic and the Americas', 0], ['The world', 0]], 'uncut: every chart in full');
   assert.deepEqual(sheetsFor(azores, { curated: true }), sheetsFor(azores, { curated: true, overlap: 'fit' }), 'fit is the default');
   assert.deepEqual(sheetsFor(azores, { curated: true, overlap: 'nonsense' }), sheetsFor(azores, { curated: true, overlap: 'fit' }), 'an unknown rule reads as the default');
   const curated = (view, overlap) => kept(view, overlap).filter(([name]) => name !== 'The world' && !name.startsWith('PT')).map(([name]) => name);
@@ -283,7 +303,7 @@ test('overlap rules: smallest, fit, all cut and all uncut each keep their own ch
   assert.deepEqual(curated(view2, 'fit'), ['The Atlantic and the Americas']);
   assert.deepEqual(curated(view2, 'cut').sort(), curated(view2, 'uncut').sort());
   assert.deepEqual(curated({ zoom: 5.3, lat: 55, lon: 10 }, 'cut').sort(), ['Europe and the Mediterranean', 'Scandinavia and the Baltic'], 'band 5 under cut: both its charts');
-  assert.equal(roseSheet(2.82, { overlap: 'fit' }).name, 'The known world of 1375');
+  assert.equal(roseSheet(2.82, { overlap: 'fit' }).name, 'The world of the Catalan Atlas, 1375');
   assert.equal(roseSheet(2.82, { overlap: 'smallest' }).name, 'The world');
   assert.equal(roseSheet(5.3, { overlap: 'uncut' }).name, 'Europe and the Mediterranean', 'of the charts over the rose, the smallest');
 });
@@ -354,6 +374,32 @@ test('the Carte Pisane\'s two sheets meet at the seam, each ring whole on its ow
   assert.deepEqual(pisane(6.2, 'fit').map((s) => s.source), ['Carte Pisane, western circle']);
 });
 
+// docs/atlas/README.md, "The drawer": the settings drawer names the sheets under the view and the chart each follows.
+test('the drawer names the sheets under the view', () => {
+  const under = (lon, lat, zoom, rule = 'fit') => { const view = { lon, lat, zoom }; return sheetsUnder(placedSheets(view, bandsAt(zoom), tuneOf(), rule), view); };
+  const sources = (u) => u.charts.map((c) => c.source);
+
+  const sardinia = under(7.4, 40, 6.14);
+  assert.deepEqual(sources(sardinia), ['Carte Pisane, western circle']);
+  assert.match(sardinia.charts[0].held.copy, /^https:\/\/gallica\.bnf\.fr\//);
+
+  const pacific = under(-140, 0, 6.5);
+  assert.deepEqual([pacific.charts, pacific.world], [[], false], 'open Pacific: no chart followed');
+  assert.ok(pacific.grid.length && pacific.grid.every((n) => /^PT6[NS]\d+[EW]\d+$/.test(n)), 'grid sheets of band 6');
+  const at = sheetsFor({ lon: -140, lat: 0, zoom: 6.5 }).find((s) => s.name === pacific.grid[0]).extent;
+  assert.ok(at.west <= -140 && at.east >= -140 && at.south <= 0 && at.north >= 0, 'the sheet at the middle first');
+
+  const world = under(10, 40, 3.5);
+  assert.deepEqual([sources(world), world.world, world.grid], [['Juan de la Cosa, 1500'], true, []], 'below 4: a chart, on the world sheet');
+  assert.deepEqual(under(-150, 0, 3.5), { charts: [], world: true, grid: [] });
+
+  // inside a page turn two bands are placed: one is named, the band the turn has reached
+  const turn = (z) => under(-140, 0, z).grid;
+  assert.ok(turn(6.9).length && turn(6.9).every((n) => n.startsWith('PT6')) && turn(7.1).length && turn(7.1).every((n) => n.startsWith('PT7')));
+  for (const z of [3.95, 4.05]) assert.equal(sources(under(-45, 21, z, 'cut')).filter((s) => s === 'Juan de la Cosa, 1500').length, 1, `a chart both bands carry is named once at ${z}`);
+  for (const c of CURATED) assert.ok(c.held?.by, `${c.source} says who holds it`);
+});
+
 // docs/atlas/README.md, "The page turn": over 0.3 of a zoom level centred on each band edge from 4 up, the outgoing band
 // fades out as the incoming fades in; outside the span one band, at full ink; a turn of 0 is a hard swap.
 test('the page turn: two bands inside the span, their inks summing to one, one band outside it', () => {
@@ -374,4 +420,9 @@ test('the page turn: two bands inside the span, their inks summing to one, one b
   const out = sheetsFor({ zoom: 9, lon: 8.93, lat: 44.41 }, { band: bandFor(8.5) });
   assert.ok(out.length && out.every((s) => s.band === 8));
   assert.deepEqual(sheetsFor({ zoom: 3.95, lon: 0, lat: 30 }, { band: WORLD_BAND, curated: true }).at(-1), sheetsFor({ zoom: 3.95, lon: 0, lat: 30 }, { curated: true }).at(-1));
+});
+
+test('a renamed sheet keeps its seeded figures: a link that carries a placement seed draws as it did', () => {
+  const sheet = sheetsFor({ zoom: 2.82, lat: 38.43, lon: -25.468 }, { curated: true }).find((s) => s.source === 'Catalan Atlas');
+  assert.equal(sheetPlace(sheet), 'The known world of 1375');
 });
