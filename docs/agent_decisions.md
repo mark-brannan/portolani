@@ -951,3 +951,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261230t072731z
 - The arrow keys also move along the settings drawer's Sea, Land and Margins tabs, which #294 did not cover Undo: drop [role=tab] and [role=tablist] from the key handler in public/page.js ([#516](https://github.com/mark-brannan/portolani/pull/516))
+
+### 20261230t085554z
+- patched only coast-wright's entry in package-lock.json, not the whole lockfile Undo: regenerate the lockfile ([#517](https://github.com/mark-brannan/portolani/pull/517))
