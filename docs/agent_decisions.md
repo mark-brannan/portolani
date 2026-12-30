@@ -948,3 +948,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261230t064049z
 - The scale card rides at half the window above every open sheet, short ones too ([#515](https://github.com/mark-brannan/portolani/pull/515))
+
+### 20261230t072731z
+- The arrow keys also move along the settings drawer's Sea, Land and Margins tabs, which #294 did not cover Undo: drop [role=tab] and [role=tablist] from the key handler in public/page.js ([#516](https://github.com/mark-brannan/portolani/pull/516))
