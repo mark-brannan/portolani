@@ -942,3 +942,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261227t234042z
 - Copy review since #379: #426's six phrases, leg notes and 'the article' wording left alone; facts missing from tiles listed, not written Undo: revert portolani#513 ([#513](https://github.com/mark-brannan/portolani/pull/513))
+
+### 20261230t052345z
+- Voyages drawer and data/voyages/index.json left earliest first; only the People rows move Undo: revert PR 514 ([#514](https://github.com/mark-brannan/portolani/pull/514))
