@@ -375,13 +375,13 @@
     .lip svg { transform: none; }
     #sightsList #sightCard { position: static; box-sizing: border-box; width: calc(100vw - 72px); margin: 4px 0 6px; padding: 6px 8px; border: 1px solid #b89a68; border-radius: 6px; } /* under its row (page.js showSightCard) */
     /* the lighter drawers (Go, the places, the voyages, the anchorages) as tall as their lines, up to half
-       the window, over the foot of the map; the scale card stays put and goes under a tall one, as the
-       sheet is brief and shuts on a touch on the map */
+       the window, over the foot of the map */
     .drawer.menu { height: auto; max-height: 50vh; max-height: 50dvh; }
     #voyagesPanel { min-height: 50vh; min-height: 50dvh; } /* its list fills the half once loaded, so the sheet opens there */
+    /* any sheet open: the scale card rides above it, level with the skull */
+    html:has(.drawer.open) #cardScale { bottom: calc(50vh + 8px); bottom: calc(50dvh + 8px); }
     /* the settings or the charts open: the map fills the half above the sheet, cropped as above, the cards on it */
     html.sheet #map { top: 25vh; top: 25dvh; width: max(100vw, 80vh); height: max(50vh, 62.5vw); width: max(100vw, 80dvh); height: max(50dvh, 62.5vw); }
-    html.sheet #cardScale { bottom: calc(50vh + 8px); bottom: calc(50dvh + 8px); }
   }
 
   /* a phone turned to landscape (wider than a phone's 520 px, but short and touched): the skull and the compass as upright,

@@ -220,6 +220,9 @@ for (const width of [360, 412]) {
       map = await box('#map');
       assert.ok(map.y <= 0 && map.y + map.height >= height, `the map does not stay full behind the locations: ${JSON.stringify(map)}`);
 
+      const scaleOverLight = await box('#cardScale');
+      assert.ok(scaleOverLight.y + scaleOverLight.height <= light.y + 1, 'the scale card is under the locations sheet');
+
       // a second tap on the astrolabe shuts the sheet, and the map has the window again
       await page.tap('#sights');
       await page.waitForTimeout(400);
@@ -229,10 +232,12 @@ for (const width of [360, 412]) {
       assert.ok(map.y <= 0 && map.y + map.height >= height, `the map does not fill the window again: ${JSON.stringify(map)}`);
 
       // the timelines are full-width sheets too, and a long voyage name leaves its eye beside it
-      for (const [b, id] of [['#people', '#peoplePanel'], ['#voyages', '#voyagesPanel']]) {
+      for (const [b, id] of [['#go', '#goPanel'], ['#anchor', '#anchorPanel'], ['#people', '#peoplePanel'], ['#voyages', '#voyagesPanel']]) {
         await page.tap(b);
         await page.waitForTimeout(400);
-        assert.ok(Math.abs((await box(id)).width - width) <= 1, `${id} is not the window's width`);
+        const sheetBox = await box(id), scale = await box('#cardScale');
+        assert.ok(Math.abs(sheetBox.width - width) <= 1, `${id} is not the window's width`);
+        assert.ok(scale.y + scale.height <= sheetBox.y + 1, `the scale card is under ${id}`);
       }
       await page.waitForSelector('#voyageList li[data-row]', { timeout: 60000 });
       const orphaned = await page.$$eval('#voyageList li[data-row]', (rows) => rows.filter((li) => li.querySelector('.eye').getBoundingClientRect().top >= li.querySelector('.vname').getBoundingClientRect().bottom - 1).map((li) => li.dataset.row));
