@@ -93,14 +93,15 @@ export function hiddenCircle(extent, radius = 0.4) {
 // The Carta Marina has no ring, so it keeps the rule of the old overview grid, 0.4 of its 19.2 degree cell (7.68 degrees).
 const RULE = 7.68;
 const servedBands = (extent) => BANDS.filter((b) => { const w = (extent.east - extent.west) / b.width; return w >= 1 - EPS && w <= 2 + EPS; }).map((b) => b.band);
-// A curated chart's own figures (docs/atlas/ornaments.md), as { kind, sprite, lon, lat }: `sprite` names the
+// A curated chart's own figures (docs/atlas/ornaments.md), as { kind, sprite, lon, lat }, a land figure (kind `figure`) with
+// the `name` its tile takes: `sprite` names the
 // pack sprite cropped from that figure, or null where none is cropped yet and the scene stands in one of the
 // sheet's `style`, the pack family its crops belong to. An
 // empty set is a chart that draws none; a sheet with no set keeps the seeded figures. `bare` marks a chart read and
 // found to draw no rose, beast or ship at sea (the Carte Pisane, Vesconte, Dulcert): it keeps the seeded figures, lent
 // from later charts, and their tiles say so (scene.mjs), so the first page is never plainer for the reading (decisions.md, 2026-11-25).
 // `unscanned` marks a bare chart no scan of which has been read (Vesconte's of 1311, centres.md): its tiles say none is known, not none drawn.
-const figures = (sets) => Object.entries(sets).flatMap(([kind, list]) => list.map(([sprite, lon, lat]) => ({ kind, sprite, lon, lat })));
+const figures = (sets) => Object.entries(sets).flatMap(([kind, list]) => list.map(([sprite, lon, lat, name]) => ({ kind, sprite, lon, lat, ...(name && { name }) })));
 // The Carta Marina's cropped figures come first: a sheet short of room draws them before any stand-in, and a stand-in is
 // taken by its place in the list, so this order gives a whale a whale, and no second Ziphius or Navis Svetica is drawn.
 const CARTA_MARINA = figures({
@@ -131,6 +132,21 @@ const DE_LA_COSA = figures({
   rose: [COSA_RING, ...[2, 6, 12, 4].map((i) => ringNodes(COSA_RING)[i])].map((n) => [null, n.lon, n.lat]),
   ship: [[null, 2.8, -17.8]],
 });
+// Angelino Dulcert's own land figures, 1339 (ornaments.md; docs/dulcert-1339): his kings, banners, beasts and ranges, each
+// where the sheet's fit puts it. The fit squeezes his Africa north, to 21 to 26N, and the sheet's extent reaches south and
+// east to take it in: east to 44 and no further, since at 45 it is as wide as the Carta Marina and loses band 5 to it under `fit`. The chart's sea figures are none, so the sheet keeps the seeded ships and beasts (scene.mjs).
+const DULCERT = figures({
+  figure: [
+    ['dulcert-portugal', -6.8, 40.7, 'The banner of Portugal'], ['dulcert-castile', -5.6, 39.1, 'The banner of Castile and León'],
+    ['dulcert-aragon', -1.6, 40.6, 'The banner of Aragon'], ['dulcert-granada', -4.1, 38.5, 'Granada'],
+    ['dulcert-genoa', 9.8, 45.1, 'The banner of Genoa'], ['dulcert-florence', 12.0, 44.7, 'The lily of Florence'],
+    ['dulcert-naples', 14.0, 41.8, 'The banner of Naples'], ['dulcert-tunis', 8.4, 34.6, 'The banner of Tunis'],
+    ['dulcert-norway', 2.5, 55.5, 'Norway\'s lion'], ['dulcert-bohemia', 14.4, 50.6, 'The mountains of Bohemia'],
+    ['dulcert-musa', 2.6, 23.8, 'The king of Mali'], ['dulcert-camel', 11.7, 26.0, 'A man leading a camel'],
+    ['dulcert-nubia', 20.9, 22.1, 'The banner of Nubia'], ['dulcert-elephant', 29.2, 23.6, 'The elephant and castle'],
+    ['dulcert-red-sea', 34.4, 23.3, 'The Red Sea'], ['dulcert-sheba', 43.2, 21.5, 'The queen of Sheba'],
+  ],
+});
 // Where each chart is held, and the holder's digitised copy, which the settings drawer links. Vesconte's of 1311 has no
 // `copy`: the Archivio's page for it is gone, and no other copy of its own was found.
 const BNF = 'Bibliothèque nationale de France';
@@ -146,7 +162,7 @@ export const CURATED = [
   { name: 'Mediterranean, west', source: 'Carte Pisane, western circle', held: HELD.pisane, extent: { west: -10, east: PISANE_SEAM, south: 30, north: 48 }, lon: 7.4, lat: 40.0, radius: 8.0, bare: true },
   { name: 'Mediterranean, east', source: 'Carte Pisane, eastern circle', held: HELD.pisane, extent: { west: PISANE_SEAM, east: 42, south: 30, north: 48 }, lon: 27.4, lat: 36.8, radius: 7.5, bare: true },
   { name: 'Levant and Black Sea', source: 'Vesconte, 1311', held: HELD.vesconte, extent: { west: 20, east: 42, south: 30, north: 48 }, lon: 25.2, lat: 37.5, radius: 3, bare: true, unscanned: true },
-  { name: 'Europe and the Mediterranean', source: 'Dulcert, 1339', held: HELD.dulcert, extent: { west: -25, east: 42, south: 28, north: 60 }, lon: 14.5, lat: 40.0, radius: 17, bare: true },
+  { name: 'Europe and the Mediterranean', source: 'Dulcert, 1339', held: HELD.dulcert, extent: { west: -25, east: 44, south: 18, north: 60 }, lon: 14.5, lat: 40.0, radius: 17, bare: true, ornaments: DULCERT, style: 'dulcert' },
   // `place`: the name this sheet's seeded figures have been picked by since before it was renamed (sheetPlace)
   { name: 'The world of the Catalan Atlas, 1375', place: 'The known world of 1375', source: 'Catalan Atlas', held: HELD.catalan, extent: { west: -25, east: 120, south: 10, north: 60 }, lon: -5.4, lat: 42.3, radius: 16, ornaments: CATALAN, style: 'catalan' },
   { name: 'Scandinavia and the Baltic', source: 'Carta Marina, 1539', held: HELD.marina, extent: { west: -25, east: 45, south: 53, north: 72 }, lon: 19.7, lat: 61.7, radius: RULE, ornaments: CARTA_MARINA, style: 'carta-marina' },
