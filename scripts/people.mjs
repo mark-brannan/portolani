@@ -158,7 +158,10 @@ export const RIGHT_AFTER = { 'gulf-traders': 'lapita-people' };
 export function withRightAfter(rows) {
   const ids = new Set(rows.map(([p]) => p.id)), moves = (p) => ids.has(RIGHT_AFTER[p.id]);
   const out = rows.filter(([p]) => !moves(p));
-  for (const row of rows.filter(([p]) => moves(p))) out.splice(out.findIndex(([q]) => q.id === RIGHT_AFTER[row[0].id]) + 1, 0, row);
+  for (const row of rows.filter(([p]) => moves(p))) {
+    const i = out.findIndex(([q]) => q.id === RIGHT_AFTER[row[0].id]);
+    out.splice(i < 0 ? out.length : i + 1, 0, row);
+  }
   return out;
 }
 // A sorted list of [person, year] with each RIGHT_BEFORE record moved to just before its partner
