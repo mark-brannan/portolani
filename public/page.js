@@ -1015,7 +1015,7 @@ new MutationObserver((ms) => {
   const groups = new Set();
   for (const m of ms) {
     groups.add(m.target.closest(GROUPS));
-    for (const n of m.addedNodes) if (n instanceof Element) for (const g of n.querySelectorAll(GROUPS)) groups.add(g);
+    for (const n of m.addedNodes) if (n instanceof Element) for (const g of [...(n.matches(GROUPS) ? [n] : []), ...n.querySelectorAll(GROUPS)]) groups.add(g);
   }
   groups.delete(null);
   groups.forEach(roveGroup);
