@@ -232,7 +232,7 @@ for (const width of [360, 412]) {
       assert.ok(map.y <= 0 && map.y + map.height >= height, `the map does not fill the window again: ${JSON.stringify(map)}`);
 
       // the timelines are full-width sheets too, and a long voyage name leaves its eye beside it
-      for (const [b, id] of [['#people', '#peoplePanel'], ['#voyages', '#voyagesPanel']]) {
+      for (const [b, id] of [['#go', '#goPanel'], ['#anchor', '#anchorPanel'], ['#people', '#peoplePanel'], ['#voyages', '#voyagesPanel']]) {
         await page.tap(b);
         await page.waitForTimeout(400);
         const sheetBox = await box(id), scale = await box('#cardScale');
