@@ -276,6 +276,7 @@ scenario('drawer: arrow keys move and choose inside a chip group and along the t
   const focused = () => page.evaluate(() => { const b = document.activeElement; return [b.closest('[role=radiogroup], [role=tablist]')?.id, b.dataset.value ?? b.id]; });
   const stops = (sel) => page.evaluate((q) => [...document.querySelector(q).querySelectorAll('[role=radio], [role=tab]')].filter((b) => b.tabIndex === 0).map((b) => b.dataset.value ?? b.id), sel);
 
+  for (const g of ['.moods', '.looks']) assert.equal((await stops(`#drawer ${g}`)).length, 1, `${g}: one tab stop on a fresh page`);
   await page.locator('#tab-0').focus();
   await page.keyboard.press('ArrowRight');
   assert.equal((await focused())[1], 'tab-1');
