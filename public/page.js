@@ -967,7 +967,7 @@ const where = $('where');
 const drawers = [[$('open'), $('drawer')], [$('go'), $('goPanel')], [$('sights'), $('sightsPanel')], [$('voyages'), $('voyagesPanel')], [$('people'), $('peoplePanel')], [$('charts'), $('chartsDrawer')], [$('anchor'), $('anchorPanel')]];
 const openDrawer = () => drawers.find(([, d]) => d.classList.contains('open'))?.[1] ?? false;
 let openedBy = null; // the button the open drawer was opened by
-const focusable = (d) => [...d.querySelectorAll('button, input, a[href]')].find((e) => !e.disabled && e.getClientRects().length && !e.closest('.lip'));
+const focusable = (d) => [...d.querySelectorAll('button, input, a[href]')].find((e) => !e.disabled && e.tabIndex >= 0 && e.getClientRects().length && !e.closest('.lip'));
 function setDrawer(open, byKeyboard = false, by = drawers.find(([, d]) => d === open)?.[0] ?? null) { // the drawer to open, or false for none
   const was = openDrawer(), wasBy = openedBy;
   if (open === was && (!open || by === openedBy)) return;
@@ -993,6 +993,34 @@ for (const [, d] of drawers) {
 }
 for (const entry of drawers) { const [b] = entry; b.addEventListener('click', (e) => { const d = entry[1]; setDrawer(d === openDrawer() && b === openedBy ? false : d, e.detail === 0, b); }); } // detail 0: Enter or Space
 addEventListener('keydown', (e) => { if (e.key === 'Escape' && openDrawer()) setDrawer(false, true); });
+// Arrow keys inside a chip group or the drawer's tabs: one tab stop (the chosen one, else the first), the arrows move and
+// choose, Home and End jump to the ends.
+const GROUPS = '[role=radiogroup], [role=tablist]';
+const stopsOf = (g) => [...g.querySelectorAll('[role=radio], [role=tab]')].filter((c) => !c.hidden);
+const roveGroup = (g) => {
+  const all = stopsOf(g), at = all.find((c) => c.matches('[aria-checked=true], [aria-selected=true]')) ?? all[0];
+  for (const c of all) c.tabIndex = c === at ? 0 : -1;
+};
+addEventListener('keydown', (e) => {
+  const c = e.target instanceof Element && e.target.closest('[role=radio], [role=tab]'), g = c && c.closest(GROUPS);
+  const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+  if (!g || e.altKey || e.ctrlKey || e.metaKey || (!step && e.key !== 'Home' && e.key !== 'End')) return;
+  const all = stopsOf(g), to = e.key === 'Home' ? all[0] : e.key === 'End' ? all.at(-1) : all[(all.indexOf(c) + step + all.length) % all.length];
+  e.preventDefault();
+  to.focus();
+  if (!to.matches('[aria-checked=true], [aria-selected=true]')) to.click();
+});
+// a choice made any other way, and a group built later (a chart's row), keep their one tab stop
+new MutationObserver((ms) => {
+  const groups = new Set();
+  for (const m of ms) {
+    groups.add(m.target.closest(GROUPS));
+    for (const n of m.addedNodes) if (n instanceof Element) for (const g of n.querySelectorAll(GROUPS)) groups.add(g);
+  }
+  groups.delete(null);
+  groups.forEach(roveGroup);
+}).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-checked', 'hidden'] });
+document.querySelectorAll(GROUPS).forEach(roveGroup);
 // the play band is not the map, nor is the skull: their buttons leave a drawer open, so the table is cleared mid-use
 const outside = (t) => { const d = openDrawer(); return d && t instanceof Node && !where.contains(t) && !d.contains(t) && !$('voyageBand').contains(t) && !$('memento').contains(t); };
 // On a phone, upright or turned, every drawer stays up while the map is tapped or moved.
