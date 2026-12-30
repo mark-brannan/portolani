@@ -945,3 +945,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261230t052345z
 - Voyages drawer and data/voyages/index.json left earliest first; only the People rows move Undo: revert PR 514 ([#514](https://github.com/mark-brannan/portolani/pull/514))
+
+### 20261230t064049z
+- The scale card rides at half the window above every open sheet, short ones too ([#515](https://github.com/mark-brannan/portolani/pull/515))
