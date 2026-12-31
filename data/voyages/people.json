@@ -1523,7 +1523,7 @@
   },
   "isabel-de-olvera": {
     "name": "Isabel de Olvera",
-    "bio": "A free woman of Querétaro in New Spain, the daughter of Hernando, an African man, and Magdalena, an Indigenous woman. In 1600, before she went north as a servant with Juan Guerra de Resa's expedition to New Mexico, she swore before the town's governor that she was free and unmarried, because as a mulatta she feared someone might annoy her on the journey. The affidavit is nearly all that is known of her.",
+    "bio": "A free woman of Querétaro in New Spain, the daughter of Hernando, an African man, and Magdalena, an Indigenous woman. In 1600, before she went north as a servant with Juan Guerra de Resa's expedition to New Mexico, she swore before the town's governor that she was free and unmarried, because, as a 'mulatta' in the word of the time, she feared someone might annoy her on the journey. The affidavit is nearly all that is known of her.",
     "images": [
       {
         "file": "Diceño_de_Mulata_(1711)_Arellano.jpg",
@@ -1841,14 +1841,14 @@
   },
   "esteban-de-dorantes": {
     "name": "Esteban de Dorantes",
-    "bio": "Born at Azemmour on the Atlantic coast of Morocco, he was sold into slavery there in 1522 and came to the Americas as Andrés Dorantes's slave. He was one of the four who lived through the Narváez expedition and walked across Texas and northern Mexico, and Cabeza de Vaca says he went ahead and spoke with the peoples they met. Sold to the viceroy, he was sent north in 1539 ahead of Fray Marcos de Niza to look for the cities of Cíbola, and is said to have been killed at the Zuni town of Hawikuh.",
+    "bio": "Born at Azemmour on the Atlantic coast of Morocco, he was sold into slavery there in 1522 and came to the Americas enslaved by Andrés Dorantes. He was one of the four who lived through the Narváez expedition and walked across Texas and northern Mexico, and Cabeza de Vaca says he went ahead and spoke with the peoples they met. Sold to the viceroy, he was sent north in 1539 ahead of Fray Marcos de Niza to look for the cities of Cíbola, and is said to have been killed at the Zuni town of Hawikuh.",
     "death": {
       "lon": -108.98,
       "lat": 34.93,
       "date": "May 1539",
       "label": "Esteban killed at Hawikuh, May 1539",
       "confidence": "inferred",
-      "text": "Every account of his death here is a Spanish one or a Spanish record of a report; none was written by the Zuni, and the Zuni story comes down through Cushing, a 19th-century ethnographer, as quoted in the National Park Service study. Esteban sent ahead a gourd hung with rattles and two feathers; the chief of the first Zuni town threw it down and said that anyone who came would be killed. He came on, and was lodged outside the town. Fray Marcos had it from a survivor that nothing was given to eat or drink that night, and that next morning, as people came out of the town, he fled, and the wounded survivor saw no more of him. Castañeda, writing years later, has it that he was held three days while the elders questioned him, took him for a spy, found it hard of him to ask for turquoise and women, and killed him, sending about sixty of his followers home. Coronado, 3 August 1540: the death was certain, since things he wore had been found; Coronado wrote that the Zuni said they killed him because the Indians of Chichilticale had called him a bad man who killed and assaulted women. Alarcón, on the Colorado a year later, reporting what the people there told him: the chief asked if he had brothers, and he answered that he had an infinite number, not far off, so the chiefs resolved to kill him. Sancho Dorantes de Carranza: he was shot through with arrows like a Saint Sebastian. The Zuni story as Cushing wrote it down has the Black Mexican killed at Kya-ki-me; another says their wise men kicked him back south. In 2002 Juan Francisco Maura argued that the Zuni helped him fake his death and he lived on among them.",
+      "text": "Every account of his death here is a Spanish one or a Spanish record of a report; none was written by the Zuni, and the Zuni story comes down through Cushing, a 19th-century ethnographer, as quoted in the National Park Service study. Esteban sent ahead a gourd hung with rattles and two feathers; the chief of the first Zuni town threw it down and said that anyone who came would be killed. He came on, and was lodged outside the town. Fray Marcos had it from a survivor that nothing was given to eat or drink that night, and that next morning, as people came out of the town, he fled, and the wounded survivor saw no more of him. Castañeda, writing years later, has it that he was held three days while the elders questioned him, took him for a spy, found it hard of him to ask for turquoise and women, and killed him, sending about sixty of his followers home. Coronado, 3 August 1540: the death was certain, since things he wore had been found; Coronado wrote that the Zuni said they killed him because the people of Chichilticale had called him a bad man who killed and assaulted women. Alarcón, on the Colorado a year later, reporting what the people there told him: the chief asked if he had brothers, and he answered that he had an infinite number, not far off, so the chiefs resolved to kill him. Sancho Dorantes de Carranza: he was shot through with arrows like a Saint Sebastian. The Zuni story as Cushing wrote it down has the Black Mexican killed at Kya-ki-me; another says their wise men kicked him back south. In 2002 Juan Francisco Maura argued that the Zuni helped him fake his death and he lived on among them.",
       "doubt": "The accounts differ on how and why he died, Zuni tradition puts the killing at Kya-ki-me rather than Hawikuh, and Maura (2002) holds that he was not killed at all.",
       "source": "Marcos de Niza, Coronado, Castañeda and Alarcón, as translated in Winship; Cushing's Zuni account (Kya-ki-me) as quoted in the National Park Service study, hawikuh-historical-background-study",
       "cite": "winship-coronado-expedition"
@@ -2644,7 +2644,7 @@
   },
   "george-dorlton": {
     "name": "George Dorlton",
-    "bio": "One of two Black servants of Joseph Banks aboard the Endeavour, listed in the crew as \"a Negro servant\" (the crew list's words). He froze to death on 16 January 1769 when Banks's party, collecting plants inland from the Bay of Good Success in Tierra del Fuego, was caught by snow and cold. One researcher reads the records as showing that Dorlton was Banks's slave, the man called George 'Rupee'.",
+    "bio": "One of two Black servants of Joseph Banks aboard the Endeavour, listed in the crew as \"a Negro servant\" (the crew list's words). He froze to death on 16 January 1769 when Banks's party, collecting plants inland from the Bay of Good Success in Tierra del Fuego, was caught by snow and cold. One researcher reads the records as showing that Banks held Dorlton in slavery, and that he was the man called George 'Rupee'.",
     "sources": [
       "banks-servants-1769"
     ],
@@ -2805,7 +2805,7 @@
     "death": {
       "date": "25 Mar 1558",
       "label": "Marcos de Niza died, 25 Mar 1558",
-      "text": "One source gives his death as 25 March 1558; the Handbook of Texas says only that it comes from one source. Wikipedia says he died in Mexico; the place is not recorded in the pages read, so no mark is drawn.",
+      "text": "One source gives his death as 25 March 1558; the Handbook of Texas says only that it comes from one source. Wikipedia says he died in Mexico; the place is not recorded in the sources used, so no mark is drawn.",
       "source": "Wikipedia, Marcos de Niza; Handbook of Texas",
       "cite": "marcos-de-niza"
     },
@@ -2895,7 +2895,7 @@
       "lat": 8.43,
       "date": "1630",
       "label": "Yamada Nagamasa poisoned at Ligor, 1630",
-      "text": "He was poisoned in 1630 after rebelling against Prasat Thong; the Japanese quarter was then destroyed. The article asks for the poisoning to be clarified.",
+      "text": "He was poisoned in 1630 after rebelling against Prasat Thong; the Japanese quarter was then destroyed.",
       "confidence": "inferred",
       "doubt": "The poisoning is a later account and the details of his last months are unclear.",
       "source": "Yamada Nagamasa (Wikipedia)",
@@ -3423,7 +3423,7 @@
   },
   "jacob-roggeveen": {
     "name": "Jacob Roggeveen",
-    "bio": "A Dutch lawyer and explorer who, at over sixty, led three ships of the West India Company into the Pacific in 1721–22 to look for Terra Australis. He found Rapa Nui on Easter Sunday 1722, the first European known to have seen it, and sighted islands in the Tuamotus and the Manuʻa group of Samoa. The Arend was lost on a reef in the Tuamotus.",
+    "bio": "A Dutch lawyer and explorer who, at over sixty, led three ships of the West India Company into the Pacific in 1721–22 to look for Terra Australis. He reached Rapa Nui on Easter Sunday 1722, the first European known to have seen it, and sighted islands in the Tuamotus and the Manuʻa group of Samoa. The Arend was lost on a reef in the Tuamotus.",
     "sources": [
       "jacob-roggeveen"
     ],
@@ -3795,7 +3795,7 @@
     },
     "name": "Christopher and Cosmas",
     "group": true,
-    "bio": "Two Japanese youths, about 20 and 16, known only by their Christian names, taken from the Manila galleon Santa Ana by Thomas Cavendish in 1587 and carried to England. They sailed with him again in 1591 and are not mentioned afterwards; the page says they probably died when his ship was lost in 1592.",
+    "bio": "Two Japanese youths, about 20 and 16, known only by their Christian names, taken from the Manila galleon Santa Ana by Thomas Cavendish in 1587 and carried to England. They sailed with him again in 1591 and are not mentioned afterwards; they probably died when his ship was lost in 1592.",
     "sources": [
       "christopher-and-cosmas"
     ]
@@ -3810,7 +3810,7 @@
     "aka": [
       "島谷市左衛門"
     ],
-    "bio": "A captain in the shogunate’s service who in 1675 led a survey of the uninhabited Bonin (Ogasawara) Islands. His life before and after is not in the sources read.",
+    "bio": "A captain in the shogunate’s service who in 1675 led a survey of the uninhabited Bonin (Ogasawara) Islands. The sources used here do not tell his life before and after.",
     "sources": [
       "ogasawara-spf"
     ]
@@ -3858,7 +3858,7 @@
       "阿曇氏"
     ],
     "group": true,
-    "bio": "A seafaring clan of northern Kyushu, the leaders of the Ama mariners, whose night navigation made them the effective navy of Yamato from the 3rd century. They honoured the sea god Watatsumi and Azumi no Isora. Japanese historians are said to hold them Austronesian or Japanese in origin, related to the Hayato, a claim the article's own sources do not clearly support.",
+    "bio": "A seafaring clan of northern Kyushu, the leaders of the Ama mariners, whose night navigation made them the effective navy of Yamato from the 3rd century. They honoured the sea god Watatsumi and Azumi no Isora. Japanese historians are said to hold them Austronesian or Japanese in origin, related to the Hayato, a claim the sources cited for it do not clearly support.",
     "sources": [
       "azumi-people"
     ]
@@ -3871,7 +3871,7 @@
     },
     "name": "The first people of the Japanese archipelago",
     "group": true,
-    "bio": "The Upper Palaeolithic hunter-gatherers whose camps in the archipelago are dated to about 38,000 years ago, and who probably came by boat. No name of theirs survives and no individual is known from the sources read; the name is the archaeologists'.",
+    "bio": "The Upper Palaeolithic hunter-gatherers whose camps in the archipelago are dated to about 38,000 years ago, and who probably came by boat. No name of theirs survives and no individual is known; the name is the archaeologists'.",
     "sources": [
       "prehistory-of-japan",
       "japanese-paleolithic"
@@ -3895,7 +3895,7 @@
     "view": { "lat": 33.5, "lon": 127, "zoom": 4 },
     "name": "The Wakō (wokou)",
     "group": true,
-    "bio": "The pirate-traders of the Korean and Chinese coasts, in two eras. The early wokou drew on several peoples; the article follows Murai Shōsuke in calling them multi-ethnic. The late wokou of the 1550s were largely led by Chinese traders: a 1553 memorial put them at 10% barbarian, 20% Ryukyuan and the rest from Fujian and Ningbo, and the History of Ming has 30% Japanese in one party of 1555. How Japanese the Japanese pirates were is the question.",
+    "bio": "The pirate-traders of the Korean and Chinese coasts, in two eras. The early wokou drew on several peoples; the historian Murai Shōsuke calls them multi-ethnic. The late wokou of the 1550s were largely led by Chinese traders: a 1553 memorial put them at 10% 'barbarian', in its own word, 20% Ryukyuan and the rest from Fujian and Ningbo, and the History of Ming has 30% Japanese in one party of 1555. How Japanese the Japanese pirates were is the question.",
     "sources": ["wokou"]
   },
   "wang-zhi": {
@@ -3920,7 +3920,7 @@
   "amawari": {
     "view": { "lat": 26.3, "lon": 127.8, "zoom": 6 },
     "name": "Amawari",
-    "bio": "Born to a peasant family in Yara, in what is now Kadena, he overthrew the Katsuren aji and took his domain. The article says he used the opportunities of maritime trade to gain wealth and power, and he married Momoto-fumiagari, a daughter of King Shō Taikyū. In 1458 he accused Gosamaru of plotting against the king and led the royal armies against Nakagusuku, where Gosamaru killed himself. The king then sent an army to Katsuren, where Amawari was defeated and executed.",
+    "bio": "Born to a peasant family in Yara, in what is now Kadena, he overthrew the Katsuren aji and took his domain. He is said to have used the opportunities of maritime trade to gain wealth and power, and he married Momoto-fumiagari, a daughter of King Shō Taikyū. In 1458 he accused Gosamaru of plotting against the king and led the royal armies against Nakagusuku, where Gosamaru killed himself. The king then sent an army to Katsuren, where Amawari was defeated and executed.",
     "sources": ["amawari", "katsuren-castle"],
     "death": {
       "lon": 127.8786,
@@ -3967,7 +3967,7 @@
   "gu-xing": {
     "view": { "lat": 28, "lon": 108, "zoom": 4 },
     "name": "Gu Xing",
-    "bio": "Xu Xiake's servant, who travelled with him on his journeys. Nothing more is known from the pages read.",
+    "bio": "Xu Xiake's servant, who travelled with him on his journeys. The sources used here say nothing more of him.",
     "sources": ["xu-xiake"]
   },
   "mamiya-rinzo": {
@@ -4259,8 +4259,8 @@
       "label": "Mungo Park drowned at the Bussa rapids, 1806",
       "source": "Mungo Park (Wikipedia)",
       "cite": "mungo-park",
-      "text": "Amadi Fatouma, the guide who went downriver with him, told how the boat stuck on a rock at the Bussa rapids, hostile people on the bank attacked, and Park, Lieutenant Martyn and two soldiers sprang into the river and drowned; a slave was the one survivor. Later inquiries by Clapperton and Lander confirmed the story's substance. His remains are believed to lie at Jebba.",
-      "doubt": "The account comes second hand from Amadi Fatouma and a surviving slave; his journal was never found, and the date within 1806 is not given.",
+      "text": "Amadi Fatouma, the guide who went downriver with him, told how the boat stuck on a rock at the Bussa rapids, people on the bank attacked, and Park, Lieutenant Martyn and two soldiers sprang into the river and drowned; an enslaved man was the one survivor. Later inquiries by Clapperton and Lander confirmed the story's substance. His remains are believed to lie at Jebba.",
+      "doubt": "The account comes second hand from Amadi Fatouma and the enslaved man who survived; his journal was never found, and the date within 1806 is not given.",
       "confidence": "inferred"
     }
   },
@@ -4403,7 +4403,7 @@
       "label": "David Livingstone died at Chitambo's village, April–May 1873",
       "source": "Chuma and Susi (Wikipedia)",
       "cite": "chuma-and-susi",
-      "text": "He was too ill to speak to the chief the next morning, was attended by Majwara and Susi, and died during the night; Susi and Chuma were chosen by the men to lead the caravan. The mark is the Livingstone Memorial on Wikipedia's coordinates, which stand near the village but are not checked against it.",
+      "text": "He was too ill to speak to the chief the next morning, was attended by Majwara and Susi, and died during the night; Susi and Chuma were chosen by the men to lead the caravan. The mark stands at the Livingstone Memorial, near the village.",
       "doubt": "The exact date is given as the end of April, or 1 May, in different accounts, and the village is placed by the memorial.",
       "confidence": "inferred"
     }
@@ -4418,7 +4418,7 @@
     "aka": [
       "Mbarak Mombée"
     ],
-    "bio": "A Yao man born about 1820 near the border of Tanzania and Mozambique, captured as a boy by Swahili slavers and sold at Kilwa, then taken by dhow to Gujarat, where he lived as a slave until his owner died and he returned to Africa. He guided Speke, Burton, Grant, Stanley and Cameron between 1856 and 1876, speaking Hindi with Speke, and was made chief of Stanley's caravan. He died about 1885, in Africa, and was never invited to England.",
+    "bio": "A Yao man born about 1820 near the border of Tanzania and Mozambique, captured as a boy by Swahili slavers and sold at Kilwa, then taken by dhow to Gujarat, where he was held in slavery until his owner died and he returned to Africa. He guided Speke, Burton, Grant, Stanley and Cameron between 1856 and 1876, speaking Hindi with Speke, and was made chief of Stanley's caravan. He died about 1885, in Africa, and was never invited to England.",
     "images": [
       {
         "file": "Sidi_Mubarak_Bombay._Across_Africa_(1877).jpg",
@@ -4580,7 +4580,7 @@
     },
     "name": "The Bantu-speaking peoples",
     "group": true,
-    "bio": "Speakers of the Proto-Bantu language, who spread from an original nucleus on the highlands between Cameroon and Nigeria across Central, East and Southern Africa between about 4,000 BC and 500 AD, absorbing, displacing and mixing with the hunter-gatherer and herding peoples already there. Whether it was a migration or a long series of smaller dispersals is debated. No name of theirs survives.",
+    "bio": "Speakers of the Proto-Bantu language, who spread from an original nucleus on the highlands between Cameroon and Nigeria across Central, East and Southern Africa between about 4000 BC and AD 500, absorbing, displacing and mixing with the hunter-gatherer and herding peoples already there. Whether it was a migration or a long series of smaller dispersals is debated. No name of theirs survives.",
     "sources": [
       "bantu-expansion"
     ]
@@ -4849,7 +4849,7 @@
         "author": "Wilhelm Lamprecht",
         "date": "1869",
         "licence": "Public domain",
-        "note": "No authenticated likeness survives; a painting of Marquette with Indians, made two centuries later."
+        "note": "No authenticated likeness survives; a painting of Marquette with Indigenous people, made two centuries later."
       }
     ],
     "death": {
@@ -5049,7 +5049,7 @@
       "doubt": "A clerk's note puts her death at Fort Manuel in December 1812; Shoshone oral tradition and some historians have her living to 1884 on the Wind River Reservation, Wyoming.",
       "source": "Sacagawea (Wikipedia)",
       "cite": "wp-sacagawea",
-      "text": "The fort record names the wife of Charbonneau, a Snake woman, dead of a putrid fever. The long-life account rests on Shoshone testimony, and most historians prefer the fort's record.",
+      "text": "The fort record names the wife of Charbonneau, a 'Snake' (Shoshone) woman, dead of a putrid fever. The long-life account rests on Shoshone testimony, and most historians prefer the fort's record.",
       "alternatives": [
         {
           "lon": -109.15,
@@ -5191,7 +5191,7 @@
       "confidence": "inferred",
       "source": "Squanto (Wikipedia)",
       "cite": "wp-squanto",
-      "doubt": "William Bradford gives an Indian fever and a nosebleed; some Wampanoag later suspected poison, and the site is only the general area.",
+      "doubt": "William Bradford gives an 'Indian fever', his words, and a nosebleed; some Wampanoag later suspected poison, and the site is only the general area.",
       "text": "Bradford, who was with him, wrote that he asked the governor to pray for him, that he might go to the Englishmen's God in heaven, and bequeathed his things to some English friends."
     },
     "sources": [
@@ -5395,7 +5395,7 @@
         "author": "Unknown, Lienzo de Tlaxcala",
         "date": "16th century",
         "licence": "Public domain",
-        "note": "A native image of the time, not a likeness: Malinche beside Cortés."
+        "note": "An Indigenous image of the time, not a likeness: Malinche beside Cortés."
       }
     ],
     "sources": [
@@ -6235,7 +6235,7 @@
     "aka": [
       "Álvaro de Mendaña y Neyra"
     ],
-    "bio": "A Spanish navigator, nephew of Lope García de Castro, governor of Peru, who led two voyages from Callao across the Pacific. On the first, in 1567–69, he reached the Solomon Islands; on the second, in 1595, to settle them, he found the Marquesas and died at the failed colony on Nendö in the Santa Cruz Islands.",
+    "bio": "A Spanish navigator, nephew of Lope García de Castro, governor of Peru, who led two voyages from Callao across the Pacific. On the first, in 1567–69, he reached the Solomon Islands; on the second, in 1595, to settle them, he reached the Marquesas and died at the failed colony on Nendö in the Santa Cruz Islands.",
     "images": [
       {
         "file": "Alvaro_de_Mendaña_de_Neyra.png",
@@ -7664,7 +7664,7 @@
     },
     "name": "The Chola fleet",
     "group": true,
-    "bio": "The ships and warriors Rajendra I sent across the Bay of Bengal against Srivijaya, the Chola navy at its height. Who commanded them is not recorded in the articles; one of Rajendra's grandsons led the attack on Kadaram.",
+    "bio": "The ships and warriors Rajendra I sent across the Bay of Bengal against Srivijaya, the Chola navy at its height. The sources used here do not say who commanded them; one of Rajendra's grandsons led the attack on Kadaram.",
     "sources": [
       "wp-chola-invasion-of-srivijaya",
       "wp-rajendra-i"
@@ -7681,7 +7681,7 @@
       "Rajendra Chola",
       "Rajendra the Great"
     ],
-    "bio": "Chola emperor from 1014 to 1044, son of Rajaraja I. He completed the conquest of Ruhuna in Sri Lanka, subdued the Maldives, marched to the Ganges and built a new capital, Gangaikonda Cholapuram, to mark it; his fleet's raid on Srivijaya won him the title 'He who took Kedah'. He sent the fleet; the articles do not say he sailed with it.",
+    "bio": "Chola emperor from 1014 to 1044, son of Rajaraja I. He completed the conquest of Ruhuna in Sri Lanka, subdued the Maldives, marched to the Ganges and built a new capital, Gangaikonda Cholapuram, to mark it; his fleet's raid on Srivijaya won him the title 'He who took Kedah'. He sent the fleet; the sources used here do not say he sailed with it.",
     "sources": [
       "wp-rajendra-i"
     ],
@@ -7848,7 +7848,7 @@
   "ali-ibn-al-hassan-shirazi": {
     "view": { "lat": -8.96, "lon": 39.52, "zoom": 6 },
     "name": "Ali ibn al-Hassan Shirazi",
-    "bio": "The founder of Kilwa in the legend the Kilwa Chronicle tells: one of seven sons of a ruler of Shiraz by an Abyssinian slave, driven from his inheritance by his brothers, who sailed from Hormuz to Mogadishu and on down the coast to buy the island of Kilwa. He is known only from that legend, the head of the coast's Shirazi origin story.",
+    "bio": "The founder of Kilwa in the legend the Kilwa Chronicle tells: one of seven sons of a ruler of Shiraz by an enslaved Abyssinian woman, driven from his inheritance by his brothers, who sailed from Hormuz to Mogadishu and on down the coast to buy the island of Kilwa. He is known only from that legend, the head of the coast's Shirazi origin story.",
     "sources": ["wp-kilwa-sultanate"]
   },
   "egeria": {
@@ -7899,7 +7899,7 @@
     "aka": [
       "William Stewart"
     ],
-    "bio": "A Hudson's Bay Company servant, born about 1678, who spoke Cree and was sent from York Fort in 1715 to lead the peace mission to the Chipewyans. He kept no journal and overstated how far north he went, but he was the first European to cross the Barrens towards Great Slave Lake, and the DCB gives Thanadelthur the dominant part.",
+    "bio": "A Hudson's Bay Company servant, born about 1678, who spoke Cree and was sent from York Fort in 1715 to lead the peace mission to the Chipewyans. He kept no journal and overstated how far north he went, but he was the first European to cross the Barrens towards Great Slave Lake, and the Dictionary of Canadian Biography gives Thanadelthur the dominant part.",
     "sources": [
       "dcb-william-stuart"
     ],
@@ -7908,7 +7908,7 @@
       "lat": 57,
       "date": "25 Oct 1719",
       "label": "William Stuart died, 1719, probably at York Fort",
-      "text": "Ordered back to York to help Henry Kelsey, he broke down; Kelsey wrote that they had been forced to tie him in his bed. He died in October 1719 after more bouts of insanity. The DCB does not name the place.",
+      "text": "Ordered back to York to help Henry Kelsey, he broke down; Kelsey wrote that they had been forced to tie him in his bed. He died in October 1719 after more bouts of mental illness. The Dictionary of Canadian Biography does not name the place.",
       "source": "Dictionary of Canadian Biography, Stuart",
       "cite": "dcb-william-stuart",
       "confidence": "inferred"
@@ -8004,7 +8004,7 @@
   },
   "alexine-tinne": {
     "name": "Alexine Tinne",
-    "bio": "Born in 1835, the daughter of a partner in a Liverpool firm that owned plantations and traded in slaves and sugar, she was the richest woman in the Netherlands and an early photographer. After the White Nile and the Bahr el Ghazal she lived four years in Cairo, then tried to reach the Tuareg, first from Algiers in 1868 and then from Tripoli.",
+    "bio": "Born in 1835, the daughter of a partner in a Liverpool firm that owned plantations and traded in sugar and enslaved people, she was the richest woman in the Netherlands and an early photographer. After the White Nile and the Bahr el Ghazal she lived four years in Cairo, then tried to reach the Tuareg, first from Algiers in 1868 and then from Tripoli.",
     "images": [
       {
         "file": "Alexandrine_Tinne_gefotografeerd_door_Robert_Jefferson_Bingham.jpg",
@@ -8746,7 +8746,7 @@
       "Kinthup",
       "K. P."
     ],
-    "bio": "A Lepcha of Sikkim who went down the Tsangpo with the explorer G. M. N. and in 1880–84 as assistant to a Chinese lama, who sold him as a slave. He escaped, was sold again, and in the end threw the Survey's 500 marked logs into the river and followed it to within 35 miles of the plains of India. His account was doubted until Bailey and Morshead confirmed it in 1913. Laurence Waddell, who met him in 1892, described 'a look of dogged determination in his rugged, weather-beaten features'.",
+    "bio": "A Lepcha of Sikkim who went down the Tsangpo with the explorer G. M. N. and in 1880–84 as assistant to a Chinese lama, who sold him into slavery. He escaped, was sold again, and in the end threw the Survey's 500 marked logs into the river and followed it to within 35 miles of the plains of India. His account was doubted until Bailey and Morshead confirmed it in 1913. Laurence Waddell, who met him in 1892, described 'a look of dogged determination in his rugged, weather-beaten features'.",
     "images": [
       {
         "file": "Kinthup.jpg",
@@ -8982,7 +8982,7 @@
   },
   "edward-john-eyre": {
     "name": "Edward John Eyre",
-    "bio": "An English overlander and explorer who came to Sydney young, took up sheep before he was eighteen, and drove stock overland to Adelaide in 1838. In 1840–41, with Wylie, he was the first European to cross the head of the Great Australian Bight and the Nullarbor by land. As Governor of Jamaica he put down the Morant Bay rebellion of 1865: up to 439 people were killed in the reprisals, and the attempts to prosecute him in England for it failed.",
+    "bio": "An English overlander and explorer who came to Sydney young, took up sheep before he was eighteen, and drove stock overland to Adelaide in 1838. In 1840–41, with Wylie, he was the first European to cross the head of the Great Australian Bight and the Nullarbor by land. As Governor of Jamaica he put down the Morant Bay rebellion of 1865: his forces killed up to 439 people in the reprisals, and the attempts to prosecute him in England for it failed.",
     "images": [
       {
         "file": "Edward_John_Eyre.jpg",
@@ -9081,7 +9081,7 @@
   },
   "toonda": {
     "name": "Toonda",
-    "bio": "A man of the Darling, of Cawndilla by the Menindee lakes, who joined Sturt on the lower Darling in 1844, more than 200 miles from his home, and travelled with him up the river. Sturt thought him more intelligent than any native he had met; he grew attached to the surgeon Browne, and stayed with his own people when the party struck into the desert.",
+    "bio": "A man of the Darling, of Cawndilla by the Menindee lakes, who joined Sturt on the lower Darling in 1844, more than 200 miles from his home, and travelled with him up the river. Sturt thought him more intelligent than any other Aboriginal man he had met; he grew attached to the surgeon Browne, and stayed with his own people when the party struck into the desert.",
     "sources": ["sturt-narrative-1849"],
     "view": {
       "lat": -33.0,
@@ -9641,7 +9641,7 @@
   },
   "robert-peary": {
     "name": "Robert Peary",
-    "bio": "A US Navy civil engineer who went to the Arctic again and again from 1886, learning Inuit ways of travel and dress and relying on the Inuit as hunters and dog drivers. He claimed the North Pole on 6 April 1909; it is now thought unlikely that he reached it. He fathered children with Aleqasina, whom he took up with when she was about 14.",
+    "bio": "A US Navy civil engineer who went to the Arctic again and again from 1886, learning Inuit ways of travel and dress and relying on the Inuit as hunters and dog drivers. He claimed the North Pole on 6 April 1909; it is now thought unlikely that he reached it. He fathered children with Aleqasina, who was about 14 when he began a relationship with her.",
     "images": [
       {
         "file": "Robert_Peary_by_Hampton,_1909.jpg",
@@ -10044,7 +10044,7 @@
       "Netsilingmiut"
     ],
     "group": true,
-    "bio": "Inuit of King William Island and the coasts around it, who hunted caribou on the tundra in summer and fished and hunted seal on the sea ice in winter, lighting and heating their igloos with seal fat. Amundsen's men spent much of nearly two years with them at Uqsuqtuuq, 'lots of fat', from 1903 to 1905, and learned to drive sled dogs and to dress in skins rather than wool. The articles name none of them. The harbour is now Gjoa Haven, where many Netsilik live.",
+    "bio": "Inuit of King William Island and the coasts around it, who hunted caribou on the tundra in summer and fished and hunted seal on the sea ice in winter, lighting and heating their igloos with seal fat. Amundsen's men spent much of nearly two years with them at Uqsuqtuuq, 'lots of fat', from 1903 to 1905, and learned to drive sled dogs and to dress in skins rather than wool. The sources used here name none of them. The harbour is now Gjoa Haven, where many Netsilik live.",
     "sources": [
       "netsilik",
       "gjoa-haven",
@@ -10155,7 +10155,7 @@
   "chukchi-of-pitlekaj": {
     "name": "The Chukchi of Pitlekaj",
     "group": true,
-    "bio": "Coastal Chukchi of the settlement of Pitlekaj, by Kolyuchinskaya Bay on the Chukchi Peninsula. On the Vega's first day in the ice about thirty of them came out to her in three skin boats, shouting, and began to come aboard; the Swedes fired rifles, presumably into the air, to restore order, then took up their offer of hospitality, and over the ten months the two kept birthdays and holidays together. The expedition studied their life, and one of the crew learned their language well enough to make a Swedish–Chukchi dictionary. The articles name none of them.",
+    "bio": "Coastal Chukchi of the settlement of Pitlekaj, by Kolyuchinskaya Bay on the Chukchi Peninsula. On the Vega's first day in the ice about thirty of them came out to her in three skin boats, shouting, and began to come aboard; the Swedes fired rifles, presumably into the air, to restore order, then took up their offer of hospitality, and over the ten months the two kept birthdays and holidays together. The expedition studied their life, and one of the crew learned their language well enough to make a Swedish–Chukchi dictionary. The sources used here name none of them.",
     "sources": [
       "vega-expedition",
       "giacomo-bove"
@@ -11402,7 +11402,7 @@
       "Lì Mǎdòu",
       "利玛窦"
     ],
-    "bio": "An Italian Jesuit trained in mathematics under Clavius who went to Goa in 1578, reached Macau in 1582, settled in China the next year and reached the Ming court at Beijing in 1601. He mastered classical Chinese, made the 1602 world map Kunyu Wanguo Quantu, and with Xu Guangqi put Euclid into Chinese. He also owned African slaves and served the Portuguese as a slave catcher.",
+    "bio": "An Italian Jesuit trained in mathematics under Clavius who went to Goa in 1578, reached Macau in 1582, settled in China the next year and reached the Ming court at Beijing in 1601. He mastered classical Chinese, made the 1602 world map Kunyu Wanguo Quantu, and with Xu Guangqi put Euclid into Chinese. He also held Africans in slavery and served the Portuguese as a slave catcher.",
     "sources": [
       "matteo-ricci"
     ],
@@ -11903,7 +11903,7 @@
       "date": "22 Dec 1616",
       "place": "at sea near Madagascar",
       "label": "Le Maire died at sea on the way home, 1616",
-      "text": "Sent home from Batavia aboard the Amsterdam with Joris van Spilbergen's fleet, he died on the way, near Madagascar; Spilbergen was at his deathbed and took his report. The pages give no closer place; the mark stands at sea off the south of the island.",
+      "text": "Sent home from Batavia aboard the Amsterdam with Joris van Spilbergen's fleet, he died on the way, near Madagascar; Spilbergen was at his deathbed and took his report. The sources give no closer place; the mark stands at sea off the south of the island.",
       "source": "Jacob Le Maire (Wikipedia); Isaac Le Maire (Wikipedia)",
       "cite": "wp-jacob-le-maire",
       "confidence": "inferred"
@@ -11991,13 +11991,13 @@
       "lat": 5.56,
       "place": "Miangas",
       "label": "Jeoly's island, Miangas",
-      "text": "He was originally from Miangas; the pages read give no date.",
+      "text": "He was originally from Miangas; the sources used give no date.",
       "source": "William Dampier (Wikipedia)",
       "cite": "wp-william-dampier",
       "confidence": "inferred"
     },
     "death": {
-      "text": "He died of smallpox three months after Dampier sold him to the Blue Boar Inn on Fleet Street, where he was exhibited; the pages read give no date or place.",
+      "text": "He died of smallpox three months after Dampier sold him to the Blue Boar Inn on Fleet Street, where he was exhibited; the sources used give no date or place.",
       "source": "William Dampier (Wikipedia)",
       "cite": "wp-william-dampier"
     }
@@ -12020,13 +12020,13 @@
     ],
     "born": {
       "date": "704",
-      "text": "Born some time between 700 and 704 in Silla; the pages read give no place.",
+      "text": "Born some time between 700 and 704 in Silla; the sources used give no place.",
       "source": "Hyech'o (Wikipedia)",
       "cite": "wp-hyecho"
     },
     "death": {
       "date": "787",
-      "text": "The pages read give the year only.",
+      "text": "The sources used give the year only.",
       "source": "Hyech'o (Wikipedia)",
       "cite": "wp-hyecho"
     }
@@ -12083,7 +12083,7 @@
     },
     "death": {
       "date": "1504",
-      "text": "Executed in the Second Literati Purge under Yeonsangun; the page gives no place.",
+      "text": "Executed in the Second Literati Purge under Yeonsangun; the source gives no place.",
       "source": "Choe Bu (Wikipedia)",
       "cite": "wp-choe-bu"
     }
@@ -12108,7 +12108,7 @@
     },
     "name": "The Rus merchants",
     "group": true,
-    "bio": "Traders and raiders, most of them from coastal eastern Sweden by the scholarly consensus, who settled in north-western Russia in the early 9th century and worked the rivers south: furs, honey and slaves down the Volga to the Volga Bulghars, the Khazars and the caliphate, and fur, honey and wax down the Dnieper to Byzantium, for Arab silver and Byzantine wine, cloth and glass. Arab writers describe them, ibn Khordadbeh, ibn Rustah and Ibn Fadlan among them; whether the Rus were Norse or Slav has long been argued between Normanists and anti-Normanists. Some went on into the emperor's Varangian Guard.",
+    "bio": "Traders and raiders, most of them from coastal eastern Sweden by the scholarly consensus, who settled in north-western Russia in the early 9th century and worked the rivers south: furs, honey and enslaved people down the Volga to the Volga Bulghars, the Khazars and the caliphate, and fur, honey and wax down the Dnieper to Byzantium, for Arab silver and Byzantine wine, cloth and glass. Arab writers describe them, ibn Khordadbeh, ibn Rustah and Ibn Fadlan among them; whether the Rus were Norse or Slav has long been argued between Normanists and anti-Normanists. Some went on into the emperor's Varangian Guard.",
     "sources": [
       "volga-trade-route",
       "varangians-to-greeks",

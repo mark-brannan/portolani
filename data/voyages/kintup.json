@@ -4,7 +4,7 @@
   "short": "Kintup 1880",
   "who": ["kintup"],
   "when": "1880–1884",
-  "summary": "Nobody knew whether the Tsangpo of Tibet became the Brahmaputra. In 1880 Captain Harman of the Survey sent a Chinese lama from Darjeeling to follow it down, or else throw 500 marked logs into it while men watched the Dihang in Assam; Kintup, a Lepcha of Sikkim who had been down the river once before with the explorer G. M. N., went as his assistant. By Gyantse and Lhasa they went down the Tsangpo past Tsetang to Gyala, where the gorge stopped them. In May 1881 the lama sold Kintup as a slave to the governor of Tongyuk Dzong and went home. Kintup escaped in March 1882, was caught, and was sold again to the head lama of the Marpung monastery, who let him go on pilgrimages: on one he went to Lhasa and had a letter sent to Darjeeling naming the days the logs would come down, and when he was freed he cut and threw the 500 logs from Bipung. Harman had died, the letter went unread, and nobody watched. He then went down the river as far as Onlet, some 35 miles from the plains of India, and came home by Lhasa; he was back in Darjeeling on 17 November 1884. His story, taken down by the Survey's Lama U. G., was doubted for thirty years.",
+  "summary": "Nobody knew whether the Tsangpo of Tibet became the Brahmaputra. In 1880 Captain Harman of the Survey sent a Chinese lama from Darjeeling to follow it down, or else throw 500 marked logs into it while men watched the Dihang in Assam; Kintup, a Lepcha of Sikkim who had been down the river once before with the explorer G. M. N., went as his assistant. By Gyantse and Lhasa they went down the Tsangpo past Tsetang to Gyala, where the gorge stopped them. In May 1881 the lama sold Kintup into slavery to the governor of Tongyuk Dzong and went home. Kintup escaped in March 1882, was caught, and was sold again to the head lama of the Marpung monastery, who let him go on pilgrimages: on one he went to Lhasa and had a letter sent to Darjeeling naming the days the logs would come down, and when he was freed he cut and threw the 500 logs from Bipung. Harman had died, the letter went unread, and nobody watched. He then went down the river as far as Onlet, some 35 miles from the plains of India, and came home by Lhasa; he was back in Darjeeling on 17 November 1884. His story, taken down by the Survey's Lama U. G., was doubted for thirty years.",
   "sources": ["kinthup", "kinthup-1911", "pundit-explorer"],
   "legs": [
     {
@@ -106,7 +106,7 @@
       "lon": 94.9,
       "lat": 30.05,
       "date": "May 1881 – 7 Mar 1882",
-      "label": "Tongyuk Dzong: sold as a slave",
+      "label": "Tongyuk Dzong: sold into slavery",
       "source": "Kinthup's narrative (1911); Kinthup (Wikipedia)",
       "cite": "kinthup-1911",
       "text": "The governor's men took his pistol and a compass; the lama went off 'for two or three days' and never came back. Tending the governor's horses, Kintup learned from a man he knew that he had been sold, and served the governor for ten months before he escaped.",

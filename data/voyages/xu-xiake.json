@@ -37,7 +37,7 @@
       "line": "spline",
       "confidence": "inferred",
       "source": "Xu Xiake (Wikipedia): in Guizhou he found the true source of the West River; the route between and the date of entering Yunnan are not given",
-      "doubt": "The year and the course of the Guizhou and Yunnan stage are not settled by the two pages read.",
+      "doubt": "The year and the course of the Guizhou and Yunnan stage are not settled by the two sources used.",
       "points": [[109.5, 24.9], [107.9, 25.9], [106.7, 26.6], [104.8, 25.9], [102.7, 25.04]]
     },
     {
@@ -83,8 +83,8 @@
       "source": "Chinese Wikipedia (徐霞客)",
       "cite": "xu-xiake-zh",
       "confidence": "inferred",
-      "doubt": "The Chinese article has him fall ill at Tengchong in 1641 and be sent home, which sits badly with a return in 1640; the pages read do not settle it, so no leg is drawn there.",
-      "text": "The Lijiang prefect supplied provisions and a sedan chair for the journey home. The year he reached Lijiang is not given in the pages read."
+      "doubt": "The Chinese article has him fall ill at Tengchong in 1641 and be sent home, which sits badly with a return in 1640; the sources used do not settle it, so no leg is drawn there.",
+      "text": "The Lijiang prefect supplied provisions and a sedan chair for the journey home. The year he reached Lijiang is not given in the sources used."
     }
   ]
 }

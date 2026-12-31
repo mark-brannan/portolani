@@ -4,7 +4,7 @@
   "short": "Minoan sea trade",
   "who": ["minoan-traders"],
   "when": "c. 2650–1450 BC",
-  "summary": "The Minoans were traders whose contacts, by Wikipedia's account, reached Egypt, Cyprus, Canaan and the Levantine coast, and Anatolia. In the Early Minoan II period (about 2650–2200 BC) their ships began sailing beyond the Aegean to Egypt and Syria, possibly after the invention of masted ships. Settlers or traders from Crete lived on Kythera from the mid-third millennium BC, the earliest Minoan settlement outside Crete, and the Cyclades lay in the Minoan cultural orbit. No ship, route or voyage is recorded: the lines show where Minoan goods, styles and people turn up, drawn as the sea ways between, and the dates rest on a pottery chronology that is itself argued over.",
+  "summary": "The Minoans were traders whose contacts reached Egypt, Cyprus, Canaan and the Levantine coast, and Anatolia. In the Early Minoan II period (about 2650–2200 BC) their ships began sailing beyond the Aegean to Egypt and Syria, possibly after the invention of masted ships. Settlers or traders from Crete lived on Kythera from the mid-third millennium BC, the earliest Minoan settlement outside Crete, and the Cyclades lay in the Minoan cultural orbit. No ship, route or voyage is recorded: the lines show where Minoan goods, styles and people turn up, drawn as the sea ways between, and the dates rest on a pottery chronology that is itself argued over.",
   "sources": ["minoan-civilization"],
   "legs": [
     { "from": "Crete (Knossos)", "to": "Kastri on Kythera", "dates": "from the mid-third millennium BC", "mode": "sea", "line": "spline",

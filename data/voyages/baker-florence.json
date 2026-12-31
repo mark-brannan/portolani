@@ -7,7 +7,7 @@
     "samuel-baker"
   ],
   "when": "1861–1865",
-  "summary": "Samuel Baker set out in March 1861 to find the sources of the Nile and meet Speke and Grant, with Florence, whom he had taken from the slave market at Vidin in 1859. They spent a year on the Sudan–Ethiopian frontier exploring the Atbara, came to Khartoum, and in December 1862 went up the White Nile to Gondokoro, where Florence settled a quarrel between Baker and his men, and where Speke and Grant came down in early 1863 and told them of a lake to the west. After months of fever and of being held by rulers on the way, they saw Lake Albert on 14 March 1864, the first Europeans there, and found the Murchison Falls. They were back in England by November 1865, when they married in London. Their roads to the Atbara, from Gondokoro to the lake and home are drawn as the usual ones.",
+  "summary": "Samuel Baker set out in March 1861 to find the sources of the Nile and meet Speke and Grant, with Florence, whom he had taken from the slave market at Vidin in 1859. They spent a year on the Sudan–Ethiopian frontier exploring the Atbara, came to Khartoum, and in December 1862 went up the White Nile to Gondokoro, where Florence settled a quarrel between Baker and his men, and where Speke and Grant came down in early 1863 and told them of a lake to the west. After months of fever and of being held by rulers on the way, they saw Lake Albert on 14 March 1864, the first Europeans there, and reached the Murchison Falls. They were back in England by November 1865, when they married in London. Their roads to the Atbara, from Gondokoro to the lake and home are drawn as the usual ones.",
   "sources": [
     "samuel-baker",
     "florence-baker"
@@ -286,7 +286,7 @@
       "label": "Gondokoro, Florence keeps the expedition together",
       "source": "Florence Baker (Wikipedia)",
       "cite": "florence-baker",
-      "text": "Gondokoro was a base for ivory and slaves where the boats could go no further. Florence settled a quarrel between Baker and his men; Speke and Grant came down from the south and told them of another branch of the Nile, and left her out of their books, as Baker had asked.",
+      "text": "Gondokoro was a base for the trade in ivory and enslaved people, where the boats could go no further. Florence settled a quarrel between Baker and his men; Speke and Grant came down from the south and told them of another branch of the Nile, and left her out of their books, as Baker had asked.",
       "confidence": "attested"
     },
     {
@@ -308,7 +308,7 @@
       "label": "Murchison Falls",
       "source": "Florence Baker (Wikipedia)",
       "cite": "florence-baker",
-      "text": "Florence and Samuel Baker found the Murchison Falls, where the Nile drops toward Lake Albert.",
+      "text": "Florence and Samuel Baker reached the Murchison Falls, where the Nile drops toward Lake Albert.",
       "confidence": "attested"
     }
   ],

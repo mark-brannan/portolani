@@ -224,9 +224,9 @@
       "label": "Ratak: Kadu joins the Rurik",
       "source": "Rurik expedition (Wikipedia)",
       "cite": "wp-rurik-expedition",
-      "text": "On leaving the Ratak chain a Rataker named Kadu came aboard; the naturalist and the captain used the chance to learn more of his language, culture and geography. The same page's list of persons aboard gives 23 February 1817.",
+      "text": "On leaving the Ratak chain a Rataker named Kadu came aboard; the naturalist and the captain used the chance to learn more of his language, culture and geography. The list of persons aboard gives 23 February 1817.",
       "confidence": "attested",
-      "doubt": "The page names the chain and calls him a Rataker; another account, not checked here, gives the Caroline Islands as his home, and the atoll is not named in the page."
+      "doubt": "The source names the chain and calls him a Rataker; another account gives the Caroline Islands as his home, and the source does not name the atoll."
     },
     {
       "kind": "event",
@@ -249,7 +249,7 @@
       "cite": "wp-rurik-expedition",
       "text": "Most of the men were away at war and the welcome was cool, so the Rurik stayed only briefly. Kadu disembarked and was to oversee the gardens and livestock the ship had planted.",
       "confidence": "attested",
-      "doubt": "The page gives no date and does not say which island he went ashore on."
+      "doubt": "The source gives no date and does not say which island he went ashore on."
     }
   ]
 }
