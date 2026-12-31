@@ -175,18 +175,18 @@ test('a person record needs only its view; what else is there is checked, and a 
   for (const v of [undefined, { lat: 1, lon: 1 }, { lat: 91, lon: 1, zoom: 4 }, { lat: 1, lon: 1, zoom: 7 }]) assert.ok(checkPerson('a-b', { view: v }).some((b) => b.includes('view:')), JSON.stringify(v));
   const full = {
     view, name: 'A B', aka: ['Ab'], bio: 'b', sources: ['s1'],
-    images: [{ file: 'A_B.jpg', kind: 'life', author: 'a', date: '1600', licence: 'Public domain', note: 'n' }],
+    images: [{ file: 'A_B.jpg', kind: 'life', author: 'a', date: '1600', licence: 'Public domain', note: 'n' }, { file: 'A_Book.djvu?page=2', kind: 'site', crop: [0, 0, 0.5, 1], turn: 90 }],
     born: { ...death, confidence: 'speculative', cite: 's1', alternatives: [{ lon: 2, lat: 2, place: 'p', label: 'l', source: 's' }] },
     death: { ...death, confidence: 'conventional', doubt: 'Nobody recorded where.' },
   };
   assert.deepEqual(checkPerson('a-b', full, { sources: { s1: {} } }), []);
   const bad = checkPerson('A B', { ...full, sources: ['s2'], born: { ...death, confidence: 'certain', cite: 's2' }, death: { lon: 1, date: 'd', doubt: '' },
     images: [{ kind: 'life', file: 'File:A.jpg' }, { kind: 'none', file: 'https://x/A.jpg' }, { kind: 'life', file: 'data:image/png;base64,AA' },
-      { kind: 'life', file: 'a/A.jpg' }] }, { sources: { s1: {} } });
+      { kind: 'life', file: 'a/A.jpg', crop: [0.5, 0, 0.2, 1], turn: 45 }] }, { sources: { s1: {} } });
   const drawn = checkPerson('a-b', { view, death: { lon: 1, lat: 1, alternatives: [{ date: 'x' }] } });
   for (const p of ['death: a label', 'death: a source', 'alternative 0: lon and lat', 'alternative 0: a place', 'alternative 0: a label', 'alternative 0: a source']) assert.ok(drawn.some((b) => b.includes(p)), p);
   for (const p of ['key: a lower-case slug', 'sources: s2 is not', 'born: confidence one of', 'born: cite s2 is not', 'death: lon and lat, together',
-    'death: doubt, a string', 'image 1: kind one of',
+    'death: doubt, a string', 'image 1: kind one of', 'image 3: crop', 'image 3: turn',
     ...[0, 1, 2, 3].map((j) => `image ${j}: file, a bare Commons file name`)]) assert.ok(bad.some((b) => b.includes(p)), p);
   const set = { x: raw(), ...shared() };
   set.people['a-b'] = { death };

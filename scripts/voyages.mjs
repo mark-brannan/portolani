@@ -305,8 +305,9 @@ export async function readVoyage(id, readJSON) {
 // when it is there. `name` is the display name (the key stands in when there is none), `aka` other names, `bio` a
 // paragraph, `sources` ids into sources.json. `born` and `death` are markers (docs/voyages/README.md "The record"):
 // lon and lat together or not at all, `confidence` one of MARKER_CONFIDENCES, `doubt` the optional sentence. `images`
-// are Wikimedia Commons files, { file, kind, author, date, licence, note }: `file` the bare file name, no scheme, no
-// slash; `kind` one of IMAGE_KINDS. `family` one of FAMILIES: a people that is one of a family of peoples, which the
+// are Wikimedia Commons files, { file, kind, author, date, licence, note, crop, turn }: `file` the bare file name, no
+// scheme, no slash, `?page=n` after it for a page of a book; `crop` and `turn` as scripts/build-people.mjs has them;
+// `kind` one of IMAGE_KINDS. `family` one of FAMILIES: a people that is one of a family of peoples, which the
 // People drawer orders by where two of it share a year (FAMILY_ORDER in people.mjs).
 export const IMAGE_KINDS = ['life', 'near', 'posthumous', 'imaginary', 'modern', 'scene', 'ship', 'map', 'artefact', 'site', 'source'];
 export const SLUG = /^[a-z][a-z0-9-]*$/;
@@ -353,9 +354,11 @@ export function checkPerson(id, p, { sources } = {}) {
     for (const [j, q] of (Array.isArray(p.images) ? p.images : []).entries()) {
       const at = `image ${j}`;
       if (!q || typeof q !== 'object') { need(false, `${at}: { file, kind, author, date, licence, note }`); continue; }
-      need(str(q.file) && !/^[a-z][a-z0-9+.-]*:/i.test(q.file) && !q.file.includes('/'), `${at}: file, a bare Commons file name`);
+      need(str(q.file) && !/^[a-z][a-z0-9+.-]*:/i.test(q.file) && !q.file.includes('/') && !q.file.replace(/\?page=[1-9]\d*$/, '').includes('?'), `${at}: file, a bare Commons file name`);
       need(IMAGE_KINDS.includes(q.kind), `${at}: kind one of ${IMAGE_KINDS}`);
       for (const k of ['author', 'date', 'licence', 'note']) if (q[k] !== undefined) need(str(q[k]), `${at}: ${k}, a string`);
+      if (q.crop !== undefined) need(Array.isArray(q.crop) && q.crop.length === 4 && q.crop.every((v) => typeof v === 'number' && v >= 0 && v <= 1) && q.crop[0] < q.crop[2] && q.crop[1] < q.crop[3], `${at}: crop, [left, top, right, bottom] from 0 to 1`);
+      if (q.turn !== undefined) need([90, 180, 270].includes(q.turn), `${at}: turn, 90, 180 or 270`);
     }
   }
   return out;
