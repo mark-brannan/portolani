@@ -270,6 +270,37 @@ scenario('drawer: moods over the tabs Sea · Land · Margins; each control is on
   assert.equal(await page.locator('#pick-monster .fam-tray .thumb').first().isVisible(), true, 'the open family shows its pictures');
 });
 
+// Driven by real key presses, so a merge that drops the handler fails here (#294 was lost that way).
+scenario('drawer: arrow keys move and choose inside a chip group and along the tabs, each one tab stop', 'map=5.48/40.265/7.000', async (page) => {
+  await openDrawer(page);
+  const focused = () => page.evaluate(() => { const b = document.activeElement; return [b.closest('[role=radiogroup], [role=tablist]')?.id, b.dataset.value ?? b.id]; });
+  const stops = (sel) => page.evaluate((q) => [...document.querySelector(q).querySelectorAll('[role=radio], [role=tab]')].filter((b) => b.tabIndex === 0).map((b) => b.dataset.value ?? b.id), sel);
+
+  for (const g of ['.moods', '.looks']) assert.equal((await stops(`#drawer ${g}`)).length, 1, `${g}: one tab stop on a fresh page`);
+  await page.locator('#tab-0').focus();
+  await page.keyboard.press('ArrowRight');
+  assert.equal((await focused())[1], 'tab-1');
+  assert.equal(await page.locator('#tab-1').getAttribute('aria-selected'), 'true', 'the arrow shows the tab it lands on');
+  assert.deepEqual(await stops('#drawer .tabs'), ['tab-1']);
+
+  await reveal(page, '#trees');
+  const values = await page.locator('#trees .chip').evaluateAll((bs) => bs.map((b) => b.dataset.value));
+  const at = async (v, why) => {
+    assert.deepEqual(await focused(), ['trees', v], `${why}: the focus`);
+    assert.equal(await value(page, 'trees'), v, `${why}: the choice`);
+    assert.deepEqual(await stops('#trees'), [v], `${why}: one tab stop`);
+  };
+  await page.locator('#trees .chip').first().click();
+  await at(values[0], 'a click');
+  for (const [key, i] of [['ArrowRight', 1], ['ArrowDown', 2], ['Home', 0], ['ArrowLeft', values.length - 1], ['ArrowRight', 0], ['End', values.length - 1], ['ArrowUp', values.length - 2]]) {
+    await page.keyboard.press(key);
+    await at(values[i], key);
+  }
+  assert.equal((await params(page)).get('trees'), values.at(-2) === 'marina' ? null : values.at(-2), 'the link follows');
+  await page.keyboard.press('Tab');
+  assert.notEqual((await focused())[0], 'trees', 'Tab leaves the group');
+});
+
 scenario('drawer: Reset keeps the view, and an old layout= link opens the same drawer', 'map=7.00/43.700/7.300&layout=sheet', async (page) => {
   await slide(page, 'density', 1.5);
   assert.equal((await params(page)).has('layout'), false, 'no layout key is written');
