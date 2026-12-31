@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { peopleOf, licenceText, LICENCE_TEXTS, yearOf, lifeSpan, eraOf, eraYears, firstYear, yearsText, eraScale, barOn, DRAWER_ERAS, withRightBefore, deepX, deepBands, lensBands, lensX, LENS_SHARE, FAMILY_ORDER, familyOrder, spanScale, voyageYears, parsePictures, picturesText, parsePictureAt, pictureAtText, withPerson, personMarks, picturePlaces, frameOf, pictureName, pictureCredit, DIMMED, PERSON_RED } from '../scripts/people.mjs';
+import { peopleOf, licenceText, LICENCE_TEXTS, yearOf, lifeSpan, eraOf, eraYears, firstYear, yearsText, eraScale, barOn, DRAWER_ERAS, withRightBefore, withRightAfter, deepX, deepBands, lensBands, lensX, LENS_SHARE, FAMILY_ORDER, familyOrder, spanScale, voyageYears, parsePictures, picturesText, parsePictureAt, pictureAtText, withPerson, personMarks, picturePlaces, frameOf, pictureName, pictureCredit, DIMMED, PERSON_RED } from '../scripts/people.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
@@ -218,4 +218,12 @@ test('with no era open the lens bar is the heading bar', () => {
 test('the mansa before Musa sits right before Musa, whatever their years', () => {
   const rows = [['mansa-musa', 1280], ['ibn-battuta', 1304], ['abu-bakr-ii', 1311], ['zheng-he', 1371]].map(([id, y]) => [{ id }, y]);
   assert.deepEqual(withRightBefore(rows).map(([p, y]) => [p.id, y]), [['abu-bakr-ii', 1311], ['mansa-musa', 1280], ['ibn-battuta', 1304], ['zheng-he', 1371]]);
+});
+
+test('the Gulf traders sit right after the Lapita, whatever their years', () => {
+  const rows = (ids) => ids.map(([id, y]) => [{ id }, y]);
+  const all = rows([['gulf-traders', -2300], ['marianas-micronesia-settlers', -1500], ['lapita-people', -1500], ['hanno', -500]]);
+  assert.deepEqual(withRightAfter(all).map(([p]) => p.id), ['marianas-micronesia-settlers', 'lapita-people', 'gulf-traders', 'hanno']);
+  const alone = rows([['gulf-traders', -2300], ['hanno', -500]]);
+  assert.deepEqual(withRightAfter(alone), alone);
 });
