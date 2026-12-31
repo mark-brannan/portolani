@@ -2,6 +2,26 @@
 
 The behaviour specs beside this file say what the page does. These say what the user asked the page to be, on style and on design, so the rules outlive the threads they were given in. Each Feature carries a `Source:` line (where the rule was given); a `Tested by:` line names a fast, offline test, and a Feature without one has none. A quote is the user's words; anything marked *paraphrase* is the recorder's wording of a rule given without a verbatim sentence. Every rule here is current thinking until the user marks it firm.
 
+Feature: What the default page shows
+  Source: the place, the zoom and the rose: docs/decisions.md 2026-11-25, "I want to use the zoom and position of dulcert, but the catalan rose that we have off of Iberia." ([#431](https://github.com/mark-brannan/portolani/pull/431)). Every other line describes the page as it stood on 2026-12-27 ([wide](../first-page/default-2026-12-27.jpg), [phone](../first-page/default-phone-2026-12-27.jpg)), and has no statement of the user's behind it.
+  Scenario: the page opened with nothing after its address
+    Given a wide window, and a link with no `#`
+    When the page has loaded
+    Then Iberia fills the right of the window and the open Atlantic the left, north up, near Dulcert's zoom and position, moved only enough to hold the rose
+    And the Catalan Atlas rose stands in the Atlantic off Iberia, where its rhumb lines meet, and the lines run over sea and land
+    And the coast is the strongest line on the map: dark ink with a soft edge, ochre land inside it, parchment sea outside
+    And the land carries mountains, trees, rivers and towns, each town a small picture with its name
+    And the sea carries a few beasts and figures, none of them over a coast or a name
+    And the cartouche, top right, names the land in view, "Hispania", and the scale bar, bottom left, reads in nautical miles
+    And the seven instruments are in a row at the top right; the two turn buttons, the compass and the skull are at the lower right
+    And no drawer, tile or picture card is open, and no chart, voyage or person is shown
+  Scenario: the same link on a phone
+    Given a window 390 px wide
+    When the page has loaded
+    Then the west of Iberia is in view at the same zoom, the seven instruments in one row across the top
+    And the cartouche is at the top left under them and the scale bar at the bottom left, both smaller
+    And the compass and the skull are at the lower right, without the turn buttons
+
 Feature: One mode only
   Source: [#211](https://github.com/mark-brannan/portolani/pull/211) (paraphrase: one mode, dark margins round the map, parchment inside every drawer, "allowing for a stub" for a low-light mode); the stub: docs/decisions.md 2026-10-21, "Don't delete this.  I want stubs for things much of the time and this one I asked for on purpose" ([#211](https://github.com/mark-brannan/portolani/pull/211#discussion_r4332694498))
   Tested by: test/drawers.test.mjs — 'no prefers-color-scheme rule anywhere in public/'
