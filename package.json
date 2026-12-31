@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
+    "coverage": "npx --yes c8@12.0.0 --all --reporter=text-summary --reporter=cobertura --include=\"scripts/**\" --include=\"public/**/*.{js,mjs}\" --include=\"signalk/*.{js,mjs}\" --include=\"signalk/lib/**\" --include=\"signalk/app/**\" node --test",
     "packs": "node scripts/build-packs.mjs",
     "overlays": "node scripts/build-overlays.mjs",
     "people": "node scripts/build-people.mjs",
