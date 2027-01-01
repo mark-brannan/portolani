@@ -21,11 +21,22 @@ jobs:
         with: { node-version: '${{ matrix.node }}' }
       # The tests must pass with the network unavailable.
       - run: npm ci
-      - run: npm test
+      # One leg measures; the others just test, so the suite never runs twice on a leg.
+      - if: matrix.node != '22'
+        run: npm test
+      # Every test but golden.test.mjs, which golden-images measures: under coverage the two together pass 5 minutes.
+      - if: matrix.node == '22'
+        run: npm run coverage -- $(git ls-files '*.test.mjs' | grep -vx test/golden.test.mjs)
+      - if: matrix.node == '22'
+        uses: actions/upload-artifact@v7
+        with:
+          name: coverage-raw-tests
+          path: coverage/tmp
+          retention-days: 1
 
   # The golden-image test as its own named check, so a moved picture shows up by name rather than
   # inside a matrix leg. On failure the diff images test/golden.test.mjs writes are uploaded.
-  # This repeats what `test` runs, on one Node version: no matrix leg is added.
+  # Node 22's only golden run, measured; the other `test` legs run it too.
   golden-images:
     runs-on: ubuntu-latest
     steps:
@@ -34,10 +45,15 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version: '22' }
       - run: npm ci
-      - run: node --test test/golden.test.mjs
+      - run: npm run coverage -- test/golden.test.mjs
       - uses: actions/upload-artifact@v7
         if: failure()
         with: { name: golden-failure, path: out/golden-diff, if-no-files-found: ignore }
+      - uses: actions/upload-artifact@v7
+        with:
+          name: coverage-raw-golden
+          path: coverage/tmp
+          retention-days: 1
 
   # How far each golden a pull request re-baselines moved, scored per image and posted as one sticky
   # PR comment, hence pull-requests: write. A measurement, so it stays out of ci-gate's needs. The
@@ -110,6 +126,39 @@ jobs:
       contents: read
       pull-requests: write
     uses: mark-brannan/.github/.github/workflows/complexity.yml@main
+
+  # One report from both measured runs. On main too: main's report at a PR's
+  # merge base is what the total's delta is measured against.
+  coverage-report:
+    needs: [test, golden-images]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v7
+        with: { node-version: '22' }
+      - run: npm ci
+      - uses: actions/download-artifact@v8
+        with: { pattern: coverage-raw-*, path: coverage/tmp, merge-multiple: true }
+      - run: npm run coverage:report
+      - uses: actions/upload-artifact@v7
+        with:
+          name: coverage
+          path: coverage/cobertura-coverage.xml
+          retention-days: 90
+
+  # Of the lines a pull request changes, the share the tests hit; the total's
+  # move against main's report at the merge base. A measurement, not a gate,
+  # so neither job is in ci-gate's needs.
+  coverage:
+    needs: coverage-report
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: write
+    uses: mark-brannan/.github/.github/workflows/coverage.yml@main
+    with:
+      report: cobertura-coverage.xml
 
   # The single required status check, shared across repositories: the
   # `gate` job of mark-brannan/.github's reusable ci-gate workflow, which fails

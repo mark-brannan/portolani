@@ -5,3 +5,6 @@ out/
 *.tgz
 .DS_Store
 .claude/worktrees/
+
+# Coverage report
+coverage/
