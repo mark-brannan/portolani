@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "coverage": "c8 --all --reporter=text-summary --reporter=cobertura --include=\"scripts/**\" --include=\"public/**/*.{js,mjs}\" --include=\"signalk/*.{js,mjs}\" --include=\"signalk/lib/**\" --include=\"signalk/app/**\" node --test",
+    "coverage": "c8 --reporter=none node --test",
+    "coverage:report": "c8 report --all --reporter=text-summary --reporter=cobertura --include=\"scripts/**\" --include=\"public/**/*.{js,mjs}\" --include=\"signalk/*.{js,mjs}\" --include=\"signalk/lib/**\" --include=\"signalk/app/**\"",
     "packs": "node scripts/build-packs.mjs",
     "overlays": "node scripts/build-overlays.mjs",
     "people": "node scripts/build-people.mjs",
