@@ -3747,16 +3747,15 @@ const sheetIds = (sheets) => (sheets ?? []).map((sh) => sh.id).sort().join();
 // The rhumb lines a stop at `view` will draw, worked out alone, with no placement, so a flight can fade them in on its
 // way (drawAnchored's `crossing`). `opts` are createScene's `overlap`, `tune`, `rhumb`. Null where there is nothing to
 // cross to: no lines asked for, or `from` (the anchored scene in hand) already stands on the same sheets and its lines
-// arrive at the stop's ink. `same` says the sheets are the same and only the ink differs, so the roses stay.
+// arrive at the stop's ink. `sheets` are the ids of the sheets it lands on: a rose on one of them stays.
 export function linesAhead(view, from, opts = {}) {
   if (opts.rhumb === false) return null;
   const at = clampView(view), knobs = tuneOf(opts.tune), overlap = overlapRule(opts.overlap), turned = bandsAt(at.zoom, knobs.turn);
   const sheets = placedSheets(at, turned, knobs, overlap);
-  const same = sheetIds(sheets) === sheetIds(from?.sheets);
-  if (same && landsInked(from, at.zoom)) return null;
+  if (sheetIds(sheets) === sheetIds(from?.sheets) && landsInked(from, at.zoom)) return null;
   const rays = latticeOf({ sheets, zoom: at.zoom, overlap, roseLines: knobs.roselines === 1, roseReach: roseReachAt(at.zoom, knobs, overlap) }, { proj: makeProjection(at) });
   const inkOf = bandInk(turned.map(({ band }) => band.band), at.zoom, knobs.turn);
-  return { zoom: at.zoom, same, rayBands: rayGroups(rays).map((r) => ({ ...r, ink: inkOf(r.band) })) };
+  return { zoom: at.zoom, sheets: new Set(sheets.map((sh) => sh.id)), rayBands: rayGroups(rays).map((r) => ({ ...r, ink: inkOf(r.band) })) };
 }
 
 function anchorScene(scene, data) {
@@ -3816,6 +3815,17 @@ function framing(a, view) {
   };
   return { proj, grow, at, scaled: (kind) => grow ** f[kind] };
 }
+// What `draw` paints on `g`, at `k` of its ink, 0 to 1. The peaks and the relief's hatching set an alpha of their own,
+// which would overwrite one set here, so in between it is painted whole on a canvas aside and laid down faint.
+let aside = null;
+function fainter(g, k, draw) {
+  if (k <= 0) return;
+  if (k >= 1) { draw(g); return; }
+  const c = (aside ??= createCanvas(W, H)), o = c.getContext('2d');
+  o.clearRect(0, 0, W, H);
+  o.save(); draw(o); o.restore();
+  g.save(); g.globalAlpha = k; g.drawImage(c, 0, 0); g.restore();
+}
 // The late layers named in `layers` (a subset of LATE), for a view; exported so the drag can be timed layer by layer.
 function drawLate(g, a, view, layers = LATE.filter((l) => IN_DRAG[l].has(Math.floor(view.zoom))), fr = framing(a, view)) {
   const { proj, at, scaled } = fr, late = a.late, standing = beastInk(undefined, (a.zoom ?? view.zoom) - view.zoom), palette = { ink: STYLE.ink, parchment: STYLE.parchment, land: STYLE.land, wash: STYLE.reliefWash };
@@ -3825,13 +3835,11 @@ function drawLate(g, a, view, layers = LATE.filter((l) => IN_DRAG[l].has(Math.fl
       const p = at(ll, o.w * s);
       if (p) live.peaks.push({ ...o, x: p[0], y: p[1], w: o.w * s, h: o.h * s });
     }
-    g.globalAlpha = standing; drawRelief(g, { proj, palette }, live); g.globalAlpha = 1;
+    fainter(g, standing, (o) => drawRelief(o, { proj, palette }, live));
   }
   if (layers.includes('trees') && standing > 0) {
     const stands = late.trees.filter(({ at: ll }) => at(ll, 60)).map(({ s }) => s);
-    g.globalAlpha = standing;
-    if (stands.length) (TREES[STYLE.trees] ?? TREES.marina)(g, { proj, palette }, stands);
-    g.globalAlpha = 1;
+    if (stands.length) fainter(g, standing, (o) => (TREES[STYLE.trees] ?? TREES.marina)(o, { proj, palette }, stands));
   }
   if (layers.includes('cities')) for (const { t, data, at: ll, c } of late.cities) {
     const p = at(ll, 400);
@@ -3867,9 +3875,10 @@ function drawAnchored(g, a, bg, view, layers, crossing = null) {
   const out = (a.zoom ?? view.zoom) - view.zoom, left = crossing?.lines ? 1 - crossing.share : 1;
   const inkedAt = (k, draw) => { if (k <= 0) return; g.globalAlpha = k; draw(); g.globalAlpha = 1; };
   const inked = (o, draw) => inkedAt(inkOf(o.band) * beastInk(o.band, out), draw);
-  // a rose stands only where lines meet, so it goes as its band's eight winds do; a flight bound for the same sheets keeps it
-  const back = crossing?.lines?.same ? crossing.share : 0;
+  // a rose stands only where lines meet, so it goes as its band's eight winds do; a flight keeps it where the landing
+  // draws it again: on a sheet it lands on, and the pinned rose, whose lines run at every zoom
   const roseInk = (o) => {
+    const back = crossing?.lines && (o.pinned || crossing.lines.sheets.has(o.sheetId)) ? crossing.share : 0;
     const own = a.rayBands.filter((r) => r.band === o.band), on = own.length ? own : a.rayBands; // the pinned rose, in the world band, is a node of its ring
     return on.length ? inkOf(o.band) * (left * Math.max(...on.map((r) => movingInk(0, r.across, out))) + back) : 1;
   };
@@ -3893,15 +3902,15 @@ function drawAnchored(g, a, bg, view, layers, crossing = null) {
     const size = o.size * scaled('rose'), p = at(ll, size);
     if (p) inkedAt(roseInk(o), () => drawSprite(g, o.sprite, p[0], p[1], size, { anchor: [0.5, 0.5], rot: roseTurn(proj) }));
   }
-  if (show.kinds.has('mountain')) for (const { o, at: ll } of a.mountains) {
-    const size = o.size * scaled('mountain'), p = at(ll, size);
-    if (!p) continue;
-    inkedAt(beastInk(undefined, out), () => {
-      if (o.ink) drawPeakInk(g, p[0], p[1], o.h * scaled('mountain'));
-      else if (o.peak) drawPeakTall(g, p[0], p[1], o.h * scaled('mountain'), o.peak.elevation, STYLE.ink);
-      else drawSprite(g, o.sprite, p[0], p[1], size, { anchor: [0.5, 0.5] });
-    });
-  }
+  if (show.kinds.has('mountain') && a.mountains.length) fainter(g, beastInk(undefined, out), (m) => {
+    for (const { o, at: ll } of a.mountains) {
+      const size = o.size * scaled('mountain'), p = at(ll, size);
+      if (!p) continue;
+      if (o.ink) drawPeakInk(m, p[0], p[1], o.h * scaled('mountain'));
+      else if (o.peak) drawPeakTall(m, p[0], p[1], o.h * scaled('mountain'), o.peak.elevation, STYLE.ink);
+      else drawSprite(m, o.sprite, p[0], p[1], size, { anchor: [0.5, 0.5] });
+    }
+  });
   for (const { o: t, at: ll } of a.towns) {
     const h = t.h * scaled('town'), p = at(ll, h * 2);
     if (!p) continue;
