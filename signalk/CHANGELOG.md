@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.3](https://github.com/mark-brannan/portolani/compare/signalk-portolan-v0.0.2...signalk-portolan-v0.0.3) (2027-01-01)
+
+
+### Added
+
+* **peaks:** a tall mountain on each landmark peak, only its white cap over a coast ([#491](https://github.com/mark-brannan/portolani/issues/491)) ([8d72608](https://github.com/mark-brannan/portolani/commit/8d726082d5e81a78b9b5ea1fa2ce991e7067e99c))
+
 ## [0.0.2](https://github.com/mark-brannan/portolani/compare/signalk-portolan-v0.0.1...signalk-portolan-v0.0.2) (2026-11-06)
 
 
