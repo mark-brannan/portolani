@@ -3738,18 +3738,25 @@ function rayGroups(rays) {
   }
   return [...groups.values()];
 }
+// Whether the lines of `from` (the anchored scene in hand), drawn in a moving frame at `zoom`, have the ink a stop there gives the same sheets
+const landsInked = (from, zoom) => {
+  const out = from.zoom - zoom;
+  return from.rayBands.every(({ across }) => [0, 1].every((kind) => movingInk(kind, across, out) === finerInk(kind, across / 2 ** out)));
+};
 const sheetIds = (sheets) => (sheets ?? []).map((sh) => sh.id).sort().join();
 // The rhumb lines a stop at `view` will draw, worked out alone, with no placement, so a flight can fade them in on its
 // way (drawAnchored's `crossing`). `opts` are createScene's `overlap`, `tune`, `rhumb`. Null where there is nothing to
-// cross to: no lines asked for, or `from` (the anchored scene in hand) already stands on the same sheets.
+// cross to: no lines asked for, or `from` (the anchored scene in hand) already stands on the same sheets and its lines
+// arrive at the stop's ink. `same` says the sheets are the same and only the ink differs, so the roses stay.
 export function linesAhead(view, from, opts = {}) {
   if (opts.rhumb === false) return null;
   const at = clampView(view), knobs = tuneOf(opts.tune), overlap = overlapRule(opts.overlap), turned = bandsAt(at.zoom, knobs.turn);
   const sheets = placedSheets(at, turned, knobs, overlap);
-  if (sheetIds(sheets) === sheetIds(from?.sheets)) return null;
+  const same = sheetIds(sheets) === sheetIds(from?.sheets);
+  if (same && landsInked(from, at.zoom)) return null;
   const rays = latticeOf({ sheets, zoom: at.zoom, overlap, roseLines: knobs.roselines === 1, roseReach: roseReachAt(at.zoom, knobs, overlap) }, { proj: makeProjection(at) });
   const inkOf = bandInk(turned.map(({ band }) => band.band), at.zoom, knobs.turn);
-  return { zoom: at.zoom, rayBands: rayGroups(rays).map((r) => ({ ...r, ink: inkOf(r.band) })) };
+  return { zoom: at.zoom, same, rayBands: rayGroups(rays).map((r) => ({ ...r, ink: inkOf(r.band) })) };
 }
 
 function anchorScene(scene, data) {
@@ -3860,10 +3867,11 @@ function drawAnchored(g, a, bg, view, layers, crossing = null) {
   const out = (a.zoom ?? view.zoom) - view.zoom, left = crossing?.lines ? 1 - crossing.share : 1;
   const inkedAt = (k, draw) => { if (k <= 0) return; g.globalAlpha = k; draw(); g.globalAlpha = 1; };
   const inked = (o, draw) => inkedAt(inkOf(o.band) * beastInk(o.band, out), draw);
-  // a rose stands only where lines meet, so it goes as its band's eight winds do
+  // a rose stands only where lines meet, so it goes as its band's eight winds do; a flight bound for the same sheets keeps it
+  const back = crossing?.lines?.same ? crossing.share : 0;
   const roseInk = (o) => {
     const own = a.rayBands.filter((r) => r.band === o.band), on = own.length ? own : a.rayBands; // the pinned rose, in the world band, is a node of its ring
-    return on.length ? inkOf(o.band) * left * Math.max(...on.map((r) => movingInk(0, r.across, out))) : 1;
+    return on.length ? inkOf(o.band) * (left * Math.max(...on.map((r) => movingInk(0, r.across, out))) + back) : 1;
   };
   const rule = ({ across, lines }, k, wider) => {
     for (const [kind, ink] of inks.entries()) {

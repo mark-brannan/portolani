@@ -108,3 +108,26 @@ test('the lines a flight is bound for are those its landing draws, and none wher
   assert.equal(linesAhead(to, there), null);
   assert.equal(linesAhead(to, here, { rhumb: false }), null);
 });
+
+test('a flight over the same sheets lands with its lines and roses at the stop\'s ink', async () => {
+  const at = { lon: 12, lat: 38, zoom: 2 }, to = { ...at, zoom: 3 };
+  const from = await createScene(env, { view: at, scale: 'off' }), here = anchorScene(from.scene, from.data);
+  const land = await createScene(env, { view: to, scale: 'off' }), there = anchorScene(land.scene, land.data);
+  const ids = (a) => a.sheets.map((sh) => sh.id).sort();
+  assert.deepEqual(ids(here), ids(there), 'both stops stand on the same sheets');
+  assert.ok(here.rayBands.some((r) => movingInk(1, r.across, at.zoom - to.zoom) < 1), 'a narrow chart left its finer winds faint');
+  const ahead = linesAhead(to, here);
+  assert.equal(ahead.same, true);
+  assert.deepEqual(ahead.rayBands.map((r) => r.lines), there.rayBands.map((r) => r.lines));
+  // the last frame of the flight against the stop's own anchored frame, the lines and then the roses alone
+  const frame = (a, kinds, rhumb, crossing) => {
+    const g = createCanvas(W, H).getContext('2d'), none = { towns: [], names: [], monsters: [], ships: [], figures: [], mountains: [], late: { trees: [], worldNames: [], cities: [] } };
+    drawAnchored(g, { ...a, ...none, show: { ...a.show, rhumb, kinds: new Set(kinds), names: false, scale: 'off' } }, land.bg, to, undefined, crossing);
+    return g.getImageData(0, 0, W, H).data;
+  };
+  const crossing = { lines: ahead, share: 1 };
+  assert.ok(Buffer.from(frame(here, [], true, crossing)).equals(Buffer.from(frame(there, [], true, null))), 'the lines do not jump');
+  const lit = (d) => { let n = 0; for (let i = 3; i < d.length; i += 4) n += d[i]; return n; };
+  const faded = lit(frame(here, ['rose'], false, { lines: { ...ahead, same: false }, share: 1 }));
+  assert.ok(lit(frame(here, ['rose'], false, crossing)) > faded, 'the roses are there on arrival');
+});
