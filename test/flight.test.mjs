@@ -3,7 +3,7 @@
 // across at that height, then down onto it; a longer flight takes longer, within a floor and a ceiling.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { planFlight, ease, FIT, MIN_MS, MAX_MS } from '../public/flight.mjs';
+import { planFlight, crossShare, ease, FIT, MIN_MS, MAX_MS } from '../public/flight.mjs';
 
 const W = 1600, H = 1000, opts = { w: W, h: H, minZoom: 1, shape: 'step' }; // the step shape's tests; the hyperbolic one below names its own
 const RAD = Math.PI / 180, k = (z) => (512 * 2 ** z) / (2 * Math.PI);
@@ -113,4 +113,10 @@ test('hyperbolic: starts where it is, lands on the place, climbs out between, an
   for (let e = 0.05; e <= 1.0001; e += 0.05) { const v = plan.at(e); assert.ok(v.lon <= prev.lon + 1e-9, 'westward all the way'); prev = v; }
   assert.ok(planFlight(from, to, { ...opts, shape: 'hyperbolic', curve: 2 }).top < plan.top, 'a higher curve climbs further out');
   close(ease(0.25), 2 * 0.25 * 0.25); close(ease(0.75), 1 - (2 - 1.5) ** 2 / 2); close(ease(0.25, 1), 0.25);
+});
+
+test('the lines ahead take over along the way: none at the start, whole before the end', () => {
+  assert.equal(crossShare(0), 0);
+  assert.equal(crossShare(0.9), 1);
+  for (let e = 0, last = 0; e <= 1; e += 0.05) { assert.ok(crossShare(e) >= last); last = crossShare(e); }
 });

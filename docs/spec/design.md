@@ -565,6 +565,14 @@ Feature: A flight keeps the eye on the ground
     When the user flies to a place far off
     Then the map zooms out first, by roughly as much as the distance between the two places asks, then zooms back in on the place
     And a place on the same screen, or just past its edge, is flown to with no zoom out
+  Scenario: no blot on the way out
+    Source: the user, 2027-01-01: "When zooming out, especially when zooming to 'world', we should thin or reduce the rhumb lines before flying."; of the crossfade with the beasts faded: "Yes, 4 sounds like what I want.  reversal or not."
+    Tested by: test/anchored.test.mjs — 'zoomed out from where they were placed, the finer winds fade first, then the eight winds, never brightening', 'beasts placed close in are gone two levels out; the world band's stay', 'the lines a flight is bound for are those its landing draws, and none where the sheets are the same', 'a flight over the same sheets lands with its lines and roses at the stop's ink', 'a flight that keeps some sheets and swaps others keeps the roses of those it lands on', 'peaks, hills and trees fade as the beasts do, whatever alpha their own drawing sets'; test/flight.test.mjs — 'the lines ahead take over along the way: none at the start, whole before the end'
+    Given the map placed close in
+    When the user flies or zooms out from it
+    Then the lines placed there fade as they crowd, the half and quarter winds first, and a rose goes with its lines
+    And the beasts, ships, land figures, hills and trees placed there fade within two zoom levels, while the towns and names stay
+    And on a flight the rhumb lines of the place it is bound for fade in on the way, so the lines do not jump when it lands
 
 Feature: Go reads a position however it is written
   Source: the UI walk of [#292](https://github.com/mark-brannan/portolani/pull/292), 2026-10-30: "Position should accept coordinates in other formats besides decimal degrees.  lat/lon with degrees, minutes, and seconds OR decimal degrees...  and optionally the ° symbol or N/S/E/W should all be allowed.  You may use simple arithmetic to convert on the 'Go' box...although it would be a nice-to-have if we converted and showed the three forms of position in the text somewhere to the side of the page (At least for desktop, maybe not mobile)"
