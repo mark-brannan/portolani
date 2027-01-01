@@ -10,7 +10,7 @@
 // projection is one of PROJECTIONS, Mercator when left out.
 
 import { sheetsFor, sheetPlace, bandsAt, roseSheet, WINDOW_DEG, inShadow, territory, cutOut, overlapRule, OVERLAP_RULES, DEFAULT_OVERLAP, WORLD_BAND, TURN as ATLAS_TURN, BANDS as ATLAS_BANDS, ROSE as ATLAS_ROSE, ORIGINS as ATLAS_ORIGINS, CURATED } from './atlas.mjs';
-import { fill, trace, limn, rhumb, place, letter, geojsonPolygons, geojsonRings } from 'coast-wright';
+import { fill, trace, limn, rhumb, place, letter, geojsonPolygons, geojsonLines } from 'coast-wright';
 import { provider } from 'coastlines/provider';
 import catalogue from 'coastlines/catalogue.json' with { type: 'json' };
 import { islandInfo, ISLAND_KM2 } from './island.mjs';
@@ -479,7 +479,7 @@ async function loadWorld() {
   const extra = isleLand?.land ?? [];
   const land = [...geojsonPolygons(landGeo), ...extra].map((poly, i, all) => ({ poly: Object.assign(poly, { isl: islandInfo(poly) }), box: boxOf(poly[0]),
     ...(i >= all.length - extra.length && { isle: true }) }));
-  const lines = [...geojsonRings(coastGeo).map((line) => ({ line })), ...extra.flat().map((line) => ({ line, isle: true }))]
+  const lines = [...geojsonLines(coastGeo).map((line) => ({ line })), ...extra.flat().map((line) => ({ line, isle: true }))]
     .map((l) => ({ ...l, box: boxOf(l.line) }));
   const runs = lines.flatMap(({ line, isle }) => coastRuns(line).map((run) => ({ run, box: boxOf(run), ...(isle && { isle }) })));
   const places = placesGeo.features
@@ -527,7 +527,7 @@ async function loadDetail(coarse, view) {
   // each piece carries its island's area and colour from the cut (a cell without them works one out from the piece)
   const land = landFeatures.flatMap((f) => featurePolys(f).map((poly) => piece(poly, () => ({
     poly: Object.assign(poly, { isl: f.properties?.km2 !== undefined ? { km2: f.properties.km2, hue: f.properties.hue } : islandInfo(poly) }), box: boxOf(poly[0]) }))));
-  const coastPieces = coastFeatures.flatMap((f) => geojsonRings(f)).map((line) => piece(line, () => ({ line, box: boxOf(line), runs: coastRuns(line).map((run) => ({ run, box: boxOf(run) })) })));
+  const coastPieces = coastFeatures.flatMap((f) => geojsonLines(f)).map((line) => piece(line, () => ({ line, box: boxOf(line), runs: coastRuns(line).map((run) => ({ run, box: boxOf(run) })) })));
   const f = frameOf(makeProjection(view), band.grid.marginDeg);
   return {
     land, lines: coastPieces.map(({ line, box }) => ({ line, box })), runs: coastPieces.flatMap((p) => p.runs),

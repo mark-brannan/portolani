@@ -4,7 +4,7 @@
 // tables of water.mjs: (g, data, features), `data` being { proj, palette } (the view's projection,
 // and the scene's ink and red), `features` what reefsOf made, already cut to the view; 'off' is null.
 
-import { runs, simplify, geojsonRings } from 'coast-wright';
+import { runs, simplify, geojsonLines } from 'coast-wright';
 import { boxOf } from './water.mjs';
 
 const CROSS_HALF = 3.4, CROSS_GAP = 13; // px: a cross's arm, and the space along the line from one to the next
@@ -14,7 +14,7 @@ const DOT_R = 1.25, DOT_GAP = 5.5;
 // Earth's own min_zoom (counted in 256 px tiles, as water.mjs's `shown` reads it).
 export function reefsOf(geo) {
   return (geo?.features ?? []).map((f, i) => {
-    const rings = geojsonRings(f.geometry);
+    const rings = geojsonLines(f.geometry);
     return { id: f.id ?? i, rings, box: boxOf(rings.flat()), minZoom: f.properties?.min_zoom ?? 0 };
   });
 }

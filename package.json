@@ -41,7 +41,7 @@
   "devDependencies": {
     "@napi-rs/canvas": "^1.2.1",
     "c8": "12.0.0",
-    "coast-wright": "^0.0.6-alpha.1",
+    "coast-wright": "^0.0.7-alpha.1",
     "coastlines": "^0.0.15-alpha.0",
     "playwright-core": "^1.66.1"
   },
