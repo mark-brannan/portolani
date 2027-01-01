@@ -861,6 +861,7 @@ async function render() {
     });
     if (me !== run) return; // a newer change or a move superseded this one
     ground = { world, coarse, bg, clear: data.clear, voyages: scene.voyages, marks: drawnMarks(scene, data), peaks: drawnPeaks(scene, data), anchored: anchorScene(scene, data), overlays: scene.overlays, cards: { cartouche: kinds.includes('cartouche') ? scene.cartouche : null, scaleSprite: scene.scaleSprite, scale: style.scale, bg } };
+    lineCross = null; // the crossing belonged to the scene just replaced
     if (JSON.stringify(voyageInk()) !== inkKey) { showVoyage(); render(); return; } // the sheet laid or lifted changed which voyages cross it: draw again in their inks
     applyReveal(); applyPulse();
     showSheets(scene.sheets, view);
@@ -1210,7 +1211,7 @@ function paintFrame(doing) {
   // the placed ornaments, held to the earth; a flight leaves them out once it is more than fly.hold zoom levels from
   // where they were placed, since shrunk they crowd into a blot and grown they smear, and the coast keeps the place
   const anchored = !flightTo || Math.abs(Math.log2(viewProjection(view).k / ground.anchored.k)) <= fly.hold;
-  if (anchored) drawAnchored(ctx, ground.anchored, ground.bg, view, undefined, flightTo ? lineCross : null);
+  if (anchored) drawAnchored(ctx, ground.anchored, ground.bg, view, undefined, lineCross);
   drawPictures(ctx);
   drawCards(true);
   placeSheetChips();
