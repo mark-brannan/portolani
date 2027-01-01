@@ -565,9 +565,9 @@ Feature: A flight keeps the eye on the ground
     When the user flies to a place far off
     Then the map zooms out first, by roughly as much as the distance between the two places asks, then zooms back in on the place
     And a place on the same screen, or just past its edge, is flown to with no zoom out
-  Scenario: no blot on the way out  (scene.mjs `movingInk`, `beastInk`, `linesAhead`)
+  Scenario: no blot on the way out
     Source: the user, 2027-01-01: "When zooming out, especially when zooming to 'world', we should thin or reduce the rhumb lines before flying."; of the crossfade with the beasts faded: "Yes, 4 sounds like what I want.  reversal or not."
-    Tested by: `test/anchored.test.mjs`, `test/flight.test.mjs`
+    Tested by: test/anchored.test.mjs — 'zoomed out from where they were placed, the finer winds fade first, then the eight winds, never brightening', 'beasts placed close in are gone two levels out; the world band's stay', 'the lines a flight is bound for are those its landing draws, and none where the sheets are the same'; test/flight.test.mjs — 'the lines ahead take over along the way: none at the start, whole before the end'
     Given the map placed close in
     When the user flies or zooms out from it
     Then the lines placed there fade as they crowd, the half and quarter winds first, and a rose goes with its lines
