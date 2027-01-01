@@ -44,6 +44,10 @@ export const flyDefaults = () => Object.fromEntries(Object.entries(FLY_KNOBS).ma
 // ease-in-out of power `p` over u from 0 to 1: 1 is linear, 2 the quadratic the page flew with before the knob
 export const ease = (u, p = 2) => (u < 0.5 ? 2 ** (p - 1) * u ** p : 1 - 2 ** (p - 1) * (1 - u) ** p);
 
+// How far the lines a flight is bound for have taken over from those it left, 0 to 1, at `e` along the way: the place left
+// keeps its own at first, and the new ones are whole before it arrives.
+export const crossShare = (e) => Math.max(0, Math.min(1, (e - 0.35) / 0.5));
+
 // The plan of a flight from `from` to `to` (each { lon, lat, zoom }) on a canvas `w` by `h`, the zoom held at or
 // above `minZoom`, with the knobs (any left out at their default): { arc, top, ms, at(e) }, where `arc` says
 // whether it climbs, `top` is the zoom it crosses at, `ms` its length, and at(e) the { lon, lat, zoom } at e

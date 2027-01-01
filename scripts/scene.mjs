@@ -2244,6 +2244,17 @@ const sheetWindows = (sh, zoom) => (zoom == null ? Infinity : (sh.curated || sh.
 // (a curated chart in the world band) packs its ring and every line from it onto less of the page, so its half and quarter winds fade out between one window wide and half of one. The eight winds always stay.
 const FINER = [0.5, 1];
 const finerInk = (kind, across = Infinity) => (kind === 0 ? 1 : Math.max(0, Math.min(1, (across - FINER[0]) / (FINER[1] - FINER[0]))));
+// The same ray's ink in a moving frame `out` zoom levels wider than the stop that placed it: its sheet shrinks, so the
+// finer winds fade by the rule above at the live width, and the eight winds over the halving after. Lines of no sheet
+// (`across` infinite) fade as those of one two windows wide. Zoomed in, a ray keeps the stop's ink.
+export function movingInk(kind, across, out) {
+  if (!(out > 0)) return finerInk(kind, across);
+  const placed = Number.isFinite(across) ? across : 2, live = placed / 2 ** out;
+  return kind === 0 ? Math.max(0, Math.min(1, (2 * live) / Math.min(placed, FINER[0]) - 1)) : Math.min(finerInk(kind, across), finerInk(kind, live));
+}
+// The ink of a beast, a ship, a land figure, a hill or a tree `out` zoom levels wider than its stop: shrunk, they crowd into a blot.
+// Those of the world band stand on one page at every zoom, so they stay.
+export const beastInk = (band, out) => (band === WORLD_BAND.band ? 1 : Math.max(0, Math.min(1, 1.5 - out)));
 
 // Each node's rays as rhumb lines in [lon, lat], with px boxes for culling; reaching past the
 // scene's far corner from any node.
@@ -2273,7 +2284,7 @@ function latticeOf(scene, data) {
       const fine = finerInk(kind, across);
       if (fine <= 0) continue;
       const ray = rhumb([lon, lat], 90 + (k * 360) / RHUMB_RAYS, reach * Math.cos(lat * Math.PI / 180));
-      for (const line of cutOut(ray, cut ? shadow : null)) rays.push({ kind, line, band, fine, box: boxOf(line.map(([a, b]) => data.proj.project(a, b))) });
+      for (const line of cutOut(ray, cut ? shadow : null)) rays.push({ kind, line, band, fine, across: across ?? Infinity, box: boxOf(line.map(([a, b]) => data.proj.project(a, b))) });
     }
   }
   lattices.set(scene, rays);
@@ -3717,14 +3728,36 @@ function roseSet(roses, seed) {
   return { big, smallRoses, ring: seed == null ? smallRoses : castOrder(smallRoses, seed ^ 0x5bd1e995, () => 1) };
 }
 
+// Rays grouped for a moving frame, by band, by ink (finerInk) and by their sheet's width, each group's lines by wind (black, red, green)
+function rayGroups(rays) {
+  const groups = new Map();
+  for (const { band, fine, across, kind, line } of rays) {
+    const key = `${band}/${fine}/${across}`;
+    if (!groups.has(key)) groups.set(key, { band, fine, across, lines: [[], [], []] });
+    groups.get(key).lines[kind].push(line);
+  }
+  return [...groups.values()];
+}
+const sheetIds = (sheets) => (sheets ?? []).map((sh) => sh.id).sort().join();
+// The rhumb lines a stop at `view` will draw, worked out alone, with no placement, so a flight can fade them in on its
+// way (drawAnchored's `crossing`). `opts` are createScene's `overlap`, `tune`, `rhumb`. Null where there is nothing to
+// cross to: no lines asked for, or `from` (the anchored scene in hand) already stands on the same sheets.
+export function linesAhead(view, from, opts = {}) {
+  if (opts.rhumb === false) return null;
+  const at = clampView(view), knobs = tuneOf(opts.tune), overlap = overlapRule(opts.overlap), turned = bandsAt(at.zoom, knobs.turn);
+  const sheets = placedSheets(at, turned, knobs, overlap);
+  if (sheetIds(sheets) === sheetIds(from?.sheets)) return null;
+  const rays = latticeOf({ sheets, zoom: at.zoom, overlap, roseLines: knobs.roselines === 1, roseReach: roseReachAt(at.zoom, knobs, overlap) }, { proj: makeProjection(at) });
+  const inkOf = bandInk(turned.map(({ band }) => band.band), at.zoom, knobs.turn);
+  return { zoom: at.zoom, rayBands: rayGroups(rays).map((r) => ({ ...r, ink: inkOf(r.band) })) };
+}
+
 function anchorScene(scene, data) {
   const ll = (o) => ({ o, at: data.proj.invert(o.x, o.y) }), rays = latticeOf(scene, data);
   return {
     k: data.proj.k, show: scene.show, scaleSprite: scene.scaleSprite, cartouche: scene.cartouche, cartouchePos: scene.cartouchePos, scalePos: scene.scalePos, scaleGap: scene.scaleGap, voyages: scene.voyages, overlays: scene.overlays,
     rays, sheets: scene.sheets, debug: scene.debug,
-    // the lines by band, finer-wind ink (finerInk) and ink (black, red, green), for a page turn's two networks (bandInk); the pinned rose's lines are band undefined
-    rayBands: [...new Set(rays.map((ray) => ray.band))].flatMap((band) => [...new Set(rays.filter((ray) => ray.band === band).map((ray) => ray.fine))]
-      .map((fine) => ({ band, fine, lines: [0, 1, 2].map((kind) => rays.filter((ray) => ray.band === band && ray.fine === fine && ray.kind === kind).map((ray) => ray.line)) }))),
+    zoom: scene.zoom, rayBands: rayGroups(rays), // a page turn's two networks are told by band (bandInk); the pinned rose's lines are band undefined
     bands: scene.bands, turn: scene.turn,
     roses: scene.roseDraws.map(ll), hubs: scene.bareHubs ?? [], mountains: (scene.mountains ?? []).map(ll),
     towns: [...scene.towns.filter((t) => !t.city), ...(scene.lesser ?? [])].map(ll),
@@ -3778,18 +3811,20 @@ function framing(a, view) {
 }
 // The late layers named in `layers` (a subset of LATE), for a view; exported so the drag can be timed layer by layer.
 function drawLate(g, a, view, layers = LATE.filter((l) => IN_DRAG[l].has(Math.floor(view.zoom))), fr = framing(a, view)) {
-  const { proj, at, scaled } = fr, late = a.late, palette = { ink: STYLE.ink, parchment: STYLE.parchment, land: STYLE.land, wash: STYLE.reliefWash };
-  if (layers.includes('relief') && late.relief) {
+  const { proj, at, scaled } = fr, late = a.late, standing = beastInk(undefined, (a.zoom ?? view.zoom) - view.zoom), palette = { ink: STYLE.ink, parchment: STYLE.parchment, land: STYLE.land, wash: STYLE.reliefWash };
+  if (layers.includes('relief') && late.relief && standing > 0) {
     const s = scaled('mountain'), live = { peaks: [], humps: [] };
     for (const { o, at: ll } of late.relief.peaks) {
       const p = at(ll, o.w * s);
       if (p) live.peaks.push({ ...o, x: p[0], y: p[1], w: o.w * s, h: o.h * s });
     }
-    drawRelief(g, { proj, palette }, live);
+    g.globalAlpha = standing; drawRelief(g, { proj, palette }, live); g.globalAlpha = 1;
   }
-  if (layers.includes('trees')) {
+  if (layers.includes('trees') && standing > 0) {
     const stands = late.trees.filter(({ at: ll }) => at(ll, 60)).map(({ s }) => s);
+    g.globalAlpha = standing;
     if (stands.length) (TREES[STYLE.trees] ?? TREES.marina)(g, { proj, palette }, stands);
+    g.globalAlpha = 1;
   }
   if (layers.includes('cities')) for (const { t, data, at: ll, c } of late.cities) {
     const p = at(ll, 400);
@@ -3813,18 +3848,32 @@ function drawLate(g, a, view, layers = LATE.filter((l) => IN_DRAG[l].has(Math.fl
 }
 
 // One moving frame of the anchored ornaments over the ground, through `view`'s projection; the
-// cartouche and the scale bar stay on the window.
-function drawAnchored(g, a, bg, view, layers) {
+// cartouche and the scale bar stay on the window. `crossing`, in a flight, is { lines, share }: the lines it is bound
+// for (linesAhead) and how far they have taken over from those placed, 0 to 1.
+function drawAnchored(g, a, bg, view, layers, crossing = null) {
   const fr = framing(a, view), { proj, at, scaled } = fr, show = a.show;
   g.save();
   g.setTransform(1, 0, 0, 1, 0, 0);
   for (const o of a.overlays) if (o.mode === 'pieces') drawOverlay(g, o, proj, o.opacity, { w: W, h: H }); // the pieces first, as at a stop
   const inks = [STYLE.ink, STYLE.windRed, STYLE.windGreen];
   const inkOf = bandInk(a.bands, view.zoom, a.turn);
-  const inked = (o, draw) => { const k = inkOf(o.band); if (k <= 0) return; g.globalAlpha = k; draw(); g.globalAlpha = 1; };
-  for (const { band, fine, lines } of show.rhumb ? a.rayBands : []) {
-    const k = inkOf(band);
-    if (k > 0) for (const [kind, ink] of inks.entries()) limn(g, lines[kind], proj.toPx, { color: ink, alpha: STYLE.rhumbAlpha * k * fine, width: STYLE.rhumbWidth, oneStroke: true, ...proj.seam });
+  const out = (a.zoom ?? view.zoom) - view.zoom, left = crossing?.lines ? 1 - crossing.share : 1;
+  const inkedAt = (k, draw) => { if (k <= 0) return; g.globalAlpha = k; draw(); g.globalAlpha = 1; };
+  const inked = (o, draw) => inkedAt(inkOf(o.band) * beastInk(o.band, out), draw);
+  // a rose stands only where lines meet, so it goes as its band's eight winds do
+  const roseInk = (o) => {
+    const own = a.rayBands.filter((r) => r.band === o.band), on = own.length ? own : a.rayBands; // the pinned rose, in the world band, is a node of its ring
+    return on.length ? inkOf(o.band) * left * Math.max(...on.map((r) => movingInk(0, r.across, out))) : 1;
+  };
+  const rule = ({ across, lines }, k, wider) => {
+    for (const [kind, ink] of inks.entries()) {
+      const alpha = k * movingInk(kind, across, wider);
+      if (alpha > 0.01 && lines[kind].length) limn(g, lines[kind], proj.toPx, { color: ink, alpha: STYLE.rhumbAlpha * alpha, width: STYLE.rhumbWidth, oneStroke: true, ...proj.seam });
+    }
+  };
+  if (show.rhumb) {
+    for (const r of a.rayBands) rule(r, inkOf(r.band) * left, out);
+    if (crossing?.lines) for (const r of crossing.lines.rayBands) rule(r, r.ink * crossing.share, crossing.lines.zoom - view.zoom);
   }
   if (proj.rim) {
     g.beginPath(); g.arc(W / 2, H / 2, proj.rim, 0, 2 * Math.PI);
@@ -3834,14 +3883,16 @@ function drawAnchored(g, a, bg, view, layers) {
   drawLate(g, a, view, layers, fr);
   if (show.kinds.has('rose')) for (const { o, at: ll } of a.roses) {
     const size = o.size * scaled('rose'), p = at(ll, size);
-    if (p) inked(o, () => drawSprite(g, o.sprite, p[0], p[1], size, { anchor: [0.5, 0.5], rot: roseTurn(proj) }));
+    if (p) inkedAt(roseInk(o), () => drawSprite(g, o.sprite, p[0], p[1], size, { anchor: [0.5, 0.5], rot: roseTurn(proj) }));
   }
   if (show.kinds.has('mountain')) for (const { o, at: ll } of a.mountains) {
     const size = o.size * scaled('mountain'), p = at(ll, size);
     if (!p) continue;
-    if (o.ink) drawPeakInk(g, p[0], p[1], o.h * scaled('mountain'));
-    else if (o.peak) drawPeakTall(g, p[0], p[1], o.h * scaled('mountain'), o.peak.elevation, STYLE.ink);
-    else drawSprite(g, o.sprite, p[0], p[1], size, { anchor: [0.5, 0.5] });
+    inkedAt(beastInk(undefined, out), () => {
+      if (o.ink) drawPeakInk(g, p[0], p[1], o.h * scaled('mountain'));
+      else if (o.peak) drawPeakTall(g, p[0], p[1], o.h * scaled('mountain'), o.peak.elevation, STYLE.ink);
+      else drawSprite(g, o.sprite, p[0], p[1], size, { anchor: [0.5, 0.5] });
+    });
   }
   for (const { o: t, at: ll } of a.towns) {
     const h = t.h * scaled('town'), p = at(ll, h * 2);
@@ -4070,11 +4121,10 @@ export async function createScene(environment, opts = {}) {
   // the zoom at which the sheet is one window wide.
   // Inside a page turn's span both bands' sheets are placed, each whole, and drawn at the ink of the turn (bandInk).
   const turned = bandsAt(view.zoom, knobs.turn);
-  const origin = ATLAS_ORIGINS[knobs.origin];
   // `atlas: false` lays no sheet: the roses, monsters and ships are placed on the view's own water. `atlas: 'roses'` lays the
   // sheets for the roses and rhumb lines alone, the beasts on the view's own water, as a chart whose sea is its cells' needs
   const sheets = atlas === false ? null : placedSheets(view, turned, knobs, overlap);
-  const roseReach = sheetReach(roseSheet(view.zoom, { origin, curated: knobs.curated === 1, overlap }).extent, knobs.reach);
+  const roseReach = roseReachAt(view.zoom, knobs, overlap);
   const scene = { ...buildScene(data, placed, createCanvas(10, 10).getContext('2d'), { sheets, viewBeasts: atlas === 'roses', historical, roseLines: knobs.roselines === 1, seaAt: sheets && seaAtOf(coarse), placesLL: world.places, continents: continents && (regions === 'english' ? 'english' : 'latin'), regions, regionNames, regionStyle, title, autoTitle, pinTitle,
     continentsEnd: zoomEnd(continentsZoom, CONTINENT_ZOOM_END), regionsEnd: zoomEnd(regionsZoom, REGION_ZOOM_END),
     scaleBar: scale in SCALE_STYLES && view.zoom >= SCALE_MIN_ZOOM && pinned, pinned, cartouchePos, scalePos, peaks: peaksWanted && (peaksOn === 'ink' ? 'ink' : true), peakNames, townSize: townBy, seed: legacy ? null : pickedSeed == null ? castSeed(view) : pickedSeed | 0, salt: legacy || pickedSeed == null ? 0 : pickedSeed | 0 }), show, scaleSprite, voyages, overlays, roseReach, roseLines: knobs.roselines === 1, debug, overlap, scalePos: cornerOf(scalePos, DEFAULT_SCALE_CORNER), scaleGap, zoom: view.zoom, turn: knobs.turn, bands: turned.map(({ band }) => band.band) };
@@ -4108,6 +4158,8 @@ function withCellData(data, view, places, waterNames) {
   data.names = [...data.names.filter((n) => n.kind === 'sea'), ...water, ...data.names.filter((n) => n.kind !== 'sea')];
 }
 
+// How far the Catalan rose's lines reach at a zoom: as those of the sheet that holds it there.
+const roseReachAt = (zoom, knobs, overlap) => sheetReach(roseSheet(zoom, { origin: ATLAS_ORIGINS[knobs.origin], curated: knobs.curated === 1, overlap }).extent, knobs.reach);
 // The sheets a stop places (docs/atlas/README.md, "The page turn"): those of every band `turned` (bandsAt) over the view,
 // each with `id`, `reach`, `from` and `inked`, the band whose ink its figures and lines take (bandInk). Outside a span
 // that is its own band; inside one, the two bands' sheets each fade with their band, except a curated chart both bands

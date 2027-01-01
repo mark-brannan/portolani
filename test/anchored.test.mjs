@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas';
-import { createScene, anchorScene, drawAnchored, viewProjection, paperSheet, W, H } from '../scripts/scene.mjs';
+import { createScene, anchorScene, drawAnchored, linesAhead, movingInk, beastInk, viewProjection, paperSheet, W, H } from '../scripts/scene.mjs';
 import { coastNames, joinNames } from '../scripts/names.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -80,4 +80,31 @@ test('the paper travels with the map as it pans; on the globe it is plain', asyn
   assert.ok(diff(0) > 2, `the same place on the window is not (${diff(0).toFixed(2)}): the paper moved`);
   const globe = (lon) => pixels({ ...VIEW, lon, projection: 'orthographic' });
   assert.deepEqual(globe(0), globe(40), 'the globe\'s paper does not change as it turns');
+});
+
+test('zoomed out from where they were placed, the finer winds fade first, then the eight winds, never brightening', () => {
+  for (const across of [0.4, 1, 1.4, 2, Infinity]) for (const kind of [0, 1, 2]) {
+    assert.equal(movingInk(kind, across, 0), movingInk(kind, across, -2), 'zoomed in, a ray keeps the ink it stopped with');
+    let last = movingInk(kind, across, 0);
+    for (let out = 0; out <= 4; out += 0.1) { const k = movingInk(kind, across, out); assert.ok(k >= 0 && k <= last + 1e-9); last = k; }
+    assert.equal(last, 0, `a sheet ${across} windows wide, four levels out, draws no line of kind ${kind}`);
+  }
+  assert.ok(movingInk(0, 1.4, 1.5) > movingInk(1, 1.4, 1.5));
+  assert.equal(movingInk(1, 360 / 281.25, 0), 1, 'the world sheet at zoom 2 keeps every line');
+});
+
+test('beasts placed close in are gone two levels out; the world band\'s stay', () => {
+  assert.equal(beastInk(5, 0), 1);
+  assert.equal(beastInk(5, 2), 0);
+  assert.equal(beastInk(-1, 2), 1);
+});
+
+test('the lines a flight is bound for are those its landing draws, and none where the sheets are the same', async () => {
+  const to = { lon: 12, lat: 25, zoom: 2 };
+  const from = await createScene(env, { view: { ...VIEW, zoom: 5.5 }, scale: 'off' }), here = anchorScene(from.scene, from.data);
+  const land = await createScene(env, { view: to, scale: 'off' }), there = anchorScene(land.scene, land.data);
+  const ahead = linesAhead(to, here);
+  assert.deepEqual(ahead.rayBands.map((r) => r.lines), there.rayBands.map((r) => r.lines));
+  assert.equal(linesAhead(to, there), null);
+  assert.equal(linesAhead(to, here, { rhumb: false }), null);
 });
